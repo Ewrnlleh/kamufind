@@ -1,6 +1,0 @@
-beautifulsoup4==4.15.0
-pypdf==7.4.1
-playwright==1.66.1
-pypdfium2==5.15.2
-rapidocr==3.10.1
-onnxruntime==1.32.0

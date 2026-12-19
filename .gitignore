@@ -1,8 +1,0 @@
-__pycache__/
-*.tmp
-.deps/
-cache.json
-.gazette/
-kamufind-pages.zip
-dates.json
-.scanner/
