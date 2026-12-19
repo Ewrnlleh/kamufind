@@ -29,6 +29,7 @@ select,#criteria input:not([type=checkbox]){border:1px solid var(--line);backgro
 .resultbar{min-height:50px;margin:6px 0 10px;flex-wrap:wrap}
 .resultbar small{background:#e6f1ed;border-radius:15px;color:#325e55;padding:2px 8px}
 #urgent.active{background:#e0f1eb;color:#075e4d}
+#applicationReminders{background:#fff0dc;color:#7b3e0a}
 #chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}#chips:empty,#reviewMessage:empty,#accountMessage:empty,#accountLoadStatus:empty,#detailReviewMessage:empty{display:none}
 #chips button{background:#e3f1ed;color:#075e4d;border:0;font-size:13px;padding:4px 9px}
 #list{display:grid;gap:8px}article{display:flex;gap:12px;padding:13px 14px;border:1px solid var(--line);background:white;border-radius:11px;cursor:pointer}
@@ -72,6 +73,8 @@ dialog.job-detail[open]{display:flex;flex-direction:column;height:min(690px,calc
 .account-list li{border-bottom:1px solid var(--line);padding:6px 0}
 .account-list small,.application-action small{margin-left:8px;color:var(--muted)}
 .private-note{white-space:pre-wrap}
+.saved-application{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin-top:8px;font-size:13px;overflow-wrap:anywhere}
+.saved-application .private-note{width:100%;margin:0}
 .application-action{margin:8px 0}
 .review-login textarea{resize:vertical;min-height:75px;width:100%;font:inherit;border:1px solid var(--line);border-radius:8px;padding:8px}
 #accountActionMessage:empty,#taskMessage:empty,#ruleMessage:empty{display:none}
@@ -109,11 +112,11 @@ dialog.job-detail[open]{display:flex;flex-direction:column;height:min(690px,calc
  </aside>
  <div class="row resultbar">
   <h2 id="heading"></h2>
-  <div class="tools"><button id="urgent"></button><button id="news" hidden></button><select id="sort" aria-label="Sıralama"><option>Önerilen sıra</option><option>Son tarih en yakın</option><option>En çok kontenjan</option></select></div>
+  <div class="tools"><button id="urgent"></button><button id="applicationReminders" type="button" aria-haspopup="dialog" hidden></button><button id="news" hidden></button><select id="sort" aria-label="Sıralama"><option>Önerilen sıra</option><option>Son tarih en yakın</option><option>En çok kontenjan</option></select></div>
  </div>
  <div id="chips"></div>
  <p id="reviewMessage" role="status"></p><p class="visually-hidden" id="reviewState" aria-live="polite"></p>
- <div id="list"></div><button id="more">Daha fazla göster ↓</button>
+ <div id="list"></div><button id="more">Daha fazla göster ↓</button><section id="unavailableApplications" hidden></section>
  <footer class="row"><span id="summaryCount"></span><button id="checkTime"></button><button id="sources">Kaynaklar</button></footer>
 </main>
 <dialog aria-labelledby="title">

@@ -124,6 +124,64 @@ function applicationReminder(job, tracking) {
   return days >= 0 && days <= 3 ? end : '';
 }
 
+function upcomingApplications() {
+  if (!reviewUser || !accountReady) return [];
+  return jobs.flatMap(job => {
+    const tracking = accountValue('application',job.key);
+    const deadline = tracking && applicationReminder(job,tracking);
+    return deadline ? [{job,tracking,deadline}] : [];
+  }).sort((a,b) => a.deadline.localeCompare(b.deadline));
+}
+
+function openApplicationReminders() {
+  const reminders = upcomingApplications();
+  if (!reminders.length) return;
+  show('Son başvuru hatırlatmaları',`<ul class="account-list">${reminders.map(({job,tracking,deadline}) =>
+    `<li><button type="button" data-reminder-job="${job.i}">${esc(tracking.position || job.role)}</button>
+      <small>${esc(pretty(job.name))} · Son başvuru ${esc(date(deadline))}</small></li>`
+  ).join('')}</ul>`);
+  for (const button of document.querySelectorAll('#detail [data-reminder-job]')) {
+    button.onclick = () => showJob(jobs[Number(button.dataset.reminderJob)]);
+  }
+}
+
+function applicationSummary(job, tracking) {
+  if (!tracking) return '';
+  const end = trackedDeadline(job, tracking) || (!job && (tracking.positionDeadline || tracking.end));
+  return `<div class="saved-application">
+    <span class="badge">${esc(applicationStatuses[tracking.status] || 'Başvuru takibinde')}</span>
+    ${tracking.position ? '<span>'+esc(tracking.position)+'</span>' : ''}
+    ${end ? '<span>Son başvuru '+esc(date(end))+'</span>' : ''}
+    ${tracking.note ? '<p class="private-note">'+esc(tracking.note)+'</p>' : ''}
+  </div>`;
+}
+
+function renderUnavailableApplications() {
+  const section = $('#unavailableApplications');
+  const items = mode === 'saved' ? accountEntries('application').filter(item => !jobKeys.has(item.item_key)) : [];
+  section.hidden = !items.length;
+  section.innerHTML = items.length ? '<h3>Listede bulunmayan ilanlar</h3><ul class="account-list">'+items.map(item =>
+    `<li><strong>${esc(item.payload.title || 'İlan')}</strong>
+      ${item.payload.institution ? '<span> · '+esc(item.payload.institution)+'</span>' : ''}
+      ${applicationSummary(null,item.payload)}
+      <button type="button" data-remove-application="${esc(item.item_key)}">Takibi kaldır</button></li>`
+  ).join('')+'</ul>' : '';
+  return items.length;
+}
+
+async function removeUnavailableApplication(event) {
+  const button = event.target.closest('[data-remove-application]');
+  if (!button) return;
+  button.disabled = true;
+  try {
+    await writeAccountItem('application',button.dataset.removeApplication,null);
+  } catch {
+    $('#reviewMessage').textContent = 'Takip kaldırılamadı. Tekrar dene.';
+  } finally {
+    button.disabled = false;
+  }
+}
+
 function applicationControls(job) {
   const current = accountValue('application', job.key);
   const status = current?.status;
@@ -195,27 +253,9 @@ function normalizeRole(value) {
 
 function dashboard() {
   if (!accountReady) return `<p>${accountLoading?'Hesap kayıtları yükleniyor…':'Hesap kayıtları şu anda alınamadı.'}</p>`;
-  const applications = accountEntries('application');
-  const jobByKey = new Map(jobs.map(job=>[job.key,job]));
-  const deadlineFor = item => applicationReminder(jobByKey.get(item.item_key),item.payload);
-  const reminders = applications.filter(deadlineFor).sort((a,b)=>deadlineFor(a).localeCompare(deadlineFor(b)));
   const entries = accountEntries('search');
-  const list = (items, isReminder=false) => items.map((item) => {
-    const job = jobByKey.get(item.item_key);
-    const title = item.payload.position || job?.role || item.payload.title || 'İlan';
-    const end = isReminder ? deadlineFor(item) : trackedDeadline(job,item.payload);
-    return `<li>${job?'<button type="button" data-open-job="'+job.i+'">'+esc(title)+'</button>':esc(title)}
-      <small>${esc(isReminder&&end ? date(end) : (applicationStatuses[item.payload.status] || 'Not eklendi'))}</small>
-      ${!isReminder&&end?'<small>Son başvuru '+esc(date(end))+'</small>':''}
-      ${!isReminder&&item.payload.note?'<p class="private-note">'+esc(item.payload.note)+'</p>':''}
-      ${!job?'<small>İlan güncel listede bulunmuyor.</small><button type="button" data-remove-task="'+applications.indexOf(item)+'">Takibi kaldır</button>':''}</li>`;
-  }).join('');
   return `<div class="account-sections">
-    <button type="button" id="accountFavorites">Favorilerim (${accountEntries('favorite').length})</button>
-    <details ${reminders.length?'open':''}><summary>Son başvuru hatırlatmaları (${reminders.length})</summary>
-      ${reminders.length?'<ul class="account-list">'+list(reminders,true)+'</ul>':'<p>Önümüzdeki 3 gün içinde kapanan planlı başvurun yok.</p>'}</details>
-    <details><summary>Başvurularım (${applications.length})</summary>
-      ${applications.length?'<ul class="account-list">'+list(applications)+'</ul>':'<p>Bir ilanda Başvuru takibi düğmesini kullan.</p>'}</details>
+    <button type="button" id="accountFavorites">Kaydettiklerim</button>
     <details><summary>Kayıtlı aramalar (${entries.length})</summary>
       ${entries.length?'<ul class="account-list">'+entries.map((item,i)=>'<li><button type="button" data-open-search="'+i+'">'+esc(ruleName(item.payload))+'</button> <button type="button" data-delete-search="'+i+'">Kaldır</button></li>').join('')+'</ul>':'<p>Filtreleri seçtikten sonra Bu aramayı takip et düğmesini kullan.</p>'}</details>
     ${saved.size||followRules.length?'<button type="button" id="importLocalAccount">Bu tarayıcıdaki favori ve aramaları hesaba taşı</button>':''}
@@ -227,11 +267,8 @@ function setupAccountDashboard() {
   if (!accountReady) return;
   const message = $('#accountActionMessage');
   const entries = accountEntries('search');
-  const applications = accountEntries('application');
   function navigate(mode) { $('dialog').close(); selectMode(mode); }
   $('#accountFavorites').onclick = () => navigate('saved');
-  for (const button of document.querySelectorAll('[data-open-job]'))
-    button.onclick = () => { $('dialog').close(); showJob(jobs[Number(button.dataset.openJob)]); };
   for (const button of document.querySelectorAll('[data-open-search]'))
     button.onclick = () => applySavedSearch(entries[Number(button.dataset.openSearch)].payload);
   async function remove(button, item) {
@@ -249,8 +286,6 @@ function setupAccountDashboard() {
   }
   for (const button of document.querySelectorAll('[data-delete-search]'))
     button.onclick = () => remove(button,entries[Number(button.dataset.deleteSearch)]);
-  for (const button of document.querySelectorAll('[data-remove-task]'))
-    button.onclick = () => remove(button,applications[Number(button.dataset.removeTask)]);
   const importButton = $('#importLocalAccount');
   if (importButton) importButton.onclick = async () => {
     importButton.disabled = true;

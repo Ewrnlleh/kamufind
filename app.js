@@ -41,6 +41,7 @@ function prepare(j,i){
  return {...j,i,type,org,role,status,expired,key:identity(j),search:searchTokens([n,t,type,j.memTitle||'',...(j.categories||[]),...j.roles,...(j.exams||[]),...j.cities,...Object.keys(j.sources)].join(' ')).join(' ')}
 }
 const jobs=feed.jobs.map(prepare)
+const jobKeys=new Set(jobs.map(j=>j.key))
 const groups={type:['Alım türü','Memur','Sözleşmeli Personel','İşçi','Akademik','Diğer'],status:['Başvuru durumu','Başvuruya açık','Yakında başlayacak','Başlangıç belirsiz','Tarih belirsiz','Duyuruyu kontrol et','Duyuru','Tarihler farklı','Kadroya göre tarih']}
 function options(id,values){
  for(const o of [...new Set(values)].sort((a,b)=>a.localeCompare(b,'tr')))$(id).add(new Option(o,o))
@@ -70,6 +71,7 @@ $('#mapOpen').innerHTML=icon('map')+'Haritadan şehir seç'
 $('#follow').innerHTML=icon('save')+'Aramayı takip et'
 $('#urgent').innerHTML=icon('clock')+'Son 3 gün · '+jobs.filter(closing).length
 $('#urgent').onclick=()=>selectMode(mode==='urgent'?'all':'urgent')
+$('#applicationReminders').onclick=openApplicationReminders
 const saved=new Set(readLocal('kamufind',[]).filter(x=>typeof x==='string'))
 let mode='all',limit=12
 let resultRows=[], jobBrowse=null
@@ -88,6 +90,7 @@ function selectMode(next){
 }
 function inMode(j){
  if(mode==='reviewedList')return isReviewed(j)
+ if(mode==='saved'&&accountValue('application',j.key))return true
  if(isReviewed(j))return false
  return mode==='urgent'?closing(j):mode==='saved'?favorite(j):mode==='archive'?j.expired:mode==='news'?fresh.includes(j.key):!j.expired
 }
@@ -101,7 +104,12 @@ function render(reset=true){
  if($('#sort').selectedIndex===1||mode==='urgent')rows.sort((a,b)=>(a.end||'9999').localeCompare(b.end||'9999'))
  if($('#sort').selectedIndex===2&&mode!=='urgent')rows.sort((a,b)=>b.count-a.count)
  resultRows=rows
- $('#heading').innerHTML=({all:'Güncel İlanlar',archive:'Arşiv',urgent:'Bugün ve önümüzdeki 3 gün',saved:'Kaydettiklerim',news:'Yeni İlanlar',reviewedList:'Bakılanlar'})[mode]+' <small>'+rows.length+'</small>'
+ const reminderCount=upcomingApplications().length
+ const reminderButton=$('#applicationReminders')
+ reminderButton.hidden=!reminderCount
+ reminderButton.textContent='Son başvuru hatırlatmaları · '+reminderCount
+ const unavailable=renderUnavailableApplications()
+ $('#heading').innerHTML=({all:'Güncel İlanlar',archive:'Arşiv',urgent:'Bugün ve önümüzdeki 3 gün',saved:'Kaydettiklerim',news:'Yeni İlanlar',reviewedList:'Bakılanlar'})[mode]+' <small>'+(rows.length+unavailable)+'</small>'
  $('#chips').replaceChildren()
  for(const [id,value] of Object.entries(criterion)){
   for(const term of [value].flat().filter(Boolean)){
@@ -129,9 +137,10 @@ function render(reset=true){
  <div class="info"><p>${esc(pretty(j.name))}</p><h3>${esc(source==='Memurlar.net'&&j.memTitle?j.memTitle:j.role)}</h3>
  <div class="meta"><span class="tag">${j.type}</span>${j.count?`<span>${icon('people')}${j.count} kişi</span>`:''}
  ${j.noKPSS?'<span class="badge">KPSS muafiyeti</span>':''}${j.end?`<span>${icon('date')}${j.positionDeadlines?.length?'En geç':'Son başvuru'} ${date(j.end)}</span>`:''}<span class="badge ${tone}">${badge}</span></div>
+ ${mode==='saved'?applicationSummary(j,accountValue('application',j.key)):''}
  <p class="origin"><span>${esc(sources[0])}${sources.length>1?' +'+(sources.length-1)+' kaynak':''}${j.cities.length?' · '+esc(j.cities.length>2?j.cities.length+' şehir':j.cities.join(', ')):''}</span><span class="card-review"><button type="button" class="open-job" aria-label="${esc(j.role+' · '+pretty(j.name)+' ilanını incele')}" aria-haspopup="dialog">İlanı incele →</button><button type="button" class="review-toggle" aria-pressed="${checked}">${checked?'✓ Bakıldı':'Bakıldı işaretle'}</button></span></p></div>
  <button class="save ${favorite(j)?'active':''}" aria-label="İlanı kaydet" aria-pressed="${favorite(j)}">${icon('save')}</button></article>`
- }).join('')||'<p>'+ (mode==='archive'?'Bu seçimde arşivlenmiş ilan yok. Takip edilen ilanlar son başvuru tarihi geçince burada görünür.':mode==='saved'?'Bu seçimde kayıt yok. İlanları yer imi simgesiyle kaydedebilirsin.':'Gösterilecek ilan yok. Aramayı veya filtreleri değiştir.')+'</p>'
+ }).join('')||(unavailable?'':'<p>'+ (mode==='archive'?'Bu seçimde arşivlenmiş ilan yok. Takip edilen ilanlar son başvuru tarihi geçince burada görünür.':mode==='saved'?'Bu seçimde kayıt yok. İlanı kaydedebilir veya ilan detayından başvuru takibi ekleyebilirsin.':'Gösterilecek ilan yok. Aramayı veya filtreleri değiştir.')+'</p>')
 }
 function show(title,body,jobDetail=false){
  $('#title').textContent=title
@@ -183,6 +192,7 @@ const link=(name,url)=>{
  try { if(new URL(url).protocol!=='https:')return '' }catch{return ''}
  return `<a target="_blank" rel="noopener noreferrer" href="${esc(url)}">${esc(name)} ${icon('link')}</a>`
 }
+$('#unavailableApplications').onclick=removeUnavailableApplication
 $('#list').onclick=async e=>{
  const card=e.target.closest('article')
  if(!card)return
