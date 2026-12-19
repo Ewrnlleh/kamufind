@@ -1,4 +1,3 @@
-const reviewFilterKey = 'kamufind-review-filter';
 let reviewed = new Set();
 let googleAvailable = false;
 let reviewUser = null;
@@ -16,8 +15,9 @@ function reviewElementsChanged() {
     : reviewUser
       ? (reviewSynced ? 'Hesabındaki işaretler' : 'İşaretler yüklenemedi')
       : 'İşaretlemek için giriş yap';
-  document.querySelector('#reviewFilter').disabled = !reviewUser || !reviewSynced;
-  render(false);
+  document.querySelector('#reviewedList').hidden = !reviewUser;
+  if (!reviewUser && mode === 'reviewedList') selectMode('all');
+  else render(false);
 }
 
 function isReviewed(job) {
@@ -84,7 +84,7 @@ async function toggleReview(job) {
     if (mark) target.add(job.key);
     else target.delete(job.key);
     if (generation === syncGeneration) {
-      message.textContent = mark ? 'İlan bakıldı olarak işaretlendi.' : 'Bakıldı işareti kaldırıldı.';
+      message.textContent = mark ? 'İlan Bakılanlar bölümüne taşındı.' : 'Bakıldı işareti kaldırıldı.';
       render(false);
     }
     return true;
@@ -178,12 +178,6 @@ function openReviewAccount() {
 }
 
 function setupReviews() {
-  const filter = document.querySelector('#reviewFilter');
-  try { filter.value = localStorage.getItem(reviewFilterKey) || ''; } catch {}
-  filter.onchange = () => {
-    try { localStorage.setItem(reviewFilterKey, filter.value); } catch {}
-    render();
-  };
   document.querySelector('#reviewAccount').onclick = openReviewAccount;
   const { url, publishableKey, allowGoogle = false } = window.kamuFindSupabase || {};
   if (url && publishableKey && window.supabase) {
