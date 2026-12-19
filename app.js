@@ -69,31 +69,54 @@ $('#summaryCount').textContent=Object.keys(feed.status).length+' kaynak · '+job
 $('#checkTime').innerHTML=icon('clock')+'Son tarama · '+new Date(feed.updated).toLocaleString('tr',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Istanbul'})
 function municipal(){
  if($('dialog').open)$('dialog').close()
- selectMode('all')
- $('#org').value='Belediye'
- render()
+ selectMode('all',{filters:{org:'Belediye'},sort:0})
 }
 $('#mapOpen').innerHTML=icon('map')+'Harita'
 $('#follow').innerHTML=icon('save')+'<span>Kayıtlı aramalar</span>'
-$('#urgent').onclick=()=>selectMode(mode==='urgent'?'all':'urgent',true)
+$('#urgent').onclick=()=>{
+ const filters=selection(),sort=$('#sort').selectedIndex
+ if(mode==='urgent')selectMode(urgentReturnMode,{filters,sort})
+ else{
+   urgentReturnMode=mode
+   selectMode('urgent',{filters,sort})
+ }
+}
 $('#applicationReminders').onclick=openApplicationReminders
 const saved=new Set(readLocal('kamufind',[]).filter(x=>typeof x==='string'))
 let mode='all',limit=12
+let urgentReturnMode='all'
+const viewSettings=new Map()
+const filterFields=['query','org','city','education','score','profession','src','memcat']
 let resultRows=[], jobBrowse=null
 const dialog=$('dialog')
 const previousJob=$('#previousJob'), nextJob=$('#nextJob')
-function selectMode(next,keepFilters=false){
- const status=keepFilters?selection().status:[]
+function selectMode(next,settings={}){
+ viewSettings.set(mode,{filters:selection(),sort:$('#sort').selectedIndex})
+ const previous=viewSettings.get(next)
+ const filters=settings.filters??previous?.filters??{}
+ const sort=settings.sort??previous?.sort??0
  mode=next
  $('#urgent').setAttribute('aria-pressed',String(mode==='urgent'))
  for(const b of document.querySelectorAll('nav button'))b.classList.toggle('active',b.id===mode)
  const subset=jobs.filter(inMode)
  $('#filters').innerHTML=Object.entries(groups).map(([k,[label,...values]])=>{
   if(k==='type'||(k==='status'&&mode==='archive'))return ''
-  return '<h4>'+label+'</h4>'+values.map(v=>`<label><input type="checkbox" name="${k}" value="${v}" ${status.includes(v)?'checked':''}>${v}<span>${subset.filter(j=>j[k]===v).length}</span></label>`).join('')
+  return '<h4>'+label+'</h4>'+values.map(v=>`<label><input type="checkbox" name="${k}" value="${v}">${v}<span>${subset.filter(j=>j[k]===v).length}</span></label>`).join('')
  }).join('')
- if(keepFilters)render()
- else $('#clear').click()
+ setFilters(filters)
+ $('#sort').selectedIndex=sort
+ render()
+}
+function setFilters(values={}){
+ for(const id of filterFields)$('#'+id).value=values[id]||''
+ $('#quickType').value=values.type?.[0]||''
+ $('#noKPSS').checked=Boolean(values.noKPSS)
+ $('#score').disabled=$('#noKPSS').checked
+ for(const input of document.querySelectorAll('aside input[name=status]'))input.checked=Boolean(values.status?.includes(input.value))
+}
+function clearFilters(){
+ setFilters()
+ render()
 }
 function inMode(j){
  if(mode==='reviewedList')return isReviewed(j)
@@ -140,7 +163,7 @@ function render(reset=true){
    const clear=document.createElement('button')
    clear.className='clear-filters'
    clear.textContent='Filtreleri temizle'
-   clear.onclick=()=>{$('#clear').click();$('#query').focus()}
+   clear.onclick=()=>{clearFilters();$('#query').focus()}
    $('#chips').append(clear)
  }
  $('#more').hidden=limit>=rows.length
@@ -158,7 +181,42 @@ function render(reset=true){
  ${mode==='saved'?applicationSummary(j,accountValue('application',j.key)):''}
  <p class="origin"><span>${esc(sources[0])}${sources.length>1?' +'+(sources.length-1)+' kaynak':''}${j.cities.length?' · '+esc(j.cities.length>2?j.cities.length+' şehir':j.cities.join(', ')):''}</span><span class="card-review"><button type="button" class="open-job" aria-label="${esc(j.role+' · '+pretty(j.name)+' ilanını incele')}" aria-haspopup="dialog">İlanı incele →</button><button type="button" class="review-toggle" aria-pressed="${checked}">${checked?'✓ Bakıldı':'Bakıldı işaretle'}</button></span></p></div>
  <button class="save ${favorite(j)?'active':''}" aria-label="İlanı kaydet" aria-pressed="${favorite(j)}">${icon('save')}</button></article>`
- }).join('')||(unavailable?'':'<p>'+ (mode==='archive'?'Bu seçimde arşivlenmiş ilan yok. Takip edilen ilanlar son başvuru tarihi geçince burada görünür.':mode==='saved'?'Bu seçimde kayıt yok. İlanı kaydedebilir veya ilan detayından başvuru takibi ekleyebilirsin.':'Gösterilecek ilan yok. Aramayı veya filtreleri değiştir.')+'</p>')
+ }).join('')
+ renderEmptyResults(rows.length+unavailable)
+}
+function renderEmptyResults(count){
+ const empty=$('#emptyResults')
+ empty.hidden=count>0
+ empty.replaceChildren()
+ if(count)return
+ const title=document.createElement('h3')
+ const message=document.createElement('p')
+ const action=document.createElement('button')
+ action.type='button'
+ if(mode==='saved'&&reviewUser&&!accountReady){
+   title.textContent=accountLoading?'Kaydedilenler yükleniyor…':'Kaydedilenler yüklenemedi'
+   message.textContent=accountLoading?'Hesap kayıtların alınıyor.':'Hesabım bölümünden tekrar deneyebilirsin.'
+   action.textContent='Hesabım'
+   action.hidden=accountLoading
+   action.onclick=openReviewAccount
+ }else if(mode==='saved'&&!jobs.some(inMode)){
+   title.textContent='Henüz kaydedilmiş ilan yok'
+   message.textContent='Bir ilanın yer imi simgesine dokunarak ilanı kaydedebilirsin. İlan detayından başvuru takibi de ekleyebilirsin.'
+   action.textContent='İlanlara göz at'
+   action.onclick=()=>{selectMode('all');$('#heading').focus()}
+ }else if($('#chips').childElementCount){
+   title.textContent='Bu filtrelerle eşleşen ilan yok'
+   message.textContent='Daha fazla ilan görmek için aramayı veya filtreleri değiştirebilirsin.'
+   action.textContent='Filtreleri temizle'
+   action.onclick=()=>{clearFilters();$('#heading').focus()}
+ }else{
+   title.textContent='Gösterilecek ilan yok'
+   message.textContent=mode==='all'?'Yeni duyurular yayımlandığında burada görünecek.':'Güncel ilan listesine dönüp diğer duyurulara bakabilirsin.'
+   action.textContent='İlanlara dön'
+   action.onclick=()=>{selectMode('all');$('#heading').focus()}
+   if(mode==='all')action.hidden=true
+ }
+ empty.append(title,message,action)
 }
 function show(title,body,jobDetail=false){
  $('#title').textContent=title
@@ -350,14 +408,7 @@ $('#more').onclick=()=>{
  render(false)
  $('#list').children[firstNewRow]?.querySelector('.open-job').focus()
 }
-$('#clear').onclick=()=>{
- $('#searchForm').reset()
- $('#sort').selectedIndex=0
- $('#score').disabled=false
- $('#city').value=$('#quickType').value=''
- document.querySelectorAll('aside input,aside select').forEach(x=>x.type==='checkbox'?x.checked=false:x.value='')
- render()
-}
+$('#clear').onclick=clearFilters
 for(const b of document.querySelectorAll('nav button'))b.onclick=()=>selectMode(b.id)
 $('#query').oninput=render
 $('#city').onchange=$('#quickType').onchange=$('#sort').onchange=$('aside').oninput=render
@@ -370,7 +421,7 @@ $('#searchForm').onsubmit=e=>{
 }
 function selection(){
  const values={}
- for(const id of ['query','org','city','education','score','profession','src','memcat'])values[id]=$('#'+id).value.trim()
+ for(const id of filterFields)values[id]=$('#'+id).value.trim()
  values.noKPSS=$('#noKPSS').checked
  for(const k of Object.keys(groups))values[k]=Array.from(document.querySelectorAll('input[name='+k+']:checked'),x=>x.value)
  values.type=$('#quickType').value?[$('#quickType').value]:[]

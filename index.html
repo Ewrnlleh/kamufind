@@ -50,6 +50,9 @@ select,#criteria input:not([type=checkbox]){border:1px solid var(--line);backgro
 #chips button{background:#e3f1ed;color:#075e4d;border:0;font-size:13px;padding:4px 9px}
 #chips .clear-filters{background:white;border:1px solid var(--line)}
 #list{display:grid;gap:8px}article{display:flex;gap:12px;padding:13px 14px;border:1px solid var(--line);background:white;border-radius:11px;cursor:pointer}
+#emptyResults{background:white;border:1px solid var(--line);border-radius:11px;padding:20px}
+#emptyResults p{color:var(--muted)}
+#emptyResults button{min-height:44px;color:var(--accent);font-weight:650}
 article:hover,article:focus-within{border-color:#93bcb1}article.reviewed{background:#f8faf9}article img,.emblem{width:37px;height:37px;object-fit:contain;flex:none}
 .emblem{display:grid;place-items:center;border-radius:8px;background:#e9f4ef;color:var(--accent)}.info{flex:1;min-width:0;overflow-wrap:anywhere}
 .info>p:first-child{font-size:13px;color:var(--muted);margin:0 0 3px}
@@ -161,7 +164,7 @@ dialog.job-detail[open]{display:flex;flex-direction:column;height:min(690px,calc
  </div>
  <div id="chips" aria-label="Seçili filtreler"></div>
  <p id="reviewMessage" role="status"></p><p class="visually-hidden" id="reviewState" aria-live="polite"></p>
- <div id="list"></div><button id="more">Daha fazla göster ↓</button><section id="unavailableApplications" hidden></section>
+ <div id="list"></div><section id="emptyResults" aria-label="Arama sonucu" hidden></section><button id="more">Daha fazla göster ↓</button><section id="unavailableApplications" hidden></section>
  <footer class="row"><span id="summaryCount"></span><span id="checkTime"></span><button id="sources">Kaynaklar</button></footer>
 </main>
 <dialog aria-labelledby="title">

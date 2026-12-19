@@ -98,16 +98,8 @@ function searchKey(value) {
 }
 
 function applySavedSearch(value) {
-  selectMode('all');
-  for (const id of ['query','org','city','education','score','profession','src','memcat'])
-    $('#'+id).value = value[id] || '';
-  $('#quickType').value = value.type?.[0] || '';
-  $('#noKPSS').checked = Boolean(value.noKPSS);
-  $('#score').disabled = Boolean(value.noKPSS);
-  for (const input of document.querySelectorAll('aside input[name=status]'))
-    input.checked = value.status?.includes(input.value) || false;
+  selectMode('all',{filters:value,sort:0});
   $('dialog').close();
-  render();
 }
 
 function trackedDeadline(job, tracking) {
