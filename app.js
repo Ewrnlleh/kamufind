@@ -80,7 +80,9 @@ function render(reset=true){
  memcat.hidden=source!=='Memurlar.net'
  if(memcat.hidden)memcat.value=''
  const criterion=selection()
- const rows=jobs.filter(j=>inMode(j)&&matches(j,criterion))
+ const reviewFilter=$('#reviewFilter').value
+ const rows=jobs.filter(j=>inMode(j)&&matches(j,criterion)
+  && (!reviewFilter || (reviewFilter==='reviewed')===isReviewed(j)))
  if($('#sort').selectedIndex===1||mode==='urgent')rows.sort((a,b)=>(a.end||'9999').localeCompare(b.end||'9999'))
  if($('#sort').selectedIndex===2&&mode!=='urgent')rows.sort((a,b)=>b.count-a.count)
  $('#heading').innerHTML=({all:'Güncel İlanlar',archive:'Arşiv',urgent:'Bugün ve önümüzdeki 3 gün',saved:'Kaydettiklerim',news:'Yeni İlanlar'})[mode]+' <small>'+rows.length+'</small>'
@@ -104,12 +106,13 @@ function render(reset=true){
  const badge=closing(j)?(days===0?'Bugün son gün':days===1?'Yarın son gün':days+' gün kaldı'):j.status
  const tone=closing(j)||j.warnings?'alertDate':j.start>today?'infoDate':j.status!=='Başvuruya açık'?'inactive':''
  const sources=Object.keys(j.sources).sort((a,b)=>Number(b===source)-Number(a===source))
- return `<article tabindex="0" data-id="${j.i}">
+ const checked=isReviewed(j)
+ return `<article tabindex="0" class="${checked?'reviewed':''}" data-id="${j.i}">
  ${j.logo?`<img src="logos/${esc(j.logo.split('/').pop())}" alt="" onerror="this.hidden=true;this.nextElementSibling.hidden=false">`:''}<span class="emblem" ${j.logo?'hidden':''}>${icon('building')}</span>
  <div class="info"><p>${esc(pretty(j.name))}</p><h3>${esc(source==='Memurlar.net'&&j.memTitle?j.memTitle:j.role)}</h3>
  <div class="meta"><span class="tag">${j.type}</span>${j.count?`<span>${icon('people')}${j.count} kişi</span>`:''}
  ${j.noKPSS?'<span class="badge">KPSS muafiyeti</span>':''}${j.end?`<span>${icon('date')}Son başvuru ${date(j.end)}</span>`:''}<span class="badge ${tone}">${badge}</span></div>
- <p class="origin"><span>${esc(sources[0])}${sources.length>1?' +'+(sources.length-1)+' kaynak':''}${j.cities.length?' · '+esc(j.cities.length>2?j.cities.length+' şehir':j.cities.join(', ')):''}</span><strong>İlanı incele →</strong></p></div>
+ <p class="origin"><span>${esc(sources[0])}${sources.length>1?' +'+(sources.length-1)+' kaynak':''}${j.cities.length?' · '+esc(j.cities.length>2?j.cities.length+' şehir':j.cities.join(', ')):''}</span><span class="card-review"><button type="button" class="review-toggle" aria-pressed="${checked}">${checked?'✓ Bakıldı':'Bakıldı işaretle'}</button><strong>İlanı incele →</strong></span></p></div>
  <button class="save ${saved.has(j.key)?'active':''}" aria-label="İlanı kaydet" aria-pressed="${saved.has(j.key)}">${icon('save')}</button></article>`
  }).join('')||'<p>'+ (mode==='archive'?'Bu seçimde arşivlenmiş ilan yok. Takip edilen ilanlar son başvuru tarihi geçince burada görünür.':mode==='saved'?'Bu seçimde kayıt yok. İlanları yer imi simgesiyle kaydedebilirsin.':'Gösterilecek ilan yok. Aramayı veya filtreleri değiştir.')+'</p>'
 }
@@ -120,11 +123,20 @@ function show(title,body){
  $('dialog').scrollTop=0
 }
 const link=(name,url)=>`<a target="_blank" rel="noopener noreferrer" href="${esc(url)}">${esc(name)} ${icon('link')}</a>`
-$('#list').onclick=e=>{
+$('#list').onclick=async e=>{
  const card=e.target.closest('article')
  if(!card)return
  const j=jobs[card.dataset.id]
- if(e.target.closest('button')){
+ const reviewButton=e.target.closest('.review-toggle')
+ if(reviewButton){
+   reviewButton.disabled=true
+   await toggleReview(j)
+   reviewButton.disabled=false
+   const nextButton=document.querySelector('article[data-id="'+j.i+'"] .review-toggle')
+   ;(nextButton||$('#reviewFilter')).focus({preventScroll:true})
+   return
+ }
+ if(e.target.closest('.save')){
    if(saved.has(j.key))saved.delete(j.key)
    else saved.add(j.key)
    localStorage.setItem('kamufind',JSON.stringify([...saved]))
@@ -132,6 +144,8 @@ $('#list').onclick=e=>{
  }
  const fields=[['Başvuru metninde geçen portallar',j.portals||[]],['KPSS puan türleri',j.exams||[]],['Memurlar.net başlığı',j.memTitle?[j.memTitle]:[]],['Memurlar.net kategorileri',j.categories||[]],['Şehir',j.cities],['Unvan',j.roles],['Eğitim',j.education],['Metinde geçen KPSS alt puanları',j.scores]]
  show(pretty(j.name),`<p>${esc(j.title)}</p><div class="dates"><div>Başvuru başlangıcı<b>${j.start?date(j.start):'Belirtilmemiş'}</b></div><div>Son başvuru<b>${j.end?date(j.end):'Belirtilmemiş'}</b></div></div>
+ <button type="button" class="review-toggle" id="detailReview" aria-pressed="${isReviewed(j)}">${isReviewed(j)?'✓ Bakıldı':'Bakıldı işaretle'}</button>
+ <p id="detailReviewMessage" role="status"></p>
  ${j.historical?'<p>Bu duyuru '+date(j.published)+' tarihinde yayımlandı. Son tarih doğrulanamadığı ve yayın üzerinden bir yıldan fazla geçtiği için arşivde.</p>':''}
  ${j.rules?.length?'<h4>Kadrolara göre koşullar</h4><ul class="rules">'+j.rules.map(([role,education,tests])=>'<li><b>'+esc(role)+'</b><span>'+esc([...education,...tests].join(' · '))+'</span></li>').join('')+'</ul>':''}
  ${j.dateSources?'<p><b>'+(j.end?'Tarih kaynağı':'Tarihler farklı. Kurumdan doğrula.')+'</b><br>'+Object.entries(j.dateSources).map(([k,v])=>esc(k)+' · '+v.map(date).join(', ')).join('<br>')+'</p>':''}
@@ -141,6 +155,16 @@ $('#list').onclick=e=>{
  ${j.warnings?'<p>Bu kurum için iptal veya düzeltme duyurusu var. Hangi kadroyu kapsadığını kontrol et.</p>'+Object.entries(j.warnings).map(([name,url])=>link(name,url)).join(''):''}
  <p>Şartlar kadroya göre değişir. Tarih, saat ve uygunluğunu kurumun duyurusundan doğrula. Kaynaklar otomatik eşleştirilir.</p>
  ${Object.entries(j.sources).map(([name,url])=>link(name,url)).join('')}`)
+ const button=$('#detailReview')
+ button.onclick=async()=>{
+   button.disabled=true
+   const changed=await toggleReview(j)
+   const checked=isReviewed(j)
+   button.setAttribute('aria-pressed',String(checked))
+   button.textContent=checked?'✓ Bakıldı':'Bakıldı işaretle'
+   if(button.isConnected)$('#detailReviewMessage').textContent=changed?'İşaret güncellendi.':$('#reviewMessage').textContent
+   button.disabled=false
+ }
 }
 $('#list').onkeydown=e=>{if(e.key==='Enter'&&e.target.matches('article'))e.target.click()}
 const scope={
@@ -283,3 +307,5 @@ if(location.protocol!=='file:')setInterval(async()=>{
  }catch(err){console.warn(err)}
 },300000)
 
+
+setupReviews()
