@@ -58,7 +58,6 @@ options('#education',jobs.flatMap(j=>j.education))
 const closing=j=>!j.expired&&!j.notice&&!j.warnings&&!j.positionDeadlines?.length&&j.end&&Date.parse(j.end)-Date.parse(today)<=3*86400000
 $('#summaryCount').textContent=Object.keys(feed.status).length+' kaynak · '+jobs.filter(j=>!j.expired).length+' kayıt'
 $('#checkTime').innerHTML=icon('clock')+'Son tarama · '+new Date(feed.updated).toLocaleString('tr',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Istanbul'})
-$('#checkTime').onclick=()=>$('#sources').click()
 $('#town').innerHTML=icon('building')+'Belediyeler'
 function municipal(){
  if($('dialog').open)$('dialog').close()
@@ -69,7 +68,7 @@ function municipal(){
 $('#town').onclick=municipal
 $('#mapOpen').innerHTML=icon('map')+'Haritadan şehir seç'
 $('#follow').innerHTML=icon('save')+'Aramayı takip et'
-$('#urgent').innerHTML=icon('clock')+'Son 3 gün · '+jobs.filter(closing).length
+$('#urgent').innerHTML=icon('clock')+'Başvurusu yakında kapananlar · '+jobs.filter(closing).length
 $('#urgent').onclick=()=>selectMode(mode==='urgent'?'all':'urgent')
 $('#applicationReminders').onclick=openApplicationReminders
 const saved=new Set(readLocal('kamufind',[]).filter(x=>typeof x==='string'))
@@ -79,7 +78,7 @@ const dialog=$('dialog')
 const previousJob=$('#previousJob'), nextJob=$('#nextJob')
 function selectMode(next){
  mode=next
- $('#urgent').classList.toggle('active',mode==='urgent')
+ $('#urgent').setAttribute('aria-pressed',String(mode==='urgent'))
  for(const b of document.querySelectorAll('nav button'))b.classList.toggle('active',b.id===mode)
  const subset=jobs.filter(inMode)
  $('#filters').innerHTML=Object.entries(groups).map(([k,[label,...values]])=>{
