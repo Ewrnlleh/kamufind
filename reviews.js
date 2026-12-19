@@ -19,6 +19,18 @@ async function updateScannerLink(user, generation) {
   if (generation === syncGeneration) link.hidden = hex !== scannerOwnerEmailDigest;
 }
 
+function updateAccountRetry() {
+  const retry = document.querySelector('#reviewReload');
+  if (!retry) return;
+  const loading = reviewLoading || accountLoading;
+  const failed = Boolean(reviewUser) && !loading && (!reviewSynced || !accountReady);
+  retry.disabled = loading;
+  retry.hidden = !failed;
+  document.querySelector('#accountLoadStatus').textContent = failed && accountReady
+    ? 'Bakıldı işaretleri yüklenemedi.'
+    : '';
+}
+
 function reviewElementsChanged() {
   const account = document.querySelector('#reviewAccount');
   account.textContent = reviewUser ? 'Hesabım' : 'Giriş yap';
@@ -28,6 +40,7 @@ function reviewElementsChanged() {
       ? (reviewSynced ? 'Hesabındaki işaretler' : 'İşaretler yüklenemedi')
       : 'İşaretlemek için giriş yap';
   document.querySelector('#reviewedList').hidden = !reviewUser;
+  updateAccountRetry();
   if (!reviewUser && mode === 'reviewedList') selectMode('all');
   else render(false);
 }
@@ -117,15 +130,17 @@ function openReviewAccount() {
   if (reviewUser) {
     show('Hesabım', `<p id="reviewEmail"></p>
       <a id="refreshListings" href="https://github.com/Ewrnlleh/kamufind-scanner/actions/workflows/scan.yml" hidden>İlanları güncelle</a>
-      ${dashboard()}<div class="tools"><button id="reviewReload">Hesabı yenile</button><button id="reviewLogout">Çıkış yap</button></div>
+      ${dashboard()}<p id="accountLoadStatus" role="status"></p>
+      <div class="tools"><button type="button" id="reviewReload" hidden>Tekrar dene</button><button id="reviewLogout">Çıkış yap</button></div>
       <p id="accountMessage" role="status"></p>`);
     void updateScannerLink(reviewUser, syncGeneration);
+    updateAccountRetry();
     setupAccountDashboard();
     document.querySelector('#reviewEmail').textContent = reviewUser.email || '';
-    document.querySelector('#reviewReload').onclick = async () => {
+    const retry = document.querySelector('#reviewReload');
+    retry.onclick = async () => {
       await loadReviews(reviewUser);
-      if (!document.querySelector('#accountMessage')) return;
-      document.querySelector('dialog').close();
+      if (!retry.isConnected || !document.querySelector('dialog').open || !reviewUser) return;
       openReviewAccount();
     };
     document.querySelector('#reviewLogout').onclick = async () => {

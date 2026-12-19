@@ -44,6 +44,7 @@ async function loadAccountItems(user) {
   } finally {
     if (generation === accountGeneration) {
       accountLoading = false;
+      updateAccountRetry();
       render(false);
     }
   }
