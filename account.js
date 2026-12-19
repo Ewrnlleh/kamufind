@@ -253,11 +253,8 @@ function normalizeRole(value) {
 
 function dashboard() {
   if (!accountReady) return `<p>${accountLoading?'Hesap kayıtları yükleniyor…':'Hesap kayıtları şu anda alınamadı.'}</p>`;
-  const entries = accountEntries('search');
   return `<div class="account-sections">
     <button type="button" id="accountFavorites">Kaydettiklerim</button>
-    <details><summary>Kayıtlı aramalar (${entries.length})</summary>
-      ${entries.length?'<ul class="account-list">'+entries.map((item,i)=>'<li><button type="button" data-open-search="'+i+'">'+esc(ruleName(item.payload))+'</button> <button type="button" data-delete-search="'+i+'">Kaldır</button></li>').join('')+'</ul>':'<p>Filtreleri seçtikten sonra Bu aramayı takip et düğmesini kullan.</p>'}</details>
     ${saved.size||followRules.length?'<button type="button" id="importLocalAccount">Bu tarayıcıdaki favori ve aramaları hesaba taşı</button>':''}
     <p id="accountActionMessage" role="status"></p>
   </div>`;
@@ -266,26 +263,10 @@ function dashboard() {
 function setupAccountDashboard() {
   if (!accountReady) return;
   const message = $('#accountActionMessage');
-  const entries = accountEntries('search');
-  function navigate(mode) { $('dialog').close(); selectMode(mode); }
-  $('#accountFavorites').onclick = () => navigate('saved');
-  for (const button of document.querySelectorAll('[data-open-search]'))
-    button.onclick = () => applySavedSearch(entries[Number(button.dataset.openSearch)].payload);
-  async function remove(button, item) {
-    button.disabled = true;
-    try {
-      await writeAccountItem(item.kind,item.item_key,null);
-      if (button.isConnected) {
-        $('dialog').close();
-        openReviewAccount();
-      }
-    } catch {
-      message.textContent = 'Kayıt kaldırılamadı.';
-      button.disabled = false;
-    }
-  }
-  for (const button of document.querySelectorAll('[data-delete-search]'))
-    button.onclick = () => remove(button,entries[Number(button.dataset.deleteSearch)]);
+  $('#accountFavorites').onclick = () => {
+    $('dialog').close();
+    selectMode('saved');
+  };
   const importButton = $('#importLocalAccount');
   if (importButton) importButton.onclick = async () => {
     importButton.disabled = true;
