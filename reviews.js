@@ -27,6 +27,7 @@ function isReviewed(job) {
 async function loadReviews(user) {
   const generation = ++syncGeneration;
   reviewUser = user;
+  const accountLoad = loadAccountItems(user);
   reviewSynced = false;
   reviewed = new Set();
   reviewLoading = Boolean(user);
@@ -52,6 +53,7 @@ async function loadReviews(user) {
       reviewLoading = false;
       reviewElementsChanged();
     }
+    await accountLoad;
   }
 }
 
@@ -100,12 +102,14 @@ function openReviewAccount() {
     return;
   }
   if (reviewUser) {
-    show('Hesabım', '<p id="reviewEmail"></p><p>Bu hesaba giriş yaptığın cihazlarda işaretlerini görebilirsin.</p><button id="reviewReload">İşaretleri yenile</button><button id="reviewLogout">Çıkış yap</button><p id="accountMessage" role="status"></p>');
+    show('Hesabım', '<p id="reviewEmail"></p>'+dashboard()+'<div class="tools"><button id="reviewReload">Hesabı yenile</button><button id="reviewLogout">Çıkış yap</button></div><p id="accountMessage" role="status"></p>');
+    setupAccountDashboard();
     document.querySelector('#reviewEmail').textContent = reviewUser.email || '';
     document.querySelector('#reviewReload').onclick = async () => {
       await loadReviews(reviewUser);
-      const status = document.querySelector('#accountMessage');
-      if (status) status.textContent = reviewSynced ? 'İşaretler yenilendi.' : 'İşaretler alınamadı.';
+      if (!document.querySelector('#accountMessage')) return;
+      document.querySelector('dialog').close();
+      openReviewAccount();
     };
     document.querySelector('#reviewLogout').onclick = async () => {
       const { error } = await reviewClient.auth.signOut({ scope: 'local' });

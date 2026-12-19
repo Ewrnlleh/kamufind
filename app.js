@@ -73,7 +73,7 @@ function selectMode(next){
  $('#clear').click()
 }
 function inMode(j){
- return mode==='urgent'?closing(j):mode==='saved'?saved.has(j.key):mode==='archive'?j.expired:mode==='news'?fresh.includes(j.key):!j.expired
+ return mode==='urgent'?closing(j):mode==='saved'?favorite(j):mode==='recommended'?recommended(j):mode==='archive'?j.expired:mode==='news'?fresh.includes(j.key):!j.expired
 }
 function render(reset=true){
  if(reset)limit=12
@@ -86,7 +86,7 @@ function render(reset=true){
   && (!reviewFilter || (reviewFilter==='reviewed')===isReviewed(j)))
  if($('#sort').selectedIndex===1||mode==='urgent')rows.sort((a,b)=>(a.end||'9999').localeCompare(b.end||'9999'))
  if($('#sort').selectedIndex===2&&mode!=='urgent')rows.sort((a,b)=>b.count-a.count)
- $('#heading').innerHTML=({all:'Güncel İlanlar',archive:'Arşiv',urgent:'Bugün ve önümüzdeki 3 gün',saved:'Kaydettiklerim',news:'Yeni İlanlar'})[mode]+' <small>'+rows.length+'</small>'
+ $('#heading').innerHTML=({all:'Güncel İlanlar',archive:'Arşiv',urgent:'Bugün ve önümüzdeki 3 gün',saved:'Kaydettiklerim',recommended:'Önerilen ilanlar',news:'Yeni İlanlar'})[mode]+' <small>'+rows.length+'</small>'
  $('#chips').replaceChildren()
  for(const [id,value] of Object.entries(criterion)){
   for(const term of [value].flat().filter(Boolean)){
@@ -115,7 +115,7 @@ function render(reset=true){
  <div class="meta"><span class="tag">${j.type}</span>${j.count?`<span>${icon('people')}${j.count} kişi</span>`:''}
  ${j.noKPSS?'<span class="badge">KPSS muafiyeti</span>':''}${j.end?`<span>${icon('date')}${j.positionDeadlines?.length?'En geç':'Son başvuru'} ${date(j.end)}</span>`:''}<span class="badge ${tone}">${badge}</span></div>
  <p class="origin"><span>${esc(sources[0])}${sources.length>1?' +'+(sources.length-1)+' kaynak':''}${j.cities.length?' · '+esc(j.cities.length>2?j.cities.length+' şehir':j.cities.join(', ')):''}</span><span class="card-review"><button type="button" class="review-toggle" aria-pressed="${checked}">${checked?'✓ Bakıldı':'Bakıldı işaretle'}</button><strong>İlanı incele →</strong></span></p></div>
- <button class="save ${saved.has(j.key)?'active':''}" aria-label="İlanı kaydet" aria-pressed="${saved.has(j.key)}">${icon('save')}</button></article>`
+ <button class="save ${favorite(j)?'active':''}" aria-label="İlanı kaydet" aria-pressed="${favorite(j)}">${icon('save')}</button></article>`
  }).join('')||'<p>'+ (mode==='archive'?'Bu seçimde arşivlenmiş ilan yok. Takip edilen ilanlar son başvuru tarihi geçince burada görünür.':mode==='saved'?'Bu seçimde kayıt yok. İlanları yer imi simgesiyle kaydedebilirsin.':'Gösterilecek ilan yok. Aramayı veya filtreleri değiştir.')+'</p>'
 }
 function show(title,body){
@@ -138,16 +138,22 @@ $('#list').onclick=async e=>{
    if(!$('dialog').open)(nextButton||$('#reviewFilter')).focus({preventScroll:true})
    return
  }
- if(e.target.closest('.save')){
-   if(saved.has(j.key))saved.delete(j.key)
-   else saved.add(j.key)
-   localStorage.setItem('kamufind',JSON.stringify([...saved]))
-   return render(false)
+ const saveButton=e.target.closest('.save')
+ if(saveButton){
+   saveButton.disabled=true
+   try { await toggleFavorite(j) }
+   catch { $('#reviewMessage').textContent='Favori güncellenemedi. Tekrar dene.' }
+   finally { saveButton.disabled=false }
+   return
  }
+ showJob(j)
+}
+function showJob(j){
  const fields=[['Başvuru metninde geçen portallar',j.portals||[]],['KPSS puan türleri',j.exams||[]],['Memurlar.net başlığı',j.memTitle?[j.memTitle]:[]],['Memurlar.net kategorileri',j.categories||[]],['Şehir',j.cities],['Unvan',j.roles],['Eğitim',j.education],['Metinde geçen KPSS alt puanları',j.scores]]
  show(pretty(j.name),`<p>${esc(j.title)}</p><div class="dates"><div>Başvuru başlangıcı<b>${j.start?date(j.start):'Belirtilmemiş'}</b></div><div>Son başvuru<b>${j.end?date(j.end):'Belirtilmemiş'}</b></div></div>
  <button type="button" class="review-toggle" id="detailReview" aria-pressed="${isReviewed(j)}">${isReviewed(j)?'✓ Bakıldı':'Bakıldı işaretle'}</button>
  <p id="detailReviewMessage" role="status"></p>
+ ${applicationControls(j)}
  ${j.historical?'<p>Bu duyuru '+date(j.published)+' tarihinde yayımlandı. Son tarih doğrulanamadığı ve yayın üzerinden bir yıldan fazla geçtiği için arşivde.</p>':''}
  ${j.rules?.length?'<h4>Kadrolara göre koşullar</h4><ul class="rules">'+j.rules.map(([role,education,tests])=>'<li><b>'+esc(role)+'</b><span>'+esc([...education,...tests].join(' · '))+'</span></li>').join('')+'</ul>':''}
  ${j.positionDeadlines?.length?'<p><b>Kadroya göre son başvuru tarihleri</b><br>'+j.positionDeadlines.map(date).join(' · ')+'</p>':''}
@@ -160,6 +166,7 @@ $('#list').onclick=async e=>{
  ${j.warnings?'<p>Bu kurum için iptal veya düzeltme duyurusu var. Hangi kadroyu kapsadığını kontrol et.</p>'+Object.entries(j.warnings).map(([name,url])=>link(name,url)).join(''):''}
  <p>Şartlar kadroya göre değişir. Tarih, saat ve uygunluğunu kurumun duyurusundan doğrula. Kaynaklar otomatik eşleştirilir.</p>
  ${Object.entries(j.sources).map(([name,url])=>link(name,url)).join('')}`)
+ $('#editApplication').onclick=()=>editApplication(j)
  const button=$('#detailReview')
  button.onclick=async()=>{
    button.disabled=true
@@ -228,23 +235,36 @@ function matches(j,v,skipCity=false){
  &&norm([j.title,...j.roles].join(' ')).includes(norm(v.profession))
 }
 const followRules=JSON.parse(localStorage.getItem('searchAlerts')||'[]')
-const interested=j=>!followRules.length||followRules.some(v=>matches(j,v))
+const interested=j=>{const rules=currentSearches();return !rules.length||rules.some(v=>matches(j,v))}
 function ruleName(v){
  return [v.query,v.org,v.city,v.src,v.memcat,v.profession,v.education,v.score&&'KPSS '+v.score,v.noKPSS&&'KPSS’siz',...v.type,...v.status].filter(Boolean).join(' · ')
 }
 $('#follow').onclick=()=>{
  const v=selection(),name=ruleName(v)
- const exists=followRules.some(x=>JSON.stringify(x)===JSON.stringify(v))
- show('İlan takiplerim','<p>Seçtiğin aramalardan herhangi biriyle eşleşen yeni ilanlar bu tarayıcıda gösterilir. Masaüstü uyarıları için bildirimleri aç ve sekmeyi açık tut.</p>'+
- (name?'<p><b>'+esc(name)+'</b></p>'+(exists?'<p>Bu aramayı takip ediyorsun.</p>':'<button class="primary" id="addRule">Aramayı kaydet</button>'):'<p>Önce şehir, unvan veya başka bir filtre seç. Kayıtlı arama yoksa tüm yeni ilanlar gösterilir.</p>')+
- followRules.map((r,i)=>'<button data-remove="'+i+'">✕ Kaldır · '+esc(ruleName(r))+'</button>').join(''))
- function update(){
-  localStorage.setItem('searchAlerts',JSON.stringify(followRules))
-  $('dialog').close()
-  $('#follow').click()
+ const rules=currentSearches()
+ const exists=rules.some(x=>JSON.stringify(x)===JSON.stringify(v))
+ show('Kayıtlı aramalar',
+ (reviewUser?'<p>Aramalar hesabında saklanır.</p>':'<p>Aramalar bu tarayıcıda saklanır. Hesabına giriş yaparak eşitleyebilirsin.</p>')+
+ (name?'<p><b>'+esc(name)+'</b></p>'+(exists?'<p>Bu arama kayıtlı.</p>':'<button class="primary" id="addRule">Aramayı kaydet</button>'):'<p>Önce şehir, unvan veya başka bir filtre seç.</p>')+
+ rules.map((r,i)=>'<button data-open-rule="'+i+'">'+esc(ruleName(r))+'</button> <button data-remove="'+i+'">Kaldır</button>').join('')+
+ '<p id="ruleMessage" role="status"></p>')
+ async function update(button, rule, remove){
+  button.disabled=true
+  try {
+   if(reviewUser) await writeAccountItem('search',searchKey(rule),remove?null:rule)
+   else {
+    if(remove)followRules.splice(followRules.indexOf(rule),1)
+    else followRules.push(rule)
+    localStorage.setItem('searchAlerts',JSON.stringify(followRules))
+   }
+   if(button.isConnected){$('dialog').close();$('#follow').click()}
+  }catch {
+   if(button.isConnected)$('#ruleMessage').textContent='Arama güncellenemedi. Tekrar dene.'
+  }finally {button.disabled=false}
  }
- if($('#addRule'))$('#addRule').onclick=()=>{followRules.push(v);update()}
- document.querySelectorAll('[data-remove]').forEach(b=>b.onclick=()=>{followRules.splice(+b.dataset.remove,1);update()})
+ if($('#addRule'))$('#addRule').onclick=()=>update($('#addRule'),v,false)
+ document.querySelectorAll('[data-open-rule]').forEach(b=>b.onclick=()=>applySavedSearch(rules[+b.dataset.openRule]))
+ document.querySelectorAll('[data-remove]').forEach(b=>b.onclick=()=>update(b,rules[+b.dataset.remove],true))
 }
 $('#mapOpen').onclick=()=>{
  const v=selection()

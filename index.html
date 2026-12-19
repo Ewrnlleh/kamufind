@@ -54,6 +54,17 @@ dialog::backdrop{background:#132c3299}dialog:has(#atlas){width:min(920px,96%)}#d
  #criteria{grid-template-columns:repeat(2,minmax(0,1fr))}#criteria>*{width:100%}
  .tools button,.tools select{font-size:12px;padding:6px 8px}article{gap:8px;padding:10px}article img,.emblem{width:30px;height:30px}.info h3{font-size:15px}.card-review strong{display:none}
 }
+
+.account-sections{display:grid;gap:8px;margin:10px 0 16px}
+.account-sections details{border:1px solid var(--line);border-radius:8px;padding:8px 10px}
+.account-sections summary{cursor:pointer;font-weight:650}
+.account-list{padding:0;list-style:none}
+.account-list li{border-bottom:1px solid var(--line);padding:6px 0}
+.account-list small,.application-action small{margin-left:8px;color:var(--muted)}
+.private-note{white-space:pre-wrap}
+.application-action{margin:8px 0}
+.review-login textarea{resize:vertical;min-height:75px;width:100%;font:inherit;border:1px solid var(--line);border-radius:8px;padding:8px}
+#accountActionMessage:empty,#taskMessage:empty,#ruleMessage:empty{display:none}
 </style>
 <header class="top">
  <a class="brand" href="./index.html"><i data-icon="building"></i>KamuFind</a>
@@ -96,4 +107,4 @@ dialog::backdrop{background:#132c3299}dialog:has(#atlas){width:min(920px,96%)}#d
  <footer class="row"><span id="summaryCount"></span><button id="checkTime"></button><button id="sources">Kaynaklar</button></footer>
 </main>
 <dialog><div class="row"><h3 id="title"></h3><button aria-label="Kapat" onclick="this.closest('dialog').close()">✕</button></div><div id="detail"></div></dialog>
-<script src="data.js"></script><script src="map.js"></script><script src="supabase-client.js"></script><script src="supabase-config.js"></script><script src="reviews.js"></script><script src="app.js"></script></html>
+<script src="data.js"></script><script src="map.js"></script><script src="supabase-client.js"></script><script src="supabase-config.js"></script><script src="reviews.js"></script><script src="account.js"></script><script src="app.js"></script></html>
