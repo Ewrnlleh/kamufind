@@ -41,6 +41,8 @@ article:hover{border-color:#93bcb1}article.reviewed{background:#f8faf9}article i
 .card-review{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.open-job{color:var(--accent);font-weight:600;padding:5px 8px}
 .review-toggle{padding:4px 7px;font-size:12px;color:var(--accent)}.review-toggle[aria-pressed=true],.save.active{background:#e1f2e8}.save{align-self:start;padding:5px 6px}
 #more{display:block;margin:16px auto}footer{font-size:12px;color:var(--muted);flex-wrap:wrap;margin-top:17px}footer button{font-size:12px}
+#refreshListings{border:1px solid var(--line);background:white;border-radius:8px;padding:8px 12px}
+#refreshListings:hover{border-color:var(--accent)}
 dialog{width:min(610px,calc(100% - 26px));max-height:84dvh;padding:20px;border-radius:14px;border:1px solid var(--line);color:var(--ink);overflow:auto}
 dialog::backdrop{background:#132c3299}dialog:has(#atlas){width:min(920px,96%)}#detail{overflow-wrap:anywhere}
 dialog.job-detail[open]{display:flex;flex-direction:column;height:min(690px,calc(100dvh - 24px));max-height:none;padding:0;overflow:hidden}
@@ -115,7 +117,7 @@ dialog.job-detail[open]{display:flex;flex-direction:column;height:min(690px,calc
  <div id="chips"></div>
  <p id="reviewMessage" role="status"></p><p class="visually-hidden" id="reviewState" aria-live="polite"></p>
  <div id="list"></div><button id="more">Daha fazla göster ↓</button>
- <footer class="row"><span id="summaryCount"></span><button id="checkTime"></button><button id="sources">Kaynaklar</button></footer>
+ <footer class="row"><span id="summaryCount"></span><button id="checkTime"></button><button id="sources">Kaynaklar</button><a id="refreshListings" href="https://github.com/Ewrnlleh/kamufind-scanner/actions/workflows/scan.yml" hidden>İlanları güncelle</a></footer>
 </main>
 <dialog aria-labelledby="title">
  <div class="row dialog-header"><h3 id="title"></h3><button type="button" id="closeDialog" aria-label="Kapat">✕</button></div>

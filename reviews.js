@@ -6,6 +6,17 @@ let reviewLoading = false;
 let reviewSynced = false;
 let syncGeneration = 0;
 const pendingReviews = new Set();
+const scannerOwnerEmailDigest = 'ec6d32822516e8767a402b55648e4ce5ecccef0f89c445bd619afc2a6e78e892';
+
+async function updateScannerLink(user, generation) {
+  const link = document.querySelector('#refreshListings');
+  link.hidden = true;
+  if (!user?.email || !window.crypto?.subtle) return;
+  const email = new TextEncoder().encode(user.email.trim().toLowerCase());
+  const digest = await window.crypto.subtle.digest('SHA-256', email);
+  const hex = Array.from(new Uint8Array(digest), byte => byte.toString(16).padStart(2, '0')).join('');
+  if (generation === syncGeneration) link.hidden = hex !== scannerOwnerEmailDigest;
+}
 
 function reviewElementsChanged() {
   const account = document.querySelector('#reviewAccount');
@@ -27,6 +38,7 @@ function isReviewed(job) {
 async function loadReviews(user) {
   const generation = ++syncGeneration;
   reviewUser = user;
+  void updateScannerLink(user, generation);
   const accountLoad = loadAccountItems(user);
   reviewSynced = false;
   reviewed = new Set();
@@ -196,7 +208,7 @@ function setupReviews() {
       }).catch(() => {});
     reviewClient.auth.onAuthStateChange((event, session) => {
       const user = session?.user || null;
-      if (event === 'INITIAL_SESSION' || user?.id !== reviewUser?.id) {
+      if (event === 'INITIAL_SESSION' || user?.id !== reviewUser?.id || user?.email !== reviewUser?.email) {
         setTimeout(() => loadReviews(user), 0);
       }
     });
