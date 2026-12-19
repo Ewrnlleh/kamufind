@@ -29,6 +29,15 @@ const esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&q
 const date=s=>new Date(s+'T12:00').toLocaleDateString('tr',{day:'numeric',month:'long',year:'numeric'})
 const today=new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Istanbul'})
 const identity=j=>j.sources.SBB?[j.name,j.title,j.end].join('|'):j.url+(j.sources.MSB?j.title:'')
+function publicationDate(job){
+ const gazette=(job.sources['Resmî Gazete']||'').match(/^https:\/\/(?:www\.)?resmigazete\.gov\.tr\/ilanlar\/eskiilanlar\/(\d{4})\/(\d{2})\/\1\2(\d{2})-\d+(?:-\d+)*\.(?:pdf|htm)(?:[?#]|$)/i)
+ for(const value of [job.published,gazette?.slice(1).join('-')]){
+   if(!/^\d{4}-\d{2}-\d{2}$/.test(value||''))continue
+   const stamp=new Date(value+'T00:00:00Z')
+   if(Number.isFinite(stamp.getTime())&&stamp.toISOString().slice(0,10)===value)return value
+ }
+ return ''
+}
 function prepare(j,i){
  const t=norm(j.title),n=norm(j.name)
  j={...j,roles:j.roles||[],cities:j.cities||[],scores:j.scores||[],education:j.education||[]}
@@ -38,7 +47,7 @@ function prepare(j,i){
  const role=j.sources.SBB?pretty(short||'Personel')+(/alimi|temini|ilani/.test(norm(short))?'':' Alımı'):j.title
  const expired=!!j.historical||!!j.end&&j.end<today
  const status=j.historical?'Eski duyuru':expired?'Süresi doldu':j.notice?'Duyuru':j.positionDeadlines?.length?'Kadroya göre tarih':j.dateSources&&!j.end?'Tarihler farklı':j.warnings?'Duyuruyu kontrol et':!j.end?'Tarih belirsiz':j.start>today?'Yakında başlayacak':!j.start?'Başlangıç belirsiz':'Başvuruya açık'
- return {...j,i,type,org,role,status,expired,key:identity(j),search:searchTokens([n,t,type,j.memTitle||'',...(j.categories||[]),...j.roles,...(j.exams||[]),...j.cities,...Object.keys(j.sources)].join(' ')).join(' ')}
+ return {...j,i,type,org,role,status,expired,publishedOn:publicationDate(j),key:identity(j),search:searchTokens([n,t,type,j.memTitle||'',...(j.categories||[]),...j.roles,...(j.exams||[]),...j.cities,...Object.keys(j.sources)].join(' ')).join(' ')}
 }
 const jobs=feed.jobs.map(prepare)
 const jobKeys=new Set(jobs.map(j=>j.key))
@@ -103,6 +112,7 @@ function render(reset=true){
  const sort=$('#sort').selectedIndex
  if(sort===1||(sort===0&&mode==='urgent'))rows.sort((a,b)=>(a.end||'9999').localeCompare(b.end||'9999'))
  if(sort===2)rows.sort((a,b)=>b.count-a.count)
+ if(sort===3)rows.sort((a,b)=>b.publishedOn.localeCompare(a.publishedOn))
  $('#urgent').innerHTML=icon('clock')+'<span>Yakında kapananlar · '+matching.filter(j=>!isReviewed(j)&&closing(j)).length+'</span>'
  resultRows=rows
  const reminderCount=upcomingApplications().length
