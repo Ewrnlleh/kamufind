@@ -1,5 +1,5 @@
 window.feed={
- "updated": "2026-12-19T11:26:49.070688+03:00",
+ "updated": "2026-12-19T14:53:02.304274+03:00",
  "jobs": [
   {
    "name": "ERZİNCAN BİNALİ YILDIRIM ÜNİVERSİTESİ",
@@ -10402,10 +10402,10 @@ window.feed={
    "start": "",
    "end": "2027-01-01",
    "logo": "",
-   "noKPSS": false,
    "sources": {
     "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-11.pdf"
    },
+   "noKPSS": false,
    "count": 0,
    "cities": [],
    "education": [],
@@ -10419,10 +10419,10 @@ window.feed={
    "start": "",
    "end": "2026-12-30",
    "logo": "",
-   "noKPSS": false,
    "sources": {
     "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261216-4-9.pdf"
    },
+   "noKPSS": false,
    "count": 0,
    "cities": [],
    "education": [],
@@ -10436,10 +10436,10 @@ window.feed={
    "start": "",
    "end": "2026-12-30",
    "logo": "",
-   "noKPSS": false,
    "sources": {
     "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261216-4-15.pdf"
    },
+   "noKPSS": false,
    "count": 0,
    "cities": [],
    "education": [],
@@ -10453,10 +10453,10 @@ window.feed={
    "start": "",
    "end": "2026-12-30",
    "logo": "",
-   "noKPSS": false,
    "sources": {
     "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261216-4-17.pdf"
    },
+   "noKPSS": false,
    "count": 0,
    "cities": [],
    "education": [],
@@ -10470,10 +10470,10 @@ window.feed={
    "start": "",
    "end": "2026-12-28",
    "logo": "",
-   "noKPSS": false,
    "sources": {
     "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4-10.pdf"
    },
+   "noKPSS": false,
    "count": 0,
    "cities": [],
    "education": [],
@@ -11232,10 +11232,10 @@ window.feed={
    "start": "",
    "end": "",
    "logo": "",
-   "noKPSS": false,
    "sources": {
     "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-5.pdf"
    },
+   "noKPSS": false,
    "count": 0,
    "cities": [],
    "education": [],
@@ -11249,10 +11249,10 @@ window.feed={
    "start": "",
    "end": "",
    "logo": "",
-   "noKPSS": false,
    "sources": {
     "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261216-4-11.pdf"
    },
+   "noKPSS": false,
    "count": 0,
    "cities": [],
    "education": [],
@@ -11267,10 +11267,10 @@ window.feed={
    "start": "",
    "end": "",
    "logo": "",
-   "noKPSS": false,
    "sources": {
     "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261216-4-12.pdf"
    },
+   "noKPSS": false,
    "count": 0,
    "cities": [],
    "education": [],
@@ -11285,10 +11285,10 @@ window.feed={
    "start": "",
    "end": "",
    "logo": "",
-   "noKPSS": false,
    "sources": {
     "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261216-4-13.pdf"
    },
+   "noKPSS": false,
    "count": 0,
    "cities": [],
    "education": [],
@@ -11303,10 +11303,10 @@ window.feed={
    "start": "",
    "end": "",
    "logo": "",
-   "noKPSS": false,
    "sources": {
     "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4-2.pdf"
    },
+   "noKPSS": false,
    "count": 0,
    "cities": [],
    "education": [],
@@ -11320,10 +11320,10 @@ window.feed={
    "start": "",
    "end": "",
    "logo": "",
-   "noKPSS": false,
    "sources": {
     "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4-4.pdf"
    },
+   "noKPSS": false,
    "count": 0,
    "cities": [],
    "education": [],
@@ -11653,22 +11653,24 @@ window.feed={
   },
   "Kariyer Kapısı": {
    "url": "https://kariyerkapisi.gov.tr/isealim",
-   "updated": "2026-12-19T11:26:47.418071+03:00",
+   "updated": "2026-12-19T14:51:20.291079+03:00",
    "count": 53,
    "failed": false,
    "partial": 0
   },
   "İŞKUR": {
    "url": "https://iskur.gov.tr/ilanlar/",
-   "updated": "2026-12-19T11:23:39.007967+03:00",
+   "updated": "2026-12-19T14:53:00.446867+03:00",
    "count": 145,
-   "failed": false
+   "failed": false,
+   "partial": 0
   },
   "ÖSYM": {
    "url": "https://www.osym.gov.tr/",
-   "updated": "2026-12-19T11:23:39.008039+03:00",
+   "updated": "2026-12-19T14:53:00.446913+03:00",
    "count": 3,
-   "failed": false
+   "failed": false,
+   "partial": 0
   },
   "Yerel Yönetimler": {
    "url": "https://yerelyonetimler.csb.gov.tr/duyurular",
@@ -11679,19 +11681,21 @@ window.feed={
   },
   "MSB": {
    "url": "https://personeltemin.msb.gov.tr/",
-   "updated": "2026-12-19T11:23:39.008073+03:00",
+   "updated": "2026-12-19T14:53:00.446944+03:00",
    "count": 3,
-   "failed": false
+   "failed": false,
+   "partial": 0
   },
   "İlan.gov.tr": {
    "url": "https://www.ilan.gov.tr/ilan/kategori/44/kamu-personel-alim-ve-sinavlari",
-   "updated": "2026-12-19T11:23:39.008130+03:00",
+   "updated": "2026-12-19T14:53:00.447024+03:00",
    "count": 142,
-   "failed": false
+   "failed": false,
+   "partial": 0
   },
   "Memurlar.net": {
    "url": "https://ilan.memurlar.net/",
-   "updated": "2026-12-19T11:23:39.008177+03:00",
+   "updated": "2026-12-19T14:53:00.447088+03:00",
    "count": 124,
    "failed": false,
    "categories": {
@@ -11716,13 +11720,15 @@ window.feed={
     "YÖK Duyuruları": 0,
     "Yurt Dışı Burs/Prog. İlanları": 0,
     "Yüksek Lisans ve Doktora": 0
-   }
+   },
+   "partial": 0
   },
   "Resmî Gazete": {
    "url": "https://www.resmigazete.gov.tr/",
-   "updated": "2026-12-19T11:23:39.008197+03:00",
+   "updated": "2026-12-19T14:53:00.447118+03:00",
    "count": 45,
-   "failed": false
+   "failed": false,
+   "partial": 0
   }
  }
 }
