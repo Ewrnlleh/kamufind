@@ -253,9 +253,9 @@ function normalizeRole(value) {
 
 function dashboard() {
   if (!accountReady) return `<p>${accountLoading?'Hesap kayıtları yükleniyor…':'Hesap kayıtları şu anda alınamadı.'}</p>`;
+  if (!saved.size && !followRules.length) return '';
   return `<div class="account-sections">
-    <button type="button" id="accountFavorites">Kaydettiklerim</button>
-    ${saved.size||followRules.length?'<button type="button" id="importLocalAccount">Bu tarayıcıdaki favori ve aramaları hesaba taşı</button>':''}
+    <button type="button" id="importLocalAccount">Bu tarayıcıdaki favori ve aramaları hesaba taşı</button>
     <p id="accountActionMessage" role="status"></p>
   </div>`;
 }
@@ -263,10 +263,6 @@ function dashboard() {
 function setupAccountDashboard() {
   if (!accountReady) return;
   const message = $('#accountActionMessage');
-  $('#accountFavorites').onclick = () => {
-    $('dialog').close();
-    selectMode('saved');
-  };
   const importButton = $('#importLocalAccount');
   if (importButton) importButton.onclick = async () => {
     importButton.disabled = true;
