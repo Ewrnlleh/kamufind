@@ -50,6 +50,7 @@ async function loadAccountItems(user) {
 }
 
 async function writeAccountItem(kind, key, payload) {
+  if (new TextEncoder().encode(key).length > 1600) throw new Error('Kayıt anahtarı çok uzun.');
   if (!reviewUser || !accountReady) throw new Error('Hesap kayıtları henüz yüklenmedi.');
   const user = reviewUser.id, generation = accountGeneration;
   const id = accountKey(kind, key);
@@ -79,7 +80,7 @@ async function toggleFavorite(job) {
   if (!reviewUser) {
     if (saved.has(job.key)) saved.delete(job.key);
     else saved.add(job.key);
-    localStorage.setItem('kamufind', JSON.stringify([...saved]));
+    writeLocal('kamufind',[...saved]);
     render(false);
     return;
   }
@@ -91,8 +92,7 @@ function currentSearches() {
 }
 
 function searchKey(value) {
-  const text = JSON.stringify(value);
-  if (new TextEncoder().encode(text).length > 1500) throw new Error('Arama metni çok uzun.');
+  const text = JSON.stringify(Object.fromEntries(Object.entries(value).sort(([a],[b])=>a.localeCompare(b))));
   return text;
 }
 
@@ -328,11 +328,12 @@ function setupAccountDashboard() {
   if (importButton) importButton.onclick = async () => {
     importButton.disabled = true;
     const user = reviewUser?.id, generation = accountGeneration;
+    try {
     const rows = [
       ...[...saved].map(item_key => ({user_id:user, kind:'favorite',item_key,payload:{}})),
-      ...followRules.map(payload => ({user_id:user, kind:'search',item_key:searchKey(payload),payload}))
-    ];
-    try {
+      ...followRules.filter(payload=>!accountEntries('search').some(item=>searchKey(item.payload)===searchKey(payload)))
+        .map(payload => ({user_id:user, kind:'search',item_key:searchKey(payload),payload}))
+    ].filter(row=>new TextEncoder().encode(row.item_key).length<=1600);
       for (let offset=0; offset<rows.length; offset+=100) {
         const batch = rows.slice(offset,offset+100).filter(row => !accountValue(row.kind,row.item_key));
         const unique = [...new Map(batch.map(row=>[accountKey(row.kind,row.item_key),row])).values()];

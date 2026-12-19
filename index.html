@@ -68,6 +68,7 @@ dialog::backdrop{background:#132c3299}dialog:has(#atlas){width:min(920px,96%)}#d
 .role-options{list-style:none;margin:0;padding:4px;border:1px solid var(--line);border-radius:8px;max-height:190px;overflow:auto}
 .role-options li{padding:8px 10px;border-radius:5px;cursor:pointer}
 .role-options li:hover,.role-options li[aria-selected=true]{background:#e0f1eb;color:var(--accent)}
+.filter-note{font-size:13px;color:var(--muted)}
 </style>
 <header class="top">
  <a class="brand" href="./index.html"><i data-icon="building"></i>KamuFind</a>
@@ -97,7 +98,7 @@ dialog::backdrop{background:#132c3299}dialog:has(#atlas){width:min(920px,96%)}#d
    <label id="noScore"><input id="noKPSS" type="checkbox">KPSS’siz alımlar</label>
    <button id="mapOpen" type="button">Haritadan şehir seç</button>
   </div>
-  <div id="filters"></div>
+  <p class="filter-note">KPSS, şehir ve eğitim bilgileri ilanda belirtilen verilere dayanır. Bir ilanda birden fazla kadro varsa koşulları ilan detayından kontrol et.</p><div id="filters"></div>
   <div class="tools"><button id="town">Belediyeler</button><button id="notify">Bildirimleri aç</button><button id="follow">Bu aramayı takip et</button></div>
  </aside>
  <div class="row resultbar">
