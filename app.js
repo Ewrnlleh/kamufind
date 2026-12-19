@@ -202,6 +202,19 @@ const link=(name,url)=>{
  try { if(new URL(url).protocol!=='https:')return '' }catch{return ''}
  return `<a target="_blank" rel="noopener noreferrer" href="${esc(url)}">${esc(name)} ${icon('link')}</a>`
 }
+const officialSources=['Resmî Gazete','Kariyer Kapısı','SBB','İŞKUR','İlan.gov.tr','Yerel Yönetimler','MSB','ÖSYM']
+function jobSourceLinks(sources){
+ let official=''
+ let officialName=''
+ for(const name of officialSources){
+   official=link('Resmî ilanı aç · '+name,sources[name])
+   if(official){officialName=name;break}
+ }
+ const others=Object.entries(sources)
+   .filter(([name])=>name!==officialName)
+   .map(([name,url])=>link(name,url)).join('')
+ return official||others?`<div class="job-sources" aria-label="İlan kaynakları">${official?'<div class="official-source">'+official+'</div>':''}${others}</div>`:''
+}
 $('#unavailableApplications').onclick=removeUnavailableApplication
 $('#list').onclick=async e=>{
  const card=e.target.closest('article')
@@ -238,6 +251,7 @@ function showJob(j){
  }
  const fields=[['Başvuru metninde geçen portallar',j.portals||[]],['KPSS puan türleri',j.exams||[]],['Memurlar.net başlığı',j.memTitle?[j.memTitle]:[]],['Memurlar.net kategorileri',j.categories||[]],['Şehir',j.cities],['Unvan',j.roles],['Eğitim',j.education],['Metinde geçen KPSS alt puanları',j.scores]]
  show(pretty(j.name),`<p>${esc(j.title)}</p><div class="dates"><div>Başvuru başlangıcı<b>${j.start?date(j.start):'Belirtilmemiş'}</b></div><div>Son başvuru<b>${j.end?date(j.end):'Belirtilmemiş'}</b></div></div>
+ ${jobSourceLinks(j.sources)}
  <button type="button" class="review-toggle" id="detailReview" aria-pressed="${isReviewed(j)}">${isReviewed(j)?'✓ Bakıldı':'Bakıldı işaretle'}</button>
  <p id="detailReviewMessage" role="status"></p>
  ${applicationControls(j)}
@@ -251,8 +265,7 @@ function showJob(j){
  ${j.vacancies?.length?'<h4>Kadro ve kontenjanlar</h4><ul class="vacancies">'+j.vacancies.map(([role,city,count])=>'<li>'+esc([role,city].filter(Boolean).join(' · '))+' <b>'+esc(String(count))+' kişi</b></li>').join('')+'</ul>':''}
  ${fields.filter(([,v])=>v.length).map(([k,v])=>'<p><b>'+k+'</b><br>'+esc(v.join(', '))+'</p>').join('')}
  ${j.warnings?'<p>Bu kurum için iptal veya düzeltme duyurusu var. Hangi kadroyu kapsadığını kontrol et.</p>'+Object.entries(j.warnings).map(([name,url])=>link(name,url)).join(''):''}
- <p>Şartlar kadroya göre değişir. Tarih, saat ve uygunluğunu kurumun duyurusundan doğrula. Kaynaklar otomatik eşleştirilir.</p>
- ${Object.entries(j.sources).map(([name,url])=>link(name,url)).join('')}`,true)
+ <p>Şartlar kadroya göre değişir. Tarih, saat ve uygunluğunu kurumun duyurusundan doğrula. Kaynaklar otomatik eşleştirilir.</p>`,true)
  $('#editApplication').onclick=()=>editApplication(j)
  const button=$('#detailReview')
  button.onclick=async()=>{
@@ -309,7 +322,13 @@ $('#clear').onclick=()=>{
 for(const b of document.querySelectorAll('nav button'))b.onclick=()=>selectMode(b.id)
 $('#query').oninput=render
 $('#city').onchange=$('#quickType').onchange=$('#sort').onchange=$('aside').oninput=render
-$('#searchForm').onsubmit=e=>{e.preventDefault();render();$('main').scrollIntoView({behavior:'smooth'})}
+$('#searchForm').onsubmit=e=>{
+ e.preventDefault()
+ render()
+ const heading=$('#heading')
+ heading.focus({preventScroll:true})
+ heading.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})
+}
 function selection(){
  const values={}
  for(const id of ['query','org','city','education','score','profession','src','memcat'])values[id]=$('#'+id).value.trim()

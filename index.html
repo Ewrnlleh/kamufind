@@ -40,6 +40,7 @@ select,#criteria input:not([type=checkbox]){border:1px solid var(--line);backgro
 .row{display:flex;gap:10px;align-items:center;justify-content:space-between}
 .resultbar{min-height:44px;margin:6px 0 10px;flex-wrap:wrap}
 .resultbar small{background:#e6f1ed;border-radius:15px;color:#325e55;padding:2px 8px}
+#heading{scroll-margin-top:12px}
 #urgent{white-space:normal;text-align:left}
 #urgent[aria-pressed=true]{background:#e0f1eb;color:#075e4d}
 #applicationReminders{background:#fff0dc;color:#7b3e0a}
@@ -69,6 +70,10 @@ dialog.job-detail[open]{display:flex;flex-direction:column;height:min(690px,calc
 #jobNavigation button:disabled{background:var(--wash);color:var(--muted)}
 #jobPosition{white-space:nowrap;color:var(--muted);font-variant-numeric:tabular-nums}
 #detail a{display:block;padding:8px 0;border-bottom:1px solid var(--line)}.dates{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:8px 0}.dates div,.facts,.noticeText{background:#f2f6f5;border-radius:8px;padding:10px}.dates b,.facts b,.rules b,.rules span{display:block}.rules,.vacancies{max-height:220px;overflow:auto}
+.job-sources{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 12px}
+.official-source{width:100%}
+#detail .job-sources a{display:inline-flex;align-items:center;gap:5px;min-height:44px;padding:6px 10px;border:1px solid var(--line);border-radius:8px}
+#detail .official-source a{background:var(--accent);border-color:var(--accent);color:white;font-weight:650}
 .review-login label{display:grid;gap:4px;margin:8px 0}.review-login input{width:100%;padding:8px;border:1px solid var(--line);border-radius:8px}
 #atlas{display:block;width:100%;height:auto}#atlas path{fill:#dee7ea;stroke:white;stroke-width:1;cursor:pointer}#atlas path.has{fill:#80bbae}#atlas path:hover,#atlas path:focus,#atlas path.chosen{fill:#087965}
 .visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
@@ -138,7 +143,7 @@ dialog.job-detail[open]{display:flex;flex-direction:column;height:min(690px,calc
   <div class="tools"><button id="town">Belediyeler</button></div>
  </aside>
  <div class="row resultbar">
-  <h2 id="heading"></h2>
+  <h2 id="heading" tabindex="-1"></h2>
   <div class="tools"><button id="urgent" type="button" aria-pressed="false"></button><button id="applicationReminders" type="button" aria-haspopup="dialog" hidden></button><button id="news" hidden></button><select id="sort" aria-label="Sıralama"><option>Varsayılan sıra</option><option>Son tarih en yakın</option><option>En çok kontenjan</option></select></div>
  </div>
  <div id="chips" aria-label="Seçili filtreler"></div>
