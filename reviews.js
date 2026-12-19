@@ -181,12 +181,12 @@ function setupReviews() {
     render();
   };
   document.querySelector('#reviewAccount').onclick = openReviewAccount;
-  const { url, publishableKey } = window.kamuFindSupabase || {};
+  const { url, publishableKey, allowGoogle = false } = window.kamuFindSupabase || {};
   if (url && publishableKey && window.supabase) {
     reviewClient = window.supabase.createClient(url, publishableKey, {
       auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true, flowType: 'pkce' }
     });
-    fetch(url + '/auth/v1/settings', { headers: { apikey: publishableKey } })
+    if (allowGoogle) fetch(url + '/auth/v1/settings', { headers: { apikey: publishableKey } })
       .then(response => response.ok ? response.json() : null)
       .then(settings => {
         googleAvailable = settings?.external?.google === true;
