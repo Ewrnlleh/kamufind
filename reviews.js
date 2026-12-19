@@ -10,6 +10,7 @@ const scannerOwnerEmailDigest = 'ec6d32822516e8767a402b55648e4ce5ecccef0f89c445b
 
 async function updateScannerLink(user, generation) {
   const link = document.querySelector('#refreshListings');
+  if (!link) return;
   link.hidden = true;
   if (!user?.email || !window.crypto?.subtle) return;
   const email = new TextEncoder().encode(user.email.trim().toLowerCase());
@@ -114,7 +115,11 @@ function openReviewAccount() {
     return;
   }
   if (reviewUser) {
-    show('Hesabım', '<p id="reviewEmail"></p>'+dashboard()+'<div class="tools"><button id="reviewReload">Hesabı yenile</button><button id="reviewLogout">Çıkış yap</button></div><p id="accountMessage" role="status"></p>');
+    show('Hesabım', `<p id="reviewEmail"></p>
+      <a id="refreshListings" href="https://github.com/Ewrnlleh/kamufind-scanner/actions/workflows/scan.yml" hidden>İlanları güncelle</a>
+      ${dashboard()}<div class="tools"><button id="reviewReload">Hesabı yenile</button><button id="reviewLogout">Çıkış yap</button></div>
+      <p id="accountMessage" role="status"></p>`);
+    void updateScannerLink(reviewUser, syncGeneration);
     setupAccountDashboard();
     document.querySelector('#reviewEmail').textContent = reviewUser.email || '';
     document.querySelector('#reviewReload').onclick = async () => {
