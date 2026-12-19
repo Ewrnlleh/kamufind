@@ -89,7 +89,7 @@ function selectMode(next){
 function inMode(j){
  if(mode==='reviewedList')return isReviewed(j)
  if(isReviewed(j))return false
- return mode==='urgent'?closing(j):mode==='saved'?favorite(j):mode==='recommended'?recommended(j):mode==='archive'?j.expired:mode==='news'?fresh.includes(j.key):!j.expired
+ return mode==='urgent'?closing(j):mode==='saved'?favorite(j):mode==='archive'?j.expired:mode==='news'?fresh.includes(j.key):!j.expired
 }
 function render(reset=true){
  if(reset)limit=12
@@ -101,7 +101,7 @@ function render(reset=true){
  if($('#sort').selectedIndex===1||mode==='urgent')rows.sort((a,b)=>(a.end||'9999').localeCompare(b.end||'9999'))
  if($('#sort').selectedIndex===2&&mode!=='urgent')rows.sort((a,b)=>b.count-a.count)
  resultRows=rows
- $('#heading').innerHTML=({all:'Güncel İlanlar',archive:'Arşiv',urgent:'Bugün ve önümüzdeki 3 gün',saved:'Kaydettiklerim',recommended:'Önerilen ilanlar',news:'Yeni İlanlar',reviewedList:'Bakılanlar'})[mode]+' <small>'+rows.length+'</small>'
+ $('#heading').innerHTML=({all:'Güncel İlanlar',archive:'Arşiv',urgent:'Bugün ve önümüzdeki 3 gün',saved:'Kaydettiklerim',news:'Yeni İlanlar',reviewedList:'Bakılanlar'})[mode]+' <small>'+rows.length+'</small>'
  $('#chips').replaceChildren()
  for(const [id,value] of Object.entries(criterion)){
   for(const term of [value].flat().filter(Boolean)){

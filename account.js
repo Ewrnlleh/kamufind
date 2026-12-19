@@ -193,75 +193,6 @@ function normalizeRole(value) {
   return norm(value.trim()).replace(/\bmuhendisligi\b/g, 'muhendisi');
 }
 
-function setupRoleSuggestions(form) {
-  const input=form.elements.role;
-  const list=form.querySelector('#roleOptions');
-  const feedback=form.querySelector('#roleFeedback');
-  const options=[...new Set(jobs.filter(job=>!job.expired && !job.notice)
-    .flatMap(job=>job.roles.length?job.roles.map(pretty):[job.role]))];
-  let active=-1;
-  function close() {
-    list.hidden=true;
-    input.setAttribute('aria-expanded','false');
-    input.removeAttribute('aria-activedescendant');
-  }
-  function pick(text) {
-    input.value=text;
-    feedback.textContent='Seçilen kadro: '+text;
-    close();
-    input.focus();
-    close();
-  }
-  function refresh() {
-    const query=normalizeRole(input.value);
-    active=-1;
-    close();
-    list.replaceChildren();
-    feedback.textContent='';
-    if(query.length<2)return;
-    const matches=options.filter(text=>normalizeRole(text).includes(query))
-      .sort((a,b)=>Number(!normalizeRole(a).startsWith(query))-Number(!normalizeRole(b).startsWith(query))||a.localeCompare(b,'tr'))
-      .slice(0,8);
-    for(const [index,text] of matches.entries()){
-      const option=document.createElement('li');
-      option.id='roleOption'+index;
-      option.setAttribute('role','option');
-      option.setAttribute('aria-selected','false');
-      option.textContent=text;
-      option.onmousedown=event=>event.preventDefault();
-      option.onclick=()=>pick(text);
-      list.append(option);
-    }
-    if(!matches.length)feedback.textContent='Güncel ilanlarda eşleşen kadro yok. Aramayı yine de kaydedebilirsin.';
-    else feedback.textContent='Güncel ilanlarda eşleşen kadrolar';
-    list.hidden=!matches.length;
-    input.setAttribute('aria-expanded',String(Boolean(matches.length)));
-  }
-  input.oninput=refresh;
-  input.onfocus=refresh;
-  input.onblur=()=>setTimeout(close,120);
-  input.onkeydown=event=>{
-    if(list.hidden)return;
-    const items=[...list.children];
-    if(event.key==='Escape'){event.preventDefault();event.stopPropagation();close();return;}
-    if(event.key==='Enter'&&active>=0){event.preventDefault();pick(items[active].textContent);return;}
-    if(!['ArrowDown','ArrowUp'].includes(event.key))return;
-    event.preventDefault();
-    active=(active+(event.key==='ArrowDown'?1:active<0?items.length:-1)+items.length)%items.length;
-    items.forEach((option,index)=>option.setAttribute('aria-selected',String(index===active)));
-    input.setAttribute('aria-activedescendant',items[active].id);
-    items[active].scrollIntoView({block:'nearest'});
-  };
-}
-
-function recommended(job) {
-  const pref = accountValue('preferences','main');
-  if (!pref || job.expired || job.notice) return false;
-  return (!pref.city || job.cities.includes(pref.city))
-    && (!pref.education || job.education.includes(pref.education))
-    && (!pref.role || [job.title,...job.roles].some(role=>normalizeRole(role).includes(normalizeRole(pref.role))));
-}
-
 function dashboard() {
   if (!accountReady) return `<p>${accountLoading?'Hesap kayıtları yükleniyor…':'Hesap kayıtları şu anda alınamadı.'}</p>`;
   const applications = accountEntries('application');
@@ -269,8 +200,6 @@ function dashboard() {
   const deadlineFor = item => applicationReminder(jobByKey.get(item.item_key),item.payload);
   const reminders = applications.filter(deadlineFor).sort((a,b)=>deadlineFor(a).localeCompare(deadlineFor(b)));
   const entries = accountEntries('search');
-  const pref = accountValue('preferences','main') || {};
-  const choices = (selector) => $(selector).innerHTML;
   const list = (items, isReminder=false) => items.map((item) => {
     const job = jobByKey.get(item.item_key);
     const title = item.payload.position || job?.role || item.payload.title || 'İlan';
@@ -289,14 +218,6 @@ function dashboard() {
       ${applications.length?'<ul class="account-list">'+list(applications)+'</ul>':'<p>Bir ilanda Başvuru takibi düğmesini kullan.</p>'}</details>
     <details><summary>Kayıtlı aramalar (${entries.length})</summary>
       ${entries.length?'<ul class="account-list">'+entries.map((item,i)=>'<li><button type="button" data-open-search="'+i+'">'+esc(ruleName(item.payload))+'</button> <button type="button" data-delete-search="'+i+'">Kaldır</button></li>').join('')+'</ul>':'<p>Filtreleri seçtikten sonra Bu aramayı takip et düğmesini kullan.</p>'}</details>
-    <details><summary>İlan önerileri</summary>
-      <form class="review-login" id="recommendationForm">
-        <label>Şehir <select name="city">${choices('#city')}</select></label>
-        <label>Eğitim <select name="education">${choices('#education')}</select></label>
-        <label for="recommendedRole">Bölüm, kadro veya unvan</label><input id="recommendedRole" name="role" value="${esc(pref.role||'')}" maxlength="150" autocomplete="off" placeholder="Örn. Bilgisayar Mühendisliği" role="combobox" aria-autocomplete="list" aria-controls="roleOptions" aria-expanded="false"><ul class="role-options" id="roleOptions" role="listbox" aria-label="Eşleşen kadrolar" hidden></ul><small id="roleFeedback" role="status"></small>
-        <div class="tools"><button class="primary" type="submit">Tercihleri kaydet</button>
-        ${accountValue('preferences','main')?'<button type="button" id="accountRecommendations">Önerileri gör</button>':''}</div>
-      </form></details>
     ${saved.size||followRules.length?'<button type="button" id="importLocalAccount">Bu tarayıcıdaki favori ve aramaları hesaba taşı</button>':''}
     <p id="accountActionMessage" role="status"></p>
   </div>`;
@@ -307,10 +228,8 @@ function setupAccountDashboard() {
   const message = $('#accountActionMessage');
   const entries = accountEntries('search');
   const applications = accountEntries('application');
-  const pref = accountValue('preferences','main') || {};
   function navigate(mode) { $('dialog').close(); selectMode(mode); }
   $('#accountFavorites').onclick = () => navigate('saved');
-  if ($('#accountRecommendations')) $('#accountRecommendations').onclick = () => navigate('recommended');
   for (const button of document.querySelectorAll('[data-open-job]'))
     button.onclick = () => { $('dialog').close(); showJob(jobs[Number(button.dataset.openJob)]); };
   for (const button of document.querySelectorAll('[data-open-search]'))
@@ -332,27 +251,6 @@ function setupAccountDashboard() {
     button.onclick = () => remove(button,entries[Number(button.dataset.deleteSearch)]);
   for (const button of document.querySelectorAll('[data-remove-task]'))
     button.onclick = () => remove(button,applications[Number(button.dataset.removeTask)]);
-  const form = $('#recommendationForm');
-  setupRoleSuggestions(form);
-  form.elements.city.value = pref.city || '';
-  form.elements.education.value = pref.education || '';
-  form.onsubmit = async event => {
-    event.preventDefault();
-    const button = form.querySelector('button[type=submit]');
-    button.disabled = true;
-    const value = {city: form.elements.city.value, education: form.elements.education.value, role: form.elements.role.value.trim()};
-    try {
-      if (!Object.values(value).some(Boolean)) {
-        await writeAccountItem('preferences','main',null);
-        $('dialog').close();
-        openReviewAccount();
-      } else {
-        await writeAccountItem('preferences','main',value);
-        navigate('recommended');
-      }
-    } catch { message.textContent = 'Tercihler kaydedilemedi.'; }
-    finally { button.disabled = false; }
-  };
   const importButton = $('#importLocalAccount');
   if (importButton) importButton.onclick = async () => {
     importButton.disabled = true;
