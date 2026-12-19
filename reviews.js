@@ -1,12 +1,6 @@
-const reviewedStorageKey = 'kamufind-reviewed';
 const reviewFilterKey = 'kamufind-review-filter';
-let guestReviewed = new Set();
-try {
-  const stored = JSON.parse(localStorage.getItem(reviewedStorageKey) || '[]');
-  if (Array.isArray(stored)) guestReviewed = new Set(stored.filter(key => typeof key === 'string'));
-} catch { /* A new guest list can be used when storage is unavailable. */ }
-
-let reviewed = guestReviewed;
+let reviewed = new Set();
+let googleAvailable = false;
 let reviewUser = null;
 let reviewClient = null;
 let reviewLoading = false;
@@ -21,7 +15,8 @@ function reviewElementsChanged() {
     ? 'İşaretler yükleniyor…'
     : reviewUser
       ? (reviewSynced ? 'Hesabındaki işaretler' : 'İşaretler yüklenemedi')
-      : 'Bu tarayıcıdaki işaretler';
+      : 'İşaretlemek için giriş yap';
+  document.querySelector('#reviewFilter').disabled = !reviewUser || !reviewSynced;
   render(false);
 }
 
@@ -33,7 +28,7 @@ async function loadReviews(user) {
   const generation = ++syncGeneration;
   reviewUser = user;
   reviewSynced = false;
-  reviewed = user ? new Set() : guestReviewed;
+  reviewed = new Set();
   reviewLoading = Boolean(user);
   reviewElementsChanged();
   if (!user) return;
@@ -63,7 +58,13 @@ async function loadReviews(user) {
 async function toggleReview(job) {
   const message = document.querySelector('#reviewMessage');
   if (reviewLoading || pendingReviews.has(job.key)) return false;
-  if (reviewUser && !reviewSynced) {
+  if (!reviewUser) {
+    const dialog = document.querySelector('dialog');
+    if (dialog.open) dialog.close();
+    openReviewAccount();
+    return false;
+  }
+  if (!reviewSynced) {
     message.textContent = 'Önce Hesabım menüsünden işaretlerini yeniden yükle.';
     return false;
   }
@@ -73,26 +74,19 @@ async function toggleReview(job) {
   const generation = syncGeneration;
   pendingReviews.add(job.key);
   try {
-    if (user) {
-      const table = reviewClient.from('reviewed_jobs');
-      const result = mark
-        ? await table.upsert({ user_id: user.id, job_key: job.key }, { onConflict: 'user_id,job_key', ignoreDuplicates: true })
-        : await table.delete().eq('user_id', user.id).eq('job_key', job.key);
-      if (result.error) throw result.error;
-    }
+    const table = reviewClient.from('reviewed_jobs');
+    const result = mark
+      ? await table.upsert({ user_id: user.id, job_key: job.key }, { onConflict: 'user_id,job_key', ignoreDuplicates: true })
+      : await table.delete().eq('user_id', user.id).eq('job_key', job.key);
+    if (result.error) throw result.error;
     if (mark) target.add(job.key);
     else target.delete(job.key);
-    if (!user) localStorage.setItem(reviewedStorageKey, JSON.stringify([...target]));
     if (generation === syncGeneration) {
       message.textContent = mark ? 'İlan bakıldı olarak işaretlendi.' : 'Bakıldı işareti kaldırıldı.';
       render(false);
     }
     return true;
   } catch {
-    if (!user) {
-      if (mark) target.delete(job.key);
-      else target.add(job.key);
-    }
     message.textContent = 'İşaret kaydedilemedi. Tekrar dene.';
     return false;
   } finally {
@@ -102,7 +96,7 @@ async function toggleReview(job) {
 
 function openReviewAccount() {
   if (!reviewClient) {
-    show('Hesap', '<p>Hesap bağlantısı henüz etkin değil. Bakıldı işaretlerini bu tarayıcıda kullanabilirsin.</p>');
+    show('Hesap', '<p>Hesap bağlantısı şu anda kullanılamıyor.</p>');
     return;
   }
   if (reviewUser) {
@@ -128,7 +122,23 @@ function openReviewAccount() {
     <label>Parola <input type="password" name="password" autocomplete="current-password" minlength="8" required></label>
     <div class="row"><button class="primary" value="login">Giriş yap</button><button value="signup">Hesap oluştur</button></div>
     <p id="accountMessage" role="status"></p>
-  </form>`);
+  </form>${googleAvailable?'<button type="button" class="google-login" id="googleLogin">Google ile giriş yap</button><p id="googleMessage" role="status"></p>':''}`);
+  const google = document.querySelector('#googleLogin');
+  if (google) google.onclick = async () => {
+    google.disabled = true;
+    try {
+      const { error } = await reviewClient.auth.signInWithOAuth({
+        provider: 'google',
+        options: { redirectTo: location.origin + location.pathname }
+      });
+      if (error) throw error;
+    } catch {
+      const message = document.querySelector('#googleMessage');
+      if (message) message.textContent = 'Google ile giriş başlatılamadı. Tekrar dene.';
+    } finally {
+      google.disabled = false;
+    }
+  };
   const form = document.querySelector('#reviewLogin');
   form.onsubmit = async event => {
     event.preventDefault();
@@ -176,6 +186,16 @@ function setupReviews() {
     reviewClient = window.supabase.createClient(url, publishableKey, {
       auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true, flowType: 'pkce' }
     });
+    fetch(url + '/auth/v1/settings', { headers: { apikey: publishableKey } })
+      .then(response => response.ok ? response.json() : null)
+      .then(settings => {
+        googleAvailable = settings?.external?.google === true;
+        const form = document.querySelector('#reviewLogin');
+        if (googleAvailable && form && !form.email.value && !form.password.value) {
+          document.querySelector('dialog').close();
+          openReviewAccount();
+        }
+      }).catch(() => {});
     reviewClient.auth.onAuthStateChange((event, session) => {
       const user = session?.user || null;
       if (event === 'INITIAL_SESSION' || user?.id !== reviewUser?.id) {

@@ -80,7 +80,7 @@ function render(reset=true){
  memcat.hidden=source!=='Memurlar.net'
  if(memcat.hidden)memcat.value=''
  const criterion=selection()
- const reviewFilter=$('#reviewFilter').value
+ const reviewFilter=$('#reviewFilter').disabled?'':$('#reviewFilter').value
  const rows=jobs.filter(j=>inMode(j)&&matches(j,criterion)
   && (!reviewFilter || (reviewFilter==='reviewed')===isReviewed(j)))
  if($('#sort').selectedIndex===1||mode==='urgent')rows.sort((a,b)=>(a.end||'9999').localeCompare(b.end||'9999'))
@@ -133,7 +133,7 @@ $('#list').onclick=async e=>{
    await toggleReview(j)
    reviewButton.disabled=false
    const nextButton=document.querySelector('article[data-id="'+j.i+'"] .review-toggle')
-   ;(nextButton||$('#reviewFilter')).focus({preventScroll:true})
+   if(!$('dialog').open)(nextButton||$('#reviewFilter')).focus({preventScroll:true})
    return
  }
  if(e.target.closest('.save')){
