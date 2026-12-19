@@ -22,7 +22,7 @@ const identity=j=>j.sources.SBB?[j.name,j.title,j.end].join('|'):j.url+(j.source
 function prepare(j,i){
  const t=norm(j.title),n=norm(j.name)
  const type=/ogretim|arastirma gorevlisi/.test(t)?'Akademik':t.includes('isci')?'İşçi':t.includes('sozlesmeli')?'Sözleşmeli Personel':/memur|itfaiye|uzman yardimci|mufettis/.test(t)?'Memur':j.kind||'Diğer'
- const org=n.includes('belediye')?'Belediye':n.includes('universite')?'Üniversite':n.includes('bakanli')?'Bakanlık':'Diğer kurumlar'
+ const org=(n+' '+t).includes('belediye')?'Belediye':n.includes('universite')?'Üniversite':n.includes('bakanli')?'Bakanlık':'Diğer kurumlar'
  const short=j.title.replace(j.name,'').trim().replace(/^\d+\s*/,'').replace(/\s*(?:ALACAK|ALICAK|ALINACAK)(?:TIR)?\.?$/i,'').trim()
  const role=j.sources.SBB?pretty(short||'Personel')+(/alimi|temini|ilani/.test(norm(short))?'':' Alımı'):j.title
  const expired=!!j.historical||!!j.end&&j.end<today
@@ -46,6 +46,14 @@ const closing=j=>!j.expired&&!j.notice&&!j.warnings&&j.end&&Date.parse(j.end)-Da
 $('#summaryCount').textContent=Object.keys(feed.status).length+' kaynak · '+jobs.filter(j=>!j.expired).length+' kayıt'
 $('#checkTime').innerHTML=icon('clock')+'Son tarama · '+new Date(feed.updated).toLocaleString('tr',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Istanbul'})
 $('#checkTime').onclick=()=>$('#sources').click()
+$('#town').innerHTML=icon('building')+'Belediyeler'
+function municipal(){
+ if($('dialog').open)$('dialog').close()
+ selectMode('all')
+ $('#org').value='Belediye'
+ render()
+}
+$('#town').onclick=municipal
 $('#mapOpen').innerHTML=icon('map')+'Haritadan şehir seç'
 $('#follow').innerHTML=icon('save')+'Aramayı takip et'
 $('#urgent').innerHTML=icon('clock')+'Son 3 gün · '+jobs.filter(closing).length
@@ -146,12 +154,14 @@ const scope={
  'Memurlar.net':'Ana sayfa ve kategori listelerindeki süresi dolmamış ilanlar.',
  'Resmî Gazete':'Son 7 günün çeşitli ilanlar bölümündeki metin içeren PDF belgeleri. Taranmış sayfalarda OCR kullanılır. Okuma hataları olabilir.'
 }
-$('#sources').onclick=()=>show('İlan kaynakları','<p>KamuFind bağımsız bir takip sitesidir. Kayıtlar kaynaklar arasında tekrarlanabilir. Tarihi belirsiz duyurular da listelenir.</p>'+
+$('#sources').onclick=()=>show('İlan kaynakları',
+ (feed.status['Yerel Yönetimler']?.failed?'<p class="noticeText">Yerel Yönetimler sayfası son kontrolde yanıt vermedi. Önceki liste korunuyor. Diğer kaynaklardaki belediye ilanlarını da görebilirsin.</p><button class="municipal" onclick="municipal()">Belediye ilanlarını göster →</button>':'')+'<p>KamuFind bağımsız bir takip sitesidir. Kayıtlar kaynaklar arasında tekrarlanabilir. Tarihi belirsiz duyurular da listelenir.</p>'+
  Object.entries(feed.status).map(([k,v])=>{
  const entries=jobs.filter(j=>j.sources[k])
  const archived=entries.filter(j=>j.expired).length
  const time=v.failed&&v.manual?v.manual:v.updated
  return link(k,v.url)+'<p>'+esc(scope[k]||'')+'</p><p><b>'+(entries.length-archived)+' listede · '+archived+' arşivde</b><br>'+
+ (v.partial?esc(String(v.partial))+' kayıt için ayrıntılar yenilenemedi. ':'')+
  (v.failed?'Son otomatik kontrol başarısız. '+(v.manual?'Elle güncellendi. ':'Önceki liste korunuyor. '):'')+
  (time?new Date(time).toLocaleString('tr'):'Veri alınamadı')+'</p>'
  }).join(''))
@@ -234,7 +244,7 @@ $('#noKPSS').onchange=()=>{
 }
 
 const current=jobs.filter(j=>!j.expired).map(j=>j.key)
-const failures=Object.keys(feed.status).filter(k=>feed.status[k].failed)
+const failures=Object.keys(feed.status).filter(k=>feed.status[k].failed||feed.status[k].partial)
 if(failures.length)$('#sources').textContent='Kaynaklar ('+failures.length+' uyarı)'
 const seen=JSON.parse(localStorage.getItem('seenJobs')||'null')
 const fresh=seen?jobs.filter(j=>!j.expired&&!seen.includes(j.key)&&interested(j)).map(j=>j.key):[]
