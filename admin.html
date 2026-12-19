@@ -1,0 +1,26 @@
+<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KamuFind · Yönetim</title>
+<style>body{font:16px/1.6 system-ui;color:#17394a;background:#edf6f4;margin:0}main{width:min(520px,85%);margin:10vh auto;padding:clamp(16px,4vw,42px);background:white;border-radius:22px;box-shadow:0 8px 28px #16483910}b,a{color:#007867}h1{letter-spacing:-1px;font-size:28px;margin-bottom:0}p{color:#536777}button{font:inherit;font-weight:600;width:100%;background:#008673;color:white;border:0;border-radius:12px;padding:14px;cursor:pointer}button:disabled{opacity:.6}output{background:#f4f7fa;display:block;padding:16px;margin:20px 0;border-radius:12px}nav{display:flex;gap:22px;flex-wrap:wrap}</style>
+<main><b>KamuFind · Yerel yönetim</b><h1>İlanları güncelle</h1>
+<p>Dokuz kaynağı tara ve güncel listeyi GitHub Pages’e gönder. Otomatik tarama kapalı.</p>
+<p id="last"></p><button disabled>Şimdi tara ve yayımla</button><output aria-live="polite"></output>
+<nav><a href="./">Yerel liste</a><a href="https://ewrnlleh.github.io/kamufind/" target="_blank" rel="noopener">Canlı site ↗</a></nav></main>
+<script src="data.js"></script><script>
+const button=document.querySelector('button'),statusLine=document.querySelector('output')
+document.querySelector('#last').textContent='Son veri güncellemesi · '+new Date(feed.updated).toLocaleString('tr')
+async function check(start=false){
+ button.disabled=true
+ try{
+  const response=await fetch(start?'/scan':'/scan/status',start?{method:'POST',headers:{'X-KamuFind':'manual'}}:{})
+  if(!response.ok)throw Error()
+  const data=await response.json()
+  statusLine.textContent=data.message
+  button.disabled=data.running
+  button.textContent=data.running?'İşlem sürüyor…':'Şimdi tara ve yayımla'
+  if(data.running)setTimeout(()=>check(),3000)
+  else if(data.finished)document.querySelector('#last').textContent='Son işlem · '+new Date(data.finished).toLocaleString('tr')
+ }catch{statusLine.textContent='Yerel sunucuya ulaşılamadı. Sunucuyu açıp sayfayı yenile.';setTimeout(()=>check(),5000)}
+}
+button.onclick=()=>check(true)
+check()
+</script></html>

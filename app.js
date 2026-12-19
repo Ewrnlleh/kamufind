@@ -1,5 +1,8 @@
 const $=s=>document.querySelector(s)
 const paths={
+ bell:'M6 9a6 6 0 0 1 12 0q0 6 3 8H3q3-2 3-8m4 11q2 2 4 0',
+ clock:'M22 12a10 10 0 1 1-20 0a10 10 0 1 1 20 0M12 6v6l4 2',
+ map:'M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15m6-12v15',
  building:'M2 9L12 3l10 6H2M5 12v6m5-6v6m4-6v6m5-6v6M2 21h20',
  save:'M5 21V4q0-2 2-2h10q2 0 2 2v17l-7-5z',
  link:'M14 3h7v7m0-7L10 14m0-10H5q-2 0-2 2v13q0 2 2 2h13q2 0 2-2v-5',
@@ -22,9 +25,9 @@ function prepare(j,i){
  const org=n.includes('belediye')?'Belediye':n.includes('universite')?'Üniversite':n.includes('bakanli')?'Bakanlık':'Diğer kurumlar'
  const short=j.title.replace(j.name,'').trim().replace(/^\d+\s*/,'').replace(/\s*(?:ALACAK|ALICAK|ALINACAK)(?:TIR)?\.?$/i,'').trim()
  const role=j.sources.SBB?pretty(short||'Personel')+(/alimi|temini|ilani/.test(norm(short))?'':' Alımı'):j.title
- const expired=!!j.end&&j.end<today
- const status=expired?'Süresi doldu':j.notice?'Duyuru':j.dateSources&&!j.end?'Tarihler farklı':j.warnings?'Duyuruyu kontrol et':!j.end?'Tarih belirsiz':j.start>today?'Yakında başlayacak':!j.start?'Başlangıç belirsiz':'Başvuruya açık'
- return {...j,i,type,org,role,status,expired,key:identity(j),search:n+' '+t+' '+norm([type,j.memTitle||'',...(j.categories||[]),...j.roles,...j.cities,...Object.keys(j.sources)].join(' '))}
+ const expired=!!j.historical||!!j.end&&j.end<today
+ const status=j.historical?'Eski duyuru':expired?'Süresi doldu':j.notice?'Duyuru':j.dateSources&&!j.end?'Tarihler farklı':j.warnings?'Duyuruyu kontrol et':!j.end?'Tarih belirsiz':j.start>today?'Yakında başlayacak':!j.start?'Başlangıç belirsiz':'Başvuruya açık'
+ return {...j,i,type,org,role,status,expired,key:identity(j),search:n+' '+t+' '+norm([type,j.memTitle||'',...(j.categories||[]),...j.roles,...(j.exams||[]),...j.cities,...Object.keys(j.sources)].join(' '))}
 }
 const jobs=feed.jobs.map(prepare)
 const groups={type:['Alım türü','Memur','Sözleşmeli Personel','İşçi','Akademik','Diğer'],status:['Başvuru durumu','Başvuruya açık','Yakında başlayacak','Başlangıç belirsiz','Tarih belirsiz','Duyuruyu kontrol et','Duyuru','Tarihler farklı']}
@@ -40,7 +43,12 @@ for(const [name,count] of Object.entries(feed.status['Memurlar.net']?.categories
 options('#city',Object.keys(window.provinces))
 options('#education',jobs.flatMap(j=>j.education))
 const closing=j=>!j.expired&&!j.notice&&!j.warnings&&j.end&&Date.parse(j.end)-Date.parse(today)<=3*86400000
-$('#urgent').textContent='Son 3 gün · '+jobs.filter(closing).length
+$('#summaryCount').textContent=Object.keys(feed.status).length+' kaynak · '+jobs.filter(j=>!j.expired).length+' kayıt'
+$('#checkTime').innerHTML=icon('clock')+'Son tarama · '+new Date(feed.updated).toLocaleString('tr',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Istanbul'})
+$('#checkTime').onclick=()=>$('#sources').click()
+$('#mapOpen').innerHTML=icon('map')+'Haritadan şehir seç'
+$('#follow').innerHTML=icon('save')+'Aramayı takip et'
+$('#urgent').innerHTML=icon('clock')+'Son 3 gün · '+jobs.filter(closing).length
 $('#urgent').onclick=()=>selectMode(mode==='urgent'?'all':'urgent')
 const saved=new Set(JSON.parse(localStorage.getItem('kamufind')||'[]'))
 let mode='all',limit=12
@@ -68,16 +76,32 @@ function render(reset=true){
  if($('#sort').selectedIndex===1||mode==='urgent')rows.sort((a,b)=>(a.end||'9999').localeCompare(b.end||'9999'))
  if($('#sort').selectedIndex===2&&mode!=='urgent')rows.sort((a,b)=>b.count-a.count)
  $('#heading').innerHTML=({all:'Güncel İlanlar',archive:'Arşiv',urgent:'Bugün ve önümüzdeki 3 gün',saved:'Kaydettiklerim',news:'Yeni İlanlar'})[mode]+' <small>'+rows.length+'</small>'
- if(criterion.city)$('#heading').append(' · '+criterion.city)
+ $('#chips').replaceChildren()
+ for(const [id,value] of Object.entries(criterion)){
+  for(const term of [value].flat().filter(Boolean)){
+   const chip=document.createElement('button')
+   chip.textContent=(id==='noKPSS'?'KPSS’siz':id==='score'?'KPSS '+term:term)+' ×'
+   chip.onclick=()=>{
+    if(groups[id])document.querySelectorAll('aside input[name='+id+']').forEach(x=>{if(x.value===term)x.checked=false})
+    else if(id==='noKPSS'){$('#noKPSS').checked=false;$('#score').disabled=false}
+    else $('#'+id).value=''
+    render()
+   }
+   $('#chips').append(chip)
+  }
+ }
  $('#more').hidden=limit>=rows.length
  $('#list').innerHTML=rows.slice(0,limit).map(j=>{
+ const days=j.end?(Date.parse(j.end)-Date.parse(today))/86400000:null
+ const badge=closing(j)?(days===0?'Bugün son gün':days===1?'Yarın son gün':days+' gün kaldı'):j.status
+ const tone=closing(j)||j.warnings?'alertDate':j.start>today?'infoDate':j.status!=='Başvuruya açık'?'inactive':''
  const sources=Object.keys(j.sources).sort((a,b)=>Number(b===source)-Number(a===source))
  return `<article tabindex="0" data-id="${j.i}">
  ${j.logo?`<img src="logos/${esc(j.logo.split('/').pop())}" alt="" onerror="this.hidden=true;this.nextElementSibling.hidden=false">`:''}<span class="emblem" ${j.logo?'hidden':''}>${icon('building')}</span>
  <div class="info"><p>${esc(pretty(j.name))}</p><h3>${esc(source==='Memurlar.net'&&j.memTitle?j.memTitle:j.role)}</h3>
  <div class="meta"><span class="tag">${j.type}</span>${j.count?`<span>${icon('people')}${j.count} kişi</span>`:''}
- ${j.noKPSS?'<span class="badge">KPSS muafiyeti</span>':''}${j.end?`<span>${icon('date')}Son başvuru ${date(j.end)}</span>`:''}<span class="badge ${j.status==='Başvuruya açık'?'':'soon'}">${j.status}</span></div>
- <p class="origin">${esc(sources[0])}${sources.length>1?' +'+(sources.length-1)+' kaynak':''}${j.cities.length?' · '+esc(j.cities.length>2?j.cities.length+' şehir':j.cities.join(', ')):''}</p></div>
+ ${j.noKPSS?'<span class="badge">KPSS muafiyeti</span>':''}${j.end?`<span>${icon('date')}Son başvuru ${date(j.end)}</span>`:''}<span class="badge ${tone}">${badge}</span></div>
+ <p class="origin"><span>${esc(sources[0])}${sources.length>1?' +'+(sources.length-1)+' kaynak':''}${j.cities.length?' · '+esc(j.cities.length>2?j.cities.length+' şehir':j.cities.join(', ')):''}</span><strong>İlanı incele →</strong></p></div>
  <button class="save ${saved.has(j.key)?'active':''}" aria-label="İlanı kaydet" aria-pressed="${saved.has(j.key)}">${icon('save')}</button></article>`
  }).join('')||'<p>'+ (mode==='archive'?'Bu seçimde arşivlenmiş ilan yok. Takip edilen ilanlar son başvuru tarihi geçince burada görünür.':mode==='saved'?'Bu seçimde kayıt yok. İlanları yer imi simgesiyle kaydedebilirsin.':'Gösterilecek ilan yok. Aramayı veya filtreleri değiştir.')+'</p>'
 }
@@ -98,8 +122,10 @@ $('#list').onclick=e=>{
    localStorage.setItem('kamufind',JSON.stringify([...saved]))
    return render(false)
  }
- const fields=[['Memurlar.net başlığı',j.memTitle?[j.memTitle]:[]],['Memurlar.net kategorileri',j.categories||[]],['Şehir',j.cities],['Unvan',j.roles],['Eğitim',j.education],['Metinde geçen KPSS alt puanları',j.scores]]
- show(pretty(j.name),`<p>${esc(j.title)}</p><p>Başvuru başlangıcı <b>${j.start?date(j.start):'Belirtilmemiş'}</b><br>Son başvuru <b>${j.end?date(j.end):'Belirtilmemiş'}</b></p>
+ const fields=[['Başvuru metninde geçen portallar',j.portals||[]],['KPSS puan türleri',j.exams||[]],['Memurlar.net başlığı',j.memTitle?[j.memTitle]:[]],['Memurlar.net kategorileri',j.categories||[]],['Şehir',j.cities],['Unvan',j.roles],['Eğitim',j.education],['Metinde geçen KPSS alt puanları',j.scores]]
+ show(pretty(j.name),`<p>${esc(j.title)}</p><div class="dates"><div>Başvuru başlangıcı<b>${j.start?date(j.start):'Belirtilmemiş'}</b></div><div>Son başvuru<b>${j.end?date(j.end):'Belirtilmemiş'}</b></div></div>
+ ${j.historical?'<p>Bu duyuru '+date(j.published)+' tarihinde yayımlandı. Son tarih doğrulanamadığı ve yayın üzerinden bir yıldan fazla geçtiği için arşivde.</p>':''}
+ ${j.rules?.length?'<h4>Kadrolara göre koşullar</h4><ul class="rules">'+j.rules.map(([role,education,tests])=>'<li><b>'+esc(role)+'</b><span>'+esc([...education,...tests].join(' · '))+'</span></li>').join('')+'</ul>':''}
  ${j.dateSources?'<p><b>'+(j.end?'Tarih kaynağı':'Tarihler farklı. Kurumdan doğrula.')+'</b><br>'+Object.entries(j.dateSources).map(([k,v])=>esc(k)+' · '+v.map(date).join(', ')).join('<br>')+'</p>':''}
  <div class="facts"><b>${esc(j.type)} · ${esc(j.status)}</b>${j.count?j.count+' kişilik alım<br>':''}${j.noKPSS?'En az bir kadro veya aday grubu için KPSS şartı aranmadığı belirtiliyor.':j.scores.length?'KPSS puanı kadroya göre değişebilir.':'KPSS koşulunu duyurudan kontrol et.'}</div>
  ${j.vacancies?.length?'<h4>Kadro ve kontenjanlar</h4><ul class="vacancies">'+j.vacancies.map(([role,city,count])=>'<li>'+esc([role,city].filter(Boolean).join(' · '))+' <b>'+esc(String(count))+' kişi</b></li>').join('')+'</ul>':''}
@@ -219,7 +245,7 @@ if(fresh.length){
  $('#news').onclick=()=>selectMode('news')
 }
 let enabled=localStorage.getItem('notify')==='yes'
-function label(){ $('#notify').textContent=enabled?'Bildirimler açık · Kapat':'Bildirimleri aç' }
+function label(){ $('#notify').innerHTML=icon('bell')+(enabled?'Bildirimleri kapat':'Bildirimleri aç') }
 $('#notify').onclick=async()=>{
  if(!enabled&&(!('Notification' in window)||await Notification.requestPermission()!=='granted')){
   show('Bildirim izni gerekli','<p>Tarayıcı bildirimlerine izin vermen gerekiyor. Yeni ilanları sayfa yenilendiğinde burada da görebilirsin.</p>')
@@ -239,7 +265,7 @@ if(location.protocol!=='file:')setInterval(async()=>{
  const data=JSON.parse((await response.text()).replace(/^window.feed=/,''))
  if(data.updated===last)return
  last=data.updated
- const added=data.jobs.filter(j=>(!j.end||j.end>=today)&&!current.includes(identity(j))&&interested(prepare(j,0)))
+ const added=data.jobs.filter(j=>!j.historical&&(!j.end||j.end>=today)&&!current.includes(identity(j))&&interested(prepare(j,0)))
  $('#news').hidden=false
  $('#news').textContent=added.length?added.length+' yeni ilan · Yenile':'Liste güncellendi · Yenile'
  $('#news').onclick=()=>location.reload()

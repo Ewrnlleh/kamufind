@@ -1,5 +1,5 @@
 window.feed={
- "updated": "2026-12-19T11:23:52.000773+03:00",
+ "updated": "2026-12-19T11:26:49.070688+03:00",
  "jobs": [
   {
    "name": "ERZİNCAN BİNALİ YILDIRIM ÜNİVERSİTESİ",
@@ -139,6 +139,24 @@ window.feed={
      "BAKANLIK MERKEZ TEŞKİLATI",
      6
     ]
+   ],
+   "rules": [
+    [
+     "MÜFETTİŞ YARDIMCISI",
+     [
+      "Lisans"
+     ],
+     [
+      "KPSS P48"
+     ]
+    ]
+   ],
+   "portals": [
+    "Kariyer Kapısı",
+    "e-Devlet"
+   ],
+   "exams": [
+    "KPSS P48"
    ]
   },
   {
@@ -176,6 +194,19 @@ window.feed={
      "GİRESUN İL TARIM VE ORMAN MÜDÜRLÜĞÜ",
      1
     ]
+   ],
+   "rules": [
+    [
+     "GEMİ ADAMI",
+     [
+      "Lise"
+     ],
+     []
+    ]
+   ],
+   "portals": [
+    "Kariyer Kapısı",
+    "e-Devlet"
    ]
   },
   {
@@ -230,6 +261,48 @@ window.feed={
      "BAKANLIK MERKEZ TEŞKİLATI / BAKANLIK MERKEZ TEŞKİLATI",
      20
     ]
+   ],
+   "rules": [
+    [
+     "VERGİ MÜFETTİŞ YARDIMCISI",
+     [],
+     [
+      "KPSS P17",
+      "KPSS P18",
+      "KPSS P22",
+      "KPSS P23",
+      "KPSS P27",
+      "KPSS P28",
+      "KPSS P47",
+      "KPSS P48"
+     ]
+    ],
+    [
+     "VERGİ MÜFETTİŞ YARDIMCISI",
+     [],
+     [
+      "KPSS P1",
+      "KPSS P2",
+      "KPSS P3"
+     ]
+    ]
+   ],
+   "portals": [
+    "Kariyer Kapısı",
+    "e-Devlet"
+   ],
+   "exams": [
+    "KPSS P1",
+    "KPSS P17",
+    "KPSS P18",
+    "KPSS P2",
+    "KPSS P22",
+    "KPSS P23",
+    "KPSS P27",
+    "KPSS P28",
+    "KPSS P3",
+    "KPSS P47",
+    "KPSS P48"
    ]
   },
   {
@@ -366,6 +439,13 @@ window.feed={
      "BAKANLIK MERKEZ TEŞKİLATI / BAKANLIK MERKEZ TEŞKİLATI",
      2
     ]
+   ],
+   "portals": [
+    "Kariyer Kapısı",
+    "e-Devlet"
+   ],
+   "exams": [
+    "KPSS P3"
    ],
    "categories": [
     "4/B İlanları"
@@ -817,6 +897,13 @@ window.feed={
      "BAKANLIK MERKEZ TEŞKİLATI / BAKANLIK MERKEZ TEŞKİLATI",
      4
     ]
+   ],
+   "portals": [
+    "Kariyer Kapısı",
+    "e-Devlet"
+   ],
+   "exams": [
+    "KPSS P3"
    ]
   },
   {
@@ -868,6 +955,13 @@ window.feed={
      "BAKANLIK MERKEZ TEŞKİLATI / BAKANLIK MERKEZ TEŞKİLATI",
      4
     ]
+   ],
+   "portals": [
+    "Kariyer Kapısı",
+    "e-Devlet"
+   ],
+   "exams": [
+    "KPSS P3"
    ]
   },
   {
@@ -968,6 +1062,24 @@ window.feed={
      1
     ]
    ],
+   "rules": [
+    [
+     "DESTEK PERSONELİ",
+     [
+      "Lise"
+     ],
+     [
+      "KPSS P94"
+     ]
+    ]
+   ],
+   "portals": [
+    "Kariyer Kapısı",
+    "e-Devlet"
+   ],
+   "exams": [
+    "KPSS P94"
+   ],
    "categories": [
     "4/B İlanları"
    ],
@@ -1034,6 +1146,13 @@ window.feed={
      " TÜRKİYE GENELİ",
      1
     ]
+   ],
+   "portals": [
+    "Kariyer Kapısı",
+    "e-Devlet"
+   ],
+   "exams": [
+    "KPSS P3"
    ]
   },
   {
@@ -1098,6 +1217,33 @@ window.feed={
      6
     ]
    ],
+   "rules": [
+    [
+     "KORUMA VE GÜVENLİK GÖREVLİSİ",
+     [
+      "Lise"
+     ],
+     [
+      "KPSS P94"
+     ]
+    ],
+    [
+     "KORUMA VE GÜVENLİK GÖREVLİSİ",
+     [
+      "Lise"
+     ],
+     [
+      "KPSS P94"
+     ]
+    ]
+   ],
+   "portals": [
+    "Kariyer Kapısı",
+    "e-Devlet"
+   ],
+   "exams": [
+    "KPSS P94"
+   ],
    "categories": [
     "4/B İlanları"
    ],
@@ -1144,6 +1290,30 @@ window.feed={
      "ERZURUM",
      2
     ]
+   ],
+   "rules": [
+    [
+     "PSİKOLOG",
+     [
+      "Lisans"
+     ],
+     []
+    ],
+    [
+     "DESTEK PERSONEL",
+     [
+      "Lise"
+     ],
+     []
+    ]
+   ],
+   "portals": [
+    "Kariyer Kapısı",
+    "e-Devlet"
+   ],
+   "exams": [
+    "KPSS P3",
+    "KPSS P94"
    ],
    "categories": [
     "4/B İlanları"
@@ -1240,6 +1410,61 @@ window.feed={
      "ANKARA / MERKEZ",
      3
     ]
+   ],
+   "rules": [
+    [
+     "DESTEK PERSONELİ",
+     [
+      "Lise"
+     ],
+     []
+    ],
+    [
+     "DESTEK PERSONELİ",
+     [
+      "Lise"
+     ],
+     []
+    ],
+    [
+     "DİĞER SAĞLIK PERSONELİ ",
+     [
+      "Lisans"
+     ],
+     []
+    ],
+    [
+     "MÜHENDİS",
+     [
+      "Lisans"
+     ],
+     []
+    ],
+    [
+     "KORUMA VE GÜVENLİK GÖREVLİSİ",
+     [
+      "Ön lisans"
+     ],
+     []
+    ],
+    [
+     "TEKNİKER",
+     [
+      "Ön lisans"
+     ],
+     []
+    ],
+    [
+     "SAĞLIK TEKNİKERİ",
+     [
+      "Ön lisans"
+     ],
+     []
+    ]
+   ],
+   "portals": [
+    "Kariyer Kapısı",
+    "e-Devlet"
    ],
    "categories": [
     "4/B İlanları"
@@ -1530,6 +1755,287 @@ window.feed={
      4
     ]
    ],
+   "rules": [
+    [
+     "AVUKAT",
+     [
+      "Lisans"
+     ],
+     [
+      "KPSS P3"
+     ]
+    ],
+    [
+     "MÜHENDİS",
+     [
+      "Lisans"
+     ],
+     [
+      "KPSS P3"
+     ]
+    ],
+    [
+     "MÜHENDİS",
+     [
+      "Lisans"
+     ],
+     [
+      "KPSS P3"
+     ]
+    ],
+    [
+     "DİYETİSYEN",
+     [
+      "Lisans"
+     ],
+     [
+      "KPSS P3"
+     ]
+    ],
+    [
+     "BÜRO PERSONELİ",
+     [
+      "Lisans"
+     ],
+     [
+      "KPSS P3"
+     ]
+    ],
+    [
+     "BÜRO PERSONELİ",
+     [
+      "Lisans"
+     ],
+     [
+      "KPSS P3"
+     ]
+    ],
+    [
+     "BÜRO PERSONELİ",
+     [
+      "Ön lisans"
+     ],
+     [
+      "KPSS P93"
+     ]
+    ],
+    [
+     "BÜRO PERSONELİ",
+     [
+      "Ön lisans"
+     ],
+     [
+      "KPSS P93"
+     ]
+    ],
+    [
+     "BÜRO PERSONELİ",
+     [
+      "Ön lisans"
+     ],
+     [
+      "KPSS P93"
+     ]
+    ],
+    [
+     "BÜRO PERSONELİ",
+     [
+      "Ön lisans"
+     ],
+     [
+      "KPSS P93"
+     ]
+    ],
+    [
+     "BÜRO PERSONELİ",
+     [
+      "Ön lisans"
+     ],
+     [
+      "KPSS P93"
+     ]
+    ],
+    [
+     "BÜRO PERSONELİ",
+     [
+      "Ön lisans"
+     ],
+     [
+      "KPSS P93"
+     ]
+    ],
+    [
+     "TEKNİSYEN",
+     [
+      "Lise"
+     ],
+     [
+      "KPSS P94"
+     ]
+    ],
+    [
+     "TEKNİSYEN",
+     [
+      "Lise"
+     ],
+     [
+      "KPSS P94"
+     ]
+    ],
+    [
+     "TEKNİSYEN",
+     [
+      "Lise"
+     ],
+     [
+      "KPSS P94"
+     ]
+    ],
+    [
+     "TEKNİSYEN",
+     [
+      "Lise"
+     ],
+     [
+      "KPSS P94"
+     ]
+    ],
+    [
+     "TEKNİSYEN",
+     [
+      "Lise"
+     ],
+     [
+      "KPSS P94"
+     ]
+    ],
+    [
+     "TEKNİSYEN",
+     [
+      "Lise"
+     ],
+     [
+      "KPSS P94"
+     ]
+    ],
+    [
+     "TEKNİSYEN",
+     [
+      "Lise"
+     ],
+     [
+      "KPSS P94"
+     ]
+    ],
+    [
+     "TEKNİSYEN",
+     [
+      "Lise"
+     ],
+     [
+      "KPSS P94"
+     ]
+    ],
+    [
+     "TEKNİSYEN",
+     [
+      "Lise"
+     ],
+     [
+      "KPSS P94"
+     ]
+    ],
+    [
+     "TEKNİSYEN",
+     [
+      "Lise"
+     ],
+     [
+      "KPSS P94"
+     ]
+    ],
+    [
+     "TEKNİSYEN",
+     [
+      "Lise"
+     ],
+     [
+      "KPSS P94"
+     ]
+    ],
+    [
+     "KORUMA VE GÜVENLİK GÖREVLİSİ",
+     [
+      "Ön lisans"
+     ],
+     [
+      "KPSS P93"
+     ]
+    ],
+    [
+     "KORUMA VE GÜVENLİK GÖREVLİSİ",
+     [
+      "Ön lisans"
+     ],
+     [
+      "KPSS P93"
+     ]
+    ],
+    [
+     "KORUMA VE GÜVENLİK GÖREVLİSİ",
+     [
+      "Lise"
+     ],
+     [
+      "KPSS P94"
+     ]
+    ],
+    [
+     "KORUMA VE GÜVENLİK GÖREVLİSİ",
+     [
+      "Lise"
+     ],
+     [
+      "KPSS P94"
+     ]
+    ],
+    [
+     "DESTEK PERSONEL",
+     [
+      "Lise"
+     ],
+     [
+      "KPSS P94"
+     ]
+    ],
+    [
+     "DESTEK PERSONEL",
+     [
+      "Lise"
+     ],
+     [
+      "KPSS P94"
+     ]
+    ],
+    [
+     "DESTEK PERSONEL",
+     [
+      "Lise"
+     ],
+     [
+      "KPSS P94"
+     ]
+    ]
+   ],
+   "portals": [
+    "Kariyer Kapısı",
+    "e-Devlet"
+   ],
+   "exams": [
+    "KPSS P3",
+    "KPSS P93",
+    "KPSS P94"
+   ],
    "categories": [
     "4/B İlanları"
    ],
@@ -1621,6 +2127,23 @@ window.feed={
      3
     ]
    ],
+   "rules": [
+    [
+     "DESTEK PERSONELİ",
+     [
+      "Lisans",
+      "Lise",
+      "Ön lisans"
+     ],
+     []
+    ]
+   ],
+   "portals": [
+    "Kariyer Kapısı"
+   ],
+   "exams": [
+    "KPSS P94"
+   ],
    "categories": [
     "4/B İlanları"
    ],
@@ -1680,6 +2203,22 @@ window.feed={
      "ÇANAKKALE / MERKEZ",
      2
     ]
+   ],
+   "rules": [
+    [
+     "PSİKOLOG",
+     [
+      "Lisans"
+     ],
+     []
+    ]
+   ],
+   "portals": [
+    "Kariyer Kapısı",
+    "e-Devlet"
+   ],
+   "exams": [
+    "KPSS P3"
    ],
    "categories": [
     "4/B İlanları"
@@ -2392,6 +2931,161 @@ window.feed={
      "ANKARA ULUSAL GIDA REFERANS LABORATUVAR MÜDÜRLÜĞÜ",
      1
     ]
+   ],
+   "rules": [
+    [
+     "ZİRAAT MÜHENDİSİ",
+     [
+      "Lisans"
+     ],
+     [
+      "KPSS P3"
+     ]
+    ],
+    [
+     "GIDA MÜHENDİSİ",
+     [
+      "Lisans"
+     ],
+     [
+      "KPSS P3"
+     ]
+    ],
+    [
+     "SU ÜRÜNLERİ MÜHENDİSİ",
+     [
+      "Lisans"
+     ],
+     [
+      "KPSS P3"
+     ]
+    ],
+    [
+     "MÜHENDİS",
+     [
+      "Lisans"
+     ],
+     [
+      "KPSS P3"
+     ]
+    ],
+    [
+     "HARİTA MÜHENDİSİ",
+     [
+      "Lisans"
+     ],
+     [
+      "KPSS P3"
+     ]
+    ],
+    [
+     "VETERİNER HEKİM",
+     [
+      "Lisans"
+     ],
+     [
+      "KPSS P3"
+     ]
+    ],
+    [
+     "BİYOLOG",
+     [
+      "Lisans"
+     ],
+     [
+      "KPSS P3"
+     ]
+    ],
+    [
+     "AVUKAT",
+     [
+      "Lisans"
+     ],
+     [
+      "KPSS P3"
+     ]
+    ],
+    [
+     "KİMYAGER",
+     [
+      "Lisans"
+     ],
+     [
+      "KPSS P3"
+     ]
+    ],
+    [
+     "KORUMA VE GÜVENLİK GÖREVLİSİ",
+     [
+      "Ön lisans"
+     ],
+     [
+      "KPSS P93"
+     ]
+    ],
+    [
+     "KORUMA VE GÜVENLİK GÖREVLİSİ",
+     [
+      "Ön lisans"
+     ],
+     [
+      "KPSS P93"
+     ]
+    ],
+    [
+     "BÜRO PERSONELİ",
+     [
+      "Ön lisans"
+     ],
+     [
+      "KPSS P93"
+     ]
+    ],
+    [
+     "ŞOFÖR",
+     [
+      "Ön lisans"
+     ],
+     [
+      "KPSS P93"
+     ]
+    ],
+    [
+     "AŞÇI",
+     [
+      "Ön lisans"
+     ],
+     [
+      "KPSS P93"
+     ]
+    ],
+    [
+     "Temizlik Görevlisi",
+     [
+      "Lise"
+     ],
+     [
+      "KPSS P94"
+     ]
+    ],
+    [
+     "KİMYAGER",
+     [
+      "Lisans"
+     ],
+     [
+      "KPSS P3"
+     ]
+    ]
+   ],
+   "portals": [
+    "Kariyer Kapısı",
+    "e-Devlet"
+   ],
+   "exams": [
+    "KPSS P3",
+    "KPSS P93",
+    "KPSS P94"
    ]
   },
   {
@@ -2561,6 +3255,24 @@ window.feed={
      2
     ]
    ],
+   "rules": [
+    [
+     "DESTEK PERSONELİ",
+     [
+      "Lise"
+     ],
+     [
+      "KPSS P94"
+     ]
+    ]
+   ],
+   "portals": [
+    "Kariyer Kapısı",
+    "e-Devlet"
+   ],
+   "exams": [
+    "KPSS P94"
+   ],
    "categories": [
     "4/B İlanları"
    ],
@@ -2634,6 +3346,80 @@ window.feed={
      "TUNCELİ / MERKEZ",
      1
     ]
+   ],
+   "rules": [
+    [
+     "MÜHENDİS",
+     [
+      "Lisans"
+     ],
+     [
+      "KPSS P3"
+     ]
+    ],
+    [
+     "ŞOFÖR",
+     [
+      "Lise"
+     ],
+     [
+      "KPSS P94"
+     ]
+    ],
+    [
+     "DESTEK PERSONELİ",
+     [
+      "Lise"
+     ],
+     [
+      "KPSS P94"
+     ]
+    ],
+    [
+     "DESTEK PERSONELİ",
+     [
+      "Lise"
+     ],
+     [
+      "KPSS P94"
+     ]
+    ],
+    [
+     "DESTEK PERSONELİ",
+     [
+      "Lise"
+     ],
+     [
+      "KPSS P94"
+     ]
+    ],
+    [
+     "DESTEK PERSONELİ",
+     [
+      "Lise"
+     ],
+     [
+      "KPSS P94"
+     ]
+    ],
+    [
+     "TEKNİKER",
+     [
+      "Ön lisans"
+     ],
+     [
+      "KPSS P93"
+     ]
+    ]
+   ],
+   "portals": [
+    "Kariyer Kapısı",
+    "e-Devlet"
+   ],
+   "exams": [
+    "KPSS P3",
+    "KPSS P93",
+    "KPSS P94"
    ],
    "categories": [
     "4/B İlanları"
@@ -2783,6 +3569,37 @@ window.feed={
      1
     ]
    ],
+   "rules": [
+    [
+     "TEKNİSYEN",
+     [
+      "Lisans",
+      "Lise",
+      "Ön lisans"
+     ],
+     [
+      "KPSS P94"
+     ]
+    ],
+    [
+     "TEKNİSYEN",
+     [
+      "Lisans",
+      "Lise",
+      "Ön lisans"
+     ],
+     [
+      "KPSS P94"
+     ]
+    ]
+   ],
+   "portals": [
+    "Kariyer Kapısı",
+    "e-Devlet"
+   ],
+   "exams": [
+    "KPSS P94"
+   ],
    "categories": [
     "4/B İlanları"
    ],
@@ -2867,6 +3684,80 @@ window.feed={
      5
     ]
    ],
+   "rules": [
+    [
+     "PSİKOLOG",
+     [
+      "Lisans"
+     ],
+     []
+    ],
+    [
+     "MÜHENDİS",
+     [
+      "Lisans"
+     ],
+     []
+    ],
+    [
+     "TEKNİKER",
+     [
+      "Ön lisans"
+     ],
+     []
+    ],
+    [
+     "SAĞLIK TEKNİKERİ",
+     [
+      "Ön lisans"
+     ],
+     []
+    ],
+    [
+     "SAĞLIK TEKNİKERİ",
+     [
+      "Ön lisans"
+     ],
+     []
+    ],
+    [
+     "SAĞLIK TEKNİKERİ",
+     [
+      "Ön lisans"
+     ],
+     []
+    ],
+    [
+     "BÜRO PERSONELİ",
+     [
+      "Lisans"
+     ],
+     []
+    ],
+    [
+     "BÜRO PERSONELİ",
+     [
+      "Lisans"
+     ],
+     []
+    ],
+    [
+     "DESTEK PERSONELİ",
+     [
+      "Lise"
+     ],
+     []
+    ]
+   ],
+   "portals": [
+    "Kariyer Kapısı",
+    "e-Devlet"
+   ],
+   "exams": [
+    "KPSS P3",
+    "KPSS P93",
+    "KPSS P94"
+   ],
    "categories": [
     "4/B İlanları"
    ],
@@ -2943,6 +3834,28 @@ window.feed={
      "ANKARA",
      3
     ]
+   ],
+   "rules": [
+    [
+     "RESTORATÖR",
+     [
+      "Lisans",
+      "Ön lisans"
+     ],
+     []
+    ],
+    [
+     "RESTORATÖR",
+     [
+      "Lisans",
+      "Ön lisans"
+     ],
+     []
+    ]
+   ],
+   "portals": [
+    "Kariyer Kapısı",
+    "e-Devlet"
    ],
    "categories": [
     "4/B İlanları"
@@ -3129,6 +4042,60 @@ window.feed={
      2
     ]
    ],
+   "rules": [
+    [
+     "TARIM VE ORMAN UZMAN YARDIMCISI",
+     [
+      "Lisans"
+     ],
+     []
+    ],
+    [
+     "TARIM VE ORMAN UZMAN YARDIMCISI",
+     [
+      "Lisans"
+     ],
+     []
+    ],
+    [
+     "TARIM VE ORMAN UZMAN YARDIMCISI",
+     [
+      "Lisans"
+     ],
+     []
+    ],
+    [
+     "TARIM VE ORMAN UZMAN YARDIMCISI",
+     [
+      "Lisans"
+     ],
+     []
+    ],
+    [
+     "TARIM VE ORMAN UZMAN YARDIMCISI",
+     [
+      "Lisans"
+     ],
+     []
+    ],
+    [
+     "TARIM VE ORMAN UZMAN YARDIMCISI",
+     [
+      "Lisans"
+     ],
+     []
+    ],
+    [
+     "TARIM VE ORMAN UZMAN YARDIMCISI",
+     [
+      "Lisans"
+     ],
+     []
+    ]
+   ],
+   "portals": [
+    "Kariyer Kapısı"
+   ],
    "categories": [
     "KPSS-A İlanları"
    ],
@@ -3215,6 +4182,42 @@ window.feed={
      "İSTANBUL",
      2
     ]
+   ],
+   "rules": [
+    [
+     "HEMŞİRE",
+     [
+      "Lisans"
+     ],
+     [
+      "KPSS P3"
+     ]
+    ],
+    [
+     "DESTEK PERSONELİ",
+     [
+      "Lise"
+     ],
+     [
+      "KPSS P94"
+     ]
+    ],
+    [
+     "MAKİNA TEKNİSYENİ",
+     [],
+     [
+      "KPSS P94"
+     ]
+    ]
+   ],
+   "portals": [
+    "Kariyer Kapısı",
+    "e-Devlet"
+   ],
+   "exams": [
+    "KPSS P3",
+    "KPSS P93",
+    "KPSS P94"
    ],
    "categories": [
     "4/B İlanları"
@@ -3350,6 +4353,40 @@ window.feed={
      "KONYA / SELÇUKLU",
      1
     ]
+   ],
+   "rules": [
+    [
+     "HEMŞİRE",
+     [
+      "Lisans"
+     ],
+     []
+    ],
+    [
+     "SAĞLIK TEKNİKERİ",
+     [
+      "Ön lisans"
+     ],
+     []
+    ],
+    [
+     "DESTEK PERSONELİ",
+     [
+      "Lise"
+     ],
+     []
+    ],
+    [
+     "DESTEK PERSONELİ",
+     [
+      "Lise"
+     ],
+     []
+    ]
+   ],
+   "portals": [
+    "Kariyer Kapısı",
+    "e-Devlet"
    ]
   },
   {
@@ -3497,6 +4534,26 @@ window.feed={
      15
     ]
    ],
+   "rules": [
+    [
+     "MÜFETTİŞ YARDIMCISI",
+     [
+      "Lisans"
+     ],
+     []
+    ],
+    [
+     "MÜFETTİŞ YARDIMCISI",
+     [
+      "Lisans"
+     ],
+     []
+    ]
+   ],
+   "portals": [
+    "Kariyer Kapısı",
+    "e-Devlet"
+   ],
    "categories": [
     "KPSS-A İlanları"
    ],
@@ -3631,6 +4688,90 @@ window.feed={
      "BAKANLIK MERKEZ TEŞKİLATI",
      1
     ]
+   ],
+   "rules": [
+    [
+     "KÜLTÜR VE TURİZM UZMAN YARDIMCISI",
+     [
+      "Lisans"
+     ],
+     [
+      "KPSS P3"
+     ]
+    ],
+    [
+     "KÜLTÜR VE TURİZM UZMAN YARDIMCISI",
+     [
+      "Lisans"
+     ],
+     [
+      "KPSS P3"
+     ]
+    ],
+    [
+     "KÜLTÜR VE TURİZM UZMAN YARDIMCISI",
+     [
+      "Lisans"
+     ],
+     [
+      "KPSS P3"
+     ]
+    ],
+    [
+     "KÜLTÜR VE TURİZM UZMAN YARDIMCISI",
+     [
+      "Lisans"
+     ],
+     [
+      "KPSS P3"
+     ]
+    ],
+    [
+     "KÜLTÜR VE TURİZM UZMAN YARDIMCISI",
+     [
+      "Lisans"
+     ],
+     [
+      "KPSS P28"
+     ]
+    ],
+    [
+     "KÜLTÜR VE TURİZM UZMAN YARDIMCISI",
+     [
+      "Lisans"
+     ],
+     [
+      "KPSS P29"
+     ]
+    ],
+    [
+     "KÜLTÜR VE TURİZM UZMAN YARDIMCISI",
+     [
+      "Lisans"
+     ],
+     [
+      "KPSS P34"
+     ]
+    ],
+    [
+     "KÜLTÜR VE TURİZM UZMAN YARDIMCISI",
+     [
+      "Lisans"
+     ],
+     [
+      "KPSS P3"
+     ]
+    ]
+   ],
+   "portals": [
+    "Kariyer Kapısı",
+    "e-Devlet"
+   ],
+   "exams": [
+    "KPSS P28",
+    "KPSS P29",
+    "KPSS P3",
+    "KPSS P34"
    ]
   },
   {
@@ -3679,6 +4820,77 @@ window.feed={
      "ANKARA / ÇANKAYA",
      10
     ]
+   ],
+   "rules": [
+    [
+     "REKABET UZMAN YARDIMCISI",
+     [],
+     [
+      "KPSS P19",
+      "KPSS P24",
+      "KPSS P26",
+      "KPSS P27",
+      "KPSS P28",
+      "KPSS P33",
+      "KPSS P38",
+      "KPSS P41"
+     ]
+    ],
+    [
+     "REKABET UZMAN YARDIMCISI",
+     [],
+     [
+      "KPSS P1",
+      "KPSS P12",
+      "KPSS P13",
+      "KPSS P14",
+      "KPSS P15",
+      "KPSS P16"
+     ]
+    ],
+    [
+     "REKABET UZMAN YARDIMCISI",
+     [],
+     [
+      "KPSS P4",
+      "KPSS P5",
+      "KPSS P6",
+      "KPSS P7"
+     ]
+    ],
+    [
+     "REKABET UZMAN YARDIMCISI",
+     [],
+     [
+      "KPSS P1",
+      "KPSS P2"
+     ]
+    ]
+   ],
+   "portals": [
+    "Kariyer Kapısı",
+    "e-Devlet"
+   ],
+   "exams": [
+    "KPSS P1",
+    "KPSS P12",
+    "KPSS P13",
+    "KPSS P14",
+    "KPSS P15",
+    "KPSS P16",
+    "KPSS P19",
+    "KPSS P2",
+    "KPSS P24",
+    "KPSS P26",
+    "KPSS P27",
+    "KPSS P28",
+    "KPSS P33",
+    "KPSS P38",
+    "KPSS P4",
+    "KPSS P41",
+    "KPSS P5",
+    "KPSS P6",
+    "KPSS P7"
    ]
   },
   {
@@ -3739,6 +4951,19 @@ window.feed={
      "ANKARA / ÇANKAYA",
      26
     ]
+   ],
+   "rules": [
+    [
+     "SÖZLEŞMELİ UZMAN",
+     [
+      "Lisans"
+     ],
+     []
+    ]
+   ],
+   "portals": [
+    "Kariyer Kapısı",
+    "e-Devlet"
    ]
   },
   {
@@ -3835,6 +5060,17 @@ window.feed={
    "start": "2026-12-14",
    "end": "2026-12-23",
    "logo": "",
+   "rss": [
+    "TÜRK İŞBİRLİĞİ VE KOORDİNASYON AJANSI BAŞKANLIĞI (TİKA) - SÖZLEŞMELİ ALAN UZMANI ALIM İLANI",
+    "Mon, 14 Dec 2026 09:00:00 +0300",
+    "TÜRK İŞBİRLİĞİ VE KOORDİNASYON AJANSI BAŞKANLIĞI (TİKA) - SÖZLEŞMELİ ALAN UZMANI ALIM İLANI"
+   ],
+   "checked": "2026-12-19",
+   "portals": [
+    "Kariyer Kapısı",
+    "e-Devlet"
+   ],
+   "noKPSS": true,
    "vacancies": [
     [
      "ALAN UZMANI",
@@ -3857,7 +5093,36 @@ window.feed={
      4
     ]
    ],
-   "noKPSS": true,
+   "rules": [
+    [
+     "ALAN UZMANI",
+     [
+      "Lisans"
+     ],
+     []
+    ],
+    [
+     "ALAN UZMANI",
+     [
+      "Lisans"
+     ],
+     []
+    ],
+    [
+     "ALAN UZMANI",
+     [
+      "Lisans"
+     ],
+     []
+    ],
+    [
+     "ALAN UZMANI",
+     [
+      "Lisans"
+     ],
+     []
+    ]
+   ],
    "roles": [
     "ALAN UZMANI"
    ],
@@ -3881,8 +5146,15 @@ window.feed={
    "start": "2026-12-17",
    "end": "2026-12-24",
    "logo": "",
+   "rss": [
+    "ELEKTRİK ÜRETİM ANONİM ŞİRKETİ GENEL MÜDÜRLÜĞÜ - ELEKTRİK ÜRETİM ANONİM ŞİRKETİ GENEL MÜDÜRLÜĞÜ - SÖZLEŞMELİ PERSONEL ALIMI",
+    "Thu, 17 Dec 2026 17:10:00 +0300",
+    "ELEKTRİK ÜRETİM ANONİM ŞİRKETİ GENEL MÜDÜRLÜĞÜ - ELEKTRİK ÜRETİM ANONİM ŞİRKETİ GENEL MÜDÜRLÜĞÜ - SÖZLEŞMELİ PERSONEL ALIMI"
+   ],
+   "checked": "2026-12-19",
    "vacancies": [],
    "noKPSS": false,
+   "rules": [],
    "roles": [],
    "cities": [],
    "education": [],
@@ -3899,8 +5171,15 @@ window.feed={
    "start": "2026-12-18",
    "end": "2026-12-24",
    "logo": "",
+   "rss": [
+    "NEVŞEHİR HACI BEKTAŞ VELİ ÜNİVERSİTESİ REKTÖRLÜĞÜ - ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU (SÖZLEŞMELİ PERSONEL ALIMI )",
+    "Fri, 18 Dec 2026 12:09:00 +0300",
+    "NEVŞEHİR HACI BEKTAŞ VELİ ÜNİVERSİTESİ REKTÖRLÜĞÜ - ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU (SÖZLEŞMELİ PERSONEL ALIMI )"
+   ],
+   "checked": "2026-12-19",
    "vacancies": [],
    "noKPSS": false,
+   "rules": [],
    "roles": [],
    "cities": [],
    "education": [],
@@ -3917,8 +5196,15 @@ window.feed={
    "start": "2026-12-17",
    "end": "2026-12-24",
    "logo": "",
+   "rss": [
+    "TÜRKİYE İSTATİSTİK KURUMU (TÜİK) - TÜRKİYE İSTATİSTİK KURUMU BAŞKANLIĞI – ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU",
+    "Thu, 17 Dec 2026 10:00:00 +0300",
+    "TÜRKİYE İSTATİSTİK KURUMU (TÜİK) - TÜRKİYE İSTATİSTİK KURUMU BAŞKANLIĞI – ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU"
+   ],
+   "checked": "2026-12-19",
    "vacancies": [],
    "noKPSS": false,
+   "rules": [],
    "roles": [],
    "cities": [],
    "education": [],
@@ -3935,8 +5221,15 @@ window.feed={
    "start": "2026-12-17",
    "end": "2026-12-24",
    "logo": "",
+   "rss": [
+    "BİNGÖL ÜNİVERSİTESİ REKTÖRLÜĞÜ - ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU",
+    "Thu, 17 Dec 2026 16:30:00 +0300",
+    "BİNGÖL ÜNİVERSİTESİ REKTÖRLÜĞÜ - ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU"
+   ],
+   "checked": "2026-12-19",
    "vacancies": [],
    "noKPSS": false,
+   "rules": [],
    "roles": [],
    "cities": [],
    "education": [],
@@ -3953,8 +5246,15 @@ window.feed={
    "start": "2026-12-17",
    "end": "2026-12-24",
    "logo": "",
+   "rss": [
+    "ET VE SÜT KURUMU GENEL MÜDÜRLÜĞÜ - ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU",
+    "Thu, 17 Dec 2026 14:45:00 +0300",
+    "ET VE SÜT KURUMU GENEL MÜDÜRLÜĞÜ - ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU"
+   ],
+   "checked": "2026-12-19",
    "vacancies": [],
    "noKPSS": false,
+   "rules": [],
    "roles": [],
    "cities": [],
    "education": [],
@@ -3971,8 +5271,15 @@ window.feed={
    "start": "2026-12-17",
    "end": "2026-12-24",
    "logo": "",
+   "rss": [
+    "İNÖNÜ ÜNİVERSİTESİ REKTÖRLÜĞÜ - ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU (2026-02)",
+    "Thu, 17 Dec 2026 16:00:00 +0300",
+    "İNÖNÜ ÜNİVERSİTESİ REKTÖRLÜĞÜ - ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU (2026-02)"
+   ],
+   "checked": "2026-12-19",
    "vacancies": [],
    "noKPSS": false,
+   "rules": [],
    "roles": [],
    "cities": [],
    "education": [],
@@ -3989,8 +5296,15 @@ window.feed={
    "start": "2026-12-17",
    "end": "2026-12-24",
    "logo": "",
+   "rss": [
+    "GÜMÜŞHANE ÜNİVERSİTESİ REKTÖRLÜĞÜ - ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU (SÖZLEŞMELİ PERSONEL ALIMI )",
+    "Thu, 17 Dec 2026 10:00:00 +0300",
+    "GÜMÜŞHANE ÜNİVERSİTESİ REKTÖRLÜĞÜ - ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU (SÖZLEŞMELİ PERSONEL ALIMI )"
+   ],
+   "checked": "2026-12-19",
    "vacancies": [],
    "noKPSS": false,
+   "rules": [],
    "roles": [],
    "cities": [],
    "education": [],
@@ -4007,8 +5321,15 @@ window.feed={
    "start": "2026-12-17",
    "end": "2026-12-24",
    "logo": "",
+   "rss": [
+    "DEVLET HAVA MEYDANLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ - ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU (KPSS-2026/2)",
+    "Thu, 17 Dec 2026 10:00:00 +0300",
+    "DEVLET HAVA MEYDANLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ - ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU (KPSS-2026/2)"
+   ],
+   "checked": "2026-12-19",
    "vacancies": [],
    "noKPSS": false,
+   "rules": [],
    "roles": [],
    "cities": [],
    "education": [],
@@ -4025,8 +5346,15 @@ window.feed={
    "start": "2026-12-17",
    "end": "2026-12-24",
    "logo": "",
+   "rss": [
+    "AĞRI İBRAHİM ÇEÇEN ÜNİVERSİTESİ REKTÖRLÜĞÜ - ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU",
+    "Thu, 17 Dec 2026 10:00:00 +0300",
+    "AĞRI İBRAHİM ÇEÇEN ÜNİVERSİTESİ REKTÖRLÜĞÜ - ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU"
+   ],
+   "checked": "2026-12-19",
    "vacancies": [],
    "noKPSS": false,
+   "rules": [],
    "roles": [],
    "cities": [],
    "education": [],
@@ -4043,8 +5371,15 @@ window.feed={
    "start": "2026-12-17",
    "end": "2026-12-24",
    "logo": "",
+   "rss": [
+    "KIRŞEHİR AHİ EVRAN ÜNİVERSİTESİ REKTÖRLÜĞÜ - ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU (SÖZLEŞMELİ PERSONEL ALIMI )",
+    "Thu, 17 Dec 2026 14:45:00 +0300",
+    "KIRŞEHİR AHİ EVRAN ÜNİVERSİTESİ REKTÖRLÜĞÜ - ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU (SÖZLEŞMELİ PERSONEL ALIMI )"
+   ],
+   "checked": "2026-12-19",
    "vacancies": [],
    "noKPSS": false,
+   "rules": [],
    "roles": [],
    "cities": [],
    "education": [],
@@ -4061,8 +5396,18 @@ window.feed={
    "start": "2026-12-17",
    "end": "2026-12-24",
    "logo": "",
+   "rss": [
+    "SAĞLIK BAKANLIĞI - SAĞLIK BAKANLIĞI - TÜRKİYE HUDUT VE SAHİLLER SAĞLIK GENEL MÜDÜRLÜĞÜ 2026/2 ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU",
+    "Thu, 17 Dec 2026 15:30:00 +0300",
+    "SAĞLIK BAKANLIĞI - SAĞLIK BAKANLIĞI - TÜRKİYE HUDUT VE SAHİLLER SAĞLIK GENEL MÜDÜRLÜĞÜ 2026/2 ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU"
+   ],
+   "checked": "2026-12-19",
+   "portals": [
+    "ÖSYM AİS"
+   ],
    "vacancies": [],
    "noKPSS": false,
+   "rules": [],
    "roles": [],
    "cities": [],
    "education": [],
@@ -4079,6 +5424,16 @@ window.feed={
    "start": "2026-12-02",
    "end": "2026-12-25",
    "logo": "",
+   "rss": [
+    "YURTDIŞI TÜRKLER VE AKRABA TOPLULUKLAR BAŞKANLIĞI - ALAN UZMANI ALIM İLANI 2026",
+    "Wed, 02 Dec 2026 09:00:00 +0300",
+    "YURTDIŞI TÜRKLER VE AKRABA TOPLULUKLAR BAŞKANLIĞI - ALAN UZMANI ALIM İLANI 2026"
+   ],
+   "checked": "2026-12-19",
+   "portals": [
+    "Kariyer Kapısı",
+    "e-Devlet"
+   ],
    "vacancies": [
     [
      "SÖZLEŞMELİ UZMAN",
@@ -4087,6 +5442,16 @@ window.feed={
     ]
    ],
    "noKPSS": false,
+   "rules": [
+    [
+     "SÖZLEŞMELİ UZMAN",
+     [
+      "Lisans",
+      "Lise"
+     ],
+     []
+    ]
+   ],
    "roles": [
     "SÖZLEŞMELİ UZMAN"
    ],
@@ -4110,6 +5475,19 @@ window.feed={
    "start": "2026-11-26",
    "end": "2026-12-25",
    "logo": "",
+   "rss": [
+    "TÜRKİYE SU ENSTİTÜSÜ BAŞKANLIĞI - SÖZLEŞMELİ PERSONEL ALIM İLANI - BİLGİSAYAR MÜHENDİSİ (İSTANBUL)",
+    "Thu, 26 Nov 2026 00:01:00 +0300",
+    "TÜRKİYE SU ENSTİTÜSÜ BAŞKANLIĞI - SÖZLEŞMELİ PERSONEL ALIM İLANI - BİLGİSAYAR MÜHENDİSİ (İSTANBUL)"
+   ],
+   "checked": "2026-12-19",
+   "portals": [
+    "Kariyer Kapısı",
+    "e-Devlet"
+   ],
+   "exams": [
+    "KPSS P3"
+   ],
    "vacancies": [
     [
      "BİLGİSAYAR MÜHENDİSİ",
@@ -4118,6 +5496,17 @@ window.feed={
     ]
    ],
    "noKPSS": false,
+   "rules": [
+    [
+     "BİLGİSAYAR MÜHENDİSİ",
+     [
+      "Lisans"
+     ],
+     [
+      "KPSS P3"
+     ]
+    ]
+   ],
    "roles": [
     "BİLGİSAYAR MÜHENDİSİ"
    ],
@@ -4150,6 +5539,19 @@ window.feed={
    "start": "2026-12-14",
    "end": "2026-12-27",
    "logo": "",
+   "rss": [
+    "TARIM VE ORMAN BAKANLIĞI - DOĞA KORUMA VE MİLLİ PARKLAR GENEL MÜDÜRLÜĞÜ SÖZLEŞMELİ BİLİŞİM PERSONELİ ALIM İLANI",
+    "Mon, 14 Dec 2026 10:00:00 +0300",
+    "TARIM VE ORMAN BAKANLIĞI - DOĞA KORUMA VE MİLLİ PARKLAR GENEL MÜDÜRLÜĞÜ SÖZLEŞMELİ BİLİŞİM PERSONELİ ALIM İLANI"
+   ],
+   "checked": "2026-12-19",
+   "portals": [
+    "Kariyer Kapısı",
+    "e-Devlet"
+   ],
+   "exams": [
+    "KPSS P3"
+   ],
    "vacancies": [
     [
      "SÖZLEŞMELİ BİLİŞİM PERSONELİ",
@@ -4193,6 +5595,7 @@ window.feed={
     ]
    ],
    "noKPSS": false,
+   "rules": [],
    "roles": [
     "SÖZLEŞMELİ BİLİŞİM PERSONELİ"
    ],
@@ -4211,6 +5614,16 @@ window.feed={
    "start": "2026-12-21",
    "end": "2026-12-31",
    "logo": "",
+   "rss": [
+    "NÜKLEER DÜZENLEME KURUMU BAŞKANLIĞI - NÜKLEER DÜZENLEME KURUMU PERSONEL ALIMI GİRİŞ SINAVI İLANI",
+    "Mon, 21 Dec 2026 14:00:00 +0300",
+    "NÜKLEER DÜZENLEME KURUMU BAŞKANLIĞI - NÜKLEER DÜZENLEME KURUMU PERSONEL ALIMI GİRİŞ SINAVI İLANI"
+   ],
+   "checked": "2026-12-19",
+   "portals": [
+    "Kariyer Kapısı",
+    "e-Devlet"
+   ],
    "vacancies": [
     [
      "VERİ HAZIRLAMA VE KONTROL İŞLETMENİ",
@@ -4219,6 +5632,15 @@ window.feed={
     ]
    ],
    "noKPSS": false,
+   "rules": [
+    [
+     "VERİ HAZIRLAMA VE KONTROL İŞLETMENİ",
+     [
+      "Lisans"
+     ],
+     []
+    ]
+   ],
    "roles": [
     "VERİ HAZIRLAMA VE KONTROL İŞLETMENİ"
    ],
@@ -4243,6 +5665,19 @@ window.feed={
    "start": "2026-12-28",
    "end": "2027-01-08",
    "logo": "",
+   "rss": [
+    "HAZİNE VE MALİYE BAKANLIĞI - STAJYER MUHASEBAT KONTROLÖRLÜĞÜ GİRİŞ SINAVI",
+    "Mon, 28 Dec 2026 08:30:00 +0300",
+    "HAZİNE VE MALİYE BAKANLIĞI - STAJYER MUHASEBAT KONTROLÖRLÜĞÜ GİRİŞ SINAVI"
+   ],
+   "checked": "2026-12-19",
+   "portals": [
+    "Kariyer Kapısı",
+    "e-Devlet"
+   ],
+   "exams": [
+    "KPSS P48"
+   ],
    "vacancies": [
     [
      "STAJYER MUHASEBAT KONTROLÖRÜ",
@@ -4251,6 +5686,17 @@ window.feed={
     ]
    ],
    "noKPSS": false,
+   "rules": [
+    [
+     "STAJYER MUHASEBAT KONTROLÖRÜ",
+     [
+      "Lisans"
+     ],
+     [
+      "KPSS P48"
+     ]
+    ]
+   ],
    "roles": [
     "STAJYER MUHASEBAT KONTROLÖRÜ"
    ],
@@ -4275,6 +5721,16 @@ window.feed={
    "start": "2026-12-25",
    "end": "2027-01-11",
    "logo": "",
+   "rss": [
+    "ANKARA KALKINMA AJANSI - Personel Alımı",
+    "Fri, 25 Dec 2026 08:00:00 +0300",
+    "ANKARA KALKINMA AJANSI - Personel Alımı"
+   ],
+   "checked": "2026-12-19",
+   "portals": [
+    "Kariyer Kapısı",
+    "e-Devlet"
+   ],
    "vacancies": [
     [
      "UZMAN",
@@ -4288,6 +5744,22 @@ window.feed={
     ]
    ],
    "noKPSS": false,
+   "rules": [
+    [
+     "UZMAN",
+     [
+      "Lisans"
+     ],
+     []
+    ],
+    [
+     "DESTEK PERSONEL",
+     [
+      "Lisans"
+     ],
+     []
+    ]
+   ],
    "roles": [
     "DESTEK PERSONEL",
     "UZMAN"
@@ -4318,6 +5790,16 @@ window.feed={
    "start": "2026-12-24",
    "end": "2027-01-14",
    "logo": "",
+   "rss": [
+    "KUZEY ANADOLU KALKINMA AJANSI - KUZEY ANADOLU KALKINMA AJANSI - 4 UZMAN PERSONEL ALIMI",
+    "Thu, 24 Dec 2026 00:01:00 +0300",
+    "KUZEY ANADOLU KALKINMA AJANSI - KUZEY ANADOLU KALKINMA AJANSI - 4 UZMAN PERSONEL ALIMI"
+   ],
+   "checked": "2026-12-19",
+   "portals": [
+    "Kariyer Kapısı",
+    "e-Devlet"
+   ],
    "vacancies": [
     [
      "UZMAN",
@@ -4336,6 +5818,29 @@ window.feed={
     ]
    ],
    "noKPSS": false,
+   "rules": [
+    [
+     "UZMAN",
+     [
+      "Lisans"
+     ],
+     []
+    ],
+    [
+     "UZMAN",
+     [
+      "Lisans"
+     ],
+     []
+    ],
+    [
+     "UZMAN",
+     [
+      "Lisans"
+     ],
+     []
+    ]
+   ],
    "roles": [
     "UZMAN"
    ],
@@ -4365,6 +5870,16 @@ window.feed={
    "start": "2027-01-06",
    "end": "2027-01-20",
    "logo": "",
+   "rss": [
+    "İPEKYOLU KALKINMA AJANSI (İKA) - İPEKYOLU KALKINMA AJANSI-PERSONEL ALIM İLANI",
+    "Wed, 06 Jan 2027 00:01:00 +0300",
+    "İPEKYOLU KALKINMA AJANSI (İKA) - İPEKYOLU KALKINMA AJANSI-PERSONEL ALIM İLANI"
+   ],
+   "checked": "2026-12-19",
+   "portals": [
+    "Kariyer Kapısı",
+    "e-Devlet"
+   ],
    "vacancies": [
     [
      "UZMAN",
@@ -4378,6 +5893,22 @@ window.feed={
     ]
    ],
    "noKPSS": false,
+   "rules": [
+    [
+     "UZMAN",
+     [
+      "Lisans"
+     ],
+     []
+    ],
+    [
+     "BÜRO PERSONELİ / DESTEK PERSONELİ",
+     [
+      "Lisans"
+     ],
+     []
+    ]
+   ],
    "roles": [
     "BÜRO PERSONELİ / DESTEK PERSONELİ",
     "UZMAN"
@@ -4413,6 +5944,16 @@ window.feed={
    "start": "2026-12-01",
    "end": "2027-05-14",
    "logo": "",
+   "rss": [
+    "SERMAYE PİYASASI KURULU BAŞKANLIĞI - YETİŞTİRİLMEK AMACIYLA 2027 YILINDA YURT DIŞINA GÖNDERİLECEK SPK PERSONELİ DUYURUSU",
+    "Tue, 01 Dec 2026 00:01:00 +0300",
+    "SERMAYE PİYASASI KURULU BAŞKANLIĞI - YETİŞTİRİLMEK AMACIYLA 2027 YILINDA YURT DIŞINA GÖNDERİLECEK SPK PERSONELİ DUYURUSU"
+   ],
+   "checked": "2026-12-19",
+   "portals": [
+    "Kariyer Kapısı",
+    "e-Devlet"
+   ],
    "vacancies": [
     [
      "UZMAN",
@@ -4431,6 +5972,7 @@ window.feed={
     ]
    ],
    "noKPSS": false,
+   "rules": [],
    "roles": [
     "UZMAN"
    ],
@@ -6884,6 +8426,33 @@ window.feed={
    "memTitle": "Kadir Has Üniversitesi Öğretim Üyesi Alım İlanı"
   },
   {
+   "name": "MERSİN BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI",
+   "title": "Mersin Büyükşehir Belediye Başkanlığı 40 Zabıta Memuru Alım İlanı",
+   "url": "https://www.ilan.gov.tr/ilan/2330442/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mersin-buyuksehir-belediye-baskanligi-40-zabita-memuru-alim-ilani",
+   "start": "2027-02-15",
+   "end": "2027-02-19",
+   "logo": "",
+   "sources": {
+    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2330442/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mersin-buyuksehir-belediye-baskanligi-40-zabita-memuru-alim-ilani"
+   },
+   "noKPSS": false,
+   "count": 40,
+   "cities": [
+    "Mersin"
+   ],
+   "education": [],
+   "roles": [],
+   "scores": [],
+   "dateSources": {
+    "İlan.gov.tr": [
+     "2027-02-19"
+    ]
+   },
+   "portals": [
+    "e-Devlet"
+   ]
+  },
+  {
    "name": "ATILIM ÜNİVERSİTESİ REKTÖRLÜĞÜ",
    "title": "Atılım Üniversitesi Öğretim Üyesi Alım İlanı",
    "url": "https://www.ilan.gov.tr/ilan/2330434/kamu-akademik-personel-akademik-personel-alimlari-atilim-universitesi-ogretim-uyesi-alim-ilani",
@@ -6993,6 +8562,81 @@ window.feed={
      "2026-12-31"
     ]
    }
+  },
+  {
+   "name": "T.C. CUMHURBAŞKANLIĞI DİYANET İŞLERİ BAŞKANLIĞI",
+   "title": "Cumhurbaşkanlığı Diyanet İşleri Başkanlığı Diyanet İşleri Uzman Yardımcısı Alım İlanı",
+   "url": "https://www.ilan.gov.tr/ilan/2329060/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-diyanet-isleri-baskanligi-diyanet-isleri-uzman-yardimcisi-alim-ilani",
+   "start": "2026-12-18",
+   "end": "2026-12-28",
+   "logo": "",
+   "sources": {
+    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2329060/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-diyanet-isleri-baskanligi-diyanet-isleri-uzman-yardimcisi-alim-ilani"
+   },
+   "noKPSS": false,
+   "count": 0,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": [],
+   "dateSources": {
+    "İlan.gov.tr": [
+     "2026-12-28"
+    ]
+   },
+   "exams": [
+    "KPSS P3"
+   ]
+  },
+  {
+   "name": "T.C. CUMHURBAŞKANLIĞI DİYANET İŞLERİ BAŞKANLIĞI",
+   "title": "Cumhurbaşkanlığı Diyanet İşleri Başkanlığı Din İşleri Yüksek Kurulu Uzman Yardımcısı Alım İlanı",
+   "url": "https://www.ilan.gov.tr/ilan/2329053/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-diyanet-isleri-baskanligi-din-isleri-yuksek-kurulu-uzman-yardimcisi-alim-ilani",
+   "start": "2026-12-18",
+   "end": "2026-12-28",
+   "logo": "",
+   "sources": {
+    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2329053/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-diyanet-isleri-baskanligi-din-isleri-yuksek-kurulu-uzman-yardimcisi-alim-ilani"
+   },
+   "noKPSS": false,
+   "count": 0,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": [],
+   "dateSources": {
+    "İlan.gov.tr": [
+     "2026-12-28"
+    ]
+   },
+   "exams": [
+    "KPSS P3"
+   ]
+  },
+  {
+   "name": "T.C. CUMHURBAŞKANLIĞI DİYANET İŞLERİ BAŞKANLIĞI",
+   "title": "Cumhurbaşkanlığı Diyanet İşleri başkanlığı Personel Alım İlanı",
+   "url": "https://www.ilan.gov.tr/ilan/2329050/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-diyanet-isleri-baskanligi-personel-alim-ilani",
+   "start": "2026-12-18",
+   "end": "2026-12-28",
+   "logo": "",
+   "sources": {
+    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2329050/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-diyanet-isleri-baskanligi-personel-alim-ilani"
+   },
+   "noKPSS": false,
+   "count": 0,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": [],
+   "dateSources": {
+    "İlan.gov.tr": [
+     "2026-12-28"
+    ]
+   },
+   "exams": [
+    "KPSS P3"
+   ]
   },
   {
    "name": "BEYKOZ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
@@ -7296,6 +8940,35 @@ window.feed={
    }
   },
   {
+   "name": "TARIM VE ORMAN BAKANLIĞI ORMAN GENEL MÜDÜRLÜĞÜ (OGM)",
+   "title": "Tarım ve Orman Bakanlığı Orman Genel Müdürlüğünden Koruma ve Güvenlik Görevlisi Alım İlanı",
+   "url": "https://www.ilan.gov.tr/ilan/2324482/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tarim ve orman bakanligi orman genel mudurlugunden-koruma-ve-guvenlik-gorevlisi-alim-ilani",
+   "start": "2026-12-14",
+   "end": "2026-12-28",
+   "logo": "",
+   "sources": {
+    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2324482/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tarim ve orman bakanligi orman genel mudurlugunden-koruma-ve-guvenlik-gorevlisi-alim-ilani"
+   },
+   "noKPSS": false,
+   "count": 0,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": [],
+   "dateSources": {
+    "İlan.gov.tr": [
+     "2026-12-28"
+    ]
+   },
+   "portals": [
+    "Kariyer Kapısı",
+    "e-Devlet"
+   ],
+   "exams": [
+    "KPSS P94"
+   ]
+  },
+  {
    "name": "ANKARA MALİYE BAKANLIĞI MUHASEBAT GENEL MÜDÜRLÜĞÜ",
    "title": "Hazine ve Maliye Bakanlığı Sınav Duyurusu",
    "url": "https://www.ilan.gov.tr/ilan/2322486/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-hazine-ve-maliye-bakanligi-sinav-duyurusu",
@@ -7397,6 +9070,35 @@ window.feed={
    }
   },
   {
+   "name": "NÜKLEER DÜZENLEME KURUMU",
+   "title": "Nükleer Düzenleme Kurumundan Personel Alım İlanı",
+   "url": "https://www.ilan.gov.tr/ilan/2320958/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-nukleer duzenleme kurumundan-personel-alim-ilani",
+   "start": "2026-12-21",
+   "end": "2026-12-31",
+   "logo": "",
+   "sources": {
+    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2320958/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-nukleer duzenleme kurumundan-personel-alim-ilani"
+   },
+   "noKPSS": false,
+   "count": 0,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": [],
+   "dateSources": {
+    "İlan.gov.tr": [
+     "2026-12-31"
+    ]
+   },
+   "portals": [
+    "Kariyer Kapısı",
+    "e-Devlet"
+   ],
+   "exams": [
+    "KPSS P3"
+   ]
+  },
+  {
    "name": "BİRUNİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
    "title": "Biruni Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
    "url": "https://www.ilan.gov.tr/ilan/2319340/kamu-akademik-personel-akademik-personel-alimlari-biruni universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
@@ -7496,6 +9198,31 @@ window.feed={
      "2026-12-22"
     ]
    }
+  },
+  {
+   "name": "BURSA TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "title": "Bursa Teknik Üniversitesi Rektörlüğünden Araştırma Görevlisi Alım İlanı",
+   "url": "https://www.ilan.gov.tr/ilan/2317746/kamu-akademik-personel-akademik-personel-alimlari-bursa teknik universitesi rektorlugunden-arastirma-gorevlisi-alim-ilani",
+   "start": "",
+   "end": "2026-12-22",
+   "logo": "",
+   "sources": {
+    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2317746/kamu-akademik-personel-akademik-personel-alimlari-bursa teknik universitesi rektorlugunden-arastirma-gorevlisi-alim-ilani"
+   },
+   "noKPSS": false,
+   "count": 0,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": [],
+   "dateSources": {
+    "İlan.gov.tr": [
+     "2026-12-22"
+    ]
+   },
+   "portals": [
+    "e-Devlet"
+   ]
   },
   {
    "name": "BURSA TEKNİK ÜNİVERSİTESİ",
@@ -7633,6 +9360,118 @@ window.feed={
      "2026-12-20"
     ]
    }
+  },
+  {
+   "name": "MUCUR BELEDİYE BAŞKANLIĞI",
+   "title": "Kırşehir İli Mucur Belediye Başkanlığından Memur Alım İlanı",
+   "url": "https://www.ilan.gov.tr/ilan/2312483/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kirsehir ili mucur belediye baskanligindan-memur-alim-ilani",
+   "start": "2027-01-18",
+   "end": "2027-01-20",
+   "logo": "",
+   "sources": {
+    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2312483/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kirsehir ili mucur belediye baskanligindan-memur-alim-ilani"
+   },
+   "noKPSS": false,
+   "count": 0,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": [],
+   "warnings": {
+    "MEMUR ALIMI DÜZELTME İLANI": "https://yerelyonetimler.csb.gov.tr/mucur-belediye-baskanligina-ilk-defa-atanmak-uzere-memur-alimi-duzeltme-ilani-duyuru-479596",
+    "Düzeltme İlanı (Mucur Belediye Başkanlığı)": "https://www.ilan.gov.tr/ilan/2316170/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-duzeltme-ilani-mucur-belediye-baskanligi-"
+   },
+   "dateSources": {
+    "İlan.gov.tr": [
+     "2027-01-20"
+    ]
+   },
+   "portals": [
+    "e-Devlet"
+   ]
+  },
+  {
+   "name": "YURTDIŞI TÜRKLER VE AKRABA TOPLULUKLAR BAŞKANLIĞI",
+   "title": "Yurtdışı Türkler ve Akraba Topluluklar Başkanlığından Alan Uzmanı Alım İlanı",
+   "url": "https://www.ilan.gov.tr/ilan/2310991/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-yurtdisi turkler ve akraba topluluklar baskanligindan-alan-uzmani-alim-ilani",
+   "start": "2026-12-02",
+   "end": "2026-12-25",
+   "logo": "",
+   "sources": {
+    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2310991/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-yurtdisi turkler ve akraba topluluklar baskanligindan-alan-uzmani-alim-ilani"
+   },
+   "noKPSS": false,
+   "count": 0,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": [],
+   "dateSources": {
+    "İlan.gov.tr": [
+     "2026-12-25"
+    ]
+   },
+   "portals": [
+    "Kariyer Kapısı",
+    "e-Devlet"
+   ]
+  },
+  {
+   "name": "KARAMAN BAŞYAYLA BELEDİYE BAŞKANLIĞI",
+   "title": "Başyayla Belediye Başkanlığı Memur Alım İlanı",
+   "url": "https://www.ilan.gov.tr/ilan/2307820/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-basyayla-belediye-baskanligi-memur-alim-ilani",
+   "start": "2027-01-06",
+   "end": "2027-01-08",
+   "logo": "",
+   "sources": {
+    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2307820/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-basyayla-belediye-baskanligi-memur-alim-ilani"
+   },
+   "noKPSS": false,
+   "count": 0,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": [],
+   "dateSources": {
+    "İlan.gov.tr": [
+     "2027-01-08"
+    ]
+   },
+   "portals": [
+    "e-Devlet"
+   ],
+   "exams": [
+    "KPSS P3"
+   ]
+  },
+  {
+   "name": "BOZKÖY BELEDİYE BŞK.",
+   "title": "Bozköy Belediye Başkanlığı Personel Alım İlanı",
+   "url": "https://www.ilan.gov.tr/ilan/2283096/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bozkoy-belediye-baskanligi-personel-alim-ilani",
+   "start": "2026-12-21",
+   "end": "2026-12-23",
+   "logo": "",
+   "sources": {
+    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2283096/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bozkoy-belediye-baskanligi-personel-alim-ilani"
+   },
+   "noKPSS": false,
+   "count": 0,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": [],
+   "warnings": {
+    "İTFAİYE ERİ ALIMI İPTAL İLANI": "https://yerelyonetimler.csb.gov.tr/nigde-ili-bozkoy-belediye-baskanligina-ilk-defa-atanmak-uzere-itfaiye-eri-alimi-iptal-ilani-duyuru-479455",
+    "İptal İlanı (Bozköy Belediye Başkanlığı)": "https://www.ilan.gov.tr/ilan/2305858/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-iptal-ilani-bozkoy-belediye-baskanligi-"
+   },
+   "dateSources": {
+    "İlan.gov.tr": [
+     "2026-12-23"
+    ]
+   },
+   "portals": [
+    "e-Devlet"
+   ]
   },
   {
    "name": "Memurlar.net",
@@ -8503,6 +10342,35 @@ window.feed={
   },
   {
    "name": "Memurlar.net",
+   "title": "Rekabet Kurumu 55 uzman yardımcısı alacak: Başvuru 7 Aralık'ta",
+   "url": "https://ilan.memurlar.net/ilan/87081/rekabet-kurumu-55-uzman-yardimcisi-alacak-basvuru-7-aralik-ta.html",
+   "start": "2026-12-07",
+   "end": "2026-12-21",
+   "logo": "",
+   "categories": [
+    "KPSS-A İlanları"
+   ],
+   "sources": {
+    "Memurlar.net": "https://ilan.memurlar.net/ilan/87081/rekabet-kurumu-55-uzman-yardimcisi-alacak-basvuru-7-aralik-ta.html"
+   },
+   "noKPSS": false,
+   "count": 55,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": [],
+   "dateSources": {
+    "Memurlar.net": [
+     "2026-12-21"
+    ]
+   },
+   "portals": [
+    "Kariyer Kapısı"
+   ],
+   "published": "2026-11-25"
+  },
+  {
+   "name": "Memurlar.net",
    "title": "Bozköy Belediyesi 1 İrfaiye Eri Alacak",
    "url": "https://ilan.memurlar.net/ilan/86913/bozkoy-belediyesi-1-irfaiye-eri-alacak.html",
    "start": "",
@@ -8729,76 +10597,6 @@ window.feed={
    "notice": true
   },
   {
-   "name": "MERSİN BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI",
-   "title": "Mersin Büyükşehir Belediye Başkanlığı 40 Zabıta Memuru Alım İlanı",
-   "url": "https://www.ilan.gov.tr/ilan/2330442/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mersin-buyuksehir-belediye-baskanligi-40-zabita-memuru-alim-ilani",
-   "start": "",
-   "end": "",
-   "logo": "",
-   "sources": {
-    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2330442/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mersin-buyuksehir-belediye-baskanligi-40-zabita-memuru-alim-ilani"
-   },
-   "noKPSS": false,
-   "count": 40,
-   "cities": [
-    "Mersin"
-   ],
-   "education": [],
-   "roles": [],
-   "scores": []
-  },
-  {
-   "name": "T.C. CUMHURBAŞKANLIĞI DİYANET İŞLERİ BAŞKANLIĞI",
-   "title": "Cumhurbaşkanlığı Diyanet İşleri Başkanlığı Diyanet İşleri Uzman Yardımcısı Alım İlanı",
-   "url": "https://www.ilan.gov.tr/ilan/2329060/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-diyanet-isleri-baskanligi-diyanet-isleri-uzman-yardimcisi-alim-ilani",
-   "start": "",
-   "end": "",
-   "logo": "",
-   "sources": {
-    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2329060/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-diyanet-isleri-baskanligi-diyanet-isleri-uzman-yardimcisi-alim-ilani"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": []
-  },
-  {
-   "name": "T.C. CUMHURBAŞKANLIĞI DİYANET İŞLERİ BAŞKANLIĞI",
-   "title": "Cumhurbaşkanlığı Diyanet İşleri Başkanlığı Din İşleri Yüksek Kurulu Uzman Yardımcısı Alım İlanı",
-   "url": "https://www.ilan.gov.tr/ilan/2329053/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-diyanet-isleri-baskanligi-din-isleri-yuksek-kurulu-uzman-yardimcisi-alim-ilani",
-   "start": "",
-   "end": "",
-   "logo": "",
-   "sources": {
-    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2329053/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-diyanet-isleri-baskanligi-din-isleri-yuksek-kurulu-uzman-yardimcisi-alim-ilani"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": []
-  },
-  {
-   "name": "T.C. CUMHURBAŞKANLIĞI DİYANET İŞLERİ BAŞKANLIĞI",
-   "title": "Cumhurbaşkanlığı Diyanet İşleri başkanlığı Personel Alım İlanı",
-   "url": "https://www.ilan.gov.tr/ilan/2329050/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-diyanet-isleri-baskanligi-personel-alim-ilani",
-   "start": "",
-   "end": "",
-   "logo": "",
-   "sources": {
-    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2329050/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-diyanet-isleri-baskanligi-personel-alim-ilani"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": []
-  },
-  {
    "name": "KOCAELİ SAĞLIK VE TEKNOLOJİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
    "title": "Düzeltme İlanı (Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğünden)",
    "url": "https://www.ilan.gov.tr/ilan/2327530/kamu-akademik-personel-akademik-personel-alimlari-duzeltme-ilani-kocaeli saglik ve teknoloji universitesi rektorlugunden-",
@@ -8898,7 +10696,11 @@ window.feed={
     "Memurlar.net": [
      "2026-12-21"
     ]
-   }
+   },
+   "portals": [
+    "e-Devlet"
+   ],
+   "published": "2026-12-07"
   },
   {
    "name": "KOCAELİ SAĞLIK VE TEKNOLOJİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
@@ -8919,23 +10721,6 @@ window.feed={
    "notice": true
   },
   {
-   "name": "TARIM VE ORMAN BAKANLIĞI ORMAN GENEL MÜDÜRLÜĞÜ (OGM)",
-   "title": "Tarım ve Orman Bakanlığı Orman Genel Müdürlüğünden Koruma ve Güvenlik Görevlisi Alım İlanı",
-   "url": "https://www.ilan.gov.tr/ilan/2324482/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tarim ve orman bakanligi orman genel mudurlugunden-koruma-ve-guvenlik-gorevlisi-alim-ilani",
-   "start": "",
-   "end": "",
-   "logo": "",
-   "sources": {
-    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2324482/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tarim ve orman bakanligi orman genel mudurlugunden-koruma-ve-guvenlik-gorevlisi-alim-ilani"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": []
-  },
-  {
    "name": "MUDANYA ÜNİVERSİTESİ REKTÖRLÜĞÜ",
    "title": "Mudanya Üniversitesi Rektörlüğü Akademik Personel Alım İlanı",
    "url": "https://www.ilan.gov.tr/ilan/2322545/kamu-akademik-personel-akademik-personel-alimlari-mudanya-universitesi-rektorlugu-akademik-personel-alim-ilani",
@@ -8950,7 +10735,10 @@ window.feed={
    "cities": [],
    "education": [],
    "roles": [],
-   "scores": []
+   "scores": [],
+   "portals": [
+    "e-Devlet"
+   ]
   },
   {
    "name": "KOCAELİ SAĞLIK VE TEKNOLOJİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
@@ -8971,23 +10759,6 @@ window.feed={
    "notice": true
   },
   {
-   "name": "NÜKLEER DÜZENLEME KURUMU",
-   "title": "Nükleer Düzenleme Kurumundan Personel Alım İlanı",
-   "url": "https://www.ilan.gov.tr/ilan/2320958/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-nukleer duzenleme kurumundan-personel-alim-ilani",
-   "start": "",
-   "end": "",
-   "logo": "",
-   "sources": {
-    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2320958/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-nukleer duzenleme kurumundan-personel-alim-ilani"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": []
-  },
-  {
    "name": "İSTANBUL SAĞLIK VE SOSYAL BİLİMLER MESLEK YÜKSEKOKULU",
    "title": "İstanbul Sağlık ve Sosyal Bilimler MYO Müdürlüğü Öğretim Görevlisi Alım İlanı",
    "url": "https://www.ilan.gov.tr/ilan/2320903/kamu-akademik-personel-akademik-personel-alimlari-istanbul-saglik-ve-sosyal-bilimler-myo-mudurlugu-ogretim-gorevlisi-alim-ilani",
@@ -9002,7 +10773,10 @@ window.feed={
    "cities": [],
    "education": [],
    "roles": [],
-   "scores": []
+   "scores": [],
+   "portals": [
+    "e-Devlet"
+   ]
   },
   {
    "name": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
@@ -9041,23 +10815,6 @@ window.feed={
    "notice": true
   },
   {
-   "name": "BURSA TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "title": "Bursa Teknik Üniversitesi Rektörlüğünden Araştırma Görevlisi Alım İlanı",
-   "url": "https://www.ilan.gov.tr/ilan/2317746/kamu-akademik-personel-akademik-personel-alimlari-bursa teknik universitesi rektorlugunden-arastirma-gorevlisi-alim-ilani",
-   "start": "",
-   "end": "",
-   "logo": "",
-   "sources": {
-    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2317746/kamu-akademik-personel-akademik-personel-alimlari-bursa teknik universitesi rektorlugunden-arastirma-gorevlisi-alim-ilani"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": []
-  },
-  {
    "name": "MUCUR BELEDİYE BAŞKANLIĞI",
    "title": "Düzeltme İlanı (Mucur Belediye Başkanlığı)",
    "url": "https://www.ilan.gov.tr/ilan/2316170/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-duzeltme-ilani-mucur-belediye-baskanligi-",
@@ -9087,44 +10844,6 @@ window.feed={
    "logo": "",
    "sources": {
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2309962/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bireysel-danismanlik-hizmeti-alinacaktir"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": []
-  },
-  {
-   "name": "MUCUR BELEDİYE BAŞKANLIĞI",
-   "title": "Kırşehir İli Mucur Belediye Başkanlığından Memur Alım İlanı",
-   "url": "https://www.ilan.gov.tr/ilan/2312483/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kirsehir ili mucur belediye baskanligindan-memur-alim-ilani",
-   "start": "",
-   "end": "",
-   "logo": "",
-   "sources": {
-    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2312483/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kirsehir ili mucur belediye baskanligindan-memur-alim-ilani"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": [],
-   "warnings": {
-    "MEMUR ALIMI DÜZELTME İLANI": "https://yerelyonetimler.csb.gov.tr/mucur-belediye-baskanligina-ilk-defa-atanmak-uzere-memur-alimi-duzeltme-ilani-duyuru-479596",
-    "Düzeltme İlanı (Mucur Belediye Başkanlığı)": "https://www.ilan.gov.tr/ilan/2316170/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-duzeltme-ilani-mucur-belediye-baskanligi-"
-   }
-  },
-  {
-   "name": "YURTDIŞI TÜRKLER VE AKRABA TOPLULUKLAR BAŞKANLIĞI",
-   "title": "Yurtdışı Türkler ve Akraba Topluluklar Başkanlığından Alan Uzmanı Alım İlanı",
-   "url": "https://www.ilan.gov.tr/ilan/2310991/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-yurtdisi turkler ve akraba topluluklar baskanligindan-alan-uzmani-alim-ilani",
-   "start": "",
-   "end": "",
-   "logo": "",
-   "sources": {
-    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2310991/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-yurtdisi turkler ve akraba topluluklar baskanligindan-alan-uzmani-alim-ilani"
    },
    "noKPSS": false,
    "count": 0,
@@ -9171,7 +10890,10 @@ window.feed={
      "2026-12-16",
      "2026-12-30"
     ]
-   }
+   },
+   "portals": [
+    "e-Devlet"
+   ]
   },
   {
    "name": "İSTANBUL BİLGİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
@@ -9195,23 +10917,6 @@ window.feed={
      "2026-12-30"
     ]
    }
-  },
-  {
-   "name": "KARAMAN BAŞYAYLA BELEDİYE BAŞKANLIĞI",
-   "title": "Başyayla Belediye Başkanlığı Memur Alım İlanı",
-   "url": "https://www.ilan.gov.tr/ilan/2307820/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-basyayla-belediye-baskanligi-memur-alim-ilani",
-   "start": "",
-   "end": "",
-   "logo": "",
-   "sources": {
-    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2307820/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-basyayla-belediye-baskanligi-memur-alim-ilani"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": []
   },
   {
    "name": "BOZKÖY BELEDİYE BŞK.",
@@ -9249,62 +10954,13 @@ window.feed={
    "cities": [],
    "education": [],
    "roles": [],
-   "scores": []
-  },
-  {
-   "name": "BOZKÖY BELEDİYE BŞK.",
-   "title": "Bozköy Belediye Başkanlığı Personel Alım İlanı",
-   "url": "https://www.ilan.gov.tr/ilan/2283096/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bozkoy-belediye-baskanligi-personel-alim-ilani",
-   "start": "",
-   "end": "",
-   "logo": "",
-   "sources": {
-    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2283096/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bozkoy-belediye-baskanligi-personel-alim-ilani"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "cities": [],
-   "education": [],
-   "roles": [],
    "scores": [],
-   "warnings": {
-    "İTFAİYE ERİ ALIMI İPTAL İLANI": "https://yerelyonetimler.csb.gov.tr/nigde-ili-bozkoy-belediye-baskanligina-ilk-defa-atanmak-uzere-itfaiye-eri-alimi-iptal-ilani-duyuru-479455",
-    "İptal İlanı (Bozköy Belediye Başkanlığı)": "https://www.ilan.gov.tr/ilan/2305858/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-iptal-ilani-bozkoy-belediye-baskanligi-"
-   }
-  },
-  {
-   "name": "GAZİOSMANPAŞA BELEDİYE BAŞKANLIĞI",
-   "title": "Gaziosmanpaşa Belediye Başkanlığı Zabıta Memuru Alım İlanı",
-   "url": "https://www.ilan.gov.tr/ilan/2274518/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gaziosmanpasa-belediye-baskanligi-zabita-memuru-alim-ilani",
-   "start": "",
-   "end": "",
-   "logo": "",
-   "sources": {
-    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2274518/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gaziosmanpasa-belediye-baskanligi-zabita-memuru-alim-ilani"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": []
-  },
-  {
-   "name": "EYYÜBİYE BELEDİYE BAŞKANLIĞI",
-   "title": "Eyyübiye Belediye Başkanlığı Zabıta Memuru Alım İlanı",
-   "url": "https://www.ilan.gov.tr/ilan/2274512/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-eyyubiye-belediye-baskanligi-zabita-memuru-alim-ilani",
-   "start": "",
-   "end": "",
-   "logo": "",
-   "sources": {
-    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2274512/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-eyyubiye-belediye-baskanligi-zabita-memuru-alim-ilani"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": []
+   "portals": [
+    "ÖSYM AİS"
+   ],
+   "exams": [
+    "KPSS P32"
+   ]
   },
   {
    "name": "Memurlar.net",
@@ -9324,7 +10980,9 @@ window.feed={
    "cities": [],
    "education": [],
    "roles": [],
-   "scores": []
+   "scores": [],
+   "published": "2026-12-16",
+   "historical": false
   },
   {
    "name": "Memurlar.net",
@@ -9344,7 +11002,9 @@ window.feed={
    "cities": [],
    "education": [],
    "roles": [],
-   "scores": []
+   "scores": [],
+   "published": "2020-12-25",
+   "historical": true
   },
   {
    "name": "Memurlar.net",
@@ -9364,7 +11024,9 @@ window.feed={
    "cities": [],
    "education": [],
    "roles": [],
-   "scores": []
+   "scores": [],
+   "published": "2020-12-02",
+   "historical": true
   },
   {
    "name": "Memurlar.net",
@@ -9384,7 +11046,9 @@ window.feed={
    "cities": [],
    "education": [],
    "roles": [],
-   "scores": []
+   "scores": [],
+   "published": "2020-11-22",
+   "historical": true
   },
   {
    "name": "Memurlar.net",
@@ -9404,27 +11068,9 @@ window.feed={
    "cities": [],
    "education": [],
    "roles": [],
-   "scores": []
-  },
-  {
-   "name": "Memurlar.net",
-   "title": "Antalya İl Gıda Tarım ve Hayvancılık Müd. Eski Hükümlü İşçi Alım İlanı",
-   "url": "https://ilan.memurlar.net/ilan/43345/antalya-il-gida-tarim-ve-hayvancilik-mud-eski-hukumlu-isci-alim-ilani.html",
-   "start": "",
-   "end": "",
-   "logo": "",
-   "categories": [
-    "Eski Hükümlü"
-   ],
-   "sources": {
-    "Memurlar.net": "https://ilan.memurlar.net/ilan/43345/antalya-il-gida-tarim-ve-hayvancilik-mud-eski-hukumlu-isci-alim-ilani.html"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": []
+   "scores": [],
+   "published": "2019-04-23",
+   "historical": true
   },
   {
    "name": "Memurlar.net",
@@ -9444,7 +11090,9 @@ window.feed={
    "cities": [],
    "education": [],
    "roles": [],
-   "scores": []
+   "scores": [],
+   "published": "2019-09-10",
+   "historical": true
   },
   {
    "name": "Memurlar.net",
@@ -9464,7 +11112,9 @@ window.feed={
    "cities": [],
    "education": [],
    "roles": [],
-   "scores": []
+   "scores": [],
+   "published": "2019-06-27",
+   "historical": true
   },
   {
    "name": "Memurlar.net",
@@ -9484,7 +11134,9 @@ window.feed={
    "cities": [],
    "education": [],
    "roles": [],
-   "scores": []
+   "scores": [],
+   "published": "2019-05-21",
+   "historical": true
   },
   {
    "name": "Memurlar.net",
@@ -9504,47 +11156,9 @@ window.feed={
    "cities": [],
    "education": [],
    "roles": [],
-   "scores": []
-  },
-  {
-   "name": "Memurlar.net",
-   "title": "Karacabey Belediyesi Geçici İşçi Alım İlanı",
-   "url": "https://ilan.memurlar.net/ilan/42149/karacabey-belediyesi-gecici-isci-alim-ilani.html",
-   "start": "",
-   "end": "",
-   "logo": "",
-   "categories": [
-    "Geçici İşçi İlanları"
-   ],
-   "sources": {
-    "Memurlar.net": "https://ilan.memurlar.net/ilan/42149/karacabey-belediyesi-gecici-isci-alim-ilani.html"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": []
-  },
-  {
-   "name": "Memurlar.net",
-   "title": "Osmaniye Yağlı Tohumlar Araş. İst. Geçici İşçi Alım İlanı",
-   "url": "https://ilan.memurlar.net/ilan/29967/osmaniye-yagli-tohumlar-aras-ist-gecici-isci-alim-ilani.html",
-   "start": "",
-   "end": "",
-   "logo": "",
-   "categories": [
-    "Geçici İşçi İlanları"
-   ],
-   "sources": {
-    "Memurlar.net": "https://ilan.memurlar.net/ilan/29967/osmaniye-yagli-tohumlar-aras-ist-gecici-isci-alim-ilani.html"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": []
+   "scores": [],
+   "published": "2019-05-15",
+   "historical": true
   },
   {
    "name": "Memurlar.net",
@@ -9564,27 +11178,12 @@ window.feed={
    "cities": [],
    "education": [],
    "roles": [],
-   "scores": []
-  },
-  {
-   "name": "Memurlar.net",
-   "title": "Rekabet Kurumu 55 uzman yardımcısı alacak: Başvuru 7 Aralık'ta",
-   "url": "https://ilan.memurlar.net/ilan/87081/rekabet-kurumu-55-uzman-yardimcisi-alacak-basvuru-7-aralik-ta.html",
-   "start": "",
-   "end": "",
-   "logo": "",
-   "categories": [
-    "KPSS-A İlanları"
+   "scores": [],
+   "portals": [
+    "e-Devlet"
    ],
-   "sources": {
-    "Memurlar.net": "https://ilan.memurlar.net/ilan/87081/rekabet-kurumu-55-uzman-yardimcisi-alacak-basvuru-7-aralik-ta.html"
-   },
-   "noKPSS": false,
-   "count": 55,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": []
+   "published": "2020-12-30",
+   "historical": true
   },
   {
    "name": "Memurlar.net",
@@ -9604,7 +11203,9 @@ window.feed={
    "cities": [],
    "education": [],
    "roles": [],
-   "scores": []
+   "scores": [],
+   "published": "2020-01-29",
+   "historical": true
   },
   {
    "name": "Necmettin Erbakan Üniversitesi Rektörlüğü",
@@ -9910,6 +11511,137 @@ window.feed={
      "2026-01-20"
     ]
    }
+  },
+  {
+   "name": "GAZİOSMANPAŞA BELEDİYE BAŞKANLIĞI",
+   "title": "Gaziosmanpaşa Belediye Başkanlığı Zabıta Memuru Alım İlanı",
+   "url": "https://www.ilan.gov.tr/ilan/2274518/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gaziosmanpasa-belediye-baskanligi-zabita-memuru-alim-ilani",
+   "start": "2026-12-07",
+   "end": "2026-12-11",
+   "logo": "",
+   "sources": {
+    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2274518/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gaziosmanpasa-belediye-baskanligi-zabita-memuru-alim-ilani"
+   },
+   "noKPSS": false,
+   "count": 0,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": [],
+   "dateSources": {
+    "İlan.gov.tr": [
+     "2026-12-11"
+    ]
+   },
+   "portals": [
+    "e-Devlet"
+   ]
+  },
+  {
+   "name": "EYYÜBİYE BELEDİYE BAŞKANLIĞI",
+   "title": "Eyyübiye Belediye Başkanlığı Zabıta Memuru Alım İlanı",
+   "url": "https://www.ilan.gov.tr/ilan/2274512/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-eyyubiye-belediye-baskanligi-zabita-memuru-alim-ilani",
+   "start": "2026-12-07",
+   "end": "2026-12-10",
+   "logo": "",
+   "sources": {
+    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2274512/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-eyyubiye-belediye-baskanligi-zabita-memuru-alim-ilani"
+   },
+   "noKPSS": false,
+   "count": 0,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": [],
+   "dateSources": {
+    "İlan.gov.tr": [
+     "2026-12-10"
+    ]
+   },
+   "portals": [
+    "e-Devlet"
+   ]
+  },
+  {
+   "name": "Memurlar.net",
+   "title": "Antalya İl Gıda Tarım ve Hayvancılık Müd. Eski Hükümlü İşçi Alım İlanı",
+   "url": "https://ilan.memurlar.net/ilan/43345/antalya-il-gida-tarim-ve-hayvancilik-mud-eski-hukumlu-isci-alim-ilani.html",
+   "start": "",
+   "end": "2018-10-26",
+   "logo": "",
+   "categories": [
+    "Eski Hükümlü"
+   ],
+   "sources": {
+    "Memurlar.net": "https://ilan.memurlar.net/ilan/43345/antalya-il-gida-tarim-ve-hayvancilik-mud-eski-hukumlu-isci-alim-ilani.html"
+   },
+   "noKPSS": false,
+   "count": 0,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": [],
+   "dateSources": {
+    "Memurlar.net": [
+     "2018-10-26"
+    ]
+   },
+   "portals": [
+    "e-Devlet"
+   ],
+   "published": "2018-10-17"
+  },
+  {
+   "name": "Memurlar.net",
+   "title": "Karacabey Belediyesi Geçici İşçi Alım İlanı",
+   "url": "https://ilan.memurlar.net/ilan/42149/karacabey-belediyesi-gecici-isci-alim-ilani.html",
+   "start": "",
+   "end": "2018-06-04",
+   "logo": "",
+   "categories": [
+    "Geçici İşçi İlanları"
+   ],
+   "sources": {
+    "Memurlar.net": "https://ilan.memurlar.net/ilan/42149/karacabey-belediyesi-gecici-isci-alim-ilani.html"
+   },
+   "noKPSS": false,
+   "count": 0,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": [],
+   "dateSources": {
+    "Memurlar.net": [
+     "2018-06-04"
+    ]
+   },
+   "published": "2018-05-25"
+  },
+  {
+   "name": "Memurlar.net",
+   "title": "Osmaniye Yağlı Tohumlar Araş. İst. Geçici İşçi Alım İlanı",
+   "url": "https://ilan.memurlar.net/ilan/29967/osmaniye-yagli-tohumlar-aras-ist-gecici-isci-alim-ilani.html",
+   "start": "",
+   "end": "2014-10-30",
+   "logo": "",
+   "categories": [
+    "Geçici İşçi İlanları"
+   ],
+   "sources": {
+    "Memurlar.net": "https://ilan.memurlar.net/ilan/29967/osmaniye-yagli-tohumlar-aras-ist-gecici-isci-alim-ilani.html"
+   },
+   "noKPSS": false,
+   "count": 0,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": [],
+   "dateSources": {
+    "Memurlar.net": [
+     "2014-10-30"
+    ]
+   },
+   "published": "2014-10-20"
   }
  ],
  "status": {
@@ -9921,9 +11653,10 @@ window.feed={
   },
   "Kariyer Kapısı": {
    "url": "https://kariyerkapisi.gov.tr/isealim",
-   "updated": "2026-12-19T11:09:45.848910+03:00",
+   "updated": "2026-12-19T11:26:47.418071+03:00",
    "count": 53,
-   "failed": true
+   "failed": false,
+   "partial": 0
   },
   "İŞKUR": {
    "url": "https://iskur.gov.tr/ilanlar/",

@@ -15,11 +15,39 @@ main{display:grid;grid-template-columns:262px 1fr;gap:30px;align-items:start;mar
 @media(max-width:760px){.emblem{width:42px;height:42px}nav{font-size:13px;gap:2px;justify-content:space-between}.notice{margin-top:0}nav button{padding:4px}}
 .notice{flex-wrap:wrap;justify-content:flex-start}.notice button{border-radius:8px;background:#e4f4ef;padding:8px 10px}#urgent{background:#fff0db;color:#94480c}#urgent.active{background:#9f4c0b;color:white}#noScore input{width:17px}#criteria #mapOpen{justify-content:center;background:#ebfaf5}
 dialog:has(#atlas){width:min(920px,96%)}#atlas{width:100%;height:auto;display:block}#atlas path{stroke:white;stroke-width:1.1;cursor:pointer;fill:#dee7ea}#atlas path.has{fill:#6dbdaf}#atlas path:hover,#atlas path:focus,#atlas path.chosen{fill:#006858;outline:none}#mapChoice{max-width:100%;border:1px solid #bcdeda;border-radius:8px}#mapHint{margin:8px 0;min-height:24px}#detail .vacancies{max-height:260px;overflow:auto}#detail li{margin-bottom:8px}#detail .primary{margin-top:14px}#detail .facts{background:#edf7f5;border-radius:9px;padding:12px}.facts b{display:block}.notice button{font-size:13px}#detail button{max-width:100%;overflow-wrap:anywhere}
+
+body{background:#f5f8fa;-webkit-font-smoothing:antialiased}
+.hero{margin-bottom:52px}
+#summary{display:flex;width:min(1160px,92%);margin:0 auto 19px;align-items:center;justify-content:space-between;font-size:13px;color:#546c77;gap:6px}
+#summaryCount{display:flex;align-items:center;gap:9px}#summaryCount:before{content:"";height:8px;width:8px;border-radius:100%;background:#079681;box-shadow:0 0 0 4px #def3ed;margin-left:5px}
+#checkTime{font-weight:500;font-size:13px;color:#48616f;padding:5px}
+aside,article{border-color:#dfe8ec;box-shadow:0 2px 5px #15364d03}
+article{padding:23px;gap:18px;position:relative}article img,.emblem{width:56px;height:56px}article h3{line-height:1.35;margin:4px 0 13px;font-size:20px;letter-spacing:-.35px}
+article .save{padding:8px;border-radius:10px;background:#f4f7f9}article .save.active{background:#e1f6ee}
+article .origin{margin-top:16px;padding-top:11px;border-top:1px solid #eff2f4;font-size:13px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;color:#586d7c}
+.origin strong{color:#017a6e;font-size:13px}.meta{gap:10px 15px}.badge,.tag{font-size:12px;padding:5px 9px}
+.badge.infoDate{background:#ecf3fb;color:#3d6087}.badge.inactive{background:#f1f3f5;color:#596975}.badge.alertDate{background:#fff0dc;color:#904408}
+.notice{gap:8px;margin-bottom:18px}.notice button{background:white;border:1px solid #dbe5e8;border-radius:10px;height:37px;color:#345160;gap:6px;padding:7px 12px}
+#urgent{border-color:#ffdfb3}.notice button:hover{border-color:#008372}.notice svg,#checkTime svg,#mapOpen svg{width:16px;height:16px}
+#criteria input:focus,select:focus,button:focus-visible,article:focus-visible{outline:2px solid #168b81;outline-offset:3px}
+#chips{display:flex;flex-wrap:wrap;gap:7px}#chips button{background:#def3ed;color:#006b5e;font-size:13px;border-radius:18px;padding:6px 12px;margin-bottom:12px}
+dialog:not(:has(#atlas)){width:min(650px,94%)}dialog{padding:26px;border-radius:20px;box-shadow:0 24px 90px #05233438}
+dialog>.row{align-items:flex-start}#title{line-height:1.4;font-size:20px;letter-spacing:-.3px}
+#detail .dates{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+.dates div{background:#f2f6fa;border-radius:10px;padding:12px;font-size:13px;color:#536777}.dates b{display:block;color:#15344a;font-size:15px;margin-top:4px}
+#detail .facts{margin-top:14px;line-height:1.6;padding:14px;color:#28594f;font-size:14px}
+#detail .rules{padding:0;list-style:none;max-height:235px;overflow:auto}#detail .rules li{padding:10px 12px;background:#f6f8fa;border-radius:10px;font-size:14px}
+#detail .rules b{display:block;color:#214052}#detail .rules span{display:block;margin-top:5px;color:#516c79}
+#detail a{padding:10px 0;margin-top:8px;border-bottom:1px solid #e6edef}
+@media(max-width:760px){
+ .hero{margin-bottom:80px}#summary{font-size:11px;margin-bottom:9px;flex-wrap:wrap}#checkTime{font-size:11px}#summaryCount{gap:6px}#summaryCount:before{width:6px;height:6px}#toggle{float:left;height:35px;font-size:13px;background:white;border:1px solid #dbe5e8;border-radius:9px;margin:0 7px 8px 0}aside.open{clear:both;margin-top:12px}.notice{margin:0 0 12px;display:flex;gap:6px;overflow:visible}.notice button{font-size:12px;height:35px;padding:6px 8px}.notice svg{display:none}.bar{clear:both;gap:8px}
+ article{padding:14px;gap:10px}article img,.emblem{width:39px;height:39px}article h3{font-size:16px;margin:5px 0 16px}article .save{padding:5px}.origin strong{font-size:12px}article .origin{margin:12px -28px 0 -49px;font-size:12px}.meta{margin-left:-49px;margin-right:-30px;gap:8px}.badge,.tag{font-size:11px}dialog{padding:18px}
+}
 </style>
 <footer><header><a class="brand" href="./index.html"><i data-icon="building"></i>Kamu<b>Find</b></a><nav><button id="all" class="active">Tüm İlanlar</button><button id="saved"><i data-icon="save"></i>Kaydettiklerim</button><button id="archive">Arşiv</button></nav><button class="source" id="sources"><i data-icon="link"></i>Kaynaklar</button></header></footer>
 <div class="hero"><section><h1>Kamu ilanları <b>tek yerde.</b></h1><p>Memur, işçi ve sözleşmeli personel alımlarını kolayca takip et.</p>
 <form><i data-icon="search"></i><input type="search" aria-label="İlan ara" placeholder="Kurum, unvan veya anahtar kelime ara" id="query"><select id="org" aria-label="Kurum türü"><option value="">Tüm kurum türleri</option></select><button class="primary"><i data-icon="search"></i>İlan Ara</button></form></section></div>
-<main><button id="toggle"><i data-icon="filter"></i>Filtreler</button><aside><div class="row"><h3><i data-icon="filter"></i>Filtreler</h3><button id="clear">Temizle</button></div><div id="criteria">
+<div id="summary"><span id="summaryCount"></span><button id="checkTime"></button></div><main><button id="toggle"><i data-icon="filter"></i>Filtreler</button><aside><div class="row"><h3><i data-icon="filter"></i>Filtreler</h3><button id="clear">Temizle</button></div><div id="criteria">
 <select id="src" aria-label="Kaynak"><option value="">Tüm kaynaklar</option></select>
 <select id="memcat" aria-label="Memurlar.net kategorisi" hidden><option value="">Tüm kategoriler</option></select>
 <select id="city" aria-label="Şehir"><option value="">Tüm şehirler</option></select>
@@ -29,6 +57,6 @@ dialog:has(#atlas){width:min(920px,96%)}#atlas{width:100%;height:auto;display:bl
 <input id="score" type="number" min="0" max="100" placeholder="KPSS puanım" aria-label="KPSS puanım">
 <input id="profession" type="search" placeholder="Meslek veya unvan" aria-label="Meslek veya unvan">
 <p>Bu filtreler yalnızca bilgisi bulunan ilanları gösterir. Şartlar kadroya göre değişebilir.</p></div><div id="filters"></div></aside>
-<div><div class="row notice"><button id="urgent"></button><button id="notify">Bildirimleri aç</button><button id="follow">Bu aramayı takip et</button><button id="news" hidden></button></div><div class="row bar"><h2 id="heading"></h2><select id="sort" aria-label="Sıralama"><option>Önerilen sıralama</option><option>Son tarih en yakın</option><option>En çok kontenjan</option></select></div><div id="list"></div><button id="more">Daha fazla göster ↓</button></div></main>
+<div><div class="row notice"><button id="urgent"></button><button id="notify">Bildirimleri aç</button><button id="follow">Bu aramayı takip et</button><button id="news" hidden></button></div><div class="row bar"><h2 id="heading"></h2><select id="sort" aria-label="Sıralama"><option>Önerilen sıralama</option><option>Son tarih en yakın</option><option>En çok kontenjan</option></select></div><div id="chips"></div><div id="list"></div><button id="more">Daha fazla göster ↓</button></div></main>
 <dialog><div class="row"><h3 id="title"></h3><button aria-label="Kapat" onclick="this.closest('dialog').close()">✕</button></div><div id="detail"></div></dialog>
 <script src="data.js"></script><script src="map.js"></script><script src="app.js"></script></html>
