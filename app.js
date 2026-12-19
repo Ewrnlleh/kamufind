@@ -86,7 +86,13 @@ const saved=new Set(readLocal('kamufind',[]).filter(x=>typeof x==='string'))
 let mode='all',limit=12
 let urgentReturnMode='all'
 const viewSettings=new Map()
-const filterFields=['query','org','city','education','score','profession','src','memcat']
+const searchParamsByField={
+ query:'q',org:'kurum',city:'sehir',education:'egitim',score:'kpss',
+ profession:'meslek',src:'kaynak',memcat:'kategori'
+}
+const filterFields=Object.keys(searchParamsByField)
+const sortParams=['','son-tarih','kontenjan','en-yeni']
+const listingModes={'arsiv':'archive','yakinda-kapananlar':'urgent'}
 let resultRows=[], jobBrowse=null
 const dialog=$('dialog')
 const previousJob=$('#previousJob'), nextJob=$('#nextJob')
@@ -118,6 +124,39 @@ function clearFilters(){
  setFilters()
  render()
 }
+function readSearchUrl(){
+ const params=new URLSearchParams(location.search)
+ const filters={}
+ for(const id of filterFields)filters[id]=params.get(searchParamsByField[id])||''
+ filters.noKPSS=params.get('kpsssiz')==='1'
+ if(filters.noKPSS)filters.score=''
+ filters.type=[params.get('tur')].filter(Boolean)
+ filters.status=params.getAll('durum')
+ const view=params.get('gorunum')
+ return {
+   mode:Object.hasOwn(listingModes,view)?listingModes[view]:'all',
+   filters,
+   sort:Math.max(0,sortParams.indexOf(params.get('sira')))
+ }
+}
+function updateSearchUrl(filters,sort){
+ if(!/^https?:$/.test(location.protocol))return
+ const url=new URL(location.href)
+ const params=url.searchParams
+ for(const id of filterFields){
+   const key=searchParamsByField[id]
+   if(filters[id])params.set(key,filters[id])
+   else params.delete(key)
+ }
+ for(const key of ['kpsssiz','tur','durum','sira','gorunum'])params.delete(key)
+ if(filters.noKPSS)params.set('kpsssiz','1')
+ if(filters.type.length)params.set('tur',filters.type[0])
+ for(const value of filters.status)params.append('durum',value)
+ if(sortParams[sort])params.set('sira',sortParams[sort])
+ const view=Object.keys(listingModes).find(key=>listingModes[key]===mode)
+ if(view)params.set('gorunum',view)
+ if(url.href!==location.href)history.replaceState(history.state,'',url)
+}
 function inMode(j){
  if(mode==='reviewedList')return isReviewed(j)
  if(mode==='saved'&&accountValue('application',j.key))return true
@@ -133,6 +172,7 @@ function render(reset=true){
  const matching=jobs.filter(j=>matches(j,criterion))
  const rows=matching.filter(inMode)
  const sort=$('#sort').selectedIndex
+ updateSearchUrl(criterion,sort)
  if(sort===1||(sort===0&&mode==='urgent'))rows.sort((a,b)=>(a.end||'9999').localeCompare(b.end||'9999'))
  if(sort===2)rows.sort((a,b)=>b.count-a.count)
  if(sort===3)rows.sort((a,b)=>b.publishedOn.localeCompare(a.publishedOn))
@@ -148,13 +188,23 @@ function render(reset=true){
  for(const [id,value] of Object.entries(criterion)){
   for(const term of [value].flat().filter(Boolean)){
    const chip=document.createElement('button')
+   chip.className='filter-chip'
+   chip.type='button'
    chip.textContent=(id==='noKPSS'?'KPSS’siz':id==='score'?'KPSS '+term:term)+' ×'
    chip.onclick=()=>{
+    const index=[...$('#chips').children].indexOf(chip)
+    const restoreFocus=document.activeElement===chip
     if(id==='type')$('#quickType').value=''
     else if(groups[id])document.querySelectorAll('aside input[name='+id+']').forEach(x=>{if(x.value===term)x.checked=false})
     else if(id==='noKPSS'){$('#noKPSS').checked=false;$('#score').disabled=false}
     else $('#'+id).value=''
     render()
+    if(restoreFocus){
+      const next=$('#chips').children
+      const target=next[Math.min(index,next.length-1)]
+      if(target)target.focus({preventScroll:true})
+      else $('#query').focus()
+    }
    }
    $('#chips').append(chip)
   }
@@ -177,7 +227,7 @@ function render(reset=true){
  ${j.logo?`<img src="logos/${esc(j.logo.split('/').pop())}" alt="" onerror="this.hidden=true;this.nextElementSibling.hidden=false">`:''}<span class="emblem" ${j.logo?'hidden':''}>${icon('building')}</span>
  <div class="info"><p>${esc(pretty(j.name))}</p><h3>${esc(source==='Memurlar.net'&&j.memTitle?j.memTitle:j.role)}</h3>
  <div class="meta"><span class="tag">${j.type}</span>${j.count?`<span>${icon('people')}${j.count} kişi</span>`:''}
- ${j.noKPSS?'<span class="badge">KPSS muafiyeti</span>':''}${j.end?`<span>${icon('date')}${j.positionDeadlines?.length?'En geç':'Son başvuru'} ${date(j.end)}</span>`:''}<span class="badge ${tone}">${badge}</span></div>
+ ${j.noKPSS?'<span class="badge">KPSS muafiyeti</span>':''}${j.end?`<span>${icon('date')}${j.positionDeadlines?.length?'En geç':'Son başvuru'} ${date(j.end)}</span>`:''}${sort===3&&j.publishedOn?`<time datetime="${j.publishedOn}">Yayın ${date(j.publishedOn)}</time>`:''}<span class="badge ${tone}">${badge}</span></div>
  ${mode==='saved'?applicationSummary(j,accountValue('application',j.key)):''}
  <p class="origin"><span>${esc(sources[0])}${sources.length>1?' +'+(sources.length-1)+' kaynak':''}${j.cities.length?' · '+esc(j.cities.length>2?j.cities.length+' şehir':j.cities.join(', ')):''}</span><span class="card-review"><button type="button" class="open-job" aria-label="${esc(j.role+' · '+pretty(j.name)+' ilanını incele')}" aria-haspopup="dialog">İlanı incele →</button><button type="button" class="review-toggle" aria-pressed="${checked}">${checked?'✓ Bakıldı':'Bakıldı işaretle'}</button></span></p></div>
  <button class="save ${favorite(j)?'active':''}" aria-label="İlanı kaydet" aria-pressed="${favorite(j)}">${icon('save')}</button></article>`
@@ -307,10 +357,18 @@ $('#list').onclick=async e=>{
  }
  const saveButton=e.target.closest('.save')
  if(saveButton){
+   const restoreFocus=document.activeElement===saveButton
+   const view=mode
+   const nextCard=card.nextElementSibling||card.previousElementSibling
    saveButton.disabled=true
    try { await toggleFavorite(j) }
    catch { $('#reviewMessage').textContent='Favori güncellenemedi. Tekrar dene.' }
    finally { saveButton.disabled=false }
+   if(restoreFocus&&mode===view&&!dialog.open&&(document.activeElement===document.body||document.activeElement===saveButton)){
+     const fallback=$('#emptyResults').hidden?$('#heading'):$('#emptyResults button:not([hidden])')||$('#heading')
+     const target=$(`article[data-id="${j.i}"] .save`)||$(`article[data-id="${nextCard?.dataset.id}"] .save`)||fallback
+     target.focus({preventScroll:true})
+   }
    return
  }
  jobBrowse={rows:resultRows,index:resultRows.indexOf(j)}
@@ -524,7 +582,8 @@ if(fresh.length){
  $('#news').textContent=fresh.length+' yeni ilan'
  $('#news').onclick=()=>selectMode('news')
 }
-selectMode('all')
+const initialSearch=readSearchUrl()
+selectMode(initialSearch.mode,initialSearch)
 let last=feed.updated
 const announced=new Set(current)
 if(location.protocol!=='file:')setInterval(async()=>{
