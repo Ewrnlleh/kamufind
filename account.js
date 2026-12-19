@@ -109,6 +109,20 @@ function applySavedSearch(value) {
   render();
 }
 
+function trackedDeadline(job, tracking) {
+  if (!job || job.notice || job.warnings || job.expired) return '';
+  const options = job.positionDeadlines || [];
+  if (options.length) return options.includes(tracking.positionDeadline) ? tracking.positionDeadline : '';
+  return job.end || '';
+}
+
+function applicationReminder(job, tracking) {
+  if (tracking.status !== 'planned') return '';
+  const end = trackedDeadline(job, tracking);
+  const days = (Date.parse(end) - Date.parse(today)) / 86400000;
+  return days >= 0 && days <= 3 ? end : '';
+}
+
 function applicationControls(job) {
   const current = accountValue('application', job.key);
   const status = current?.status;
@@ -124,10 +138,19 @@ function editApplication(job) {
   }
   const old = accountValue('application', job.key) || {};
   $('dialog').close();
+  const positions = [...new Set([...(job.roles || []), ...(job.vacancies || []).map(([role])=>role)].filter(Boolean))];
+  const deadlines = job.positionDeadlines || [];
   show('Başvuru takibi', `<p>${esc(job.role)} · ${esc(pretty(job.name))}</p>
     <form class="review-login" id="taskForm">
       <label>Durum <select name="status"><option value="">Durum seç</option>
       ${Object.entries(applicationStatuses).map(([value,label])=>'<option value="'+value+'">'+label+'</option>').join('')}</select></label>
+      <label>Başvuracağın kadro <input name="position" maxlength="150" list="trackingPositions" placeholder="${esc(job.role)}"></label>
+      <datalist id="trackingPositions">${positions.map(title=>'<option value="'+esc(pretty(title))+'"></option>').join('')}</datalist>
+      ${deadlines.length?`<label>Bu kadronun son başvuru tarihi
+        <select name="positionDeadline"><option value="">Kurum ilanından doğrula ve seç</option>
+        ${deadlines.map(value=>'<option value="'+esc(value)+'">'+date(value)+'</option>').join('')}</select></label>
+        <p class="filter-note">Bu ilanda kadrolara göre farklı tarihler var. Tarih seçmezsen bu kayıt için hatırlatma gösterilmez.</p>`
+        : !trackedDeadline(job,old)?'<p class="filter-note">Bu ilan için şu anda doğrulanmış bir hatırlatma tarihi yok.</p>':''}
       <label>Kişisel not <textarea name="note" rows="4" maxlength="1500"></textarea></label>
       <div class="tools"><button class="primary" type="submit">Kaydet</button>
       ${accountValue('application',job.key)?'<button type="button" id="deleteApplication">Takibi kaldır</button>':''}
@@ -137,6 +160,9 @@ function editApplication(job) {
   const form = $('#taskForm');
   form.elements.status.value = old.status || '';
   form.elements.note.value = old.note || '';
+  form.elements.position.value = old.position || '';
+  if (form.elements.positionDeadline)
+    form.elements.positionDeadline.value = deadlines.includes(old.positionDeadline) ? old.positionDeadline : '';
   $('#backToJob').onclick = () => { $('dialog').close(); showJob(job); };
   async function save(remove) {
     if (form.dataset.busy) return;
@@ -149,7 +175,9 @@ function editApplication(job) {
     form.dataset.busy = '1';
     try {
       await writeAccountItem('application', job.key, remove ? null : {
-        status, note, title: job.role, institution: pretty(job.name), end: job.end || ''
+        status, note, position: form.elements.position.value.trim(),
+        positionDeadline: form.elements.positionDeadline?.value || '',
+        title: job.role, institution: pretty(job.name), end: job.end || ''
       });
       if (form.isConnected) { $('dialog').close(); showJob(job); }
     } catch {
@@ -236,19 +264,19 @@ function recommended(job) {
 function dashboard() {
   if (!accountReady) return `<p>${accountLoading?'Hesap kayıtları yükleniyor…':'Hesap kayıtları şu anda alınamadı.'}</p>`;
   const applications = accountEntries('application');
-  const reminders = applications.filter(item => {
-    const job = jobs.find(job => job.key === item.item_key);
-    return item.payload.status === 'planned' && job && closing(job);
-  }).sort((a,b) => jobs.find(job=>job.key===a.item_key).end.localeCompare(jobs.find(job=>job.key===b.item_key).end));
+  const jobByKey = new Map(jobs.map(job=>[job.key,job]));
+  const deadlineFor = item => applicationReminder(jobByKey.get(item.item_key),item.payload);
+  const reminders = applications.filter(deadlineFor).sort((a,b)=>deadlineFor(a).localeCompare(deadlineFor(b)));
   const entries = accountEntries('search');
   const pref = accountValue('preferences','main') || {};
   const choices = (selector) => $(selector).innerHTML;
   const list = (items, isReminder=false) => items.map((item) => {
-    const job = jobs.find(job => job.key === item.item_key);
-    const title = job?.role || item.payload.title || 'İlan';
-    const end = job?.end || item.payload.end;
+    const job = jobByKey.get(item.item_key);
+    const title = item.payload.position || job?.role || item.payload.title || 'İlan';
+    const end = isReminder ? deadlineFor(item) : trackedDeadline(job,item.payload);
     return `<li>${job?'<button type="button" data-open-job="'+job.i+'">'+esc(title)+'</button>':esc(title)}
       <small>${esc(isReminder&&end ? date(end) : (applicationStatuses[item.payload.status] || 'Not eklendi'))}</small>
+      ${!isReminder&&end?'<small>Son başvuru '+esc(date(end))+'</small>':''}
       ${!isReminder&&item.payload.note?'<p class="private-note">'+esc(item.payload.note)+'</p>':''}
       ${!job?'<small>İlan güncel listede bulunmuyor.</small><button type="button" data-remove-task="'+applications.indexOf(item)+'">Takibi kaldır</button>':''}</li>`;
   }).join('');

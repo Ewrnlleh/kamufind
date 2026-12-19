@@ -84,11 +84,9 @@ function selectMode(next){
  $('#clear').click()
 }
 function inMode(j){
+ if(mode==='reviewedList')return isReviewed(j)
+ if(isReviewed(j))return false
  return mode==='urgent'?closing(j):mode==='saved'?favorite(j):mode==='recommended'?recommended(j):mode==='archive'?j.expired:mode==='news'?fresh.includes(j.key):!j.expired
-}
-function matchesReview(j){
- const filter=$('#reviewFilter')
- return filter.disabled||!filter.value||(filter.value==='reviewed')===isReviewed(j)
 }
 function render(reset=true){
  if(reset)limit=12
@@ -96,11 +94,10 @@ function render(reset=true){
  memcat.hidden=source!=='Memurlar.net'
  if(memcat.hidden)memcat.value=''
  const criterion=selection()
- const reviewFilter=$('#reviewFilter').disabled?'':$('#reviewFilter').value
- const rows=jobs.filter(j=>inMode(j)&&matches(j,criterion)&&matchesReview(j))
+ const rows=jobs.filter(j=>inMode(j)&&matches(j,criterion))
  if($('#sort').selectedIndex===1||mode==='urgent')rows.sort((a,b)=>(a.end||'9999').localeCompare(b.end||'9999'))
  if($('#sort').selectedIndex===2&&mode!=='urgent')rows.sort((a,b)=>b.count-a.count)
- $('#heading').innerHTML=({all:'Güncel İlanlar',archive:'Arşiv',urgent:'Bugün ve önümüzdeki 3 gün',saved:'Kaydettiklerim',recommended:'Önerilen ilanlar',news:'Yeni İlanlar'})[mode]+' <small>'+rows.length+'</small>'
+ $('#heading').innerHTML=({all:'Güncel İlanlar',archive:'Arşiv',urgent:'Bugün ve önümüzdeki 3 gün',saved:'Kaydettiklerim',recommended:'Önerilen ilanlar',news:'Yeni İlanlar',reviewedList:'Bakılanlar'})[mode]+' <small>'+rows.length+'</small>'
  $('#chips').replaceChildren()
  for(const [id,value] of Object.entries(criterion)){
   for(const term of [value].flat().filter(Boolean)){
@@ -115,12 +112,6 @@ function render(reset=true){
    }
    $('#chips').append(chip)
   }
- }
- if(reviewFilter){
-  const chip=document.createElement('button')
-  chip.textContent=(reviewFilter==='reviewed'?'Bakıldı':'Bakılmadı')+' ×'
-  chip.onclick=()=>{$('#reviewFilter').value='';$('#reviewFilter').dispatchEvent(new Event('change'))}
-  $('#chips').append(chip)
  }
  $('#more').hidden=limit>=rows.length
  $('#list').innerHTML=rows.slice(0,limit).map(j=>{
@@ -154,11 +145,13 @@ $('#list').onclick=async e=>{
  const j=jobs[card.dataset.id]
  const reviewButton=e.target.closest('.review-toggle')
  if(reviewButton){
+   const nextCard=card.nextElementSibling||card.previousElementSibling
    reviewButton.disabled=true
    await toggleReview(j)
    reviewButton.disabled=false
-   const nextButton=document.querySelector('article[data-id="'+j.i+'"] .review-toggle')
-   if(!$('dialog').open)(nextButton||$('#reviewFilter')).focus({preventScroll:true})
+   const focusButton=document.querySelector(`article[data-id="${j.i}"] .review-toggle`)
+    ||document.querySelector(`article[data-id="${nextCard?.dataset.id}"] .review-toggle`)
+   if(!$('dialog').open)(focusButton||$('#reviewedList')).focus({preventScroll:true})
    return
  }
  const saveButton=e.target.closest('.save')
@@ -232,7 +225,6 @@ $('#toggle').onclick=()=>showAdvanced($('#advanced').hidden)
 $('#more').onclick=()=>{limit+=12;render(false)}
 $('#clear').onclick=()=>{
  $('#searchForm').reset()
- $('#reviewFilter').value=''
  $('#sort').selectedIndex=0
  $('#score').disabled=false
  $('#city').value=$('#quickType').value=''
@@ -348,19 +340,6 @@ if(fresh.length){
  $('#news').textContent=fresh.length+' yeni ilan'
  $('#news').onclick=()=>selectMode('news')
 }
-let enabled=localStorage.getItem('notify')==='yes'
-function label(){ $('#notify').innerHTML=icon('bell')+(enabled?'Bildirimleri kapat':'Bildirimleri aç') }
-$('#notify').onclick=async()=>{
- if(!enabled&&(!('Notification' in window)||await Notification.requestPermission()!=='granted')){
-  show('Bildirim izni gerekli','<p>Tarayıcı bildirimlerine izin vermen gerekiyor. Yeni ilanları sayfa yenilendiğinde burada da görebilirsin.</p>')
-  return
- }
- enabled=!enabled
- localStorage.setItem('notify',enabled?'yes':'no')
- label()
- if(enabled)show('Bildirimler açık','<p>Bu sekme açıkken yeni ilanlar için bildirim alacaksın. Site her beş dakikada bir veri güncellemesini kontrol eder.</p>')
-}
-label()
 selectMode('all')
 let last=feed.updated
 const announced=new Set(current)
@@ -376,7 +355,6 @@ if(location.protocol!=='file:')setInterval(async()=>{
  $('#news').hidden=false
  $('#news').textContent=added.length?added.length+' yeni ilan · Yenile':'Liste güncellendi · Yenile'
  $('#news').onclick=()=>location.reload()
- if(enabled&&added.length&&'Notification' in window&&Notification.permission==='granted')new Notification('KamuFind',{body:added.length+' yeni ilan yayımlandı.'})
  }catch(err){console.warn(err)}
 },300000)
 

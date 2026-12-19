@@ -20,7 +20,6 @@ h2{font-size:20px;margin:0;line-height:1.25}h3{margin:0;font-size:17px;line-heig
 .primary,.primary:hover:enabled{background:var(--accent);color:white;border-color:var(--accent);font-weight:650}
 .quick,.tools{display:flex;align-items:center;flex-wrap:wrap;gap:7px}.quick{margin:10px 0 14px}
 select,#criteria input:not([type=checkbox]){border:1px solid var(--line);background:white;border-radius:8px;padding:8px 10px;min-width:0}
-#reviewFilter:disabled{color:var(--muted);background:#f7f9f9}
 #advanced{border:1px solid var(--line);background:white;border-radius:12px;padding:16px;margin-bottom:16px}
 #criteria{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin-top:12px}
 #filters h4{margin:13px 0 5px}#filters label{display:inline-flex;align-items:center;gap:4px;margin:3px 12px 6px 0}
@@ -72,7 +71,7 @@ dialog::backdrop{background:#132c3299}dialog:has(#atlas){width:min(920px,96%)}#d
 </style>
 <header class="top">
  <a class="brand" href="./index.html"><i data-icon="building"></i>KamuFind</a>
- <nav aria-label="İlan listeleri"><button id="all" class="active">İlanlar</button><button id="saved">Kaydettiklerim</button><button id="archive">Arşiv</button></nav>
+ <nav aria-label="İlan listeleri"><button id="all" class="active">İlanlar</button><button id="saved">Kaydettiklerim</button><button id="archive">Arşiv</button><button id="reviewedList" hidden>Bakılanlar</button></nav>
  <button type="button" id="reviewAccount">Giriş yap</button>
 </header>
 <main>
@@ -83,7 +82,6 @@ dialog::backdrop{background:#132c3299}dialog:has(#atlas){width:min(920px,96%)}#d
  <div class="quick">
   <select id="city" aria-label="Şehir"><option value="">Tüm şehirler</option></select>
   <select id="quickType" aria-label="Alım türü"><option value="">Tüm alım türleri</option></select>
-  <select id="reviewFilter" aria-label="Bakıldı durumu"><option value="">Bakıldı durumu</option><option value="unreviewed">Bakılmadı</option><option value="reviewed">Bakıldı</option></select>
   <button id="toggle" aria-expanded="false" aria-controls="advanced"><i data-icon="filter"></i> Diğer filtreler</button>
  </div>
  <aside id="advanced" hidden>
@@ -99,7 +97,7 @@ dialog::backdrop{background:#132c3299}dialog:has(#atlas){width:min(920px,96%)}#d
    <button id="mapOpen" type="button">Haritadan şehir seç</button>
   </div>
   <p class="filter-note">KPSS, şehir ve eğitim bilgileri ilanda belirtilen verilere dayanır. Bir ilanda birden fazla kadro varsa koşulları ilan detayından kontrol et.</p><div id="filters"></div>
-  <div class="tools"><button id="town">Belediyeler</button><button id="notify">Bildirimleri aç</button><button id="follow">Bu aramayı takip et</button></div>
+  <div class="tools"><button id="town">Belediyeler</button><button id="follow">Bu aramayı takip et</button></div>
  </aside>
  <div class="row resultbar">
   <h2 id="heading"></h2>
