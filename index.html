@@ -1,85 +1,99 @@
 <!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Memur, kamu işçisi, sözleşmeli personel ve akademik kadro ilanlarını şehir, eğitim ve KPSS puanına göre arayın. Başvuru tarihlerini kaynaklarıyla inceleyin."><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23008673'/%3E%3Cpath d='M4 12L16 5L28 12ZM8 15V24M16 15V24M24 15V24M5 26H27' stroke='white' fill='white' stroke-width='2'/%3E%3C/svg%3E"><title>KamuFind | Kamu personel alım ilanları</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#f6f8fa;color:#162e41;font:15px "Segoe UI",Arial,sans-serif}main,header,section{width:min(1160px,92%);margin:auto}header,.row,nav,button,a,form,label,.meta,.brand{display:flex;align-items:center;gap:9px}header,.row{justify-content:space-between}header{height:76px}footer,header,aside,article,form,select,dialog{background:white}footer{border-bottom:1px solid #e6eeee}button,a,input,select{font:inherit;color:inherit;border:0;text-decoration:none}button,a,select,label{cursor:pointer}button{background:none;padding:7px;font-weight:600}svg{width:20px;height:20px;flex:none}.brand{font-size:25px;font-weight:800;letter-spacing:-1px;gap:0}.brand svg{width:38px;height:38px;background:#008674;color:white;border-radius:11px;padding:6px;margin-right:9px}b,.active,button:hover,a:hover{color:#008372}nav{gap:27px;height:100%}nav button{height:100%;border-bottom:3px solid transparent;padding-top:10px}nav .active{border-color:#008674}.source{font-size:14px;border:1px solid #dce5e6;border-radius:10px;padding:10px 15px}
-.hero{background:linear-gradient(105deg,#e6f8f2,#d4f2ed);margin-bottom:78px}section{position:relative;padding-top:60px;height:236px;background:url(city.svg) right bottom / auto 98% no-repeat}h1{font-size:clamp(34px,3.65vw,52px);letter-spacing:-2px;margin:0 0 12px;line-height:1.15}p{color:#536777;line-height:1.6;margin:0}section p{font-size:17px}form{position:absolute;bottom:-35px;width:100%;padding:11px 12px 11px 24px;box-shadow:0 6px 22px #19395612;border:1px solid #e3ecec;border-radius:16px;color:#617784}form input{min-width:0;flex:1;outline:none;padding:10px;color:#213a49;font-size:16px}form:focus-within{border-color:teal}select{padding:10px;font-size:14px;color:#344b5a}form select{border-left:1px solid #dae2e6;padding-left:24px;margin-right:16px;width:23%}.primary{justify-content:center;background:#008673;color:white!important;border-radius:10px;padding:14px 36px}.primary:hover{background:#066e62}
-main{display:grid;grid-template-columns:262px 1fr;gap:30px;align-items:start;margin-bottom:60px}aside,article,dialog{border:1px solid #e0e6ea;border-radius:15px;padding:22px}h2,h3,h4{margin:0}h2{font-size:24px;letter-spacing:-.7px}h3{font-size:18px;display:flex;gap:9px;align-items:center}h4{margin:21px 0 16px;border-top:1px solid #e7ecee;padding-top:19px}label{margin:14px 0;color:#415467;font-size:14px}label span{margin-left:auto;color:#728393;font-size:13px}input[type=checkbox]{width:17px;height:17px;accent-color:#008674;margin:0}aside button{font-size:13px;color:teal;padding:0}.bar{margin-bottom:16px}.bar select{border-radius:9px;border:1px solid #dce4e9}small,.badge{display:inline-block;vertical-align:middle;background:#dff5ee;color:#007863;padding:4px 10px;border-radius:20px;font-size:13px;font-weight:600;letter-spacing:0}article{margin-bottom:14px;display:flex;align-items:flex-start;gap:20px;cursor:pointer;transition:.2s}article:hover{border-color:#78bdb4;box-shadow:0 4px 12px #13283508}article img{width:66px;height:66px;object-fit:contain}article div.info{flex:1}article h3{font-size:19px;margin:6px 0 14px}article p{font-size:14px;font-weight:500}.meta{flex-wrap:wrap;font-size:13px;color:#536777;gap:12px 18px}.meta span{display:flex;align-items:center;gap:6px}.meta svg{width:16px;height:16px}.tag{background:#edf2fb;color:#435e97;border-radius:6px;padding:5px 9px;font-weight:600}.soon{color:#985916;background:#fff1d8}article button{color:#718394;padding:3px}.active.save svg{fill:currentColor}dialog{width:min(460px,94%);color:inherit;padding:28px}dialog::backdrop{background:#0b283b66}dialog p,dialog a{margin-top:18px}#more{margin:auto}#toggle{display:none}[hidden]{display:none!important}
-@media(max-width:1050px){section{background-size:48% auto}section p{max-width:49%}main{grid-template-columns:225px 1fr;gap:16px}}
-@media(max-width:760px){header{height:auto;flex-wrap:wrap;padding-top:14px}nav{order:3;width:100%;height:46px;gap:10px;font-size:14px}.brand{font-size:21px}.source{font-size:12px;padding:8px}section{padding-top:25px;height:241px;background-size:320px;background-position:right 0 bottom 20px}section p{font-size:14px;max-width:100%}h1{font-size:30px;letter-spacing:-1px}form{bottom:-66px;padding:9px;flex-wrap:wrap;gap:4px}form input{font-size:14px;width:85%;flex:auto}form select{width:55%;margin:0;border:0;padding:6px}.primary{padding:11px 14px;flex:1}.hero{margin-bottom:86px}main{display:block}#toggle{display:flex;margin-bottom:10px}aside{display:none;margin-bottom:18px}aside.open{display:block}h2{font-size:19px}.bar select{font-size:12px;padding:8px;max-width:44%}article{padding:14px;gap:10px}article img{width:42px;height:42px}article h3{font-size:16px}article p{font-size:13px}.meta{margin-left:-52px;margin-right:-25px;gap:9px;font-size:12px}.badge{font-size:11px}}
-
-#criteria{margin-top:14px}#criteria>*{width:100%;margin:4px 0;border-radius:8px;border:1px solid #dce4e9;padding:9px;font-size:14px}
-#criteria p{font-size:12px;padding:0;border:none}.notice{margin:-6px 0 10px;font-size:13px;color:#007664}
-#detail a{justify-content:space-between;color:teal;font-weight:600}dialog{max-height:84vh;overflow:auto}
-#detail p{overflow-wrap:anywhere}.origin{font-size:12px;margin-top:12px;color:#007664}
-.emblem{display:grid;place-items:center;background:#ebf6f4;border-radius:14px;width:60px;height:60px;color:teal;flex:none}
-.emblem svg{width:28px;height:28px}.info{min-width:0;overflow-wrap:anywhere}#news{background:#dff5ee;border-radius:8px}
-@media(max-width:760px){.emblem{width:42px;height:42px}nav{font-size:13px;gap:2px;justify-content:space-between}.notice{margin-top:0}nav button{padding:4px}}
-.notice{flex-wrap:wrap;justify-content:flex-start}.notice button{border-radius:8px;background:#e4f4ef;padding:8px 10px}#urgent{background:#fff0db;color:#94480c}#urgent.active{background:#9f4c0b;color:white}#noScore input{width:17px}#criteria #mapOpen{justify-content:center;background:#ebfaf5}
-dialog:has(#atlas){width:min(920px,96%)}#atlas{width:100%;height:auto;display:block}#atlas path{stroke:white;stroke-width:1.1;cursor:pointer;fill:#dee7ea}#atlas path.has{fill:#6dbdaf}#atlas path:hover,#atlas path:focus,#atlas path.chosen{fill:#006858;outline:none}#mapChoice{max-width:100%;border:1px solid #bcdeda;border-radius:8px}#mapHint{margin:8px 0;min-height:24px}#detail .vacancies{max-height:260px;overflow:auto}#detail li{margin-bottom:8px}#detail .primary{margin-top:14px}#detail .facts{background:#edf7f5;border-radius:9px;padding:12px}.facts b{display:block}.notice button{font-size:13px}#detail button{max-width:100%;overflow-wrap:anywhere}
-
-body{background:#f5f8fa;-webkit-font-smoothing:antialiased}
-.hero{margin-bottom:52px}
-#summary{display:flex;width:min(1160px,92%);margin:0 auto 19px;align-items:center;justify-content:space-between;font-size:13px;color:#546c77;gap:6px}
-#summaryCount{display:flex;align-items:center;gap:9px}#summaryCount:before{content:"";height:8px;width:8px;border-radius:100%;background:#079681;box-shadow:0 0 0 4px #def3ed;margin-left:5px}
-#checkTime{font-weight:500;font-size:13px;color:#48616f;padding:5px}
-aside,article{border-color:#dfe8ec;box-shadow:0 2px 5px #15364d03}
-article{padding:23px;gap:18px;position:relative}article img,.emblem{width:56px;height:56px}article h3{line-height:1.35;margin:4px 0 13px;font-size:20px;letter-spacing:-.35px}
-article .save{padding:8px;border-radius:10px;background:#f4f7f9}article .save.active{background:#e1f6ee}
-article .origin{margin-top:16px;padding-top:11px;border-top:1px solid #eff2f4;font-size:13px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;color:#586d7c}
-.origin strong{color:#017a6e;font-size:13px}.meta{gap:10px 15px}.badge,.tag{font-size:12px;padding:5px 9px}
-.badge.infoDate{background:#ecf3fb;color:#3d6087}.badge.inactive{background:#f1f3f5;color:#596975}.badge.alertDate{background:#fff0dc;color:#904408}
-.notice{gap:8px;margin-bottom:18px}.notice button{background:white;border:1px solid #dbe5e8;border-radius:10px;height:37px;color:#345160;gap:6px;padding:7px 12px}
-#urgent{border-color:#ffdfb3}.notice button:hover{border-color:#008372}.notice svg,#checkTime svg,#mapOpen svg{width:16px;height:16px}
-#criteria input:focus,select:focus,button:focus-visible,article:focus-visible{outline:2px solid #168b81;outline-offset:3px}
-#chips{display:flex;flex-wrap:wrap;gap:7px}#chips button{background:#def3ed;color:#006b5e;font-size:13px;border-radius:18px;padding:6px 12px;margin-bottom:12px}
-dialog:not(:has(#atlas)){width:min(650px,94%)}dialog{padding:26px;border-radius:20px;box-shadow:0 24px 90px #05233438}
-dialog>.row{align-items:flex-start}#title{line-height:1.4;font-size:20px;letter-spacing:-.3px}
-#detail .dates{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
-.dates div{background:#f2f6fa;border-radius:10px;padding:12px;font-size:13px;color:#536777}.dates b{display:block;color:#15344a;font-size:15px;margin-top:4px}
-#detail .facts{margin-top:14px;line-height:1.6;padding:14px;color:#28594f;font-size:14px}
-#detail .rules{padding:0;list-style:none;max-height:235px;overflow:auto}#detail .rules li{padding:10px 12px;background:#f6f8fa;border-radius:10px;font-size:14px}
-#detail .rules b{display:block;color:#214052}#detail .rules span{display:block;margin-top:5px;color:#516c79}
-#detail a{padding:10px 0;margin-top:8px;border-bottom:1px solid #e6edef}
-@media(max-width:760px){
- .hero{margin-bottom:80px}#summary{font-size:11px;margin-bottom:9px;flex-wrap:wrap}#checkTime{font-size:11px}#summaryCount{gap:6px}#summaryCount:before{width:6px;height:6px}#toggle{float:left;height:35px;font-size:13px;background:white;border:1px solid #dbe5e8;border-radius:9px;margin:0 7px 8px 0}aside.open{clear:both;margin-top:12px}.notice{margin:0 0 12px;display:flex;gap:6px;overflow:visible}.notice button{font-size:12px;height:35px;padding:6px 8px}.notice svg{display:none}.bar{clear:both;gap:8px}
- article{padding:14px;gap:10px}article img,.emblem{width:39px;height:39px}article h3{font-size:16px;margin:5px 0 16px}article .save{padding:5px}.origin strong{font-size:12px}article .origin{margin:12px -28px 0 -49px;font-size:12px}.meta{margin-left:-49px;margin-right:-30px;gap:8px}.badge,.tag{font-size:11px}dialog{padding:18px}
+*,*::before,*::after{box-sizing:border-box}
+:root{color-scheme:light;--ink:#172c30;--muted:#536b70;--accent:#0a705c;--line:#dce6e4;--surface:#fff;--wash:#f4f8f7}
+[hidden]{display:none!important}
+body{margin:0;background:var(--wash);color:var(--ink);font:15px/1.5 system-ui,sans-serif}
+button,input,select{font:inherit;color:inherit}button,select{cursor:pointer}button:disabled,select:disabled{cursor:default}
+button{border:1px solid var(--line);background:white;border-radius:8px;padding:8px 12px}
+button:hover:enabled,a:hover{color:var(--accent);border-color:var(--accent)}
+a{color:var(--accent);text-decoration:none}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible,article:focus-visible{outline:2px solid #00876d;outline-offset:3px}
+svg{display:inline-block;vertical-align:middle;width:18px;height:18px;flex:none}
+.top{display:flex;gap:16px;align-items:center;justify-content:space-between;background:white;border-bottom:1px solid var(--line);padding:12px max(16px,calc((100% - 944px)/2))}
+.brand{display:flex;align-items:center;gap:8px;font-size:20px;font-weight:800;color:var(--accent)}
+nav{display:flex;gap:5px}nav button{border:0}nav button.active{background:#e0f1eb;color:#075e4d;font-weight:650}
+main{width:min(944px,calc(100% - 36px));margin:26px auto 30px}
+h1{font-size:clamp(27px,4vw,40px);line-height:1.16;margin:0 0 16px;letter-spacing:-.035em}
+h2{font-size:20px;margin:0;line-height:1.25}h3{margin:0;font-size:17px;line-height:1.28}p{margin:8px 0}
+#searchForm{display:flex;align-items:center;gap:9px;border:1px solid var(--line);padding:6px 7px 6px 13px;background:#fff;border-radius:12px}
+#searchForm input{border:0;flex:1;min-width:0;padding:8px 4px}
+.primary,.primary:hover:enabled{background:var(--accent);color:white;border-color:var(--accent);font-weight:650}
+.quick,.tools{display:flex;align-items:center;flex-wrap:wrap;gap:7px}.quick{margin:10px 0 14px}
+select,#criteria input:not([type=checkbox]){border:1px solid var(--line);background:white;border-radius:8px;padding:8px 10px;min-width:0}
+#reviewFilter:disabled{color:var(--muted);background:#f7f9f9}
+#advanced{border:1px solid var(--line);background:white;border-radius:12px;padding:16px;margin-bottom:16px}
+#criteria{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin-top:12px}
+#filters h4{margin:13px 0 5px}#filters label{display:inline-flex;align-items:center;gap:4px;margin:3px 12px 6px 0}
+#filters label span{color:var(--muted);font-size:12px}
+#advanced .tools{margin-top:12px}#noScore{align-self:center}
+.row{display:flex;gap:10px;align-items:center;justify-content:space-between}
+.resultbar{min-height:50px;margin:6px 0 10px;flex-wrap:wrap}
+.resultbar small{background:#e6f1ed;border-radius:15px;color:#325e55;padding:2px 8px}
+#urgent.active{background:#e0f1eb;color:#075e4d}
+#chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}#chips:empty,#reviewMessage:empty,#accountMessage:empty,#detailReviewMessage:empty{display:none}
+#chips button{background:#e3f1ed;color:#075e4d;border:0;font-size:13px;padding:4px 9px}
+#list{display:grid;gap:8px}article{display:flex;gap:12px;padding:13px 14px;border:1px solid var(--line);background:white;border-radius:11px;cursor:pointer}
+article:hover{border-color:#93bcb1}article.reviewed{background:#f8faf9}article img,.emblem{width:37px;height:37px;object-fit:contain;flex:none}
+.emblem{display:grid;place-items:center;border-radius:8px;background:#e9f4ef;color:var(--accent)}.info{flex:1;min-width:0;overflow-wrap:anywhere}
+.info>p:first-child{font-size:13px;color:var(--muted);margin:0 0 3px}
+.meta{display:flex;flex-wrap:wrap;gap:5px 10px;margin-top:7px;font-size:12px;align-items:center;color:var(--muted)}
+.meta svg{width:14px;height:14px;margin-right:3px}.badge,.tag{background:#e8f2ef;border-radius:5px;padding:2px 6px}.alertDate{background:#fff0dc;color:#7b3e0a}.inactive{background:#eef1f3}
+.origin{display:flex;align-items:center;justify-content:space-between;gap:7px;flex-wrap:wrap;color:var(--muted);font-size:12px;margin:8px 0 0}
+.card-review{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.card-review strong{color:var(--accent);font-weight:600}
+.review-toggle{padding:4px 7px;font-size:12px;color:var(--accent)}.review-toggle[aria-pressed=true],.save.active{background:#e1f2e8}.save{align-self:start;padding:5px 6px}
+#more{display:block;margin:16px auto}footer{font-size:12px;color:var(--muted);flex-wrap:wrap;margin-top:17px}footer button{font-size:12px}
+dialog{width:min(610px,calc(100% - 26px));max-height:84dvh;padding:20px;border-radius:14px;border:1px solid var(--line);color:var(--ink);overflow:auto}
+dialog::backdrop{background:#132c3299}dialog:has(#atlas){width:min(920px,96%)}#detail{overflow-wrap:anywhere}
+#detail a{display:block;padding:8px 0;border-bottom:1px solid var(--line)}.dates{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:8px 0}.dates div,.facts,.noticeText{background:#f2f6f5;border-radius:8px;padding:10px}.dates b,.facts b,.rules b,.rules span{display:block}.rules,.vacancies{max-height:220px;overflow:auto}
+.review-login label{display:grid;gap:4px;margin:8px 0}.review-login input{width:100%;padding:8px;border:1px solid var(--line);border-radius:8px}
+#atlas{display:block;width:100%;height:auto}#atlas path{fill:#dee7ea;stroke:white;stroke-width:1;cursor:pointer}#atlas path.has{fill:#80bbae}#atlas path:hover,#atlas path:focus,#atlas path.chosen{fill:#087965}
+.visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:580px){
+ main{width:calc(100% - 24px);margin-top:16px}.top{flex-wrap:wrap;padding:9px 12px;gap:6px}.top nav{order:3;width:100%}.top button{padding:6px 8px;font-size:13px}
+ .quick{display:grid;grid-template-columns:1fr 1fr}.quick>*{width:100%;text-align:left}
+ #criteria{grid-template-columns:repeat(2,minmax(0,1fr))}#criteria>*{width:100%}
+ .tools button,.tools select{font-size:12px;padding:6px 8px}article{gap:8px;padding:10px}article img,.emblem{width:30px;height:30px}.info h3{font-size:15px}.card-review strong{display:none}
 }
-@media(max-width:760px){
- main{display:grid;grid-template-columns:1fr;gap:0}main>div{min-width:0}
- #toggle{float:none;width:100%;justify-content:center;margin:0 0 8px}
- .notice{display:grid;grid-template-columns:1fr 1fr;gap:7px}
- .notice button{justify-content:center}.notice svg{display:block}
- #heading{font-size:18px}.bar select{max-width:42%}
-}
-#detail .municipal{background:#e5f6f0;color:#006d60;border-radius:8px;font-size:14px;margin:12px 0}
-#detail .noticeText{color:#8e500e;background:#fff5e8;padding:12px;border-radius:8px}
-
-.review-toolbar{display:flex;align-items:center;gap:8px 12px;flex-wrap:wrap;margin:0 0 12px;padding:7px 11px;background:#fff;border:1px solid #dfe8ec;border-radius:12px}
-.review-toolbar label{margin:0}.review-toolbar select{border:1px solid #dfe8ec;border-radius:8px;padding:6px}
-#reviewAccount,.review-toggle{color:#006d60;background:#e9f6f2;border-radius:8px;padding:6px 9px;font-size:13px}
-.card-review{display:flex;align-items:center;gap:8px 14px;flex-wrap:wrap}
-.review-toggle[aria-pressed=true]{background:#d2eee4;color:#005e4f}article.reviewed{background:#f7faf9}
-#detailReview{margin-top:14px}#reviewMessage:not(:empty){margin:0 0 12px;font-size:13px}
-#detail .review-login{position:static;width:auto;display:grid;gap:11px;margin:12px 0 0;padding:0;border:0;box-shadow:none}
-.review-login label{align-items:stretch;flex-direction:column;margin:0}.review-login input{width:100%;border:1px solid #dfe8ec;border-radius:8px}
-.google-login{border:1px solid #d5e3e9;border-radius:8px;margin-top:12px;padding:8px 12px;background:#fff}
-#accountMessage:empty,#detailReviewMessage:empty,#googleMessage:empty{display:none}
 </style>
-<footer><header><a class="brand" href="./index.html"><i data-icon="building"></i>Kamu<b>Find</b></a><nav><button id="all" class="active">Tüm İlanlar</button><button id="saved"><i data-icon="save"></i>Kaydettiklerim</button><button id="archive">Arşiv</button></nav><button class="source" id="sources"><i data-icon="link"></i>Kaynaklar</button></header></footer>
-<div class="hero"><section><h1>Kamu ilanları <b>tek yerde.</b></h1><p>Memur, işçi ve sözleşmeli personel alımlarını kolayca takip et.</p>
-<form><i data-icon="search"></i><input type="search" aria-label="İlan ara" placeholder="Kurum, unvan veya anahtar kelime ara" id="query"><select id="org" aria-label="Kurum türü"><option value="">Tüm kurum türleri</option></select><button class="primary"><i data-icon="search"></i>İlan Ara</button></form></section></div>
-<div id="summary"><span id="summaryCount"></span><button id="checkTime"></button></div><main><button id="toggle"><i data-icon="filter"></i>Filtreler</button><aside><div class="row"><h3><i data-icon="filter"></i>Filtreler</h3><button id="clear">Temizle</button></div><div id="criteria">
-<select id="src" aria-label="Kaynak"><option value="">Tüm kaynaklar</option></select>
-<select id="memcat" aria-label="Memurlar.net kategorisi" hidden><option value="">Tüm kategoriler</option></select>
-<select id="city" aria-label="Şehir"><option value="">Tüm şehirler</option></select>
-<button id="mapOpen" type="button">Haritadan şehir seç</button>
-<label id="noScore"><input id="noKPSS" type="checkbox">KPSS’siz alımlar</label>
-<select id="education" aria-label="Eğitim"><option value="">Eğitim düzeyi</option></select>
-<input id="score" type="number" min="0" max="100" placeholder="KPSS puanım" aria-label="KPSS puanım">
-<input id="profession" type="search" placeholder="Meslek veya unvan" aria-label="Meslek veya unvan">
-<p>Bu filtreler yalnızca bilgisi bulunan ilanları gösterir. Şartlar kadroya göre değişebilir.</p></div><div id="filters"></div></aside>
-<div><div class="row notice"><button id="urgent"></button><button id="town">Belediyeler</button><button id="notify">Bildirimleri aç</button><button id="follow">Bu aramayı takip et</button><button id="news" hidden></button></div><div class="row bar"><h2 id="heading"></h2><select id="sort" aria-label="Sıralama"><option>Önerilen sıralama</option><option>Son tarih en yakın</option><option>En çok kontenjan</option></select></div><div class="review-toolbar"><label>İnceleme durumu
-<select id="reviewFilter"><option value="">Tüm ilanlar</option><option value="unreviewed">Bakılmadı</option><option value="reviewed">Bakıldı</option></select></label>
-<button type="button" id="reviewAccount">Giriş yap</button><small id="reviewState"></small></div>
-<p id="reviewMessage" role="status"></p><div id="chips"></div><div id="list"></div><button id="more">Daha fazla göster ↓</button></div></main>
+<header class="top">
+ <a class="brand" href="./index.html"><i data-icon="building"></i>KamuFind</a>
+ <nav aria-label="İlan listeleri"><button id="all" class="active">İlanlar</button><button id="saved">Kaydettiklerim</button><button id="archive">Arşiv</button></nav>
+ <button type="button" id="reviewAccount">Giriş yap</button>
+</header>
+<main>
+ <h1>Kamu ilanları</h1>
+ <form id="searchForm" role="search">
+  <i data-icon="search"></i><input type="search" aria-label="İlan ara" placeholder="Kurum veya kadro ara" id="query"><button class="primary">Ara</button>
+ </form>
+ <div class="quick">
+  <select id="city" aria-label="Şehir"><option value="">Tüm şehirler</option></select>
+  <select id="quickType" aria-label="Alım türü"><option value="">Tüm alım türleri</option></select>
+  <select id="reviewFilter" aria-label="Bakıldı durumu"><option value="">Bakıldı durumu</option><option value="unreviewed">Bakılmadı</option><option value="reviewed">Bakıldı</option></select>
+  <button id="toggle" aria-expanded="false" aria-controls="advanced"><i data-icon="filter"></i> Diğer filtreler</button>
+ </div>
+ <aside id="advanced" hidden>
+  <div class="row"><h2>Diğer filtreler</h2><button id="clear">Temizle</button></div>
+  <div id="criteria">
+   <select id="org" aria-label="Kurum türü"><option value="">Tüm kurum türleri</option></select>
+   <select id="src" aria-label="Kaynak"><option value="">Tüm kaynaklar</option></select>
+   <select id="memcat" aria-label="Memurlar.net kategorisi" hidden><option value="">Tüm kategoriler</option></select>
+   <select id="education" aria-label="Eğitim"><option value="">Eğitim düzeyi</option></select>
+   <input id="score" type="number" min="0" max="100" placeholder="KPSS puanım" aria-label="KPSS puanım">
+   <input id="profession" type="search" placeholder="Meslek veya unvan" aria-label="Meslek veya unvan">
+   <label id="noScore"><input id="noKPSS" type="checkbox">KPSS’siz alımlar</label>
+   <button id="mapOpen" type="button">Haritadan şehir seç</button>
+  </div>
+  <div id="filters"></div>
+  <div class="tools"><button id="town">Belediyeler</button><button id="notify">Bildirimleri aç</button><button id="follow">Bu aramayı takip et</button></div>
+ </aside>
+ <div class="row resultbar">
+  <h2 id="heading"></h2>
+  <div class="tools"><button id="urgent"></button><button id="news" hidden></button><select id="sort" aria-label="Sıralama"><option>Önerilen sıra</option><option>Son tarih en yakın</option><option>En çok kontenjan</option></select></div>
+ </div>
+ <div id="chips"></div>
+ <p id="reviewMessage" role="status"></p><p class="visually-hidden" id="reviewState" aria-live="polite"></p>
+ <div id="list"></div><button id="more">Daha fazla göster ↓</button>
+ <footer class="row"><span id="summaryCount"></span><button id="checkTime"></button><button id="sources">Kaynaklar</button></footer>
+</main>
 <dialog><div class="row"><h3 id="title"></h3><button aria-label="Kapat" onclick="this.closest('dialog').close()">✕</button></div><div id="detail"></div></dialog>
 <script src="data.js"></script><script src="map.js"></script><script src="supabase-client.js"></script><script src="supabase-config.js"></script><script src="reviews.js"></script><script src="app.js"></script></html>
