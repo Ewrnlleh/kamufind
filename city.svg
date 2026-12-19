@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 250">
+<defs>
+<pattern id="w" width="12" height="14" patternUnits="userSpaceOnUse"><path fill="#629f9d" d="M2 2h5v8H2z"/></pattern>
+<pattern id="c" width="19" height="60" patternUnits="userSpaceOnUse"><path fill="#256971" d="M0 0h19v60H0z"/><path fill="#f6edcd" d="M0 0h8v60H0z"/><path fill="#ccbe98" d="M8 0h3v60H8z"/></pattern>
+<g id="tree"><path stroke="#206360" stroke-width="3" d="M0 0v-35"/><ellipse cy="-29" rx="11" ry="22" fill="#398e78"/><path fill="#196f67" d="M0-50Q-25-13 0-7Z"/></g>
+<g id="tower"><path fill="#78b7b2" d="M-4 0v-88l4-23 4 23V0"/><path stroke="#498f91" stroke-width="3" d="M-6-66H6m-12 10H6"/></g>
+</defs>
+<circle cx="397" cy="120" r="94" fill="#ffda8b"/>
+<path fill="white" opacity=".84" d="M68 102q8-14 26-10q18-34 45-7q24-5 30 17ZM449 64q9-15 24-11q18-32 40-6q19-2 23 17ZM258 55q15-25 32-5q14-4 19 5Z"/>
+<path stroke="#357575" stroke-width="2" fill="none" d="M158 56q8-1 12 6q3-8 12-9m-46 20q6 0 9 5q1-6 9-7m38-35q7 0 10 5q2-7 10-7m333 50q7-1 11 5q2-7 10-7"/>
+<path fill="#bde3d8" d="M0 205Q114 113 217 156T440 139T650 116V250H0"/>
+<g fill="#92c9c5"><path d="M55 221v-47h20v-15h18v32h8v-62h29v35h13v-22h41v40h62v-74h24v40h15v-23h23v62h173v-56h22v45h19v-22h55v-48h17v-9h7v9h16v62h33v71z"/>
+<path fill="url(#w)" opacity=".5" d="M102 132h26v60h-26zM248 110h20v59h-20zM578 110h38v90h-38z"/></g>
+<g transform="translate(529 202)"><use href="#tower" x="-43"/><use href="#tower" x="43"/><path fill="#60a7a1" d="M-38 0v-45h9q0-23 29-33q29 10 29 33h9V0"/><path fill="#c1dfcc" d="M-31-40h61V0h-61z"/><path fill="url(#w)" d="M-28-38h56V0h-56z"/></g>
+<path fill="#438b8b" d="M188 207l12-128h10l11 128z"/><path fill="#b4dade" d="M196 205l6-121h4l4 121z"/><path stroke="#2a6973" stroke-width="3" d="M205 78V14"/><path fill="#286576" d="M177 68h56l-9 19h-38zM190 54h30v10h-30z"/><path fill="#efcc91" d="M180 73h50l-2 4h-46z"/><path fill="#659c9e" d="M174 64h62v5h-62z"/>
+<path fill="#67aa94" d="M0 232Q107 163 202 189T399 198T650 157V250H0"/>
+<path stroke="#325765" stroke-width="2" d="M358 127V38"/><path fill="#e34243" d="M359 40q22-9 49 1v29q-26-10-49-1z"/><circle fill="white" cx="376" cy="53" r="9"/><circle fill="#e34243" cx="379" cy="52" r="7.5"/><path fill="white" d="M388 47l1 4 4 1-4 1-1 4-1-4-4-1 4-1z"/>
+<path fill="#b59f7b" d="M272 128l30-16h167v77H272z"/><path fill="url(#c)" d="M266 128h181v60H266z"/><path fill="#ffe9b4" d="M261 116h190v16H261zM254 187h199v7H254zM245 197h218v6H245z"/><path fill="#967f62" d="M261 129h190v4H261zM254 194h199v3H254z"/><path fill="#d2b98a" d="M261 116l30-8h158l24 8z"/><path fill="#917d61" d="M451 116h22v78h-22z"/>
+<path fill="#266c66" d="M0 250q90-71 194-46q40-6 75 2h179q68-32 202-22v66z"/>
+<use href="#tree" transform="translate(62 215) scale(0.56)"/><use href="#tree" transform="translate(85 214.2) scale(1.26)"/><use href="#tree" transform="translate(102 213.4) scale(1.06)"/><use href="#tree" transform="translate(123 212.6) scale(0.8600000000000001)"/><use href="#tree" transform="translate(144 211.8) scale(0.66)"/><use href="#tree" transform="translate(173 211) scale(1.36)"/><use href="#tree" transform="translate(194 210.2) scale(1.1600000000000001)"/><use href="#tree" transform="translate(211 209.4) scale(0.9600000000000001)"/><use href="#tree" transform="translate(235 208.6) scale(0.76)"/><use href="#tree" transform="translate(479 207.8) scale(0.56)"/><use href="#tree" transform="translate(501 207) scale(1.26)"/><use href="#tree" transform="translate(512 206.2) scale(1.06)"/><use href="#tree" transform="translate(540 205.4) scale(0.8600000000000001)"/><use href="#tree" transform="translate(560 204.6) scale(0.66)"/><use href="#tree" transform="translate(583 203.8) scale(1.36)"/><use href="#tree" transform="translate(601 203) scale(1.1600000000000001)"/><use href="#tree" transform="translate(627 202.2) scale(0.9600000000000001)"/><use href="#tree" transform="translate(645 201.4) scale(0.76)"/>
+<path fill="#f5dfac" d="M300 203h117l56 47H242z"/><path stroke="#b09872" stroke-width="2" d="M292 210h133m-142 7h150m-161 9h172m-183 9h194"/>
+</svg>
