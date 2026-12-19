@@ -15,12 +15,21 @@ nav{display:flex;flex-wrap:wrap;gap:5px}nav button{border:0}nav button.active{ba
 main{width:min(944px,calc(100% - 36px));margin:26px auto 30px}
 h1{font-size:clamp(27px,4vw,40px);line-height:1.16;margin:0 0 16px;letter-spacing:-.035em}
 h2{font-size:20px;margin:0;line-height:1.25}h3{margin:0;font-size:17px;line-height:1.28}p{margin:8px 0}
-#searchForm{display:flex;align-items:center;gap:9px;border:1px solid var(--line);padding:6px 7px 6px 13px;background:#fff;border-radius:12px}
+.search-panel{background:white;border:1px solid var(--line);border-radius:14px;padding:12px;margin-bottom:18px}
+#searchForm{display:flex;align-items:center;gap:9px;border:1px solid #9abbb2;padding:4px 5px 4px 10px;background:#fff;border-radius:9px}
+#searchForm:focus-within{border-color:var(--accent)}
 #searchForm input{border:0;flex:1;min-width:0;padding:8px 4px}
 .primary,.primary:hover:enabled{background:var(--accent);color:white;border-color:var(--accent);font-weight:650}
 .quick,.tools{display:flex;align-items:center;flex-wrap:wrap;gap:7px}
-.quick{margin:10px 0 8px}.filter-actions{margin-bottom:16px}
+.quick{margin:8px 0}.filter-actions{margin-top:8px}
 .filter-actions button,.quick select{min-height:44px}
+.filter-actions button,.resultbar button{display:inline-flex;align-items:center;justify-content:center;gap:5px}
+.filter-actions button{color:var(--accent);font-weight:600}
+@media(min-width:820px){
+ .search-panel{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:8px 12px}
+ #searchForm{grid-column:1/-1}
+ .search-panel .quick,.search-panel .filter-actions{margin:0}
+}
 #toggle[aria-expanded=true]{background:#e0f1eb;border-color:#93bcb1;color:#075e4d}
 select,#criteria input:not([type=checkbox]){border:1px solid var(--line);background:white;border-radius:8px;padding:8px 10px;min-width:0}
 #advanced{border:1px solid var(--line);background:white;border-radius:12px;padding:16px;margin-bottom:16px}
@@ -29,20 +38,22 @@ select,#criteria input:not([type=checkbox]){border:1px solid var(--line);backgro
 #filters label span{color:var(--muted);font-size:12px}
 #advanced .tools{margin-top:12px}#noScore{align-self:center}
 .row{display:flex;gap:10px;align-items:center;justify-content:space-between}
-.resultbar{min-height:50px;margin:6px 0 10px;flex-wrap:wrap}
+.resultbar{min-height:44px;margin:6px 0 10px;flex-wrap:wrap}
 .resultbar small{background:#e6f1ed;border-radius:15px;color:#325e55;padding:2px 8px}
+#urgent{white-space:normal;text-align:left}
 #urgent[aria-pressed=true]{background:#e0f1eb;color:#075e4d}
 #applicationReminders{background:#fff0dc;color:#7b3e0a}
 #chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}#chips:empty,#reviewMessage:empty,#accountMessage:empty,#accountLoadStatus:empty,#detailReviewMessage:empty{display:none}
 #chips button{background:#e3f1ed;color:#075e4d;border:0;font-size:13px;padding:4px 9px}
+#chips .clear-filters{background:white;border:1px solid var(--line)}
 #list{display:grid;gap:8px}article{display:flex;gap:12px;padding:13px 14px;border:1px solid var(--line);background:white;border-radius:11px;cursor:pointer}
-article:hover{border-color:#93bcb1}article.reviewed{background:#f8faf9}article img,.emblem{width:37px;height:37px;object-fit:contain;flex:none}
+article:hover,article:focus-within{border-color:#93bcb1}article.reviewed{background:#f8faf9}article img,.emblem{width:37px;height:37px;object-fit:contain;flex:none}
 .emblem{display:grid;place-items:center;border-radius:8px;background:#e9f4ef;color:var(--accent)}.info{flex:1;min-width:0;overflow-wrap:anywhere}
 .info>p:first-child{font-size:13px;color:var(--muted);margin:0 0 3px}
 .meta{display:flex;flex-wrap:wrap;gap:5px 10px;margin-top:7px;font-size:12px;align-items:center;color:var(--muted)}
 .meta svg{width:14px;height:14px;margin-right:3px}.badge,.tag{background:#e8f2ef;border-radius:5px;padding:2px 6px}.alertDate{background:#fff0dc;color:#7b3e0a}.inactive{background:#eef1f3}
 .origin{display:flex;align-items:center;justify-content:space-between;gap:7px;flex-wrap:wrap;color:var(--muted);font-size:12px;margin:8px 0 0}
-.card-review{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.open-job{color:var(--accent);font-weight:600;padding:5px 8px}
+.card-review{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.open-job{background:#e8f2ef;color:#075e4d;font-weight:650;padding:5px 8px}
 .review-toggle{padding:4px 7px;font-size:12px;color:var(--accent)}.review-toggle[aria-pressed=true],.save.active{background:#e1f2e8}.save{align-self:start;padding:5px 6px}
 #more{display:block;margin:16px auto}footer{font-size:12px;color:var(--muted);flex-wrap:wrap;margin-top:17px}footer button{font-size:12px}
 #detail #refreshListings{display:inline-block;border:1px solid var(--line);background:white;border-radius:8px;padding:8px 12px}
@@ -63,10 +74,19 @@ dialog.job-detail[open]{display:flex;flex-direction:column;height:min(690px,calc
 .visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 @media(max-width:580px){
  main{width:calc(100% - 24px);margin-top:16px}.top{flex-wrap:wrap;padding:9px 12px;gap:6px}.top nav{order:3;width:100%}.top button{padding:6px 8px;font-size:13px}
+ .top nav button{min-height:40px}
+ .search-panel{padding:8px;margin-bottom:14px}
  .quick{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.quick>*{width:100%;text-align:left}
+ .filter-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;gap:5px}
+ .filter-actions button{padding-inline:4px}
+ .filter-actions svg,.resultbar button svg{width:14px;height:14px}
  #criteria{grid-template-columns:repeat(2,minmax(0,1fr))}#criteria>*{width:100%}
  .tools button,.tools select{font-size:12px;padding:6px 8px}article{gap:8px;padding:10px}article img,.emblem{width:30px;height:30px}.info h3{font-size:15px}
  .filter-actions button,.resultbar .tools button,.resultbar .tools select{min-height:44px;font-size:13px}
+ .resultbar .tools{width:100%;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:6px}
+ .resultbar #sort{grid-row:1;grid-column:2;width:100%}
+ .resultbar #urgent{grid-row:1;grid-column:1}
+ .resultbar #applicationReminders,.resultbar #news{grid-column:1/-1}
  .open-job,.card-review .review-toggle,.save{min-height:44px}.save{min-width:44px}
 }
 
@@ -89,6 +109,7 @@ dialog.job-detail[open]{display:flex;flex-direction:column;height:min(690px,calc
 </header>
 <main>
  <h1>Kamu ilanları</h1>
+ <div class="search-panel">
  <form id="searchForm" role="search">
   <i data-icon="search"></i><input type="search" aria-label="İlan ara" placeholder="Kurum veya kadro ara" id="query"><button class="primary">Ara</button>
  </form>
@@ -97,9 +118,10 @@ dialog.job-detail[open]{display:flex;flex-direction:column;height:min(690px,calc
   <select id="quickType" aria-label="Alım türü"><option value="">Tüm alım türleri</option></select>
  </div>
  <div class="tools filter-actions">
-  <button type="button" id="toggle" aria-expanded="false" aria-controls="advanced"><i data-icon="filter"></i> Diğer filtreler</button>
-  <button type="button" id="mapOpen" aria-haspopup="dialog">Haritadan şehir seç</button>
+  <button type="button" id="toggle" aria-expanded="false" aria-controls="advanced"><i data-icon="filter"></i> Filtreler</button>
+  <button type="button" id="mapOpen" aria-label="Haritadan şehir seç" aria-haspopup="dialog">Harita</button>
   <button type="button" id="follow" aria-haspopup="dialog">Kayıtlı aramalar</button>
+ </div>
  </div>
  <aside id="advanced" hidden>
   <div class="row"><h2>Diğer filtreler</h2><button id="clear">Temizle</button></div>
@@ -119,7 +141,7 @@ dialog.job-detail[open]{display:flex;flex-direction:column;height:min(690px,calc
   <h2 id="heading"></h2>
   <div class="tools"><button id="urgent" type="button" aria-pressed="false"></button><button id="applicationReminders" type="button" aria-haspopup="dialog" hidden></button><button id="news" hidden></button><select id="sort" aria-label="Sıralama"><option>Varsayılan sıra</option><option>Son tarih en yakın</option><option>En çok kontenjan</option></select></div>
  </div>
- <div id="chips"></div>
+ <div id="chips" aria-label="Seçili filtreler"></div>
  <p id="reviewMessage" role="status"></p><p class="visually-hidden" id="reviewState" aria-live="polite"></p>
  <div id="list"></div><button id="more">Daha fazla göster ↓</button><section id="unavailableApplications" hidden></section>
  <footer class="row"><span id="summaryCount"></span><span id="checkTime"></span><button id="sources">Kaynaklar</button></footer>

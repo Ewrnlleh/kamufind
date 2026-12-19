@@ -66,26 +66,27 @@ function municipal(){
  render()
 }
 $('#town').onclick=municipal
-$('#mapOpen').innerHTML=icon('map')+'Haritadan şehir seç'
-$('#follow').innerHTML=icon('save')+'Aramayı takip et'
-$('#urgent').innerHTML=icon('clock')+'Başvurusu yakında kapananlar · '+jobs.filter(closing).length
-$('#urgent').onclick=()=>selectMode(mode==='urgent'?'all':'urgent')
+$('#mapOpen').innerHTML=icon('map')+'Harita'
+$('#follow').innerHTML=icon('save')+'<span>Kayıtlı aramalar</span>'
+$('#urgent').onclick=()=>selectMode(mode==='urgent'?'all':'urgent',true)
 $('#applicationReminders').onclick=openApplicationReminders
 const saved=new Set(readLocal('kamufind',[]).filter(x=>typeof x==='string'))
 let mode='all',limit=12
 let resultRows=[], jobBrowse=null
 const dialog=$('dialog')
 const previousJob=$('#previousJob'), nextJob=$('#nextJob')
-function selectMode(next){
+function selectMode(next,keepFilters=false){
+ const status=keepFilters?selection().status:[]
  mode=next
  $('#urgent').setAttribute('aria-pressed',String(mode==='urgent'))
  for(const b of document.querySelectorAll('nav button'))b.classList.toggle('active',b.id===mode)
  const subset=jobs.filter(inMode)
  $('#filters').innerHTML=Object.entries(groups).map(([k,[label,...values]])=>{
   if(k==='type'||(k==='status'&&mode==='archive'))return ''
-  return '<h4>'+label+'</h4>'+values.map(v=>`<label><input type="checkbox" name="${k}" value="${v}">${v}<span>${subset.filter(j=>j[k]===v).length}</span></label>`).join('')
+  return '<h4>'+label+'</h4>'+values.map(v=>`<label><input type="checkbox" name="${k}" value="${v}" ${status.includes(v)?'checked':''}>${v}<span>${subset.filter(j=>j[k]===v).length}</span></label>`).join('')
  }).join('')
- $('#clear').click()
+ if(keepFilters)render()
+ else $('#clear').click()
 }
 function inMode(j){
  if(mode==='reviewedList')return isReviewed(j)
@@ -99,9 +100,12 @@ function render(reset=true){
  memcat.hidden=source!=='Memurlar.net'
  if(memcat.hidden)memcat.value=''
  const criterion=selection()
- const rows=jobs.filter(j=>inMode(j)&&matches(j,criterion))
- if($('#sort').selectedIndex===1||mode==='urgent')rows.sort((a,b)=>(a.end||'9999').localeCompare(b.end||'9999'))
- if($('#sort').selectedIndex===2&&mode!=='urgent')rows.sort((a,b)=>b.count-a.count)
+ const matching=jobs.filter(j=>matches(j,criterion))
+ const rows=matching.filter(inMode)
+ const sort=$('#sort').selectedIndex
+ if(sort===1||(sort===0&&mode==='urgent'))rows.sort((a,b)=>(a.end||'9999').localeCompare(b.end||'9999'))
+ if(sort===2)rows.sort((a,b)=>b.count-a.count)
+ $('#urgent').innerHTML=icon('clock')+'<span>Yakında kapananlar · '+matching.filter(j=>!isReviewed(j)&&closing(j)).length+'</span>'
  resultRows=rows
  const reminderCount=upcomingApplications().length
  const reminderButton=$('#applicationReminders')
@@ -123,6 +127,13 @@ function render(reset=true){
    }
    $('#chips').append(chip)
   }
+ }
+ if($('#chips').childElementCount){
+   const clear=document.createElement('button')
+   clear.className='clear-filters'
+   clear.textContent='Filtreleri temizle'
+   clear.onclick=()=>{$('#clear').click();$('#query').focus()}
+   $('#chips').append(clear)
  }
  $('#more').hidden=limit>=rows.length
  $('#list').innerHTML=rows.slice(0,limit).map(j=>{
