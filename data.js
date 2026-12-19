@@ -1,5 +1,5 @@
 window.feed={
- "updated": "2026-12-19T15:25:20.070684+03:00",
+ "updated": "2026-12-19T21:14:39.436784+03:00",
  "jobs": [
   {
    "name": "ERZİNCAN BİNALİ YILDIRIM ÜNİVERSİTESİ",
@@ -98,14 +98,19 @@ window.feed={
    "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=i2RSh7icOml7xiU7cZEyAIpheL6nEjPq83XRap39ugSUheqfHFZGrNfqHRYpwFFyesf8bZwM%2f2LlNpvvyEI0%2fJQ9eUcsf4UGq8mMRa3Hr6vdo42ooAXhcivbaJx3Ov4F",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/BEL2.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=i2RSh7icOml7xiU7cZEyAIpheL6nEjPq83XRap39ugSUheqfHFZGrNfqHRYpwFFyesf8bZwM%2f2LlNpvvyEI0%2fJQ9eUcsf4UGq8mMRa3Hr6vdo42ooAXhcivbaJx3Ov4F"
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=i2RSh7icOml7xiU7cZEyAIpheL6nEjPq83XRap39ugSUheqfHFZGrNfqHRYpwFFyesf8bZwM%2f2LlNpvvyEI0%2fJQ9eUcsf4UGq8mMRa3Hr6vdo42ooAXhcivbaJx3Ov4F",
+    "Memurlar.net": "https://ilan.memurlar.net/ilan/87287/konya-yunak-belediyesi-1-isci-alacak.html"
    },
    "noKPSS": false,
    "count": 1,
    "cities": [],
    "education": [],
    "roles": [],
-   "scores": []
+   "scores": [],
+   "categories": [
+    "Daimi İşçi İlanları"
+   ],
+   "memTitle": "Konya Yunak Belediyesi 1 İşçi Alacak"
   },
   {
    "name": "HAZİNE VE MALİYE BAKANLIĞI",
@@ -4150,8 +4155,7 @@ window.feed={
    "sources": {
     "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Zm4KjG8RBP9HmlvohRdDOUK4zVYVIMUJ1UK6Ig3cR%2fzXCUuPNxGUpcCe7NdjbhVgOmoo1TukhYClAiCsclkHfqxG9aEuS90K6%2b2eYYDEEQAX3%2bYsGgq3XNpMUm61XBS9",
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=30316ddf-e3f1-47a3-8bed-5b994ccd26f4",
-    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2316219/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-t-c-istanbul-universitesi-cerrahpasa-rektorlugu-sozlesmeli-personel-alim-ilani",
-    "Memurlar.net": "https://ilan.memurlar.net/ilan/87171/istanbul-universitesi-cerrahpasa-59-sozlesmeli-personel-alacak.html"
+    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2316219/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-t-c-istanbul-universitesi-cerrahpasa-rektorlugu-sozlesmeli-personel-alim-ilani"
    },
    "noKPSS": false,
    "count": 59,
@@ -4222,11 +4226,7 @@ window.feed={
     "KPSS P3",
     "KPSS P93",
     "KPSS P94"
-   ],
-   "categories": [
-    "4/B İlanları"
-   ],
-   "memTitle": "İstanbul Üniversitesi-Cerrahpaşa 59 sözleşmeli personel alacak"
+   ]
   },
   {
    "name": "KUZEY ANADOLU KALKINMA AJANSI",
@@ -5778,14 +5778,9 @@ window.feed={
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=7022fcd3-a485-44ee-ab68-bb56896925a1",
     "İŞKUR": "https://iskur.gov.tr/medya/s0zhpsfw/ankara-kalkınma-ajansı-personel-alım-ilanı-11012027.pdf",
-    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2316148/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ankara-kalkinma-ajansi-personel-alim-ilani",
-    "Memurlar.net": "https://ilan.memurlar.net/ilan/87170/ankara-kalkinma-ajansi-2-personel-alacak.html"
+    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2316148/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ankara-kalkinma-ajansi-personel-alim-ilani"
    },
-   "count": 2,
-   "categories": [
-    "Kalkınma Ajansı"
-   ],
-   "memTitle": "Ankara Kalkınma Ajansı 2 Personel Alacak"
+   "count": 0
   },
   {
    "name": "KUZEY ANADOLU KALKINMA AJANSI",
@@ -6914,46 +6909,6 @@ window.feed={
    "scores": []
   },
   {
-   "name": "ER TANSA ERZURUM BÜYÜKŞEHİR BELEDİYESİ İNŞAAT TAAHHÜT OTOMOTİV PETROL ÜRÜNLERİ GIDA REKLAM VE ORGANİZASYON TİCARET SANAYİ ANONİM ŞİRKETİ (KASİYER, ŞARKÜTERİ ELEMANI, MANAV, MARKET ELEMANI, BEDEN İŞÇİSİ)",
-   "title": "Kurum Dışı Kamu İşçi Alımı",
-   "url": "https://iskur.gov.tr/medya/rzrlsgo4/ertansa.pdf",
-   "start": "",
-   "end": "2026-12-19",
-   "logo": "",
-   "cities": [
-    "Erzurum"
-   ],
-   "kind": "İşçi",
-   "sources": {
-    "İŞKUR": "https://iskur.gov.tr/medya/rzrlsgo4/ertansa.pdf"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "education": [],
-   "roles": [],
-   "scores": []
-  },
-  {
-   "name": "EJDER KAYAK MERKEZLERİ TURİZM İNŞAAT TAAHHÜT HAYVANCILIK DANIŞMANLIK ORGANİZASYON SANAYİ VE TİCARET ANONİM ŞİRKETİ (AŞÇI, ARAMA KURTARMA GÖREVLİSİ,GARSON, KAYAK KİRALAMA GÖREVLİSİ, TEMİZLİK GÖREVLİSİ)",
-   "title": "Kurum Dışı Kamu İşçi Alımı",
-   "url": "https://iskur.gov.tr/medya/rnhpjrev/ejder.pdf",
-   "start": "",
-   "end": "2026-12-19",
-   "logo": "",
-   "cities": [
-    "Erzurum"
-   ],
-   "kind": "İşçi",
-   "sources": {
-    "İŞKUR": "https://iskur.gov.tr/medya/rnhpjrev/ejder.pdf"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "education": [],
-   "roles": [],
-   "scores": []
-  },
-  {
    "name": "Uzundere Belediyesi Personel Limited Şirketi (Berber)",
    "title": "Kurum Dışı Kamu İşçi Alımı",
    "url": "https://iskur.gov.tr/medya/auddxq1z/uzundere-bel.pdf",
@@ -7682,26 +7637,6 @@ window.feed={
    "kind": "İşçi",
    "sources": {
     "İŞKUR": "https://iskur.gov.tr/medya/rcjhpn5u/1-argen.docx"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "education": [],
-   "roles": [],
-   "scores": []
-  },
-  {
-   "name": "Konya Yunak Belediyesi Personel Hizmetleri Ltd. Şti.",
-   "title": "Kurum Dışı Kamu İşçi Alımı",
-   "url": "https://iskur.gov.tr/medya/qvkblvcn/yunak-belediyesi-personel-hizmetleri-ltd-şti-kurum-dişi-kamu-işçi-alimi.pdf",
-   "start": "",
-   "end": "2026-12-19",
-   "logo": "",
-   "cities": [
-    "Konya"
-   ],
-   "kind": "İşçi",
-   "sources": {
-    "İŞKUR": "https://iskur.gov.tr/medya/qvkblvcn/yunak-belediyesi-personel-hizmetleri-ltd-şti-kurum-dişi-kamu-işçi-alimi.pdf"
    },
    "noKPSS": false,
    "count": 0,
@@ -10309,31 +10244,6 @@ window.feed={
   },
   {
    "name": "Memurlar.net",
-   "title": "Konya Yunak Belediyesi 1 İşçi Alacak",
-   "url": "https://ilan.memurlar.net/ilan/87287/konya-yunak-belediyesi-1-isci-alacak.html",
-   "start": "",
-   "end": "2026-12-22",
-   "logo": "",
-   "categories": [
-    "Daimi İşçi İlanları"
-   ],
-   "sources": {
-    "Memurlar.net": "https://ilan.memurlar.net/ilan/87287/konya-yunak-belediyesi-1-isci-alacak.html"
-   },
-   "noKPSS": false,
-   "count": 1,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": [],
-   "dateSources": {
-    "Memurlar.net": [
-     "2026-12-22"
-    ]
-   }
-  },
-  {
-   "name": "Memurlar.net",
    "title": "İstanbul Halk Ekmek 5 İşçi Alacak",
    "url": "https://ilan.memurlar.net/ilan/87253/istanbul-halk-ekmek-5-isci-alacak.html",
    "start": "",
@@ -10354,81 +10264,6 @@ window.feed={
    "dateSources": {
     "Memurlar.net": [
      "2026-12-21"
-    ]
-   }
-  },
-  {
-   "name": "Memurlar.net",
-   "title": "Denizli Büyükşehir Belediyesi 50 İşçi Alacak",
-   "url": "https://ilan.memurlar.net/ilan/87251/denizli-buyuksehir-belediyesi-50-isci-alacak.html",
-   "start": "",
-   "end": "2026-12-19",
-   "logo": "",
-   "categories": [
-    "Daimi İşçi İlanları"
-   ],
-   "sources": {
-    "Memurlar.net": "https://ilan.memurlar.net/ilan/87251/denizli-buyuksehir-belediyesi-50-isci-alacak.html"
-   },
-   "noKPSS": false,
-   "count": 50,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": [],
-   "dateSources": {
-    "Memurlar.net": [
-     "2026-12-19"
-    ]
-   }
-  },
-  {
-   "name": "Memurlar.net",
-   "title": "Burdur Alaryakıt Hizmetleri 3 İşçi Alacak",
-   "url": "https://ilan.memurlar.net/ilan/87247/burdur-alaryakit-hizmetleri-3-isci-alacak.html",
-   "start": "",
-   "end": "2026-12-19",
-   "logo": "",
-   "categories": [
-    "Daimi İşçi İlanları"
-   ],
-   "sources": {
-    "Memurlar.net": "https://ilan.memurlar.net/ilan/87247/burdur-alaryakit-hizmetleri-3-isci-alacak.html"
-   },
-   "noKPSS": false,
-   "count": 3,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": [],
-   "dateSources": {
-    "Memurlar.net": [
-     "2026-12-19"
-    ]
-   }
-  },
-  {
-   "name": "Memurlar.net",
-   "title": "Denizli Büyükşehir Belediyesi 50 İşçi Alacak",
-   "url": "https://ilan.memurlar.net/ilan/87183/denizli-buyuksehir-belediyesi-50-isci-alacak.html",
-   "start": "",
-   "end": "2026-12-19",
-   "logo": "",
-   "categories": [
-    "Daimi İşçi İlanları"
-   ],
-   "sources": {
-    "Memurlar.net": "https://ilan.memurlar.net/ilan/87183/denizli-buyuksehir-belediyesi-50-isci-alacak.html"
-   },
-   "noKPSS": false,
-   "count": 50,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": [],
-   "dateSources": {
-    "Memurlar.net": [
-     "2026-12-19"
     ]
    }
   },
@@ -10962,229 +10797,6 @@ window.feed={
    "notice": true
   },
   {
-   "name": "Memurlar.net",
-   "title": "Bursa Harmancık Belediyesi 3 İşçi Alacak",
-   "url": "https://ilan.memurlar.net/ilan/55225/bursa-harmancik-belediyesi-3-isci-alacak.html",
-   "start": "",
-   "end": "",
-   "logo": "",
-   "categories": [
-    "Daimi İşçi İlanları"
-   ],
-   "sources": {
-    "Memurlar.net": "https://ilan.memurlar.net/ilan/55225/bursa-harmancik-belediyesi-3-isci-alacak.html"
-   },
-   "noKPSS": false,
-   "count": 3,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": [],
-   "published": "2020-12-25",
-   "historical": true
-  },
-  {
-   "name": "Memurlar.net",
-   "title": "Aydın Koçarlı Belediyesi 7 İşçi Alacak",
-   "url": "https://ilan.memurlar.net/ilan/54862/aydin-kocarli-belediyesi-7-isci-alacak.html",
-   "start": "",
-   "end": "",
-   "logo": "",
-   "categories": [
-    "Daimi İşçi İlanları"
-   ],
-   "sources": {
-    "Memurlar.net": "https://ilan.memurlar.net/ilan/54862/aydin-kocarli-belediyesi-7-isci-alacak.html"
-   },
-   "noKPSS": false,
-   "count": 7,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": [],
-   "published": "2020-12-02",
-   "historical": true
-  },
-  {
-   "name": "Memurlar.net",
-   "title": "Antalya Felez Çevre Yönetim 1 İşçi Alacak",
-   "url": "https://ilan.memurlar.net/ilan/54707/antalya-felez-cevre-yonetim-1-isci-alacak.html",
-   "start": "",
-   "end": "",
-   "logo": "",
-   "categories": [
-    "Daimi İşçi İlanları"
-   ],
-   "sources": {
-    "Memurlar.net": "https://ilan.memurlar.net/ilan/54707/antalya-felez-cevre-yonetim-1-isci-alacak.html"
-   },
-   "noKPSS": false,
-   "count": 1,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": [],
-   "published": "2020-11-22",
-   "historical": true
-  },
-  {
-   "name": "Memurlar.net",
-   "title": "Aydın Koçarlı Menderes Turizm 2 İşçi Alacak",
-   "url": "https://ilan.memurlar.net/ilan/45764/aydin-kocarli-menderes-turizm-2-isci-alacak.html",
-   "start": "",
-   "end": "",
-   "logo": "",
-   "categories": [
-    "Daimi İşçi İlanları"
-   ],
-   "sources": {
-    "Memurlar.net": "https://ilan.memurlar.net/ilan/45764/aydin-kocarli-menderes-turizm-2-isci-alacak.html"
-   },
-   "noKPSS": false,
-   "count": 2,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": [],
-   "published": "2019-04-23",
-   "historical": true
-  },
-  {
-   "name": "Memurlar.net",
-   "title": "Afyonkarahisar ihsaniye İhsan Ören Taşımacılık Geçici 5 İşçi Alacak",
-   "url": "https://ilan.memurlar.net/ilan/48143/afyonkarahisar-ihsaniye-ihsan-oren-tasimacilik-gecici-5-isci-alacak.html",
-   "start": "",
-   "end": "",
-   "logo": "",
-   "categories": [
-    "Geçici İşçi İlanları"
-   ],
-   "sources": {
-    "Memurlar.net": "https://ilan.memurlar.net/ilan/48143/afyonkarahisar-ihsaniye-ihsan-oren-tasimacilik-gecici-5-isci-alacak.html"
-   },
-   "noKPSS": false,
-   "count": 5,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": [],
-   "published": "2019-09-10",
-   "historical": true
-  },
-  {
-   "name": "Memurlar.net",
-   "title": "Bursa Osmangazi Belediyesi 3 İşçi Alacak",
-   "url": "https://ilan.memurlar.net/ilan/46813/bursa-osmangazi-belediyesi-3-isci-alacak.html",
-   "start": "",
-   "end": "",
-   "logo": "",
-   "categories": [
-    "Geçici İşçi İlanları"
-   ],
-   "sources": {
-    "Memurlar.net": "https://ilan.memurlar.net/ilan/46813/bursa-osmangazi-belediyesi-3-isci-alacak.html"
-   },
-   "noKPSS": false,
-   "count": 3,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": [],
-   "published": "2019-06-27",
-   "historical": true
-  },
-  {
-   "name": "Memurlar.net",
-   "title": "Antalya Kaş Likya Turizm Geçici 76 İşçi Alacak",
-   "url": "https://ilan.memurlar.net/ilan/46209/antalya-kas-likya-turizm-gecici-76-isci-alacak.html",
-   "start": "",
-   "end": "",
-   "logo": "",
-   "categories": [
-    "Geçici İşçi İlanları"
-   ],
-   "sources": {
-    "Memurlar.net": "https://ilan.memurlar.net/ilan/46209/antalya-kas-likya-turizm-gecici-76-isci-alacak.html"
-   },
-   "noKPSS": false,
-   "count": 76,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": [],
-   "published": "2019-05-21",
-   "historical": true
-  },
-  {
-   "name": "Memurlar.net",
-   "title": "Muğla Dal-Bel Günübirlik Turizm Geçici 10 İşçi Alacak",
-   "url": "https://ilan.memurlar.net/ilan/46095/mugla-dal-bel-gunubirlik-turizm-gecici-10-isci-alacak.html",
-   "start": "",
-   "end": "",
-   "logo": "",
-   "categories": [
-    "Geçici İşçi İlanları"
-   ],
-   "sources": {
-    "Memurlar.net": "https://ilan.memurlar.net/ilan/46095/mugla-dal-bel-gunubirlik-turizm-gecici-10-isci-alacak.html"
-   },
-   "noKPSS": false,
-   "count": 10,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": [],
-   "published": "2019-05-15",
-   "historical": true
-  },
-  {
-   "name": "Memurlar.net",
-   "title": "Mevlana Kalkınma Ajansı 4 personel alacak",
-   "url": "https://ilan.memurlar.net/ilan/55469/mevlana-kalkinma-ajansi-4-personel-alacak.html",
-   "start": "",
-   "end": "",
-   "logo": "",
-   "categories": [
-    "Kalkınma Ajansı"
-   ],
-   "sources": {
-    "Memurlar.net": "https://ilan.memurlar.net/ilan/55469/mevlana-kalkinma-ajansi-4-personel-alacak.html"
-   },
-   "noKPSS": false,
-   "count": 4,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": [],
-   "portals": [
-    "e-Devlet"
-   ],
-   "published": "2020-12-30",
-   "historical": true
-  },
-  {
-   "name": "Memurlar.net",
-   "title": "Zonguldak Kilimli SYDV Geçici 2 İşçi Alacak",
-   "url": "https://ilan.memurlar.net/ilan/50532/zonguldak-kilimli-sydv-gecici-2-isci-alacak.html",
-   "start": "",
-   "end": "",
-   "logo": "",
-   "categories": [
-    "SYDV İlanları"
-   ],
-   "sources": {
-    "Memurlar.net": "https://ilan.memurlar.net/ilan/50532/zonguldak-kilimli-sydv-gecici-2-isci-alacak.html"
-   },
-   "noKPSS": false,
-   "count": 2,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": [],
-   "published": "2020-01-29",
-   "historical": true
-  },
-  {
    "name": "Necmettin Erbakan Üniversitesi Rektörlüğü",
    "title": "İptal veya düzeltme duyurusu",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4-9.pdf",
@@ -11568,6 +11180,229 @@ window.feed={
      "2026-01-20"
     ]
    }
+  },
+  {
+   "name": "Memurlar.net",
+   "title": "Bursa Harmancık Belediyesi 3 İşçi Alacak",
+   "url": "https://ilan.memurlar.net/ilan/55225/bursa-harmancik-belediyesi-3-isci-alacak.html",
+   "start": "",
+   "end": "",
+   "logo": "",
+   "categories": [
+    "Daimi İşçi İlanları"
+   ],
+   "sources": {
+    "Memurlar.net": "https://ilan.memurlar.net/ilan/55225/bursa-harmancik-belediyesi-3-isci-alacak.html"
+   },
+   "noKPSS": false,
+   "count": 3,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": [],
+   "published": "2020-12-25",
+   "historical": true
+  },
+  {
+   "name": "Memurlar.net",
+   "title": "Aydın Koçarlı Belediyesi 7 İşçi Alacak",
+   "url": "https://ilan.memurlar.net/ilan/54862/aydin-kocarli-belediyesi-7-isci-alacak.html",
+   "start": "",
+   "end": "",
+   "logo": "",
+   "categories": [
+    "Daimi İşçi İlanları"
+   ],
+   "sources": {
+    "Memurlar.net": "https://ilan.memurlar.net/ilan/54862/aydin-kocarli-belediyesi-7-isci-alacak.html"
+   },
+   "noKPSS": false,
+   "count": 7,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": [],
+   "published": "2020-12-02",
+   "historical": true
+  },
+  {
+   "name": "Memurlar.net",
+   "title": "Antalya Felez Çevre Yönetim 1 İşçi Alacak",
+   "url": "https://ilan.memurlar.net/ilan/54707/antalya-felez-cevre-yonetim-1-isci-alacak.html",
+   "start": "",
+   "end": "",
+   "logo": "",
+   "categories": [
+    "Daimi İşçi İlanları"
+   ],
+   "sources": {
+    "Memurlar.net": "https://ilan.memurlar.net/ilan/54707/antalya-felez-cevre-yonetim-1-isci-alacak.html"
+   },
+   "noKPSS": false,
+   "count": 1,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": [],
+   "published": "2020-11-22",
+   "historical": true
+  },
+  {
+   "name": "Memurlar.net",
+   "title": "Aydın Koçarlı Menderes Turizm 2 İşçi Alacak",
+   "url": "https://ilan.memurlar.net/ilan/45764/aydin-kocarli-menderes-turizm-2-isci-alacak.html",
+   "start": "",
+   "end": "",
+   "logo": "",
+   "categories": [
+    "Daimi İşçi İlanları"
+   ],
+   "sources": {
+    "Memurlar.net": "https://ilan.memurlar.net/ilan/45764/aydin-kocarli-menderes-turizm-2-isci-alacak.html"
+   },
+   "noKPSS": false,
+   "count": 2,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": [],
+   "published": "2019-04-23",
+   "historical": true
+  },
+  {
+   "name": "Memurlar.net",
+   "title": "Afyonkarahisar ihsaniye İhsan Ören Taşımacılık Geçici 5 İşçi Alacak",
+   "url": "https://ilan.memurlar.net/ilan/48143/afyonkarahisar-ihsaniye-ihsan-oren-tasimacilik-gecici-5-isci-alacak.html",
+   "start": "",
+   "end": "",
+   "logo": "",
+   "categories": [
+    "Geçici İşçi İlanları"
+   ],
+   "sources": {
+    "Memurlar.net": "https://ilan.memurlar.net/ilan/48143/afyonkarahisar-ihsaniye-ihsan-oren-tasimacilik-gecici-5-isci-alacak.html"
+   },
+   "noKPSS": false,
+   "count": 5,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": [],
+   "published": "2019-09-10",
+   "historical": true
+  },
+  {
+   "name": "Memurlar.net",
+   "title": "Bursa Osmangazi Belediyesi 3 İşçi Alacak",
+   "url": "https://ilan.memurlar.net/ilan/46813/bursa-osmangazi-belediyesi-3-isci-alacak.html",
+   "start": "",
+   "end": "",
+   "logo": "",
+   "categories": [
+    "Geçici İşçi İlanları"
+   ],
+   "sources": {
+    "Memurlar.net": "https://ilan.memurlar.net/ilan/46813/bursa-osmangazi-belediyesi-3-isci-alacak.html"
+   },
+   "noKPSS": false,
+   "count": 3,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": [],
+   "published": "2019-06-27",
+   "historical": true
+  },
+  {
+   "name": "Memurlar.net",
+   "title": "Antalya Kaş Likya Turizm Geçici 76 İşçi Alacak",
+   "url": "https://ilan.memurlar.net/ilan/46209/antalya-kas-likya-turizm-gecici-76-isci-alacak.html",
+   "start": "",
+   "end": "",
+   "logo": "",
+   "categories": [
+    "Geçici İşçi İlanları"
+   ],
+   "sources": {
+    "Memurlar.net": "https://ilan.memurlar.net/ilan/46209/antalya-kas-likya-turizm-gecici-76-isci-alacak.html"
+   },
+   "noKPSS": false,
+   "count": 76,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": [],
+   "published": "2019-05-21",
+   "historical": true
+  },
+  {
+   "name": "Memurlar.net",
+   "title": "Muğla Dal-Bel Günübirlik Turizm Geçici 10 İşçi Alacak",
+   "url": "https://ilan.memurlar.net/ilan/46095/mugla-dal-bel-gunubirlik-turizm-gecici-10-isci-alacak.html",
+   "start": "",
+   "end": "",
+   "logo": "",
+   "categories": [
+    "Geçici İşçi İlanları"
+   ],
+   "sources": {
+    "Memurlar.net": "https://ilan.memurlar.net/ilan/46095/mugla-dal-bel-gunubirlik-turizm-gecici-10-isci-alacak.html"
+   },
+   "noKPSS": false,
+   "count": 10,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": [],
+   "published": "2019-05-15",
+   "historical": true
+  },
+  {
+   "name": "Memurlar.net",
+   "title": "Mevlana Kalkınma Ajansı 4 personel alacak",
+   "url": "https://ilan.memurlar.net/ilan/55469/mevlana-kalkinma-ajansi-4-personel-alacak.html",
+   "start": "",
+   "end": "",
+   "logo": "",
+   "categories": [
+    "Kalkınma Ajansı"
+   ],
+   "sources": {
+    "Memurlar.net": "https://ilan.memurlar.net/ilan/55469/mevlana-kalkinma-ajansi-4-personel-alacak.html"
+   },
+   "noKPSS": false,
+   "count": 4,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": [],
+   "portals": [
+    "e-Devlet"
+   ],
+   "published": "2020-12-30",
+   "historical": true
+  },
+  {
+   "name": "Memurlar.net",
+   "title": "Zonguldak Kilimli SYDV Geçici 2 İşçi Alacak",
+   "url": "https://ilan.memurlar.net/ilan/50532/zonguldak-kilimli-sydv-gecici-2-isci-alacak.html",
+   "start": "",
+   "end": "",
+   "logo": "",
+   "categories": [
+    "SYDV İlanları"
+   ],
+   "sources": {
+    "Memurlar.net": "https://ilan.memurlar.net/ilan/50532/zonguldak-kilimli-sydv-gecici-2-isci-alacak.html"
+   },
+   "noKPSS": false,
+   "count": 2,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": [],
+   "published": "2020-01-29",
+   "historical": true
   }
  ],
  "status": {
@@ -11575,26 +11410,26 @@ window.feed={
    "url": "https://kamuilan.sbb.gov.tr/",
    "updated": "2026-12-19T15:24:52.449032+03:00",
    "count": 107,
-   "failed": false,
+   "failed": true,
    "partial": 0
   },
   "Kariyer Kapısı": {
    "url": "https://kariyerkapisi.gov.tr/isealim",
-   "updated": "2026-12-19T14:51:20.291079+03:00",
+   "updated": "2026-12-19T21:13:15.829658+03:00",
    "count": 53,
    "failed": false,
    "partial": 0
   },
   "İŞKUR": {
    "url": "https://iskur.gov.tr/ilanlar/",
-   "updated": "2026-12-19T14:53:00.446867+03:00",
-   "count": 145,
+   "updated": "2026-12-19T21:14:37.757341+03:00",
+   "count": 142,
    "failed": false,
    "partial": 0
   },
   "ÖSYM": {
    "url": "https://www.osym.gov.tr/",
-   "updated": "2026-12-19T14:53:00.446913+03:00",
+   "updated": "2026-12-19T21:14:37.757400+03:00",
    "count": 3,
    "failed": false,
    "partial": 0
@@ -11608,34 +11443,34 @@ window.feed={
   },
   "MSB": {
    "url": "https://personeltemin.msb.gov.tr/",
-   "updated": "2026-12-19T14:53:00.446944+03:00",
+   "updated": "2026-12-19T21:14:37.757439+03:00",
    "count": 3,
    "failed": false,
    "partial": 0
   },
   "İlan.gov.tr": {
    "url": "https://www.ilan.gov.tr/ilan/kategori/44/kamu-personel-alim-ve-sinavlari",
-   "updated": "2026-12-19T14:53:00.447024+03:00",
+   "updated": "2026-12-19T21:14:37.757541+03:00",
    "count": 142,
    "failed": false,
    "partial": 0
   },
   "Memurlar.net": {
    "url": "https://ilan.memurlar.net/",
-   "updated": "2026-12-19T14:53:00.447088+03:00",
-   "count": 124,
+   "updated": "2026-12-19T21:14:37.757630+03:00",
+   "count": 119,
    "failed": false,
    "categories": {
-    "4/B İlanları": 23,
+    "4/B İlanları": 22,
     "Akademik İlanlar (Devlet)": 21,
     "Akademik İlanlar (Vakıf)": 21,
     "Askeri İlanlar": 0,
-    "Daimi İşçi İlanları": 19,
+    "Daimi İşçi İlanları": 16,
     "Engelli İlanları": 1,
     "Eski Hükümlü": 1,
     "Geçici İşçi İlanları": 13,
     "Genel İlanlar": 0,
-    "Kalkınma Ajansı": 4,
+    "Kalkınma Ajansı": 3,
     "KPSS-A İlanları": 10,
     "KPSS-B İlanları": 12,
     "Mahalli İlanlar": 11,
@@ -11652,7 +11487,7 @@ window.feed={
   },
   "Resmî Gazete": {
    "url": "https://www.resmigazete.gov.tr/",
-   "updated": "2026-12-19T14:53:00.447118+03:00",
+   "updated": "2026-12-19T21:14:37.757672+03:00",
    "count": 45,
    "failed": false,
    "partial": 0
