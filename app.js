@@ -58,14 +58,12 @@ options('#education',jobs.flatMap(j=>j.education))
 const closing=j=>!j.expired&&!j.notice&&!j.warnings&&!j.positionDeadlines?.length&&j.end&&Date.parse(j.end)-Date.parse(today)<=3*86400000
 $('#summaryCount').textContent=Object.keys(feed.status).length+' kaynak · '+jobs.filter(j=>!j.expired).length+' kayıt'
 $('#checkTime').innerHTML=icon('clock')+'Son tarama · '+new Date(feed.updated).toLocaleString('tr',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Istanbul'})
-$('#town').innerHTML=icon('building')+'Belediyeler'
 function municipal(){
  if($('dialog').open)$('dialog').close()
  selectMode('all')
  $('#org').value='Belediye'
  render()
 }
-$('#town').onclick=municipal
 $('#mapOpen').innerHTML=icon('map')+'Harita'
 $('#follow').innerHTML=icon('save')+'<span>Kayıtlı aramalar</span>'
 $('#urgent').onclick=()=>selectMode(mode==='urgent'?'all':'urgent',true)
@@ -215,6 +213,14 @@ function jobSourceLinks(sources){
    .map(([name,url])=>link(name,url)).join('')
  return official||others?`<div class="job-sources" aria-label="İlan kaynakları">${official?'<div class="official-source">'+official+'</div>':''}${others}</div>`:''
 }
+function openSharedJob(){
+ const key=new URLSearchParams(location.hash.slice(1)).get('ilan')
+ if(!key)return
+ const job=jobs.find(j=>j.key===key)
+ jobBrowse=null
+ if(job)showJob(job)
+ else show('İlan bulunamadı','<p>Bu bağlantıdaki ilan mevcut listede bulunmuyor. İlanları aramaya devam edebilirsin.</p>')
+}
 $('#unavailableApplications').onclick=removeUnavailableApplication
 $('#list').onclick=async e=>{
  const card=e.target.closest('article')
@@ -252,6 +258,11 @@ function showJob(j){
  const fields=[['Başvuru metninde geçen portallar',j.portals||[]],['KPSS puan türleri',j.exams||[]],['Memurlar.net başlığı',j.memTitle?[j.memTitle]:[]],['Memurlar.net kategorileri',j.categories||[]],['Şehir',j.cities],['Unvan',j.roles],['Eğitim',j.education],['Metinde geçen KPSS alt puanları',j.scores]]
  show(pretty(j.name),`<p>${esc(j.title)}</p><div class="dates"><div>Başvuru başlangıcı<b>${j.start?date(j.start):'Belirtilmemiş'}</b></div><div>Son başvuru<b>${j.end?date(j.end):'Belirtilmemiş'}</b></div></div>
  ${jobSourceLinks(j.sources)}
+ <div class="share-job">
+  <button type="button" id="copyJobLink">Bağlantıyı kopyala</button>
+  <p id="jobLinkStatus" role="status"></p>
+  <input type="text" id="jobShareUrl" aria-label="İlan bağlantısı" readonly hidden>
+ </div>
  <button type="button" class="review-toggle" id="detailReview" aria-pressed="${isReviewed(j)}">${isReviewed(j)?'✓ Bakıldı':'Bakıldı işaretle'}</button>
  <p id="detailReviewMessage" role="status"></p>
  ${applicationControls(j)}
@@ -267,6 +278,24 @@ function showJob(j){
  ${j.warnings?'<p>Bu kurum için iptal veya düzeltme duyurusu var. Hangi kadroyu kapsadığını kontrol et.</p>'+Object.entries(j.warnings).map(([name,url])=>link(name,url)).join(''):''}
  <p>Şartlar kadroya göre değişir. Tarih, saat ve uygunluğunu kurumun duyurusundan doğrula. Kaynaklar otomatik eşleştirilir.</p>`,true)
  $('#editApplication').onclick=()=>editApplication(j)
+ const share=$('#copyJobLink'), shareStatus=$('#jobLinkStatus'), shareField=$('#jobShareUrl')
+ share.onclick=async()=>{
+   const url=new URL('./',location.href)
+   url.hash=new URLSearchParams({ilan:j.key}).toString()
+   try{
+     await navigator.clipboard.writeText(url.href)
+     if(!share.isConnected)return
+     shareField.hidden=true
+     shareStatus.textContent='Bağlantı kopyalandı.'
+   }catch{
+     if(!share.isConnected)return
+     shareStatus.textContent='Bağlantıyı aşağıdaki alandan kopyalayabilirsin.'
+     shareField.value=url.href
+     shareField.hidden=false
+     shareField.focus()
+     shareField.select()
+   }
+ }
  const button=$('#detailReview')
  button.onclick=async()=>{
    button.disabled=true
@@ -454,4 +483,6 @@ if(location.protocol!=='file:')setInterval(async()=>{
 
 
 setupReviews()
+openSharedJob()
+window.addEventListener('hashchange',openSharedJob)
 

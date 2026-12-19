@@ -33,7 +33,9 @@ h2{font-size:20px;margin:0;line-height:1.25}h3{margin:0;font-size:17px;line-heig
 #toggle[aria-expanded=true]{background:#e0f1eb;border-color:#93bcb1;color:#075e4d}
 select,#criteria input:not([type=checkbox]){border:1px solid var(--line);background:white;border-radius:8px;padding:8px 10px;min-width:0}
 #advanced{border:1px solid var(--line);background:white;border-radius:12px;padding:16px;margin-bottom:16px}
-#criteria{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin-top:12px}
+#criteria,.source-filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin-top:12px}
+.extra-filters{margin-top:12px;border-top:1px solid var(--line);padding-top:10px}
+.extra-filters summary{cursor:pointer;font-weight:600;color:var(--accent)}
 #filters h4{margin:13px 0 5px}#filters label{display:inline-flex;align-items:center;gap:4px;margin:3px 12px 6px 0}
 #filters label span{color:var(--muted);font-size:12px}
 #advanced .tools{margin-top:12px}#noScore{align-self:center}
@@ -74,6 +76,10 @@ dialog.job-detail[open]{display:flex;flex-direction:column;height:min(690px,calc
 .official-source{width:100%}
 #detail .job-sources a{display:inline-flex;align-items:center;gap:5px;min-height:44px;padding:6px 10px;border:1px solid var(--line);border-radius:8px}
 #detail .official-source a{background:var(--accent);border-color:var(--accent);color:white;font-weight:650}
+.share-job{margin:10px 0}
+.share-job button{min-height:44px}
+#jobLinkStatus:empty{display:none}
+#jobShareUrl{width:100%;padding:8px;border:1px solid var(--line);border-radius:8px}
 .review-login label{display:grid;gap:4px;margin:8px 0}.review-login input{width:100%;padding:8px;border:1px solid var(--line);border-radius:8px}
 #atlas{display:block;width:100%;height:auto}#atlas path{fill:#dee7ea;stroke:white;stroke-width:1;cursor:pointer}#atlas path.has{fill:#80bbae}#atlas path:hover,#atlas path:focus,#atlas path.chosen{fill:#087965}
 .visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
@@ -85,7 +91,7 @@ dialog.job-detail[open]{display:flex;flex-direction:column;height:min(690px,calc
  .filter-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;gap:5px}
  .filter-actions button{padding-inline:4px}
  .filter-actions svg,.resultbar button svg{width:14px;height:14px}
- #criteria{grid-template-columns:repeat(2,minmax(0,1fr))}#criteria>*{width:100%}
+ #criteria,.source-filters{grid-template-columns:repeat(2,minmax(0,1fr))}#criteria>*,.source-filters>*{width:100%}
  .tools button,.tools select{font-size:12px;padding:6px 8px}article{gap:8px;padding:10px}article img,.emblem{width:30px;height:30px}.info h3{font-size:15px}
  .filter-actions button,.resultbar .tools button,.resultbar .tools select{min-height:44px;font-size:13px}
  .resultbar .tools{width:100%;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:6px}
@@ -131,16 +137,21 @@ dialog.job-detail[open]{display:flex;flex-direction:column;height:min(690px,calc
  <aside id="advanced" hidden>
   <div class="row"><h2>Diğer filtreler</h2><button id="clear">Temizle</button></div>
   <div id="criteria">
-   <select id="org" aria-label="Kurum türü"><option value="">Tüm kurum türleri</option></select>
-   <select id="src" aria-label="Kaynak"><option value="">Tüm kaynaklar</option></select>
-   <select id="memcat" aria-label="Memurlar.net kategorisi" hidden><option value="">Tüm kategoriler</option></select>
    <select id="education" aria-label="Eğitim"><option value="">Eğitim düzeyi</option></select>
-   <input id="score" type="number" min="0" max="100" placeholder="KPSS puanım" aria-label="KPSS puanım">
    <input id="profession" type="search" placeholder="Meslek veya unvan" aria-label="Meslek veya unvan">
+   <input id="score" type="number" min="0" max="100" placeholder="KPSS puanım" aria-label="KPSS puanım">
    <label id="noScore"><input id="noKPSS" type="checkbox">KPSS’siz alımlar</label>
+   <select id="org" aria-label="Kurum türü"><option value="">Tüm kurum türleri</option></select>
   </div>
-  <p class="filter-note">KPSS, şehir ve eğitim bilgileri ilanda belirtilen verilere dayanır. Bir ilanda birden fazla kadro varsa koşulları ilan detayından kontrol et.</p><div id="filters"></div>
-  <div class="tools"><button id="town">Belediyeler</button></div>
+  <p class="filter-note">KPSS, şehir ve eğitim bilgileri ilanda belirtilen verilere dayanır. Bir ilanda birden fazla kadro varsa koşulları ilan detayından kontrol et.</p>
+  <details class="extra-filters">
+   <summary>Kaynak ve ilan durumu</summary>
+   <div class="source-filters">
+    <select id="src" aria-label="Kaynak"><option value="">Tüm kaynaklar</option></select>
+    <select id="memcat" aria-label="Memurlar.net kategorisi" hidden><option value="">Tüm kategoriler</option></select>
+   </div>
+   <div id="filters"></div>
+  </details>
  </aside>
  <div class="row resultbar">
   <h2 id="heading" tabindex="-1"></h2>
