@@ -45,8 +45,8 @@ function prepare(j,i){
  const org=(n+' '+t).includes('belediye')?'Belediye':n.includes('universite')?'Üniversite':n.includes('bakanli')?'Bakanlık':'Diğer kurumlar'
  const short=j.title.replace(j.name,'').trim().replace(/^\d+\s*/,'').replace(/\s*(?:ALACAK|ALICAK|ALINACAK)(?:TIR)?\.?$/i,'').trim()
  const role=j.sources.SBB?pretty(short||'Personel')+(/alimi|temini|ilani/.test(norm(short))?'':' Alımı'):j.title
- const expired=!!j.historical||!!j.end&&j.end<today
- const status=j.historical?'Eski duyuru':expired?'Süresi doldu':j.notice?'Duyuru':j.positionDeadlines?.length?'Kadroya göre tarih':j.dateSources&&!j.end?'Tarihler farklı':j.warnings?'Duyuruyu kontrol et':!j.end?'Tarih belirsiz':j.start>today?'Yakında başlayacak':!j.start?'Başlangıç belirsiz':'Başvuruya açık'
+ const expired=!!j.cancellation||!!j.historical||!!j.end&&j.end<today
+ const status=j.cancellation?'İptal edildi':j.historical?'Eski duyuru':expired?'Süresi doldu':j.notice?'Duyuru':j.positionDeadlines?.length?'Kadroya göre tarih':j.dateSources&&!j.end?'Tarihler farklı':j.warnings?'Duyuruyu kontrol et':!j.end?'Tarih belirsiz':j.start>today?'Yakında başlayacak':!j.start?'Başlangıç belirsiz':'Başvuruya açık'
  return {...j,i,type,org,role,status,expired,publishedOn:publicationDate(j),key:identity(j),search:searchTokens([n,t,type,j.memTitle||'',...(j.categories||[]),...j.roles,...(j.exams||[]),...j.cities,...Object.keys(j.sources)].join(' ')).join(' ')}
 }
 const jobs=feed.jobs.map(prepare)
@@ -400,6 +400,7 @@ function showJob(j){
  <button type="button" class="review-toggle" id="detailReview" aria-pressed="${isReviewed(j)}">${isReviewed(j)?'✓ Bakıldı':'Bakıldı işaretle'}</button>
  <p id="detailReviewMessage" role="status"></p>
  ${applicationControls(j)}
+ ${j.cancellation?link('Resmî iptal duyurusunu aç',j.cancellation):''}
  ${j.historical?'<p>Bu duyuru '+date(j.published)+' tarihinde yayımlandı. Son tarih doğrulanamadığı ve yayın üzerinden bir yıldan fazla geçtiği için arşivde.</p>':''}
  ${j.rules?.length?'<h4>Kadrolara göre koşullar</h4><ul class="rules">'+j.rules.map(([role,education,tests])=>'<li><b>'+esc(role)+'</b><span>'+esc([...education,...tests].join(' · '))+'</span></li>').join('')+'</ul>':''}
  ${j.positionDeadlines?.length?'<p><b>Kadroya göre son başvuru tarihleri</b><br>'+j.positionDeadlines.map(date).join(' · ')+'</p>':''}
@@ -603,7 +604,7 @@ if(location.protocol!=='file:')setInterval(async()=>{
  const data=JSON.parse((await response.text()).replace(/^window.feed=/,''))
  if(data.updated===last)return
  last=data.updated
- const added=data.jobs.filter(j=>!j.historical&&(!j.end||j.end>=today)&&!announced.has(identity(j))&&interested(prepare(j,0)))
+ const added=data.jobs.filter(j=>!j.cancellation&&!j.historical&&(!j.end||j.end>=today)&&!announced.has(identity(j))&&interested(prepare(j,0)))
  for(const job of added)announced.add(identity(job))
  $('#news').hidden=false
  $('#news').textContent=added.length?added.length+' yeni ilan · Yenile':'Liste güncellendi · Yenile'

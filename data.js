@@ -1,5 +1,5 @@
 window.feed={
- "updated": "2026-12-20T11:12:11.708239+03:00",
+ "updated": "2026-12-20T11:21:02.874415+03:00",
  "jobs": [
   {
    "name": "EMNİYET GENEL MÜDÜRLÜĞÜ",
@@ -64,14 +64,21 @@ window.feed={
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/599.png",
    "sources": {
     "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=bcHIKtD0NNkwPfHfZpfmitAvyY2jdwoQmwkozWv7XLiqTxGx8eNHpMVWt%2f4Dd910a%2fs2wUA96vUC8ThEbM7VUQnsIsy%2fWHdNrK6SfFHRmsElTodyXzo6liGu%2bo%2bTf9e8",
-    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2330431/kamu-akademik-personel-akademik-personel-alimlari-erzincan-universitesi-rektorlugu-ogretim-uyesi-alim-ilani"
+    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2330431/kamu-akademik-personel-akademik-personel-alimlari-erzincan-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+    "Memurlar.net": "https://www.memurlar.net/ilan/87283/erzincan-binali-yildirim-universitesi-ogretim-uyesi-alim-ilani.html",
+    "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-6.pdf"
    },
    "noKPSS": false,
    "count": 18,
    "cities": [],
    "education": [],
    "roles": [],
-   "scores": []
+   "scores": [],
+   "deadlineEvidence": "https://personelbasvuru.ebyu.edu.tr/",
+   "categories": [
+    "Akademik İlanlar (Devlet)"
+   ],
+   "memTitle": "Erzincan Binali Yıldırım Üniversitesi Öğretim Üyesi Alım İlanı"
   },
   {
    "name": "GAZİANTEP ÜNİVERSİTESİ",
@@ -82,14 +89,21 @@ window.feed={
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/468.png",
    "sources": {
     "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=K%2fJxJOD4Z8LQTmNKrwOOPU%2fcBic0%2bjTV9soaPLrqdJ0R6qc0PidkZhY8r1469kltAbfSYLp7POwSdYyjgopEjhpNgjNOAfbiuF6kpxpqN%2fv3uoQq%2fJnUcMAOndaFDuAA",
-    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2330438/kamu-akademik-personel-akademik-personel-alimlari-gaziantep-universitesi-rektorlugu-ogretim-uyesi-alim-ilani"
+    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2330438/kamu-akademik-personel-akademik-personel-alimlari-gaziantep-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+    "Memurlar.net": "https://www.memurlar.net/ilan/87280/gaziantep-universitesi-ogretim-uyesi-alim-ilani.html",
+    "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-14.pdf"
    },
    "noKPSS": false,
    "count": 40,
    "cities": [],
    "education": [],
    "roles": [],
-   "scores": []
+   "scores": [],
+   "deadlineEvidence": "https://www.gaziantep.edu.tr/duyuru_detay.php?duyuru_ID=51633",
+   "categories": [
+    "Akademik İlanlar (Devlet)"
+   ],
+   "memTitle": "Gaziantep Üniversitesi Öğretim Üyesi Alım İlanı"
   },
   {
    "name": "İZMİR YÜKSEK TEKNOLOJİ ENSTİTÜSÜ",
@@ -3820,11 +3834,7 @@ window.feed={
    "categories": [
     "Mahalli İlanlar"
    ],
-   "memTitle": "Bozköy Belediyesi 1 Zabıta Memuru Alacak",
-   "warnings": {
-    "İTFAİYE ERİ ALIMI İPTAL İLANI": "https://yerelyonetimler.csb.gov.tr/nigde-ili-bozkoy-belediye-baskanligina-ilk-defa-atanmak-uzere-itfaiye-eri-alimi-iptal-ilani-duyuru-479455",
-    "İptal İlanı (Bozköy Belediye Başkanlığı)": "https://www.ilan.gov.tr/ilan/2305858/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-iptal-ilani-bozkoy-belediye-baskanligi-"
-   }
+   "memTitle": "Bozköy Belediyesi 1 Zabıta Memuru Alacak"
   },
   {
    "name": "KÜLTÜR VE TURİZM BAKANLIĞI",
@@ -4977,27 +4987,6 @@ window.feed={
    ]
   },
   {
-   "name": "BOZKÖY BELEDİYE BAŞKANLIĞI",
-   "title": "1 İTFAİYE ERİ ALACAK",
-   "start": "2026-12-21",
-   "end": "2026-12-23",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=uICaplEnqikcE1YnSnfXIMr%2bfzKDG532QzJ5pX3wcbxNI66Ywef26%2bXEetvq9p9GG7MkCXveaVrCqORWwCZRwfaT5KF0KnK8SWcAPNPVe98jbwBDs4AKlNvk7S0vAN1%2f",
-   "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/BEL2.png",
-   "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=uICaplEnqikcE1YnSnfXIMr%2bfzKDG532QzJ5pX3wcbxNI66Ywef26%2bXEetvq9p9GG7MkCXveaVrCqORWwCZRwfaT5KF0KnK8SWcAPNPVe98jbwBDs4AKlNvk7S0vAN1%2f"
-   },
-   "noKPSS": false,
-   "count": 1,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": [],
-   "warnings": {
-    "İTFAİYE ERİ ALIMI İPTAL İLANI": "https://yerelyonetimler.csb.gov.tr/nigde-ili-bozkoy-belediye-baskanligina-ilk-defa-atanmak-uzere-itfaiye-eri-alimi-iptal-ilani-duyuru-479455",
-    "İptal İlanı (Bozköy Belediye Başkanlığı)": "https://www.ilan.gov.tr/ilan/2305858/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-iptal-ilani-bozkoy-belediye-baskanligi-"
-   }
-  },
-  {
    "name": "AKSEKİ BELEDİYE BAŞKANLIĞI",
    "title": "1 MEMUR ALACAK",
    "start": "2026-12-21",
@@ -5080,7 +5069,7 @@ window.feed={
     "Mon, 14 Dec 2026 09:00:00 +0300",
     "TÜRK İŞBİRLİĞİ VE KOORDİNASYON AJANSI BAŞKANLIĞI (TİKA) - SÖZLEŞMELİ ALAN UZMANI ALIM İLANI"
    ],
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "portals": [
     "Kariyer Kapısı",
     "e-Devlet"
@@ -5148,7 +5137,6 @@ window.feed={
     "Lisans"
    ],
    "scores": [],
-   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=976153f5-4389-4e48-bbc9-15e646572b48",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2322615/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-turk-isbirligi-ve-koordinasyon-ajansi-baskanligi-sozlesmeli-alan-uzmani-alim-ilani"
@@ -5167,7 +5155,7 @@ window.feed={
     "Thu, 17 Dec 2026 17:10:00 +0300",
     "ELEKTRİK ÜRETİM ANONİM ŞİRKETİ GENEL MÜDÜRLÜĞÜ - ELEKTRİK ÜRETİM ANONİM ŞİRKETİ GENEL MÜDÜRLÜĞÜ - SÖZLEŞMELİ PERSONEL ALIMI"
    ],
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "vacancies": [],
    "noKPSS": false,
    "rules": [],
@@ -5175,7 +5163,6 @@ window.feed={
    "cities": [],
    "education": [],
    "scores": [],
-   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=05df4018-1e84-446c-a0b1-df574f8647f1"
    },
@@ -5193,7 +5180,7 @@ window.feed={
     "Fri, 18 Dec 2026 12:09:00 +0300",
     "NEVŞEHİR HACI BEKTAŞ VELİ ÜNİVERSİTESİ REKTÖRLÜĞÜ - ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU (SÖZLEŞMELİ PERSONEL ALIMI )"
    ],
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "vacancies": [],
    "noKPSS": false,
    "rules": [],
@@ -5201,7 +5188,6 @@ window.feed={
    "cities": [],
    "education": [],
    "scores": [],
-   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=68b4a31f-65fc-48cc-bd15-eef8ff700446"
    },
@@ -5219,7 +5205,7 @@ window.feed={
     "Thu, 17 Dec 2026 10:00:00 +0300",
     "TÜRKİYE İSTATİSTİK KURUMU (TÜİK) - TÜRKİYE İSTATİSTİK KURUMU BAŞKANLIĞI – ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU"
    ],
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "vacancies": [],
    "noKPSS": false,
    "rules": [],
@@ -5227,7 +5213,6 @@ window.feed={
    "cities": [],
    "education": [],
    "scores": [],
-   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=6fd982a6-5939-4288-890d-804a87695cba"
    },
@@ -5245,7 +5230,7 @@ window.feed={
     "Thu, 17 Dec 2026 16:30:00 +0300",
     "BİNGÖL ÜNİVERSİTESİ REKTÖRLÜĞÜ - ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU"
    ],
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "vacancies": [],
    "noKPSS": false,
    "rules": [],
@@ -5253,7 +5238,6 @@ window.feed={
    "cities": [],
    "education": [],
    "scores": [],
-   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=78c6412a-1faa-4e44-bfe7-d767ae715f85"
    },
@@ -5271,7 +5255,7 @@ window.feed={
     "Thu, 17 Dec 2026 14:45:00 +0300",
     "ET VE SÜT KURUMU GENEL MÜDÜRLÜĞÜ - ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU"
    ],
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "vacancies": [],
    "noKPSS": false,
    "rules": [],
@@ -5279,7 +5263,6 @@ window.feed={
    "cities": [],
    "education": [],
    "scores": [],
-   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=792f9c98-5650-4999-aa3d-b6505ed2e8b5"
    },
@@ -5297,7 +5280,7 @@ window.feed={
     "Thu, 17 Dec 2026 16:00:00 +0300",
     "İNÖNÜ ÜNİVERSİTESİ REKTÖRLÜĞÜ - ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU (2026-02)"
    ],
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "vacancies": [],
    "noKPSS": false,
    "rules": [],
@@ -5305,7 +5288,6 @@ window.feed={
    "cities": [],
    "education": [],
    "scores": [],
-   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=850b21c2-6881-4ecb-bb15-eac61d3e1c15"
    },
@@ -5323,7 +5305,7 @@ window.feed={
     "Thu, 17 Dec 2026 10:00:00 +0300",
     "GÜMÜŞHANE ÜNİVERSİTESİ REKTÖRLÜĞÜ - ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU (SÖZLEŞMELİ PERSONEL ALIMI )"
    ],
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "vacancies": [],
    "noKPSS": false,
    "rules": [],
@@ -5331,7 +5313,6 @@ window.feed={
    "cities": [],
    "education": [],
    "scores": [],
-   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=8949b5ba-6f26-4db5-add9-926544b07209"
    },
@@ -5349,7 +5330,7 @@ window.feed={
     "Thu, 17 Dec 2026 10:00:00 +0300",
     "DEVLET HAVA MEYDANLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ - ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU (KPSS-2026/2)"
    ],
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "vacancies": [],
    "noKPSS": false,
    "rules": [],
@@ -5357,7 +5338,6 @@ window.feed={
    "cities": [],
    "education": [],
    "scores": [],
-   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=97f45197-86c1-4dad-9c4a-b6a11663a76a"
    },
@@ -5375,7 +5355,7 @@ window.feed={
     "Thu, 17 Dec 2026 10:00:00 +0300",
     "AĞRI İBRAHİM ÇEÇEN ÜNİVERSİTESİ REKTÖRLÜĞÜ - ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU"
    ],
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "vacancies": [],
    "noKPSS": false,
    "rules": [],
@@ -5383,7 +5363,6 @@ window.feed={
    "cities": [],
    "education": [],
    "scores": [],
-   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=a67b7a23-97ed-4db8-bba5-0b9924869e60"
    },
@@ -5401,7 +5380,7 @@ window.feed={
     "Thu, 17 Dec 2026 14:45:00 +0300",
     "KIRŞEHİR AHİ EVRAN ÜNİVERSİTESİ REKTÖRLÜĞÜ - ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU (SÖZLEŞMELİ PERSONEL ALIMI )"
    ],
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "vacancies": [],
    "noKPSS": false,
    "rules": [],
@@ -5409,7 +5388,6 @@ window.feed={
    "cities": [],
    "education": [],
    "scores": [],
-   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=dd1fa202-73fb-44d1-a821-be81544f05a9"
    },
@@ -5427,7 +5405,7 @@ window.feed={
     "Thu, 17 Dec 2026 15:30:00 +0300",
     "SAĞLIK BAKANLIĞI - SAĞLIK BAKANLIĞI - TÜRKİYE HUDUT VE SAHİLLER SAĞLIK GENEL MÜDÜRLÜĞÜ 2026/2 ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU"
    ],
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "portals": [
     "ÖSYM AİS"
    ],
@@ -5438,7 +5416,6 @@ window.feed={
    "cities": [],
    "education": [],
    "scores": [],
-   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=e90603ef-c6ca-40df-b139-392a9868c134"
    },
@@ -5456,7 +5433,7 @@ window.feed={
     "Wed, 02 Dec 2026 09:00:00 +0300",
     "YURTDIŞI TÜRKLER VE AKRABA TOPLULUKLAR BAŞKANLIĞI - ALAN UZMANI ALIM İLANI 2026"
    ],
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "portals": [
     "Kariyer Kapısı",
     "e-Devlet"
@@ -5490,7 +5467,6 @@ window.feed={
     "Lise"
    ],
    "scores": [],
-   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=69b5a525-b69a-4bc9-ae9e-a92c05fc3e9c"
    },
@@ -5508,7 +5484,7 @@ window.feed={
     "Thu, 26 Nov 2026 00:01:00 +0300",
     "TÜRKİYE SU ENSTİTÜSÜ BAŞKANLIĞI - SÖZLEŞMELİ PERSONEL ALIM İLANI - BİLGİSAYAR MÜHENDİSİ (İSTANBUL)"
    ],
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "portals": [
     "Kariyer Kapısı",
     "e-Devlet"
@@ -5548,7 +5524,6 @@ window.feed={
    "scores": [
     70
    ],
-   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=0e649e12-a1b8-4d2f-a855-540f983ac98e",
     "İŞKUR": "https://iskur.gov.tr/medya/nj5hnvh5/tuerkiye-su-enstituesue-başkanlığı-soezleşmeli-personel-alım-ilanı-26122026.pdf",
@@ -5568,7 +5543,7 @@ window.feed={
     "Mon, 14 Dec 2026 10:00:00 +0300",
     "TARIM VE ORMAN BAKANLIĞI - DOĞA KORUMA VE MİLLİ PARKLAR GENEL MÜDÜRLÜĞÜ SÖZLEŞMELİ BİLİŞİM PERSONELİ ALIM İLANI"
    ],
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "portals": [
     "Kariyer Kapısı",
     "e-Devlet"
@@ -5626,7 +5601,6 @@ window.feed={
    "cities": [],
    "education": [],
    "scores": [],
-   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=5136b022-b233-438f-bba7-6bcfa2c22b13"
    },
@@ -5644,7 +5618,7 @@ window.feed={
     "Mon, 21 Dec 2026 14:00:00 +0300",
     "NÜKLEER DÜZENLEME KURUMU BAŞKANLIĞI - NÜKLEER DÜZENLEME KURUMU PERSONEL ALIMI GİRİŞ SINAVI İLANI"
    ],
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "portals": [
     "Kariyer Kapısı",
     "e-Devlet"
@@ -5678,7 +5652,6 @@ window.feed={
    "scores": [
     70
    ],
-   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=378b8c4b-4957-4880-98fb-008725c4f164"
    },
@@ -5696,7 +5669,7 @@ window.feed={
     "Mon, 28 Dec 2026 08:30:00 +0300",
     "HAZİNE VE MALİYE BAKANLIĞI - STAJYER MUHASEBAT KONTROLÖRLÜĞÜ GİRİŞ SINAVI"
    ],
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "portals": [
     "Kariyer Kapısı",
     "e-Devlet"
@@ -5735,7 +5708,6 @@ window.feed={
    "scores": [
     80
    ],
-   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=28d3c018-8533-4786-914c-4566328ad160"
    },
@@ -5753,7 +5725,7 @@ window.feed={
     "Fri, 25 Dec 2026 08:00:00 +0300",
     "ANKARA KALKINMA AJANSI - Personel Alımı"
    ],
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "portals": [
     "Kariyer Kapısı",
     "e-Devlet"
@@ -5798,7 +5770,6 @@ window.feed={
     "Lisans"
    ],
    "scores": [],
-   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=7022fcd3-a485-44ee-ab68-bb56896925a1",
     "İŞKUR": "https://iskur.gov.tr/medya/s0zhpsfw/ankara-kalkınma-ajansı-personel-alım-ilanı-11012027.pdf",
@@ -5818,7 +5789,7 @@ window.feed={
     "Thu, 24 Dec 2026 00:01:00 +0300",
     "KUZEY ANADOLU KALKINMA AJANSI - KUZEY ANADOLU KALKINMA AJANSI - 4 UZMAN PERSONEL ALIMI"
    ],
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "portals": [
     "Kariyer Kapısı",
     "e-Devlet"
@@ -5874,7 +5845,6 @@ window.feed={
     "Lisans"
    ],
    "scores": [],
-   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=4090b0da-b407-421a-945e-53d9400f3571",
     "İŞKUR": "https://iskur.gov.tr/medya/wxucj2fs/kuzey-anadolu-kalkınma-ajansı-personel-alım-ilanı-14012027-kastamonu.pdf",
@@ -5894,7 +5864,7 @@ window.feed={
     "Wed, 06 Jan 2027 00:01:00 +0300",
     "İPEKYOLU KALKINMA AJANSI (İKA) - İPEKYOLU KALKINMA AJANSI-PERSONEL ALIM İLANI"
    ],
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "portals": [
     "Kariyer Kapısı",
     "e-Devlet"
@@ -5943,7 +5913,6 @@ window.feed={
     70,
     80
    ],
-   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=6feffd44-bc2b-44ce-99d3-a71e39292cb4",
     "İŞKUR": "https://iskur.gov.tr/medya/iwllcje5/ipekyolu-kalkınma-ajansı-personel-alım-ilanı-20012027.pdf",
@@ -5969,7 +5938,7 @@ window.feed={
     "Tue, 01 Dec 2026 00:01:00 +0300",
     "SERMAYE PİYASASI KURULU BAŞKANLIĞI - YETİŞTİRİLMEK AMACIYLA 2027 YILINDA YURT DIŞINA GÖNDERİLECEK SPK PERSONELİ DUYURUSU"
    ],
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "portals": [
     "Kariyer Kapısı",
     "e-Devlet"
@@ -5999,7 +5968,6 @@ window.feed={
    "cities": [],
    "education": [],
    "scores": [],
-   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=9d784f37-317c-4daf-82c0-bbc483288d9f"
    },
@@ -9370,35 +9338,6 @@ window.feed={
    "scores": []
   },
   {
-   "name": "BOZKÖY BELEDİYE BŞK.",
-   "title": "Bozköy Belediye Başkanlığı Personel Alım İlanı",
-   "url": "https://www.ilan.gov.tr/ilan/2283096/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bozkoy-belediye-baskanligi-personel-alim-ilani",
-   "start": "2026-12-21",
-   "end": "2026-12-23",
-   "logo": "",
-   "sources": {
-    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2283096/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bozkoy-belediye-baskanligi-personel-alim-ilani"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": [],
-   "warnings": {
-    "İTFAİYE ERİ ALIMI İPTAL İLANI": "https://yerelyonetimler.csb.gov.tr/nigde-ili-bozkoy-belediye-baskanligina-ilk-defa-atanmak-uzere-itfaiye-eri-alimi-iptal-ilani-duyuru-479455",
-    "İptal İlanı (Bozköy Belediye Başkanlığı)": "https://www.ilan.gov.tr/ilan/2305858/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-iptal-ilani-bozkoy-belediye-baskanligi-"
-   },
-   "dateSources": {
-    "İlan.gov.tr": [
-     "2026-12-23"
-    ]
-   },
-   "portals": [
-    "e-Devlet"
-   ]
-  },
-  {
    "name": "Memurlar.net",
    "title": "Tunceli Gemişgezek Belediyesi 2 İşçi Alacak",
    "url": "https://www.memurlar.net/ilan/87299/tunceli-gemisgezek-belediyesi-2-isci-alacak.html",
@@ -9442,27 +9381,6 @@ window.feed={
   },
   {
    "name": "Memurlar.net",
-   "title": "Erzincan Binali Yıldırım Üniversitesi Öğretim Üyesi Alım İlanı",
-   "url": "https://www.memurlar.net/ilan/87283/erzincan-binali-yildirim-universitesi-ogretim-uyesi-alim-ilani.html",
-   "start": "",
-   "end": "2027-01-01",
-   "logo": "",
-   "published": "2026-12-18",
-   "categories": [
-    "Akademik İlanlar (Devlet)"
-   ],
-   "sources": {
-    "Memurlar.net": "https://www.memurlar.net/ilan/87283/erzincan-binali-yildirim-universitesi-ogretim-uyesi-alim-ilani.html"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": []
-  },
-  {
-   "name": "Memurlar.net",
    "title": "Bursa Teknik Üniversitesi Öğretim Üyesi Alım İlanı",
    "url": "https://www.memurlar.net/ilan/87281/bursa-teknik-universitesi-ogretim-uyesi-alim-ilani.html",
    "start": "",
@@ -9474,27 +9392,6 @@ window.feed={
    ],
    "sources": {
     "Memurlar.net": "https://www.memurlar.net/ilan/87281/bursa-teknik-universitesi-ogretim-uyesi-alim-ilani.html"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": []
-  },
-  {
-   "name": "Memurlar.net",
-   "title": "Gaziantep Üniversitesi Öğretim Üyesi Alım İlanı",
-   "url": "https://www.memurlar.net/ilan/87280/gaziantep-universitesi-ogretim-uyesi-alim-ilani.html",
-   "start": "",
-   "end": "2027-01-01",
-   "logo": "",
-   "published": "2026-12-18",
-   "categories": [
-    "Akademik İlanlar (Devlet)"
-   ],
-   "sources": {
-    "Memurlar.net": "https://www.memurlar.net/ilan/87280/gaziantep-universitesi-ogretim-uyesi-alim-ilani.html"
    },
    "noKPSS": false,
    "count": 0,
@@ -9582,27 +9479,6 @@ window.feed={
    },
    "noKPSS": false,
    "count": 3,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": []
-  },
-  {
-   "name": "Memurlar.net",
-   "title": "Bozköy Belediyesi 1 İrfaiye Eri Alacak",
-   "url": "https://www.memurlar.net/ilan/86913/bozkoy-belediyesi-1-irfaiye-eri-alacak.html",
-   "start": "",
-   "end": "2026-12-23",
-   "logo": "",
-   "published": "2026-11-06",
-   "categories": [
-    "Mahalli İlanlar"
-   ],
-   "sources": {
-    "Memurlar.net": "https://www.memurlar.net/ilan/86913/bozkoy-belediyesi-1-irfaiye-eri-alacak.html"
-   },
-   "noKPSS": false,
-   "count": 1,
    "cities": [],
    "education": [],
    "roles": [],
@@ -10305,10 +10181,7 @@ window.feed={
    "education": [],
    "roles": [],
    "scores": [],
-   "notice": true,
-   "warnings": {
-    "İptal İlanı (Bozköy Belediye Başkanlığı)": "https://www.ilan.gov.tr/ilan/2305858/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-iptal-ilani-bozkoy-belediye-baskanligi-"
-   }
+   "notice": true
   },
   {
    "name": "Yerel Yönetimler",
@@ -10373,6 +10246,25 @@ window.feed={
    "logo": "",
    "sources": {
     "Yerel Yönetimler": "https://yerelyonetimler.csb.gov.tr/mus-ili-elmakaya-belediyesinin-memur-alimi-iptal-ilani-duyuru-478481"
+   },
+   "noKPSS": false,
+   "count": 0,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": [],
+   "notice": true
+  },
+  {
+   "name": "Posof Belediyesi",
+   "title": "Sözleşmeli personel alımı iptal ilanı",
+   "url": "https://yerelyonetimler.csb.gov.tr/ardahan-ili-posof-ilcesi-sozlesmeli-personel-alimi-iptal-ilani-duyuru-478688",
+   "start": "",
+   "end": "",
+   "logo": "",
+   "published": "2026-11-02",
+   "sources": {
+    "Yerel Yönetimler": "https://yerelyonetimler.csb.gov.tr/ardahan-ili-posof-ilcesi-sozlesmeli-personel-alimi-iptal-ilani-duyuru-478688"
    },
    "noKPSS": false,
    "count": 0,
@@ -10563,328 +10455,7 @@ window.feed={
    "education": [],
    "roles": [],
    "scores": [],
-   "warnings": {
-    "İTFAİYE ERİ ALIMI İPTAL İLANI": "https://yerelyonetimler.csb.gov.tr/nigde-ili-bozkoy-belediye-baskanligina-ilk-defa-atanmak-uzere-itfaiye-eri-alimi-iptal-ilani-duyuru-479455"
-   },
    "notice": true
-  },
-  {
-   "name": "Memurlar.net",
-   "title": "Ondokuz Mayıs Üniversitesi 21 İşçi Alacak",
-   "url": "https://www.memurlar.net/ilan/87062/ondokuz-mayis-universitesi-21-isci-alacak.html",
-   "start": "",
-   "end": "",
-   "logo": "",
-   "published": "2026-11-23",
-   "categories": [
-    "Daimi İşçi İlanları"
-   ],
-   "sources": {
-    "Memurlar.net": "https://www.memurlar.net/ilan/87062/ondokuz-mayis-universitesi-21-isci-alacak.html"
-   },
-   "noKPSS": true,
-   "count": 21,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": [],
-   "portals": [
-    "e-Devlet"
-   ],
-   "historical": false
-  },
-  {
-   "name": "Memurlar.net",
-   "title": "Afyonkarahisar Afbelsan İnşaat 30 İşçi Alacak",
-   "url": "https://www.memurlar.net/ilan/86579/afyonkarahisar-afbelsan-insaat-30-isci-alacak.html",
-   "start": "",
-   "end": "",
-   "logo": "",
-   "published": "2026-09-29",
-   "categories": [
-    "Daimi İşçi İlanları"
-   ],
-   "sources": {
-    "Memurlar.net": "https://www.memurlar.net/ilan/86579/afyonkarahisar-afbelsan-insaat-30-isci-alacak.html"
-   },
-   "noKPSS": false,
-   "count": 30,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": [],
-   "historical": false
-  },
-  {
-   "name": "Memurlar.net",
-   "title": "Tarsus Üniversitesi Öğretim Elemanı Alım İlanı",
-   "url": "https://www.memurlar.net/ilan/87064/tarsus-universitesi-ogretim-elemani-alim-ilani.html",
-   "start": "",
-   "end": "",
-   "logo": "",
-   "published": "2026-11-23",
-   "categories": [
-    "Akademik İlanlar (Devlet)"
-   ],
-   "sources": {
-    "Memurlar.net": "https://www.memurlar.net/ilan/87064/tarsus-universitesi-ogretim-elemani-alim-ilani.html"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": [],
-   "portals": [
-    "e-Devlet"
-   ],
-   "historical": false
-  },
-  {
-   "name": "Memurlar.net",
-   "title": "Kütahya Dumlupınar Üniversitesi Öğretim Üyesi Alım İlanı",
-   "url": "https://www.memurlar.net/ilan/87061/kutahya-dumlupinar-universitesi-ogretim-uyesi-alim-ilani.html",
-   "start": "",
-   "end": "",
-   "logo": "",
-   "published": "2026-11-23",
-   "categories": [
-    "Akademik İlanlar (Devlet)"
-   ],
-   "sources": {
-    "Memurlar.net": "https://www.memurlar.net/ilan/87061/kutahya-dumlupinar-universitesi-ogretim-uyesi-alim-ilani.html"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": [],
-   "portals": [
-    "e-Devlet"
-   ],
-   "historical": false
-  },
-  {
-   "name": "Memurlar.net",
-   "title": "Yozgat Bozok Üniversitesi Öğretim Üyesi Alım İlanı",
-   "url": "https://www.memurlar.net/ilan/87058/yozgat-bozok-universitesi-ogretim-uyesi-alim-ilani.html",
-   "start": "",
-   "end": "",
-   "logo": "",
-   "published": "2026-11-23",
-   "categories": [
-    "Akademik İlanlar (Devlet)"
-   ],
-   "sources": {
-    "Memurlar.net": "https://www.memurlar.net/ilan/87058/yozgat-bozok-universitesi-ogretim-uyesi-alim-ilani.html"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": [],
-   "portals": [
-    "e-Devlet"
-   ],
-   "historical": false
-  },
-  {
-   "name": "Memurlar.net",
-   "title": "Ankara Yıldırım Beyazıt Üniversitesi 1 sözleşmeli personel alacak",
-   "url": "https://www.memurlar.net/ilan/87065/ankara-yildirim-beyazit-universitesi-1-sozlesmeli-personel-alacak.html",
-   "start": "",
-   "end": "",
-   "logo": "",
-   "published": "2026-11-23",
-   "categories": [
-    "4/B İlanları"
-   ],
-   "sources": {
-    "Memurlar.net": "https://www.memurlar.net/ilan/87065/ankara-yildirim-beyazit-universitesi-1-sozlesmeli-personel-alacak.html"
-   },
-   "noKPSS": false,
-   "count": 1,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": [],
-   "portals": [
-    "Kariyer Kapısı",
-    "e-Devlet"
-   ],
-   "exams": [
-    "KPSS P3"
-   ],
-   "historical": false
-  },
-  {
-   "name": "Memurlar.net",
-   "title": "Türk Akreditasyon Kurumu sözleşmeli 3 personel alacak",
-   "url": "https://www.memurlar.net/ilan/87056/turk-akreditasyon-kurumu-sozlesmeli-3-personel-alacak.html",
-   "start": "",
-   "end": "",
-   "logo": "",
-   "published": "2026-11-23",
-   "categories": [
-    "4/B İlanları"
-   ],
-   "sources": {
-    "Memurlar.net": "https://www.memurlar.net/ilan/87056/turk-akreditasyon-kurumu-sozlesmeli-3-personel-alacak.html"
-   },
-   "noKPSS": false,
-   "count": 3,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": [],
-   "portals": [
-    "Kariyer Kapısı",
-    "e-Devlet"
-   ],
-   "historical": false
-  },
-  {
-   "name": "Memurlar.net",
-   "title": "Adana İmamoğlu SYDV Geçici 1 İşçi Alacak",
-   "url": "https://www.memurlar.net/ilan/87128/adana-imamoglu-sydv-gecici-1-isci-alacak.html",
-   "start": "",
-   "end": "",
-   "logo": "",
-   "published": "2026-12-01",
-   "categories": [
-    "Geçici İşçi İlanları"
-   ],
-   "sources": {
-    "Memurlar.net": "https://www.memurlar.net/ilan/87128/adana-imamoglu-sydv-gecici-1-isci-alacak.html"
-   },
-   "noKPSS": false,
-   "count": 1,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": [],
-   "historical": false
-  },
-  {
-   "name": "Memurlar.net",
-   "title": "Artvin Belediyesi Geçici 16 İşçi Alacak",
-   "url": "https://www.memurlar.net/ilan/86640/artvin-belediyesi-gecici-16-isci-alacak.html",
-   "start": "",
-   "end": "",
-   "logo": "",
-   "published": "2026-10-06",
-   "categories": [
-    "Geçici İşçi İlanları"
-   ],
-   "sources": {
-    "Memurlar.net": "https://www.memurlar.net/ilan/86640/artvin-belediyesi-gecici-16-isci-alacak.html"
-   },
-   "noKPSS": false,
-   "count": 16,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": [],
-   "historical": false
-  },
-  {
-   "name": "Memurlar.net",
-   "title": "Kırşehir Akçakent SYDV 1 İşçi Alacak",
-   "url": "https://www.memurlar.net/ilan/86873/kirsehir-akcakent-sydv-1-isci-alacak.html",
-   "start": "",
-   "end": "",
-   "logo": "",
-   "published": "2026-11-04",
-   "categories": [
-    "SYDV İlanları"
-   ],
-   "sources": {
-    "Memurlar.net": "https://www.memurlar.net/ilan/86873/kirsehir-akcakent-sydv-1-isci-alacak.html"
-   },
-   "noKPSS": false,
-   "count": 1,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": [],
-   "historical": false
-  },
-  {
-   "name": "Memurlar.net",
-   "title": "Özyeğin Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
-   "url": "https://www.memurlar.net/ilan/87063/ozyegin-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
-   "start": "",
-   "end": "",
-   "logo": "",
-   "published": "2026-11-23",
-   "categories": [
-    "Akademik İlanlar (Vakıf)"
-   ],
-   "sources": {
-    "Memurlar.net": "https://www.memurlar.net/ilan/87063/ozyegin-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": [],
-   "portals": [
-    "e-Devlet"
-   ],
-   "historical": false
-  },
-  {
-   "name": "Memurlar.net",
-   "title": "Antalya Belek Üniversitesi Öğretim Elemanı Alım İlanı",
-   "url": "https://www.memurlar.net/ilan/87059/antalya-belek-universitesi-ogretim-elemani-alim-ilani.html",
-   "start": "",
-   "end": "",
-   "logo": "",
-   "published": "2026-11-23",
-   "categories": [
-    "Akademik İlanlar (Vakıf)"
-   ],
-   "sources": {
-    "Memurlar.net": "https://www.memurlar.net/ilan/87059/antalya-belek-universitesi-ogretim-elemani-alim-ilani.html"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": [],
-   "portals": [
-    "e-Devlet"
-   ],
-   "historical": false
-  },
-  {
-   "name": "Memurlar.net",
-   "title": "Yaşar Üniversitesi Öğretim Üyesi Alım İlanı",
-   "url": "https://www.memurlar.net/ilan/87057/yasar-universitesi-ogretim-uyesi-alim-ilani.html",
-   "start": "",
-   "end": "",
-   "logo": "",
-   "published": "2026-11-23",
-   "categories": [
-    "Akademik İlanlar (Vakıf)"
-   ],
-   "sources": {
-    "Memurlar.net": "https://www.memurlar.net/ilan/87057/yasar-universitesi-ogretim-uyesi-alim-ilani.html"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": [],
-   "portals": [
-    "e-Devlet"
-   ],
-   "historical": false
   },
   {
    "name": "Necmettin Erbakan Üniversitesi Rektörlüğü",
@@ -10903,40 +10474,6 @@ window.feed={
    "roles": [],
    "scores": [],
    "notice": true
-  },
-  {
-   "name": "Erzincan Binali Yıldırım Üniversitesi Rektörlüğü",
-   "title": "Öğretim Üyesi Alımı",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-6.pdf",
-   "start": "",
-   "end": "",
-   "logo": "",
-   "sources": {
-    "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-6.pdf"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": []
-  },
-  {
-   "name": "Gaziantep Üniversitesi Rektörlüğü",
-   "title": "Öğretim Üyesi Alımı",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-14.pdf",
-   "start": "",
-   "end": "",
-   "logo": "",
-   "sources": {
-    "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-14.pdf"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": []
   },
   {
    "name": "Bandırma Onyedi Eylül Üniversitesi Rektörlüğü",
@@ -12015,6 +11552,312 @@ window.feed={
    "portals": [
     "e-Devlet"
    ]
+  },
+  {
+   "name": "BOZKÖY BELEDİYE BAŞKANLIĞI",
+   "title": "1 İTFAİYE ERİ ALACAK",
+   "start": "2026-12-21",
+   "end": "2026-12-23",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=uICaplEnqikcE1YnSnfXIMr%2bfzKDG532QzJ5pX3wcbxNI66Ywef26%2bXEetvq9p9GG7MkCXveaVrCqORWwCZRwfaT5KF0KnK8SWcAPNPVe98jbwBDs4AKlNvk7S0vAN1%2f",
+   "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/BEL2.png",
+   "cancellation": "https://yerelyonetimler.csb.gov.tr/nigde-ili-bozkoy-belediye-baskanligina-ilk-defa-atanmak-uzere-itfaiye-eri-alimi-iptal-ilani-duyuru-479455",
+   "sources": {
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=uICaplEnqikcE1YnSnfXIMr%2bfzKDG532QzJ5pX3wcbxNI66Ywef26%2bXEetvq9p9GG7MkCXveaVrCqORWwCZRwfaT5KF0KnK8SWcAPNPVe98jbwBDs4AKlNvk7S0vAN1%2f",
+    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2283096/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bozkoy-belediye-baskanligi-personel-alim-ilani",
+    "Memurlar.net": "https://www.memurlar.net/ilan/86913/bozkoy-belediyesi-1-irfaiye-eri-alacak.html"
+   },
+   "noKPSS": false,
+   "count": 1,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": []
+  },
+  {
+   "name": "Memurlar.net",
+   "title": "Ondokuz Mayıs Üniversitesi 21 İşçi Alacak",
+   "url": "https://www.memurlar.net/ilan/87062/ondokuz-mayis-universitesi-21-isci-alacak.html",
+   "start": "2026-11-23",
+   "end": "2026-11-27",
+   "logo": "",
+   "published": "2026-11-23",
+   "categories": [
+    "Daimi İşçi İlanları"
+   ],
+   "deadlineEvidence": "https://kamuilanlar.com/ilanlar/ondokuz-mayis-universitesi-21-surekli-isci-alimi",
+   "sources": {
+    "Memurlar.net": "https://www.memurlar.net/ilan/87062/ondokuz-mayis-universitesi-21-isci-alacak.html"
+   },
+   "noKPSS": false,
+   "count": 21,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": []
+  },
+  {
+   "name": "Memurlar.net",
+   "title": "Afyonkarahisar Afbelsan İnşaat 30 İşçi Alacak",
+   "url": "https://www.memurlar.net/ilan/86579/afyonkarahisar-afbelsan-insaat-30-isci-alacak.html",
+   "start": "2026-09-28",
+   "end": "2026-10-03",
+   "logo": "",
+   "published": "2026-09-29",
+   "categories": [
+    "Daimi İşçi İlanları"
+   ],
+   "deadlineEvidence": "https://memuralim.com.tr/ilanlar/afyonkarahisar-belediyesi-afbelsan-30-daimi-copcu-alimi-yapacak/",
+   "sources": {
+    "Memurlar.net": "https://www.memurlar.net/ilan/86579/afyonkarahisar-afbelsan-insaat-30-isci-alacak.html"
+   },
+   "noKPSS": false,
+   "count": 30,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": []
+  },
+  {
+   "name": "Memurlar.net",
+   "title": "Tarsus Üniversitesi Öğretim Elemanı Alım İlanı",
+   "url": "https://www.memurlar.net/ilan/87064/tarsus-universitesi-ogretim-elemani-alim-ilani.html",
+   "start": "2026-11-23",
+   "end": "2026-12-07",
+   "logo": "",
+   "published": "2026-11-23",
+   "categories": [
+    "Akademik İlanlar (Devlet)"
+   ],
+   "deadlineEvidence": "https://personel.tarsus.edu.tr/tr/news-detail/ogretim-elemani-ilani/17895",
+   "sources": {
+    "Memurlar.net": "https://www.memurlar.net/ilan/87064/tarsus-universitesi-ogretim-elemani-alim-ilani.html"
+   },
+   "noKPSS": false,
+   "count": 0,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": []
+  },
+  {
+   "name": "Memurlar.net",
+   "title": "Kütahya Dumlupınar Üniversitesi Öğretim Üyesi Alım İlanı",
+   "url": "https://www.memurlar.net/ilan/87061/kutahya-dumlupinar-universitesi-ogretim-uyesi-alim-ilani.html",
+   "start": "2026-11-23",
+   "end": "2026-12-07",
+   "logo": "",
+   "published": "2026-11-23",
+   "categories": [
+    "Akademik İlanlar (Devlet)"
+   ],
+   "deadlineEvidence": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261123.pdf#page=70",
+   "sources": {
+    "Memurlar.net": "https://www.memurlar.net/ilan/87061/kutahya-dumlupinar-universitesi-ogretim-uyesi-alim-ilani.html"
+   },
+   "noKPSS": false,
+   "count": 0,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": []
+  },
+  {
+   "name": "Memurlar.net",
+   "title": "Yozgat Bozok Üniversitesi Öğretim Üyesi Alım İlanı",
+   "url": "https://www.memurlar.net/ilan/87058/yozgat-bozok-universitesi-ogretim-uyesi-alim-ilani.html",
+   "start": "2026-11-23",
+   "end": "2026-12-11",
+   "logo": "",
+   "published": "2026-11-23",
+   "categories": [
+    "Akademik İlanlar (Devlet)"
+   ],
+   "deadlineEvidence": "https://www.memurlar.net/ilan/87058/yozgat-bozok-universitesi-ogretim-uyesi-alim-ilani.html",
+   "sources": {
+    "Memurlar.net": "https://www.memurlar.net/ilan/87058/yozgat-bozok-universitesi-ogretim-uyesi-alim-ilani.html"
+   },
+   "noKPSS": false,
+   "count": 0,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": []
+  },
+  {
+   "name": "Memurlar.net",
+   "title": "Ankara Yıldırım Beyazıt Üniversitesi 1 sözleşmeli personel alacak",
+   "url": "https://www.memurlar.net/ilan/87065/ankara-yildirim-beyazit-universitesi-1-sozlesmeli-personel-alacak.html",
+   "start": "2026-11-23",
+   "end": "2026-12-07",
+   "logo": "",
+   "published": "2026-11-23",
+   "categories": [
+    "4/B İlanları"
+   ],
+   "deadlineEvidence": "https://www.aybu.edu.tr/pdb/tr/duyuru/29093/Recruitment-Announcement-for-Contracted-IT-Personnel",
+   "sources": {
+    "Memurlar.net": "https://www.memurlar.net/ilan/87065/ankara-yildirim-beyazit-universitesi-1-sozlesmeli-personel-alacak.html"
+   },
+   "noKPSS": false,
+   "count": 1,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": []
+  },
+  {
+   "name": "Memurlar.net",
+   "title": "Türk Akreditasyon Kurumu sözleşmeli 3 personel alacak",
+   "url": "https://www.memurlar.net/ilan/87056/turk-akreditasyon-kurumu-sozlesmeli-3-personel-alacak.html",
+   "start": "2026-11-23",
+   "end": "2026-12-07",
+   "logo": "",
+   "published": "2026-11-23",
+   "categories": [
+    "4/B İlanları"
+   ],
+   "deadlineEvidence": "https://turkak.org.tr/duyurular/1383",
+   "sources": {
+    "Memurlar.net": "https://www.memurlar.net/ilan/87056/turk-akreditasyon-kurumu-sozlesmeli-3-personel-alacak.html"
+   },
+   "noKPSS": false,
+   "count": 3,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": []
+  },
+  {
+   "name": "Memurlar.net",
+   "title": "Adana İmamoğlu SYDV Geçici 1 İşçi Alacak",
+   "url": "https://www.memurlar.net/ilan/87128/adana-imamoglu-sydv-gecici-1-isci-alacak.html",
+   "start": "2026-11-30",
+   "end": "2026-12-04",
+   "logo": "",
+   "published": "2026-12-01",
+   "categories": [
+    "Geçici İşçi İlanları"
+   ],
+   "deadlineEvidence": "https://common.memurlar.net/job/advert/documents/87128/adana_imamog_000001.jpg",
+   "sources": {
+    "Memurlar.net": "https://www.memurlar.net/ilan/87128/adana-imamoglu-sydv-gecici-1-isci-alacak.html"
+   },
+   "noKPSS": false,
+   "count": 1,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": []
+  },
+  {
+   "name": "Memurlar.net",
+   "title": "Artvin Belediyesi Geçici 16 İşçi Alacak",
+   "url": "https://www.memurlar.net/ilan/86640/artvin-belediyesi-gecici-16-isci-alacak.html",
+   "start": "2026-09-29",
+   "end": "2026-10-16",
+   "logo": "",
+   "published": "2026-10-06",
+   "categories": [
+    "Geçici İşçi İlanları"
+   ],
+   "deadlineEvidence": "https://common.memurlar.net/job/advert/documents/86640/artvin-bel-kafkasoer-ins-kurum-disi-kamu-isci-ilan-formu_000001.jpg",
+   "sources": {
+    "Memurlar.net": "https://www.memurlar.net/ilan/86640/artvin-belediyesi-gecici-16-isci-alacak.html"
+   },
+   "noKPSS": false,
+   "count": 16,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": []
+  },
+  {
+   "name": "Memurlar.net",
+   "title": "Kırşehir Akçakent SYDV 1 İşçi Alacak",
+   "url": "https://www.memurlar.net/ilan/86873/kirsehir-akcakent-sydv-1-isci-alacak.html",
+   "start": "2026-11-02",
+   "end": "2026-11-09",
+   "logo": "",
+   "published": "2026-11-04",
+   "categories": [
+    "SYDV İlanları"
+   ],
+   "deadlineEvidence": "https://www.kirsehirhaber40.com/kirsehir-akcakentte-daimi-is-firsati-sydv-buro-gorevlisi-aliyor",
+   "sources": {
+    "Memurlar.net": "https://www.memurlar.net/ilan/86873/kirsehir-akcakent-sydv-1-isci-alacak.html"
+   },
+   "noKPSS": false,
+   "count": 1,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": []
+  },
+  {
+   "name": "Memurlar.net",
+   "title": "Özyeğin Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
+   "url": "https://www.memurlar.net/ilan/87063/ozyegin-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
+   "start": "2026-11-23",
+   "end": "2026-12-08",
+   "logo": "",
+   "published": "2026-11-23",
+   "categories": [
+    "Akademik İlanlar (Vakıf)"
+   ],
+   "deadlineEvidence": "https://www.memurlar.net/ilan/87063/ozyegin-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
+   "sources": {
+    "Memurlar.net": "https://www.memurlar.net/ilan/87063/ozyegin-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html"
+   },
+   "noKPSS": false,
+   "count": 0,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": []
+  },
+  {
+   "name": "Memurlar.net",
+   "title": "Antalya Belek Üniversitesi Öğretim Elemanı Alım İlanı",
+   "url": "https://www.memurlar.net/ilan/87059/antalya-belek-universitesi-ogretim-elemani-alim-ilani.html",
+   "start": "2026-11-23",
+   "end": "2026-12-07",
+   "logo": "",
+   "published": "2026-11-23",
+   "categories": [
+    "Akademik İlanlar (Vakıf)"
+   ],
+   "deadlineEvidence": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261123.pdf",
+   "sources": {
+    "Memurlar.net": "https://www.memurlar.net/ilan/87059/antalya-belek-universitesi-ogretim-elemani-alim-ilani.html"
+   },
+   "noKPSS": false,
+   "count": 0,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": []
+  },
+  {
+   "name": "Memurlar.net",
+   "title": "Yaşar Üniversitesi Öğretim Üyesi Alım İlanı",
+   "url": "https://www.memurlar.net/ilan/87057/yasar-universitesi-ogretim-uyesi-alim-ilani.html",
+   "start": "2026-11-23",
+   "end": "2026-12-07",
+   "logo": "",
+   "published": "2026-11-23",
+   "categories": [
+    "Akademik İlanlar (Vakıf)"
+   ],
+   "deadlineEvidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261123-4-6.pdf",
+   "sources": {
+    "Memurlar.net": "https://www.memurlar.net/ilan/87057/yasar-universitesi-ogretim-uyesi-alim-ilani.html"
+   },
+   "noKPSS": false,
+   "count": 0,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": []
   }
  ],
  "status": {
@@ -12027,10 +11870,10 @@ window.feed={
   },
   "Kariyer Kapısı": {
    "url": "https://kariyerkapisi.gov.tr/isealim",
-   "updated": "2026-12-20T11:09:52.572927+03:00",
+   "updated": "2026-12-20T11:21:01.467941+03:00",
    "count": 53,
    "failed": false,
-   "partial": 53
+   "partial": 0
   },
   "İŞKUR": {
    "url": "https://iskur.gov.tr/ilanlar/",
@@ -12049,7 +11892,7 @@ window.feed={
   "Yerel Yönetimler": {
    "url": "https://yerelyonetimler.csb.gov.tr/duyurular",
    "updated": "2026-12-19T09:55:59.927827+03:00",
-   "count": 22,
+   "count": 23,
    "failed": true,
    "manual": "2026-12-19T10:39:15.739730+03:00"
   },
