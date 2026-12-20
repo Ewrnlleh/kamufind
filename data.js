@@ -1,5 +1,5 @@
 window.feed={
- "updated": "2026-12-20T13:07:56.629860+03:00",
+ "updated": "2026-12-20T13:12:17.665465+03:00",
  "jobs": [
   {
    "name": "EMNİYET GENEL MÜDÜRLÜĞÜ",
@@ -11850,23 +11850,23 @@ window.feed={
   },
   "Kariyer Kapısı": {
    "url": "https://kariyerkapisi.gov.tr/isealim",
-   "updated": "2026-12-20T12:59:07.817248+03:00",
+   "updated": "2026-12-20T13:10:42.667252+03:00",
    "count": 53,
    "failed": false,
    "partial": 0
   },
   "İŞKUR": {
    "url": "https://iskur.gov.tr/ilanlar/",
-   "updated": "2026-12-20T12:59:54.314520+03:00",
+   "updated": "2026-12-20T13:12:15.308717+03:00",
    "count": 136,
    "failed": false,
    "partial": 0
   },
   "ÖSYM": {
    "url": "https://www.osym.gov.tr/",
-   "updated": "2026-12-20T11:10:47.464655+03:00",
+   "updated": "2026-12-20T13:12:15.308760+03:00",
    "count": 3,
-   "failed": true,
+   "failed": false,
    "partial": 0
   },
   "Yerel Yönetimler": {
@@ -11878,21 +11878,21 @@ window.feed={
   },
   "MSB": {
    "url": "https://personeltemin.msb.gov.tr/",
-   "updated": "2026-12-20T11:10:47.464693+03:00",
+   "updated": "2026-12-20T13:12:15.308809+03:00",
    "count": 3,
-   "failed": true,
+   "failed": false,
    "partial": 0
   },
   "İlan.gov.tr": {
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel?ats=5",
-   "updated": "2026-12-20T12:59:54.314738+03:00",
+   "updated": "2026-12-20T13:12:15.308886+03:00",
    "count": 142,
    "failed": false,
    "partial": 0
   },
   "Memurlar.net": {
    "url": "https://www.memurlar.net/ilan/",
-   "updated": "2026-12-20T12:59:54.314873+03:00",
+   "updated": "2026-12-20T13:12:15.308965+03:00",
    "count": 122,
    "failed": false,
    "categories": {
@@ -11925,7 +11925,7 @@ window.feed={
   },
   "Resmî Gazete": {
    "url": "https://www.resmigazete.gov.tr/",
-   "updated": "2026-12-20T13:07:54.271964+03:00",
+   "updated": "2026-12-20T13:12:15.308997+03:00",
    "count": 48,
    "failed": false,
    "partial": 0
