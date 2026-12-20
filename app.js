@@ -63,10 +63,6 @@ options('#city',Object.keys(window.provinces))
 options('#education',jobs.flatMap(j=>j.education))
 const closing=j=>!j.expired&&!j.notice&&!j.warnings&&!j.positionDeadlines?.length&&j.end&&Date.parse(j.end)-Date.parse(today)<=3*86400000
 $('#checkTime').textContent='Son güncelleme '+new Date(feed.updated).toLocaleString('tr',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Istanbul'})
-function municipal(){
- if($('dialog').open)$('dialog').close()
- selectMode('all',{filters:{org:'Belediye'},sort:0})
-}
 $('#mapOpen').innerHTML=icon('map')+'Harita'
 $('#follow').innerHTML=icon('save')+'<span>Kayıtlı aramalar</span>'
 $('#urgent').onclick=()=>{
@@ -484,7 +480,7 @@ const scope={
  'Resmî Gazete':'Son 7 günün çeşitli ilanlar bölümündeki metin içeren PDF belgeleri. Taranmış sayfalarda OCR kullanılır. Okuma hataları olabilir.'
 }
 $('#sources').onclick=()=>show('İlan kaynakları',
- (feed.status['Yerel Yönetimler']?.failed?'<p class="noticeText">Yerel Yönetimler sayfası son kontrolde yanıt vermedi. Önceki liste korunuyor. Diğer kaynaklardaki belediye ilanlarını da görebilirsin.</p><button class="municipal" onclick="municipal()">Belediye ilanlarını göster →</button>':'')+'<p>KamuFind bağımsız bir takip sitesidir. Kayıtlar kaynaklar arasında tekrarlanabilir. Tarihi belirsiz duyurular da listelenir.</p>'+
+ (feed.status['Yerel Yönetimler']?.failed?'<p class="noticeText">Yerel Yönetimler sayfası son kontrolde yanıt vermedi. Önceki liste korunuyor.</p>':'')+'<p>KamuFind bağımsız bir takip sitesidir. Kayıtlar kaynaklar arasında tekrarlanabilir. Tarihi belirsiz duyurular da listelenir.</p>'+
  Object.entries(feed.status).map(([k,v])=>{
  const entries=jobs.filter(j=>j.sources[k])
  const archived=entries.filter(j=>j.expired).length
