@@ -1,5 +1,5 @@
 window.feed={
- "updated": "2026-12-20T11:21:02.874415+03:00",
+ "updated": "2026-12-20T13:07:56.629860+03:00",
  "jobs": [
   {
    "name": "EMNİYET GENEL MÜDÜRLÜĞÜ",
@@ -7959,26 +7959,6 @@ window.feed={
    "scores": []
   },
   {
-   "name": "Yalova Subel Personel Limited Şirketi 20.12.2026",
-   "title": "Kurum Dışı Kamu İşçi Alımı",
-   "url": "https://iskur.gov.tr/medya/dgxfi3pj/yalova-subel-personel-limited-şirketi-20122026.pdf",
-   "start": "",
-   "end": "2026-12-20",
-   "logo": "",
-   "cities": [
-    "Yalova"
-   ],
-   "kind": "İşçi",
-   "sources": {
-    "İŞKUR": "https://iskur.gov.tr/medya/dgxfi3pj/yalova-subel-personel-limited-şirketi-20122026.pdf"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "education": [],
-   "roles": [],
-   "scores": []
-  },
-  {
    "name": "Adıyaman • İŞKUR",
    "title": "Adıyaman Belediyesi Memur Alım İlanı",
    "url": "https://iskur.gov.tr/medya/jz1lntwc/adıyaman-belediyesi-memur-alım-ilanı-27012027.pdf",
@@ -11865,20 +11845,20 @@ window.feed={
    "url": "https://kamuilan.sbb.gov.tr/",
    "updated": "2026-12-20T11:12:10.352662+03:00",
    "count": 109,
-   "failed": false,
+   "failed": true,
    "partial": 0
   },
   "Kariyer Kapısı": {
    "url": "https://kariyerkapisi.gov.tr/isealim",
-   "updated": "2026-12-20T11:21:01.467941+03:00",
+   "updated": "2026-12-20T12:59:07.817248+03:00",
    "count": 53,
    "failed": false,
    "partial": 0
   },
   "İŞKUR": {
    "url": "https://iskur.gov.tr/ilanlar/",
-   "updated": "2026-12-20T11:10:47.464603+03:00",
-   "count": 137,
+   "updated": "2026-12-20T12:59:54.314520+03:00",
+   "count": 136,
    "failed": false,
    "partial": 0
   },
@@ -11886,7 +11866,7 @@ window.feed={
    "url": "https://www.osym.gov.tr/",
    "updated": "2026-12-20T11:10:47.464655+03:00",
    "count": 3,
-   "failed": false,
+   "failed": true,
    "partial": 0
   },
   "Yerel Yönetimler": {
@@ -11900,19 +11880,19 @@ window.feed={
    "url": "https://personeltemin.msb.gov.tr/",
    "updated": "2026-12-20T11:10:47.464693+03:00",
    "count": 3,
-   "failed": false,
+   "failed": true,
    "partial": 0
   },
   "İlan.gov.tr": {
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel?ats=5",
-   "updated": "2026-12-20T11:10:47.464778+03:00",
+   "updated": "2026-12-20T12:59:54.314738+03:00",
    "count": 142,
    "failed": false,
    "partial": 0
   },
   "Memurlar.net": {
    "url": "https://www.memurlar.net/ilan/",
-   "updated": "2026-12-20T11:10:47.464857+03:00",
+   "updated": "2026-12-20T12:59:54.314873+03:00",
    "count": 122,
    "failed": false,
    "categories": {
@@ -11945,11 +11925,10 @@ window.feed={
   },
   "Resmî Gazete": {
    "url": "https://www.resmigazete.gov.tr/",
-   "updated": "2026-12-20T11:10:47.464923+03:00",
+   "updated": "2026-12-20T13:07:54.271964+03:00",
    "count": 48,
    "failed": false,
-   "partial": 0,
-   "unreadDocuments": 4
+   "partial": 0
   }
  }
 }
