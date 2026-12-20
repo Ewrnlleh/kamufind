@@ -100,6 +100,7 @@ function searchKey(value) {
 function applySavedSearch(value) {
   selectMode('all',{filters:value,sort:0});
   $('dialog').close();
+  $('#heading').focus();
 }
 
 function trackedDeadline(job, tracking) {
@@ -195,13 +196,13 @@ function editApplication(job) {
     <form class="review-login" id="taskForm">
       <label>Durum <select name="status"><option value="">Durum seç</option>
       ${Object.entries(applicationStatuses).map(([value,label])=>'<option value="'+value+'">'+label+'</option>').join('')}</select></label>
-      <label>Başvuracağın kadro <input name="position" maxlength="150" list="trackingPositions" placeholder="${esc(job.role)}"></label>
+      <label>Kadro <input name="position" maxlength="150" list="trackingPositions" placeholder="${esc(job.role)}"></label>
       <datalist id="trackingPositions">${positions.map(title=>'<option value="'+esc(pretty(title))+'"></option>').join('')}</datalist>
       ${deadlines.length?`<label>Bu kadronun son başvuru tarihi
-        <select name="positionDeadline"><option value="">Kurum ilanından doğrula ve seç</option>
+        <select name="positionDeadline"><option value="">Tarih seç</option>
         ${deadlines.map(value=>'<option value="'+esc(value)+'">'+date(value)+'</option>').join('')}</select></label>
-        <p class="filter-note">Bu ilanda kadrolara göre farklı tarihler var. Tarih seçmezsen bu kayıt için hatırlatma gösterilmez.</p>`
-        : !trackedDeadline(job,old)?'<p class="filter-note">Bu ilan için şu anda doğrulanmış bir hatırlatma tarihi yok.</p>':''}
+        <p class="filter-note">Hatırlatma için kadronun son başvuru tarihini kurumun duyurusundan doğrulayıp seç.</p>`
+        : !trackedDeadline(job,old)?'<p class="filter-note">Bu ilan için doğrulanmış bir hatırlatma tarihi yok.</p>':''}
       <label>Kişisel not <textarea name="note" rows="4" maxlength="1500"></textarea></label>
       <div class="tools"><button class="primary" type="submit">Kaydet</button>
       ${accountValue('application',job.key)?'<button type="button" id="deleteApplication">Takibi kaldır</button>':''}
@@ -230,7 +231,7 @@ function editApplication(job) {
         positionDeadline: form.elements.positionDeadline?.value || '',
         title: job.role, institution: pretty(job.name), end: job.end || ''
       });
-      if (form.isConnected) { $('dialog').close(); showJob(job); }
+      if (form.isConnected && $('dialog').open) { $('dialog').close(); showJob(job); }
     } catch {
       if (form.isConnected) message.textContent = 'Takip kaydedilemedi. Tekrar dene.';
     } finally { delete form.dataset.busy; }
@@ -247,7 +248,7 @@ function dashboard() {
   if (!accountReady) return `<p>${accountLoading?'Hesap kayıtları yükleniyor…':'Hesap kayıtları şu anda alınamadı.'}</p>`;
   if (!saved.size && !followRules.length) return '';
   return `<div class="account-sections">
-    <button type="button" id="importLocalAccount">Bu tarayıcıdaki favori ve aramaları hesaba taşı</button>
+    <button type="button" id="importLocalAccount">Bu tarayıcıdaki ilanları ve aramaları hesaba taşı</button>
     <p id="accountActionMessage" role="status"></p>
   </div>`;
 }

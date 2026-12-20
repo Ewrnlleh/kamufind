@@ -27,7 +27,7 @@ function updateAccountRetry() {
   retry.disabled = loading;
   retry.hidden = !failed;
   document.querySelector('#accountLoadStatus').textContent = failed && accountReady
-    ? 'Bakıldı işaretleri yüklenemedi.'
+    ? 'İncelenen ilanlar yüklenemedi.'
     : '';
 }
 
@@ -110,7 +110,7 @@ async function toggleReview(job) {
     if (mark) target.add(job.key);
     else target.delete(job.key);
     if (generation === syncGeneration) {
-      message.textContent = mark ? 'İlan Bakılanlar bölümüne taşındı.' : 'Bakıldı işareti kaldırıldı.';
+      message.textContent = mark ? 'İlan İncelenenler listesine eklendi.' : 'İncelendi işareti kaldırıldı.';
       render(false);
     }
     return true;
@@ -143,8 +143,12 @@ function openReviewAccount() {
       if (!retry.isConnected || !document.querySelector('dialog').open || !reviewUser) return;
       openReviewAccount();
     };
-    document.querySelector('#reviewLogout').onclick = async () => {
+    const logout = document.querySelector('#reviewLogout');
+    logout.onclick = async () => {
+      logout.disabled = true;
       const { error } = await reviewClient.auth.signOut({ scope: 'local' });
+      logout.disabled = false;
+      if (!logout.isConnected || !document.querySelector('dialog').open) return;
       if (error) {
         document.querySelector('#accountMessage').textContent = 'Çıkış tamamlanamadı. Tekrar dene.';
         return;
@@ -158,9 +162,9 @@ function openReviewAccount() {
     <label>Parola <input type="password" name="password" autocomplete="current-password" minlength="8" required></label>
     <div class="row"><button class="primary" value="login">Giriş yap</button><button value="signup">Hesap oluştur</button></div>
     <p id="accountMessage" role="status"></p>
-  </form>${googleAvailable?'<button type="button" class="google-login" id="googleLogin">Google ile giriş yap</button><p id="googleMessage" role="status"></p>':''}`);
+  </form><button type="button" id="googleLogin" ${googleAvailable?'':'hidden'}>Google ile giriş yap</button><p id="googleMessage" role="status"></p>`);
   const google = document.querySelector('#googleLogin');
-  if (google) google.onclick = async () => {
+  google.onclick = async () => {
     google.disabled = true;
     try {
       const { error } = await reviewClient.auth.signInWithOAuth({
@@ -197,7 +201,7 @@ function openReviewAccount() {
       } else if (signup && !result.data.session) {
         status.textContent = 'Gelen kutunu kontrol et. Doğrulama bağlantısını açtıktan sonra giriş yap.';
         form.password.value = '';
-      } else {
+      } else if (form.isConnected && document.querySelector('dialog').open) {
         document.querySelector('dialog').close();
       }
     } catch {
@@ -220,11 +224,8 @@ function setupReviews() {
       .then(response => response.ok ? response.json() : null)
       .then(settings => {
         googleAvailable = settings?.external?.google === true;
-        const form = document.querySelector('#reviewLogin');
-        if (googleAvailable && form && !form.email.value && !form.password.value) {
-          document.querySelector('dialog').close();
-          openReviewAccount();
-        }
+        const google = document.querySelector('#googleLogin');
+        if (google) google.hidden = !googleAvailable;
       }).catch(() => {});
     reviewClient.auth.onAuthStateChange((event, session) => {
       const user = session?.user || null;
