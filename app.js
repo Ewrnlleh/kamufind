@@ -387,6 +387,12 @@ $('#list').onclick=async e=>{
  jobBrowse={rows:resultRows,index:resultRows.indexOf(j)}
  showJob(j)
 }
+function jobDetailList(title,className,items,renderItem){
+ if(!items?.length)return ''
+ const list=`<ul class="${className}">${items.map(renderItem).join('')}</ul>`
+ if(items.length<=6)return `<h4>${title}</h4>${list}`
+ return `<details class="job-detail-list"><summary>${title} <small>${items.length} kayıt</small></summary>${list}</details>`
+}
 function showJob(j){
  if(jobBrowse?.rows[jobBrowse.index]!==j)jobBrowse=null
  if(jobBrowse){
@@ -407,13 +413,13 @@ function showJob(j){
  <p id="detailReviewMessage" role="status"></p>
  ${j.cancellation?link('Resmî iptal duyurusunu aç',j.cancellation):''}
  ${j.historical?'<p>Bu duyuru '+date(j.published)+' tarihinde yayımlandı. Son tarih doğrulanamadığı ve yayın üzerinden bir yıldan fazla geçtiği için arşivde.</p>':''}
- ${j.rules?.length?'<h4>Kadrolara göre koşullar</h4><ul class="rules">'+j.rules.map(([role,education,tests])=>'<li><b>'+esc(role)+'</b><span>'+esc([...education,...tests].join(' · '))+'</span></li>').join('')+'</ul>':''}
+ ${jobDetailList('Kadro koşulları','rules',j.rules,([role,education,tests])=>'<li><b>'+esc(role)+'</b><span>'+esc([...education,...tests].join(' · '))+'</span></li>')}
  ${j.positionDeadlines?.length?'<p><b>Kadroya göre son başvuru tarihleri</b><br>'+j.positionDeadlines.map(date).join(' · ')+'</p>':''}
  ${j.applicationNote?'<p>'+esc(j.applicationNote)+'</p>':''}
  ${j.deadlineEvidence?link('Tarih kaynağı',j.deadlineEvidence):''}
  ${j.dateSources?'<p><b>'+(j.end?'Tarih kaynağı':'Tarihler farklı. Kurumdan doğrula.')+'</b><br>'+Object.entries(j.dateSources).map(([k,v])=>esc(k)+' · '+v.map(date).join(', ')).join('<br>')+'</p>':''}
  <div class="facts"><b>${esc(j.type)} · ${esc(j.status)}</b>${j.count?j.count+' kişilik alım<br>':''}${j.noKPSS?'İlanda en az bir kadro veya aday grubu için KPSS muafiyeti belirtiliyor.':''}</div>
- ${j.vacancies?.length?'<h4>Kadro ve kontenjanlar</h4><ul class="vacancies">'+j.vacancies.map(([role,city,count])=>'<li>'+esc([role,city].filter(Boolean).join(' · '))+' <b>'+esc(String(count))+' kişi</b></li>').join('')+'</ul>':''}
+ ${jobDetailList('Kadro ve kontenjanlar','vacancies',j.vacancies,([role,city,count])=>'<li>'+esc([role,city].filter(Boolean).join(' · '))+' <b>'+esc(String(count))+' kişi</b></li>')}
  ${fields.filter(([,v])=>v.length).map(([k,v])=>'<p><b>'+k+'</b><br>'+esc(v.join(', '))+'</p>').join('')}
  ${j.warnings?'<p>Bu kurum için iptal veya düzeltme duyurusu var. Hangi kadroyu kapsadığını kontrol et.</p>'+Object.entries(j.warnings).map(([name,url])=>link(name,url)).join(''):''}
  <p class="filter-note">Başvuru tarihini ve koşullarını kurumun duyurusundan doğrula.</p>`,true)

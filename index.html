@@ -79,6 +79,11 @@ dialog.job-detail[open]{display:flex;flex-direction:column;height:min(690px,calc
 #jobPosition{white-space:nowrap;color:var(--muted);font-variant-numeric:tabular-nums}
 #detail a{display:block;padding:8px 0;border-bottom:1px solid var(--line)}.dates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:8px 0}.dates div,.facts,.noticeText{background:#f2f6f5;border-radius:8px;padding:10px}.dates b,.facts b,.rules b,.rules span{display:block}
 .job-detail h4{margin:18px 0 6px}.rules,.vacancies{margin:0 0 12px;padding-left:22px}.rules li,.vacancies li{margin-bottom:5px}
+.job-detail-list{margin:12px 0;border:1px solid var(--line);border-radius:8px}
+.job-detail-list summary{padding:10px 12px;min-height:44px;color:var(--accent);font-weight:650;cursor:pointer}
+.job-detail-list summary:focus-visible{outline:2px solid #00876d;outline-offset:3px;border-radius:8px}
+.job-detail-list summary small{margin-left:4px;color:var(--muted);font-size:14px;font-weight:500;white-space:nowrap}
+.job-detail-list ul{margin:0;padding:2px 12px 8px 32px}
 .job-sources{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 12px}
 .official-source{width:100%}
 #detail .job-sources a{display:inline-flex;align-items:center;gap:5px;min-height:44px;padding:6px 10px;border:1px solid var(--line);border-radius:8px}
