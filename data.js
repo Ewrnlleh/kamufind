@@ -1,5 +1,5 @@
 window.feed={
- "updated": "2026-12-19T21:14:39.436784+03:00",
+ "updated": "2026-12-20T09:41:19.397805+03:00",
  "jobs": [
   {
    "name": "ERZİNCAN BİNALİ YILDIRIM ÜNİVERSİTESİ",
@@ -361,7 +361,8 @@ window.feed={
    "sources": {
     "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=JL778yBRyPJd2%2f2bE8fjmqqFVe%2fHECFSdmA1KiWqFEtbwtiCRGJ7A22cksxqWh62h7dEdrjOwHEuZbUwScLBlpIkttdoSjxPz4eocY63N9NW%2flvxxAmioVc8gbIa9vQw",
     "Yerel Yönetimler": "https://yerelyonetimler.csb.gov.tr/istanbul-ili-kadikoy-belediye-baskanligina-ilk-defa-atanmak-uzere-zabita-memuru-alim-ilani-duyuru-479840",
-    "Memurlar.net": "https://ilan.memurlar.net/ilan/87279/istanbul-kadikoy-belediyesi-31-zabita-memuru-alacak.html"
+    "Memurlar.net": "https://ilan.memurlar.net/ilan/87279/istanbul-kadikoy-belediyesi-31-zabita-memuru-alacak.html",
+    "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261220-4-2.pdf"
    },
    "noKPSS": false,
    "count": 31,
@@ -5137,6 +5138,7 @@ window.feed={
     "Lisans"
    ],
    "scores": [],
+   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=976153f5-4389-4e48-bbc9-15e646572b48",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2322615/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-turk-isbirligi-ve-koordinasyon-ajansi-baskanligi-sozlesmeli-alan-uzmani-alim-ilani"
@@ -5163,6 +5165,7 @@ window.feed={
    "cities": [],
    "education": [],
    "scores": [],
+   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=05df4018-1e84-446c-a0b1-df574f8647f1"
    },
@@ -5188,6 +5191,7 @@ window.feed={
    "cities": [],
    "education": [],
    "scores": [],
+   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=68b4a31f-65fc-48cc-bd15-eef8ff700446"
    },
@@ -5213,6 +5217,7 @@ window.feed={
    "cities": [],
    "education": [],
    "scores": [],
+   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=6fd982a6-5939-4288-890d-804a87695cba"
    },
@@ -5238,6 +5243,7 @@ window.feed={
    "cities": [],
    "education": [],
    "scores": [],
+   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=78c6412a-1faa-4e44-bfe7-d767ae715f85"
    },
@@ -5263,6 +5269,7 @@ window.feed={
    "cities": [],
    "education": [],
    "scores": [],
+   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=792f9c98-5650-4999-aa3d-b6505ed2e8b5"
    },
@@ -5288,6 +5295,7 @@ window.feed={
    "cities": [],
    "education": [],
    "scores": [],
+   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=850b21c2-6881-4ecb-bb15-eac61d3e1c15"
    },
@@ -5313,6 +5321,7 @@ window.feed={
    "cities": [],
    "education": [],
    "scores": [],
+   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=8949b5ba-6f26-4db5-add9-926544b07209"
    },
@@ -5338,6 +5347,7 @@ window.feed={
    "cities": [],
    "education": [],
    "scores": [],
+   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=97f45197-86c1-4dad-9c4a-b6a11663a76a"
    },
@@ -5363,6 +5373,7 @@ window.feed={
    "cities": [],
    "education": [],
    "scores": [],
+   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=a67b7a23-97ed-4db8-bba5-0b9924869e60"
    },
@@ -5388,6 +5399,7 @@ window.feed={
    "cities": [],
    "education": [],
    "scores": [],
+   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=dd1fa202-73fb-44d1-a821-be81544f05a9"
    },
@@ -5416,6 +5428,7 @@ window.feed={
    "cities": [],
    "education": [],
    "scores": [],
+   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=e90603ef-c6ca-40df-b139-392a9868c134"
    },
@@ -5467,6 +5480,7 @@ window.feed={
     "Lise"
    ],
    "scores": [],
+   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=69b5a525-b69a-4bc9-ae9e-a92c05fc3e9c"
    },
@@ -5524,6 +5538,7 @@ window.feed={
    "scores": [
     70
    ],
+   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=0e649e12-a1b8-4d2f-a855-540f983ac98e",
     "İŞKUR": "https://iskur.gov.tr/medya/nj5hnvh5/tuerkiye-su-enstituesue-başkanlığı-soezleşmeli-personel-alım-ilanı-26122026.pdf",
@@ -5606,6 +5621,7 @@ window.feed={
    "cities": [],
    "education": [],
    "scores": [],
+   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=5136b022-b233-438f-bba7-6bcfa2c22b13"
    },
@@ -5657,6 +5673,7 @@ window.feed={
    "scores": [
     70
    ],
+   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=378b8c4b-4957-4880-98fb-008725c4f164"
    },
@@ -5713,6 +5730,7 @@ window.feed={
    "scores": [
     80
    ],
+   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=28d3c018-8533-4786-914c-4566328ad160"
    },
@@ -5775,6 +5793,7 @@ window.feed={
     "Lisans"
    ],
    "scores": [],
+   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=7022fcd3-a485-44ee-ab68-bb56896925a1",
     "İŞKUR": "https://iskur.gov.tr/medya/s0zhpsfw/ankara-kalkınma-ajansı-personel-alım-ilanı-11012027.pdf",
@@ -5850,6 +5869,7 @@ window.feed={
     "Lisans"
    ],
    "scores": [],
+   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=4090b0da-b407-421a-945e-53d9400f3571",
     "İŞKUR": "https://iskur.gov.tr/medya/wxucj2fs/kuzey-anadolu-kalkınma-ajansı-personel-alım-ilanı-14012027-kastamonu.pdf",
@@ -5923,6 +5943,7 @@ window.feed={
     70,
     80
    ],
+   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=6feffd44-bc2b-44ce-99d3-a71e39292cb4",
     "İŞKUR": "https://iskur.gov.tr/medya/iwllcje5/ipekyolu-kalkınma-ajansı-personel-alım-ilanı-20012027.pdf",
@@ -5978,6 +5999,7 @@ window.feed={
    "cities": [],
    "education": [],
    "scores": [],
+   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=9d784f37-317c-4daf-82c0-bbc483288d9f"
    },
@@ -6076,26 +6098,6 @@ window.feed={
    "kind": "İşçi",
    "sources": {
     "İŞKUR": "https://iskur.gov.tr/medya/pkiby5rg/merzifon-sydv.pdf"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "education": [],
-   "roles": [],
-   "scores": []
-  },
-  {
-   "name": "BEL-PA ANKARA EĞT.SAĞ.HİZ.İNŞ.ENERJİ GIDA TEM.İTH.İHR.TİC.A.Ş",
-   "title": "Kurum Dışı Kamu İşçi Alımı",
-   "url": "https://iskur.gov.tr/medya/nc0brfdi/kep-iletisi-ilan-hk_ek_457407_kurumdışı-kamu-işçi-alım-ilan-formu-4.pdf",
-   "start": "",
-   "end": "2026-12-19",
-   "logo": "",
-   "cities": [
-    "Ankara"
-   ],
-   "kind": "İşçi",
-   "sources": {
-    "İŞKUR": "https://iskur.gov.tr/medya/nc0brfdi/kep-iletisi-ilan-hk_ek_457407_kurumdışı-kamu-işçi-alım-ilan-formu-4.pdf"
    },
    "noKPSS": false,
    "count": 0,
@@ -6609,26 +6611,6 @@ window.feed={
    "scores": []
   },
   {
-   "name": "Burdur Burdur Akaryakıt Hiz. ve Paz. Tic. A.Ş. 19.12.2026",
-   "title": "Kurum Dışı Kamu İşçi Alımı",
-   "url": "https://iskur.gov.tr/medya/q2qli1ln/burdur-burdur-akaryakıt-hiz-ve-paz-tic-aş-15122026-19122026.pdf",
-   "start": "",
-   "end": "2026-12-19",
-   "logo": "",
-   "cities": [
-    "Burdur"
-   ],
-   "kind": "İşçi",
-   "sources": {
-    "İŞKUR": "https://iskur.gov.tr/medya/q2qli1ln/burdur-burdur-akaryakıt-hiz-ve-paz-tic-aş-15122026-19122026.pdf"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "education": [],
-   "roles": [],
-   "scores": []
-  },
-  {
    "name": "Burdur Burdur Akaryakıt Hiz. ve Paz. Tic. A.Ş. 20.12.2026",
    "title": "Kurum Dışı Kamu İşçi Alımı",
    "url": "https://iskur.gov.tr/medya/hagbnc4p/burdur-burdur-akaryakıt-hiz-ve-paz-tic-aş-16122026-20122026.pdf",
@@ -6781,26 +6763,6 @@ window.feed={
    "kind": "İşçi",
    "sources": {
     "İŞKUR": "https://iskur.gov.tr/medya/f4cb01kc/çorum-boğazkale-sosyal-yardımlaşma-ve-dayanışma-vakfı-15012027.pdf"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "education": [],
-   "roles": [],
-   "scores": []
-  },
-  {
-   "name": "Denizli Büyükşehir Belediyesi Ulaşım San.Tic. A.Ş.",
-   "title": "Kurum Dışı Kamu İşçi Alımı",
-   "url": "https://iskur.gov.tr/medya/hfsfto4h/denizli-bueyuekşehir-belediyesi-ulaşım-santic-aş.pdf",
-   "start": "",
-   "end": "2026-12-20",
-   "logo": "",
-   "cities": [
-    "Denizli"
-   ],
-   "kind": "İşçi",
-   "sources": {
-    "İŞKUR": "https://iskur.gov.tr/medya/hfsfto4h/denizli-bueyuekşehir-belediyesi-ulaşım-santic-aş.pdf"
    },
    "noKPSS": false,
    "count": 0,
@@ -7239,26 +7201,6 @@ window.feed={
    "scores": []
   },
   {
-   "name": "İsper İstanbul Personel Yönetim A.Ş.",
-   "title": "Kurum Dışı Kamu İşçi Alımı",
-   "url": "https://iskur.gov.tr/medya/d03mrd2i/isper-kurum-dışı-kamu-işçi-alım-ilan-formları-hk_ek_iş-kur-ilanı-isg-uzmanı.pdf",
-   "start": "",
-   "end": "2026-12-19",
-   "logo": "",
-   "cities": [
-    "İstanbul"
-   ],
-   "kind": "İşçi",
-   "sources": {
-    "İŞKUR": "https://iskur.gov.tr/medya/d03mrd2i/isper-kurum-dışı-kamu-işçi-alım-ilan-formları-hk_ek_iş-kur-ilanı-isg-uzmanı.pdf"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "education": [],
-   "roles": [],
-   "scores": []
-  },
-  {
    "name": "KASDAŞ KADIKÖY SAĞ. TUR. EĞİTİM ÇEVRE TEM. OTOPARK HİZMETLERİ İNŞ. YAY. SAN. VE TİC. A.Ş.",
    "title": "Kurum Dışı Kamu İşçi Alımı",
    "url": "https://iskur.gov.tr/medya/3l3fysjb/kasdaş-16-aralık.pdf",
@@ -7471,26 +7413,6 @@ window.feed={
    "kind": "İşçi",
    "sources": {
     "İŞKUR": "https://iskur.gov.tr/medya/i43lfreq/isbak1.pdf"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "education": [],
-   "roles": [],
-   "scores": []
-  },
-  {
-   "name": "Bağ-Kent Sağ.Eğt.Kültür San. Sos.Hiz.Tur.İnş.Gıda Tarım Pet.San. ve Tic. Ltd.Şti.",
-   "title": "Kurum Dışı Kamu İşçi Alımı",
-   "url": "https://iskur.gov.tr/medya/jqpjnnwm/iş-ilani.pdf",
-   "start": "",
-   "end": "2026-12-19",
-   "logo": "",
-   "cities": [
-    "İzmir"
-   ],
-   "kind": "İşçi",
-   "sources": {
-    "İŞKUR": "https://iskur.gov.tr/medya/jqpjnnwm/iş-ilani.pdf"
    },
    "noKPSS": false,
    "count": 0,
@@ -8866,7 +8788,10 @@ window.feed={
     "Memurlar.net": [
      "2026-12-25"
     ]
-   }
+   },
+   "portals": [
+    "e-Devlet"
+   ]
   },
   {
    "name": "İSTANBUL ATLAS ÜNİVERSİTESİ REKTÖRLÜĞÜ",
@@ -8894,7 +8819,10 @@ window.feed={
     "Memurlar.net": [
      "2026-12-28"
     ]
-   }
+   },
+   "portals": [
+    "e-Devlet"
+   ]
   },
   {
    "name": "TARIM VE ORMAN BAKANLIĞI ORMAN GENEL MÜDÜRLÜĞÜ (OGM)",
@@ -10797,6 +10725,23 @@ window.feed={
    "notice": true
   },
   {
+   "name": "Zonguldak Bülent Ecevit Üniversitesi Rektörlüğü",
+   "title": "Öğretim Üyesi Alımı",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261220-4-3.pdf",
+   "start": "",
+   "end": "",
+   "logo": "",
+   "noKPSS": false,
+   "sources": {
+    "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261220-4-3.pdf"
+   },
+   "count": 0,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": []
+  },
+  {
    "name": "Necmettin Erbakan Üniversitesi Rektörlüğü",
    "title": "İptal veya düzeltme duyurusu",
    "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4-9.pdf",
@@ -11403,6 +11348,86 @@ window.feed={
    "scores": [],
    "published": "2020-01-29",
    "historical": true
+  },
+  {
+   "name": "BEL-PA ANKARA EĞT.SAĞ.HİZ.İNŞ.ENERJİ GIDA TEM.İTH.İHR.TİC.A.Ş",
+   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "url": "https://iskur.gov.tr/medya/nc0brfdi/kep-iletisi-ilan-hk_ek_457407_kurumdışı-kamu-işçi-alım-ilan-formu-4.pdf",
+   "start": "",
+   "end": "2026-12-19",
+   "logo": "",
+   "cities": [
+    "Ankara"
+   ],
+   "kind": "İşçi",
+   "sources": {
+    "İŞKUR": "https://iskur.gov.tr/medya/nc0brfdi/kep-iletisi-ilan-hk_ek_457407_kurumdışı-kamu-işçi-alım-ilan-formu-4.pdf"
+   },
+   "noKPSS": false,
+   "count": 0,
+   "education": [],
+   "roles": [],
+   "scores": []
+  },
+  {
+   "name": "Burdur Burdur Akaryakıt Hiz. ve Paz. Tic. A.Ş. 19.12.2026",
+   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "url": "https://iskur.gov.tr/medya/q2qli1ln/burdur-burdur-akaryakıt-hiz-ve-paz-tic-aş-15122026-19122026.pdf",
+   "start": "",
+   "end": "2026-12-19",
+   "logo": "",
+   "cities": [
+    "Burdur"
+   ],
+   "kind": "İşçi",
+   "sources": {
+    "İŞKUR": "https://iskur.gov.tr/medya/q2qli1ln/burdur-burdur-akaryakıt-hiz-ve-paz-tic-aş-15122026-19122026.pdf"
+   },
+   "noKPSS": false,
+   "count": 0,
+   "education": [],
+   "roles": [],
+   "scores": []
+  },
+  {
+   "name": "İsper İstanbul Personel Yönetim A.Ş.",
+   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "url": "https://iskur.gov.tr/medya/d03mrd2i/isper-kurum-dışı-kamu-işçi-alım-ilan-formları-hk_ek_iş-kur-ilanı-isg-uzmanı.pdf",
+   "start": "",
+   "end": "2026-12-19",
+   "logo": "",
+   "cities": [
+    "İstanbul"
+   ],
+   "kind": "İşçi",
+   "sources": {
+    "İŞKUR": "https://iskur.gov.tr/medya/d03mrd2i/isper-kurum-dışı-kamu-işçi-alım-ilan-formları-hk_ek_iş-kur-ilanı-isg-uzmanı.pdf"
+   },
+   "noKPSS": false,
+   "count": 0,
+   "education": [],
+   "roles": [],
+   "scores": []
+  },
+  {
+   "name": "Bağ-Kent Sağ.Eğt.Kültür San. Sos.Hiz.Tur.İnş.Gıda Tarım Pet.San. ve Tic. Ltd.Şti.",
+   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "url": "https://iskur.gov.tr/medya/jqpjnnwm/iş-ilani.pdf",
+   "start": "",
+   "end": "2026-12-19",
+   "logo": "",
+   "cities": [
+    "İzmir"
+   ],
+   "kind": "İşçi",
+   "sources": {
+    "İŞKUR": "https://iskur.gov.tr/medya/jqpjnnwm/iş-ilani.pdf"
+   },
+   "noKPSS": false,
+   "count": 0,
+   "education": [],
+   "roles": [],
+   "scores": []
   }
  ],
  "status": {
@@ -11415,21 +11440,21 @@ window.feed={
   },
   "Kariyer Kapısı": {
    "url": "https://kariyerkapisi.gov.tr/isealim",
-   "updated": "2026-12-19T21:13:15.829658+03:00",
+   "updated": "2026-12-20T09:39:40.314355+03:00",
    "count": 53,
    "failed": false,
-   "partial": 0
+   "partial": 53
   },
   "İŞKUR": {
    "url": "https://iskur.gov.tr/ilanlar/",
-   "updated": "2026-12-19T21:14:37.757341+03:00",
-   "count": 142,
+   "updated": "2026-12-20T09:41:07.135012+03:00",
+   "count": 137,
    "failed": false,
    "partial": 0
   },
   "ÖSYM": {
    "url": "https://www.osym.gov.tr/",
-   "updated": "2026-12-19T21:14:37.757400+03:00",
+   "updated": "2026-12-20T09:41:07.135050+03:00",
    "count": 3,
    "failed": false,
    "partial": 0
@@ -11443,14 +11468,14 @@ window.feed={
   },
   "MSB": {
    "url": "https://personeltemin.msb.gov.tr/",
-   "updated": "2026-12-19T21:14:37.757439+03:00",
+   "updated": "2026-12-20T09:41:07.135080+03:00",
    "count": 3,
    "failed": false,
    "partial": 0
   },
   "İlan.gov.tr": {
    "url": "https://www.ilan.gov.tr/ilan/kategori/44/kamu-personel-alim-ve-sinavlari",
-   "updated": "2026-12-19T21:14:37.757541+03:00",
+   "updated": "2026-12-20T09:41:07.135154+03:00",
    "count": 142,
    "failed": false,
    "partial": 0
@@ -11459,7 +11484,7 @@ window.feed={
    "url": "https://ilan.memurlar.net/",
    "updated": "2026-12-19T21:14:37.757630+03:00",
    "count": 119,
-   "failed": false,
+   "failed": true,
    "categories": {
     "4/B İlanları": 22,
     "Akademik İlanlar (Devlet)": 21,
@@ -11487,8 +11512,8 @@ window.feed={
   },
   "Resmî Gazete": {
    "url": "https://www.resmigazete.gov.tr/",
-   "updated": "2026-12-19T21:14:37.757672+03:00",
-   "count": 45,
+   "updated": "2026-12-20T09:41:07.135203+03:00",
+   "count": 47,
    "failed": false,
    "partial": 0
   }
