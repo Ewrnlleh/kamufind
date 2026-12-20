@@ -130,6 +130,8 @@ dialog.job-detail[open]{display:flex;flex-direction:column;height:min(690px,calc
 .review-login textarea{resize:vertical;min-height:75px;width:100%;font:inherit;border:1px solid var(--line);border-radius:8px;padding:8px}
 #accountActionMessage:empty,#taskMessage:empty,#ruleMessage:empty{display:none}
 .filter-note{font-size:14px;color:var(--muted)}
+#cityOptions .filter-note{margin:4px 0}#cityOptions label{display:inline-flex;align-items:center;gap:5px;font-size:14px}
+#scoreError{color:#9b3021;font-size:14px}#score[aria-invalid=true]{border-color:#9b3021}
 </style>
 <header class="top">
  <a class="brand" href="./index.html"><i data-icon="building"></i>KamuFind</a>
@@ -146,6 +148,7 @@ dialog.job-detail[open]{display:flex;flex-direction:column;height:min(690px,calc
   <select id="city" aria-label="Şehir"><option value="">Tüm şehirler</option></select>
   <select id="quickType" aria-label="Alım türü"><option value="">Tüm alım türleri</option></select>
  </div>
+ <div id="cityOptions" hidden><p class="filter-note">Şehri belirtilmeyen ilanlar da gösterilir.</p><label id="cityStrictLabel"><input id="cityStrict" type="checkbox"> Yalnızca şehir bilgisi eşleşenler</label></div>
  <div class="tools filter-actions">
   <button type="button" id="toggle" aria-expanded="false" aria-controls="advanced"><i data-icon="filter"></i> Filtreler</button>
   <button type="button" id="mapOpen" aria-label="Haritadan şehir seç" aria-haspopup="dialog">Harita</button>
@@ -156,11 +159,12 @@ dialog.job-detail[open]{display:flex;flex-direction:column;height:min(690px,calc
   <div class="row"><h2>Diğer filtreler</h2><button id="clear">Tümünü temizle</button></div>
   <div id="criteria">
    <select id="education" aria-label="Eğitim"><option value="">Eğitim düzeyi</option></select>
-   <input id="profession" type="search" placeholder="Meslek veya unvan" aria-label="Meslek veya unvan">
-   <input id="score" type="number" min="0" max="100" placeholder="KPSS puanım" aria-label="KPSS puanım">
+   <input id="score" type="text" inputmode="decimal" placeholder="KPSS puanım" aria-label="KPSS puanım" aria-describedby="scoreHelp">
    <label id="noScore"><input id="noKPSS" type="checkbox">KPSS’siz alımlar</label>
    <select id="org" aria-label="Kurum türü"><option value="">Tüm kurum türleri</option></select>
   </div>
+  <p id="scoreHelp" class="filter-note">Puan girersen KPSS muafiyeti belirtilen ilanlar da gösterilir.</p>
+  <p id="scoreError" role="status" hidden></p>
   <p class="filter-note">Birden fazla kadro içeren ilanlarda koşullar kadroya göre değişebilir.</p>
   <details class="extra-filters">
    <summary>Kaynak ve ilan durumu</summary>

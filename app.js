@@ -81,10 +81,11 @@ $('#applicationReminders').onclick=openApplicationReminders
 const saved=new Set(readLocal('kamufind',[]).filter(x=>typeof x==='string'))
 let mode='all',limit=12
 let urgentReturnMode='all'
+let legacyProfession=''
 const viewSettings=new Map()
 const searchParamsByField={
  query:'q',org:'kurum',city:'sehir',education:'egitim',score:'kpss',
- profession:'meslek',src:'kaynak',memcat:'kategori'
+ src:'kaynak',memcat:'kategori'
 }
 const filterFields=Object.keys(searchParamsByField)
 const sortParams=['','son-tarih','kontenjan','en-yeni']
@@ -114,7 +115,9 @@ function selectMode(next,settings={}){
  render()
 }
 function setFilters(values={}){
- for(const id of filterFields)$('#'+id).value=values[id]||''
+ for(const id of filterFields)$('#'+id).value=values[id]??''
+ legacyProfession=values.profession||''
+ $('#cityStrict').checked=Boolean(values.city&&values.cityStrict)
  $('#quickType').value=values.type?.[0]||''
  $('#noKPSS').checked=Boolean(values.noKPSS)
  $('#score').disabled=$('#noKPSS').checked
@@ -128,6 +131,8 @@ function readSearchUrl(){
  const params=new URLSearchParams(location.search)
  const filters={}
  for(const id of filterFields)filters[id]=params.get(searchParamsByField[id])||''
+ filters.profession=params.get('meslek')||''
+ filters.cityStrict=params.get('sehirkesin')==='1'
  filters.noKPSS=params.get('kpsssiz')==='1'
  if(filters.noKPSS)filters.score=''
  filters.type=[params.get('tur')].filter(Boolean)
@@ -148,7 +153,9 @@ function updateSearchUrl(filters,sort){
    if(filters[id])params.set(key,filters[id])
    else params.delete(key)
  }
- for(const key of ['kpsssiz','tur','durum','sira','gorunum'])params.delete(key)
+ for(const key of ['meslek','sehirkesin','kpsssiz','tur','durum','sira','gorunum'])params.delete(key)
+ if(filters.cityStrict)params.set('sehirkesin','1')
+ if(filters.profession)params.set('meslek',filters.profession)
  if(filters.noKPSS)params.set('kpsssiz','1')
  if(filters.type.length)params.set('tur',filters.type[0])
  for(const value of filters.status)params.append('durum',value)
@@ -169,6 +176,13 @@ function render(reset=true){
  memcat.hidden=source!=='Memurlar.net'
  if(memcat.hidden)memcat.value=''
  const criterion=selection()
+ $('#cityOptions').hidden=!criterion.city
+ const scoreError=$('#scoreError')
+ const invalidScore=!$('#score').disabled&&$('#score').value.trim()!==''&&!validScore($('#score').value)
+ scoreError.hidden=!invalidScore
+ scoreError.textContent=invalidScore?'0 ile 100 arasında bir puan gir. Örnek: 82,5. Puan filtresi şu anda uygulanmıyor.':''
+ $('#score').setAttribute('aria-invalid',String(invalidScore))
+ $('#urgent').hidden=!['all','urgent'].includes(mode)
  const matching=jobs.filter(j=>matches(j,criterion))
  const rows=matching.filter(inMode)
  const sort=$('#sort').selectedIndex
@@ -190,7 +204,7 @@ function render(reset=true){
    const chip=document.createElement('button')
    chip.className='filter-chip'
    chip.type='button'
-   const label=id==='noKPSS'?'KPSS’siz':id==='score'?'KPSS '+term:term
+   const label=id==='noKPSS'?'KPSS’siz':id==='cityStrict'?'Şehir bilgisi olanlar':id==='score'?'KPSS '+term:term
    chip.textContent=label+' ×'
    chip.setAttribute('aria-label',label+' filtresini kaldır')
    chip.onclick=()=>{
@@ -199,6 +213,8 @@ function render(reset=true){
     if(id==='type')$('#quickType').value=''
     else if(groups[id])document.querySelectorAll('aside input[name='+id+']').forEach(x=>{if(x.value===term)x.checked=false})
     else if(id==='noKPSS'){$('#noKPSS').checked=false;$('#score').disabled=false}
+    else if(id==='cityStrict')$('#cityStrict').checked=false
+    else if(id==='profession')legacyProfession=''
     else $('#'+id).value=''
     render()
     if(restoreFocus){
@@ -490,7 +506,8 @@ $('#more').onclick=()=>{
 $('#clear').onclick=clearFilters
 for(const b of document.querySelectorAll('nav button'))b.onclick=()=>selectMode(b.id)
 $('#query').oninput=render
-$('#city').onchange=$('#quickType').onchange=$('#sort').onchange=render
+$('#city').onchange=()=>{if(!$('#city').value)$('#cityStrict').checked=false;render()}
+$('#cityStrict').onchange=$('#quickType').onchange=$('#sort').onchange=render
 $('#advanced').oninput=e=>{
  if(e.target.id==='noKPSS'){
   const score=$('#score')
@@ -510,15 +527,22 @@ function selection(){
  const values={}
  for(const id of filterFields)values[id]=$('#'+id).value.trim()
  values.noKPSS=$('#noKPSS').checked
+ values.profession=legacyProfession
+ values.cityStrict=Boolean(values.city&&$('#cityStrict').checked)
+ values.score=validScore(values.score)?values.score.replace(',','.'):''
  for(const k of Object.keys(groups))values[k]=Array.from(document.querySelectorAll('input[name='+k+']:checked'),x=>x.value)
  values.type=$('#quickType').value?[$('#quickType').value]:[]
  return values
 }
+function validScore(value){
+ const text=String(value??'').trim()
+ return /^\d+(?:[.,]\d+)?$/.test(text)&&Number(text.replace(',','.'))<=100
+}
 function matches(j,v,skipCity=false){
  const query=searchTokens(v.query)
  const role=normalizeRole(v.profession||'')
- const score=Number(v.score)
- if(v.score && (!Number.isFinite(score)||score<0||score>100))return false
+ const score=Number(String(v.score||'').replace(',','.'))
+ if(v.score && !validScore(v.score))return false
  if(role&&![j.title,...j.roles].some(title=>normalizeRole(title).includes(role)))return false
  // Use role-specific data where the source supplies it.
  const roles=(j.rules||[]).filter(([title])=>role&&normalizeRole(title).includes(role))
@@ -530,13 +554,13 @@ function matches(j,v,skipCity=false){
  return (!v.org||v.org===j.org)&&query.every(w=>j.search.includes(w))
  &&Object.keys(groups).every(k=>!v[k]?.length||v[k].includes(j[k]))
  &&(!v.src||Object.hasOwn(j.sources,v.src))&&(!v.memcat||j.categories?.includes(v.memcat))
- &&(skipCity||!v.city||j.cities.includes(v.city))&&(!v.education||j.education.includes(v.education))
- &&(!v.noKPSS||j.noKPSS)&&(!v.score||j.scores.some(s=>s<=score))
+ &&(skipCity||!v.city||j.cities.includes(v.city)||(!v.cityStrict&&!j.cities.length))&&(!v.education||j.education.includes(v.education))
+ &&(!v.noKPSS||j.noKPSS)&&(!v.score||j.noKPSS||j.scores.some(s=>s<=score))
 }
 const followRules=readLocal('searchAlerts',[]).filter(rule=>rule&&typeof rule==='object'&&!Array.isArray(rule))
 const interested=j=>{const rules=currentSearches();return !rules.length||rules.some(v=>matches(j,v))}
 function ruleName(v){
- return [v.query,v.org,v.city,v.src,v.memcat,v.profession,v.education,v.score&&'KPSS '+v.score,v.noKPSS&&'KPSS’siz',...(v.type||[]),...(v.status||[])].filter(Boolean).join(' · ')
+ return [v.query,v.org,v.city,v.cityStrict&&'Şehir bilgisi olanlar',v.src,v.memcat,v.profession,v.education,v.score&&'KPSS '+v.score,v.noKPSS&&'KPSS’siz',...(v.type||[]),...(v.status||[])].filter(Boolean).join(' · ')
 }
 function openSavedSearches(){
  const v=selection(),name=ruleName(v)
@@ -588,7 +612,7 @@ $('#mapOpen').onclick=()=>{
   const has=filtered.some(j=>j.cities.includes(c))
   return '<path tabindex="0" role="button" data-city="'+c+'" aria-label="'+label(c)+'" class="'+(has?'has ':'')+(c===v.city?'chosen':'')+'" d="'+provinces[c].join(' ')+'"><title>'+label(c)+'</title></path>'
  }).join('')
- show('Haritadan şehir seç','<p>Yeşil illerde filtrelerine uyan ilan var.</p><svg id="atlas" viewBox="0 0 1008 480">'+paths+'</svg><p id="mapHint" class="filter-note"></p><div class="tools map-controls"><select id="mapChoice" aria-label="Haritadan il seç"><option value="">Tüm şehirler</option>'+cities.map(c=>'<option value="'+c+'">'+label(c)+'</option>').join('')+'</select><button id="applyCity" class="primary">Şehri uygula</button></div>')
+ show('Haritadan şehir seç','<p>Yeşil illerde şehir bilgisi eşleşen ilan var.</p><svg id="atlas" viewBox="0 0 1008 480">'+paths+'</svg><p id="mapHint" class="filter-note"></p><div class="tools map-controls"><select id="mapChoice" aria-label="Haritadan il seç"><option value="">Tüm şehirler</option>'+cities.map(c=>'<option value="'+c+'">'+label(c)+'</option>').join('')+'</select><button id="applyCity" class="primary">Şehri uygula</button></div>')
  function pick(c){
   $('#city').value=c
   $('dialog').close()
