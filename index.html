@@ -43,6 +43,9 @@ select,#criteria input:not([type=checkbox]){border:1px solid var(--line);backgro
 .row{display:flex;gap:10px;align-items:center;justify-content:space-between}
 .resultbar{min-height:44px;margin:6px 0 10px;flex-wrap:wrap}
 .resultbar small{margin-left:6px;color:var(--muted);font-size:14px;font-weight:500;white-space:nowrap}
+.deadline-filter{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 12px;font-size:14px}
+.deadline-filter label{font-weight:650;color:var(--muted)}
+.deadline-filter select{min-height:44px}
 #heading{scroll-margin-top:12px}
 #urgent{white-space:normal;text-align:left}
 #urgent[aria-pressed=true]{background:#e0f1eb;color:#075e4d}
@@ -179,6 +182,7 @@ dialog.job-detail[open]{display:flex;flex-direction:column;height:min(690px,calc
   <h2 id="heading" tabindex="-1"></h2>
   <div class="tools"><button id="urgent" type="button" aria-pressed="false"></button><button id="applicationReminders" type="button" aria-haspopup="dialog" hidden></button><button id="news" hidden></button><select id="sort" aria-label="Sıralama"><option>Varsayılan sıra</option><option>Son tarih en yakın</option><option>En çok kontenjan</option><option>En yeni ilanlar</option></select></div>
  </div>
+ <div class="deadline-filter" id="deadlineFilter"><label for="deadline">Son başvuru</label><select id="deadline"><option value="">Tüm tarihler</option><option value="1">Bugün</option><option value="7">Önümüzdeki 7 gün</option><option value="30">Önümüzdeki 30 gün</option></select></div>
  <div id="chips" aria-label="Seçili filtreler"></div>
  <p id="reviewMessage" role="status"></p><p class="visually-hidden" id="reviewState" aria-live="polite"></p>
  <div id="list"></div><section id="emptyResults" aria-label="Arama sonucu" hidden></section><button id="more">Daha fazla ilan göster</button><section id="unavailableApplications" hidden></section>

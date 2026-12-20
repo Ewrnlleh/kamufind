@@ -71,6 +71,7 @@ $('#mapOpen').innerHTML=icon('map')+'Harita'
 $('#follow').innerHTML=icon('save')+'<span>Kayıtlı aramalar</span>'
 $('#urgent').onclick=()=>{
  const filters=selection(),sort=$('#sort').selectedIndex
+ filters.deadline=''
  if(mode==='urgent')selectMode(urgentReturnMode,{filters,sort})
  else{
    urgentReturnMode=mode
@@ -85,7 +86,7 @@ let legacyProfession=''
 const viewSettings=new Map()
 const searchParamsByField={
  query:'q',org:'kurum',city:'sehir',education:'egitim',score:'kpss',
- src:'kaynak',memcat:'kategori'
+ src:'kaynak',memcat:'kategori',deadline:'sonbasvuru'
 }
 const filterFields=Object.keys(searchParamsByField)
 const sortParams=['','son-tarih','kontenjan','en-yeni']
@@ -116,6 +117,7 @@ function selectMode(next,settings={}){
 }
 function setFilters(values={}){
  for(const id of filterFields)$('#'+id).value=values[id]??''
+ if(mode==='archive')$('#deadline').value=''
  legacyProfession=values.profession||''
  $('#cityStrict').checked=Boolean(values.city&&values.cityStrict)
  $('#quickType').value=values.type?.[0]||''
@@ -176,6 +178,7 @@ function render(reset=true){
  memcat.hidden=source!=='Memurlar.net'
  if(memcat.hidden)memcat.value=''
  const criterion=selection()
+ $('#deadlineFilter').hidden=mode==='archive'
  $('#cityOptions').hidden=!criterion.city
  const scoreError=$('#scoreError')
  const invalidScore=!$('#score').disabled&&$('#score').value.trim()!==''&&!validScore($('#score').value)
@@ -204,7 +207,7 @@ function render(reset=true){
    const chip=document.createElement('button')
    chip.className='filter-chip'
    chip.type='button'
-   const label=id==='noKPSS'?'KPSS’siz':id==='cityStrict'?'Şehir bilgisi olanlar':id==='score'?'KPSS '+term:term
+   const label=id==='noKPSS'?'KPSS’siz':id==='cityStrict'?'Şehir bilgisi olanlar':id==='deadline'?$('#deadline').selectedOptions[0].textContent:id==='score'?'KPSS '+term:term
    chip.textContent=label+' ×'
    chip.setAttribute('aria-label',label+' filtresini kaldır')
    chip.onclick=()=>{
@@ -245,6 +248,7 @@ function render(reset=true){
  ${j.logo?`<img src="logos/${esc(j.logo.split('/').pop())}" alt="" onerror="this.hidden=true;this.nextElementSibling.hidden=false">`:''}<span class="emblem" ${j.logo?'hidden':''}>${icon('building')}</span>
  <div class="info"><p>${esc(pretty(j.name))}</p><h3>${esc(source==='Memurlar.net'&&j.memTitle?j.memTitle:j.role)}</h3>
  <div class="meta"><span>${j.type}</span>${j.count?`<span>${j.count} kişi</span>`:''}
+ ${criterion.city&&!j.cities.length?'<span class="badge inactive">Şehir belirtilmemiş</span>':''}
  ${j.noKPSS?'<span>KPSS muafiyeti</span>':''}${j.end?`<span>${j.positionDeadlines?.length?'En geç':'Son başvuru'} <time datetime="${esc(j.end)}">${date(j.end)}</time></span>`:''}${sort===3&&j.publishedOn?`<span>Yayın <time datetime="${j.publishedOn}">${date(j.publishedOn)}</time></span>`:''}<span class="badge ${tone}">${badge}</span></div>
  ${mode==='saved'?applicationSummary(j,accountValue('application',j.key)):''}
  <div class="origin"><span>${esc(sources[0])}${sources.length>1?' +'+(sources.length-1)+' kaynak':''}${j.cities.length?' · '+esc(j.cities.length>2?j.cities.length+' şehir':j.cities.join(', ')):''}</span><div class="card-review"><button type="button" class="open-job" aria-label="${esc('İlanı aç · '+j.role+' · '+pretty(j.name))}" aria-haspopup="dialog">İlanı aç</button><button type="button" class="review-toggle" aria-pressed="${checked}">İncelendi</button></div></div></div>
@@ -508,6 +512,10 @@ for(const b of document.querySelectorAll('nav button'))b.onclick=()=>selectMode(
 $('#query').oninput=render
 $('#city').onchange=()=>{if(!$('#city').value)$('#cityStrict').checked=false;render()}
 $('#cityStrict').onchange=$('#quickType').onchange=$('#sort').onchange=render
+$('#deadline').onchange=()=>{
+ if(mode==='urgent')selectMode('all',{filters:selection(),sort:$('#sort').selectedIndex})
+ else render()
+}
 $('#advanced').oninput=e=>{
  if(e.target.id==='noKPSS'){
   const score=$('#score')
@@ -538,6 +546,16 @@ function validScore(value){
  const text=String(value??'').trim()
  return /^\d+(?:[.,]\d+)?$/.test(text)&&Number(text.replace(',','.'))<=100
 }
+function matchesDeadline(job,days){
+ if(!days)return true
+ if(job.expired||job.notice||job.warnings)return false
+ const dates=job.positionDeadlines?.length?job.positionDeadlines:[job.end]
+ return dates.some(value=>{
+  if(!value)return false
+  const remaining=(Date.parse(value)-Date.parse(today))/86400000
+  return remaining>=0&&remaining<Number(days)
+ })
+}
 function matches(j,v,skipCity=false){
  const query=searchTokens(v.query)
  const role=normalizeRole(v.profession||'')
@@ -551,7 +569,7 @@ function matches(j,v,skipCity=false){
  const slots=(j.vacancies||[]).filter(([title])=>role&&normalizeRole(title).includes(role))
  if(!skipCity&&v.city&&slots.length&&slots.every(([,city])=>city)&&
     !slots.some(([,city])=>searchTokens(city).includes(norm(v.city))))return false
- return (!v.org||v.org===j.org)&&query.every(w=>j.search.includes(w))
+ return matchesDeadline(j,v.deadline)&&(!v.org||v.org===j.org)&&query.every(w=>j.search.includes(w))
  &&Object.keys(groups).every(k=>!v[k]?.length||v[k].includes(j[k]))
  &&(!v.src||Object.hasOwn(j.sources,v.src))&&(!v.memcat||j.categories?.includes(v.memcat))
  &&(skipCity||!v.city||j.cities.includes(v.city)||(!v.cityStrict&&!j.cities.length))&&(!v.education||j.education.includes(v.education))
@@ -560,7 +578,8 @@ function matches(j,v,skipCity=false){
 const followRules=readLocal('searchAlerts',[]).filter(rule=>rule&&typeof rule==='object'&&!Array.isArray(rule))
 const interested=j=>{const rules=currentSearches();return !rules.length||rules.some(v=>matches(j,v))}
 function ruleName(v){
- return [v.query,v.org,v.city,v.cityStrict&&'Şehir bilgisi olanlar',v.src,v.memcat,v.profession,v.education,v.score&&'KPSS '+v.score,v.noKPSS&&'KPSS’siz',...(v.type||[]),...(v.status||[])].filter(Boolean).join(' · ')
+ const deadlines={'1':'Son başvuru bugün','7':'Son başvuru 7 gün içinde','30':'Son başvuru 30 gün içinde'}
+ return [v.query,v.org,v.city,v.cityStrict&&'Şehir bilgisi olanlar',v.src,v.memcat,v.profession,v.education,v.score&&'KPSS '+v.score,v.noKPSS&&'KPSS’siz',deadlines[v.deadline],...(v.type||[]),...(v.status||[])].filter(Boolean).join(' · ')
 }
 function openSavedSearches(){
  const v=selection(),name=ruleName(v)
