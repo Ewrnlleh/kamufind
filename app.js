@@ -28,7 +28,7 @@ const pretty=s=>s.toLocaleLowerCase('tr').replace(/(^|[ (/-])\p{L}/gu,x=>x.toLoc
 const esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;')
 const date=s=>new Date(s+'T12:00').toLocaleDateString('tr',{day:'numeric',month:'long',year:'numeric'})
 const today=new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Istanbul'})
-const identity=j=>j.sources.SBB?[j.name,j.title,j.end].join('|'):j.url+(j.sources.MSB?j.title:'')
+const identity=j=>j.sources.SBB?[j.name,j.title,j.end].join('|'):j.url.replace(/^https:\/\/www\.memurlar\.net\/ilan\/(?=\d+\/)/,'https://ilan.memurlar.net/ilan/')+(j.sources.MSB?j.title:'')
 function publicationDate(job){
  const gazette=(job.sources['Resmî Gazete']||'').match(/^https:\/\/(?:www\.)?resmigazete\.gov\.tr\/ilanlar\/eskiilanlar\/(\d{4})\/(\d{2})\/\1\2(\d{2})-\d+(?:-\d+)*\.(?:pdf|htm)(?:[?#]|$)/i)
  for(const value of [job.published,gazette?.slice(1).join('-')]){
@@ -315,7 +315,15 @@ dialog.addEventListener('close',()=>{
  target.scrollIntoView({block:'nearest'})
 })
 const link=(name,url)=>{
- try { if(new URL(url).protocol!=='https:')return '' }catch{return ''}
+ let target
+ try { target=new URL(url) }catch{return ''}
+ if(target.protocol!=='https:')return ''
+ if(target.hostname==='ilan.memurlar.net'){
+   target.hostname='www.memurlar.net'
+   if(target.pathname==='/')target.pathname='/ilan/'
+   else if(target.pathname.startsWith('/kategori/'))target.pathname='/ilankategori/'+target.pathname.slice('/kategori/'.length).replace(/\/$/,'')
+ }
+ url=target.href
  return `<a target="_blank" rel="noopener noreferrer" href="${esc(url)}">${esc(name)} ${icon('link')}</a>`
 }
 const officialSources=['Resmî Gazete','Kariyer Kapısı','SBB','İŞKUR','İlan.gov.tr','Yerel Yönetimler','MSB','ÖSYM']
@@ -441,7 +449,7 @@ const scope={
  'Yerel Yönetimler':'Belediye alımları, düzeltmeler ve iptaller. Son 60 günü kapsayan sayfalar hedeflenir.',
  'MSB':'Güncel temin takvimi ve eşleşen duyuru bağlantıları.',
  'İlan.gov.tr':'Kamu personeli ve akademik personel kategorilerinin tüm sonuç sayfaları.',
- 'Memurlar.net':'Ana sayfa ve kategori listelerindeki süresi dolmamış ilanlar.',
+ 'Memurlar.net':'Son 90 günü kapsayan kategori taraması. Sınav Sonuçları kapsam dışı.',
  'Resmî Gazete':'Son 7 günün çeşitli ilanlar bölümündeki metin içeren PDF belgeleri. Taranmış sayfalarda OCR kullanılır. Okuma hataları olabilir.'
 }
 $('#sources').onclick=()=>show('İlan kaynakları',
@@ -451,7 +459,9 @@ $('#sources').onclick=()=>show('İlan kaynakları',
  const archived=entries.filter(j=>j.expired).length
  const time=v.failed&&v.manual?v.manual:v.updated
  return link(k,v.url)+'<p>'+esc(scope[k]||'')+'</p><p><b>'+(entries.length-archived)+' listede · '+archived+' arşivde</b><br>'+
+ (v.excludedCategories?.length?esc(String(Object.keys(v.categories||{}).length))+' ilan kategorisi taranıyor. ':'')+
  (v.partial?esc(String(v.partial))+' kayıt için ayrıntılar yenilenemedi. ':'')+
+ (v.unreadDocuments?esc(String(v.unreadDocuments))+' belge okunamadı. ':'')+
  (v.failed?'Son otomatik kontrol başarısız. '+(v.manual?'Elle güncellendi. ':'Önceki liste korunuyor. '):'')+
  (time?new Date(time).toLocaleString('tr'):'Veri alınamadı')+'</p>'
  }).join(''))
@@ -572,7 +582,7 @@ $('#noKPSS').onchange=()=>{
 }
 
 const current=jobs.filter(j=>!j.expired).map(j=>j.key)
-const failures=Object.keys(feed.status).filter(k=>feed.status[k].failed||feed.status[k].partial)
+const failures=Object.keys(feed.status).filter(k=>feed.status[k].failed||feed.status[k].partial||feed.status[k].unreadDocuments)
 if(failures.length)$('#sources').textContent='Kaynaklar ('+failures.length+' uyarı)'
 const seen=readLocal('seenJobs',null)
 const fresh=seen?jobs.filter(j=>!j.expired&&!seen.includes(j.key)&&interested(j)).map(j=>j.key):[]
