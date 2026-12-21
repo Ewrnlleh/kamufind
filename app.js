@@ -348,12 +348,17 @@ function jobSourceLinks(sources){
  let official=''
  let officialName=''
  for(const name of officialSources){
+   if(name==='SBB')continue
    official=link('Resmî ilanı aç · '+name,sources[name])
    if(official){officialName=name;break}
  }
+ if(!official&&sources.SBB){
+   official=link('SBB ilan listesini aç','https://kamuilan.sbb.gov.tr/')
+   officialName='SBB'
+ }
  const others=Object.entries(sources)
    .filter(([name])=>name!==officialName)
-   .map(([name,url])=>link(name,url)).join('')
+   .map(([name,url])=>name==='SBB'?link('SBB ilan listesi','https://kamuilan.sbb.gov.tr/'):link(name,url)).join('')
  return official||others?`<div class="job-sources" aria-label="İlan kaynakları">${official?'<div class="official-source">'+official+'</div>':''}${others}</div>`:''
 }
 function openSharedJob(){
@@ -419,6 +424,7 @@ function showJob(j){
  const fields=[['Başvuru portalları',j.portals||[]],['KPSS puan türleri',j.exams||[]],['Memurlar.net başlığı',j.memTitle&&j.memTitle!==j.title?[j.memTitle]:[]],['Memurlar.net kategorileri',j.categories||[]],['Şehir',j.cities],['Unvan',j.roles],['Eğitim',j.education],['En düşük KPSS puanları',j.scores]]
  show(pretty(j.name),`<p>${esc(j.title)}</p><div class="dates"><div>Başvuru başlangıcı<b>${j.start?date(j.start):'Belirtilmemiş'}</b></div><div>Son başvuru<b>${j.end?date(j.end):'Belirtilmemiş'}</b></div></div>
  ${jobSourceLinks(j.sources)}
+ ${j.sources.SBB?'<p class="filter-note">SBB detayları kendi sayfasından açılıyor. SBB listesinde kurum adıyla ilanı bulabilirsin.</p>':''}
  <div class="tools detail-actions">
   <button type="button" id="copyJobLink">Bağlantıyı kopyala</button>
   <button type="button" class="review-toggle" id="detailReview" aria-pressed="${isReviewed(j)}">İncelendi</button>
