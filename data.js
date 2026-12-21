@@ -1,5 +1,5 @@
 window.feed={
- "updated": "2026-12-20T13:12:17.665465+03:00",
+ "updated": "2026-12-21T09:31:10.168944+03:00",
  "jobs": [
   {
    "name": "EMNİYET GENEL MÜDÜRLÜĞÜ",
@@ -147,7 +147,7 @@ window.feed={
    "roles": [],
    "scores": [],
    "categories": [
-    "Daimi İşçi İlanları"
+    "Daimi İşçi Alım İlanları"
    ],
    "memTitle": "Konya Yunak Belediyesi 1 İşçi Alacak"
   },
@@ -1208,8 +1208,7 @@ window.feed={
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/543.png",
    "sources": {
     "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=zpLpIMJ4YVHWMB0yn1mq4rnuicxpcMAQQjqMkB5s3n8%2fM4W3dSx%2bKL%2boSobVU5nEMDE7IyvTLdmH%2fF2f6FY1VfhL7tRe2279ZqQGTl%2b1KhTOg4I1hawTyeo8V4jWVyV%2b",
-    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2324510/kamu-akademik-personel-akademik-personel-alimlari-suleyman demirel universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
-    "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4-11.pdf"
+    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2324510/kamu-akademik-personel-akademik-personel-alimlari-suleyman demirel universitesi rektorlugunden-ogretim-uyesi-alim-ilani"
    },
    "noKPSS": false,
    "count": 6,
@@ -1246,8 +1245,7 @@ window.feed={
    "sources": {
     "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=WjW8EnV9O7wcM5VPpO4kkkIdtJphWt%2fDI9ZjBaReKShMuNOPCx9OyM%2bEwX6spxlxtB%2foWpVYqNTUE7OX4mrMP0G%2b2OIkMkJofucWkmW8nNpMz3IE0xMTG%2bWhDa0SoCHF",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2324521/kamu-akademik-personel-akademik-personel-alimlari-sirnak universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
-    "Memurlar.net": "https://www.memurlar.net/ilan/87230/sirnak-universitesi-ogretim-uyesi-alim-ilani.html",
-    "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4-12.pdf"
+    "Memurlar.net": "https://www.memurlar.net/ilan/87230/sirnak-universitesi-ogretim-uyesi-alim-ilani.html"
    },
    "noKPSS": false,
    "count": 6,
@@ -1293,9 +1291,7 @@ window.feed={
    "sources": {
     "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=f%2b4b34ZxhvT55INGDXfsn1h5JiAygs2BqumZvgxNm%2fpD%2fCzrcnptNrQ%2bEA3XpvzB60YoSjeiaVpb11Gb8XD0RhjXXi0gHPtLfgtzRysvUbU6Ajcw%2bXLxBQjHUGWnUR%2fT",
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=324b137e-63a5-49ac-a384-3205bdc9ce21",
-    "İŞKUR": "https://iskur.gov.tr/medya/wfbjq1z0/orman-genel-mueduerlueğue-soezleşmeli-koruma-ve-guevenlik-goerevlisi-alım-ilanı-28122026.pdf",
-    "Memurlar.net": "https://www.memurlar.net/ilan/87224/orman-genel-mudurlugu-76-sozlesmeli-guvenlik-gorevlisi-alacak.html",
-    "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4-4.pdf"
+    "İŞKUR": "https://iskur.gov.tr/medya/wfbjq1z0/orman-genel-mueduerlueğue-soezleşmeli-koruma-ve-guevenlik-goerevlisi-alım-ilanı-28122026.pdf"
    },
    "noKPSS": false,
    "count": 76,
@@ -1349,12 +1345,7 @@ window.feed={
    ],
    "exams": [
     "KPSS P94"
-   ],
-   "categories": [
-    "4/B İlanları"
-   ],
-   "memTitle": "Orman Genel Müdürlüğü 76 Sözleşmeli Güvenlik Görevlisi Alacak",
-   "deadlineEvidence": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4-4.pdf"
+   ]
   },
   {
    "name": "ATATÜRK ÜNİVERSİTESİ",
@@ -1367,8 +1358,7 @@ window.feed={
     "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=0FsxdKg9rGSKW9Dq5g5bv2uJXXn%2bBPJ7kg%2b5cx9UvNHuVYNZ3wwgMwbnfrqdxazIVVSk%2fHyBmg1Iy5ymMevE71fK6W%2f4%2byeCM5X3zHUp%2bWbGrgpRxhsl5qCAz7l6BqnG",
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=6c29ceff-ac22-42b4-8f81-d71c4cea21d4",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2324484/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ataturk universitesi rektorlugunden-sozlesmeli-personel-alim-ilani",
-    "Memurlar.net": "https://www.memurlar.net/ilan/87226/ataturk-universitesi-5-sozlesmeli-personel-alacak.html",
-    "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4-7.pdf"
+    "Memurlar.net": "https://www.memurlar.net/ilan/87226/ataturk-universitesi-5-sozlesmeli-personel-alacak.html"
    },
    "noKPSS": false,
    "count": 5,
@@ -1437,8 +1427,7 @@ window.feed={
    "sources": {
     "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=NHEeysPofQ5toZsmXyjuaONZz1eGmsyiNtT2USQselprtwSzJ4c1mHATni79gAEL1%2brihn1OEGUOBY2ksOrmop1UpntPkHzJZD%2bfUknkGpsfaOKMF2j6m0uNw9uXXqiL",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2324480/kamu-akademik-personel-akademik-personel-alimlari-balikesir universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
-    "Memurlar.net": "https://www.memurlar.net/ilan/87030/balikesir-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
-    "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4-2.pdf"
+    "Memurlar.net": "https://www.memurlar.net/ilan/87030/balikesir-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html"
    },
    "noKPSS": false,
    "count": 5,
@@ -1462,8 +1451,7 @@ window.feed={
     "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=%2bXw2uQzWyLqf8htvMc7%2fe5ea4FkkwKbCU5%2fKiOeXon8b2QZTaB7uGgmnjp7cLNutnHxVA9wGei68W9rb8HPjbyQHLWEeGaKAgtCgvHpUY4xwex92bBgop%2fyYWNTlPOJP",
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=445bafe2-59af-4147-8dc8-0c895c85c746",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2324500/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gazi universitesi rektorlugunden-sozlesmeli-personel-alim-ilani",
-    "Memurlar.net": "https://www.memurlar.net/ilan/87227/gazi-universitesi-20-sozlesmeli-personel-alacak.html",
-    "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4-8.pdf"
+    "Memurlar.net": "https://www.memurlar.net/ilan/87227/gazi-universitesi-20-sozlesmeli-personel-alacak.html"
    },
    "noKPSS": false,
    "count": 20,
@@ -1631,8 +1619,7 @@ window.feed={
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=54ca1398-d1f3-4153-b224-432afdb2fbfc",
     "İŞKUR": "https://iskur.gov.tr/medya/400d0taa/cumhurbaşkanlığı-siber-guevenlik-başkanlığı-soezleşmeli-personel-alım-ilanı-25122026.pdf",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2324575/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-siber-guvenlik-baskanligi-sozlesmeli-personel-alim-ilani",
-    "Memurlar.net": "https://www.memurlar.net/ilan/87233/siber-guvenlik-baskanligi-255-sozlesmeli-personel-alacak.html",
-    "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4-1.pdf"
+    "Memurlar.net": "https://www.memurlar.net/ilan/87233/siber-guvenlik-baskanligi-255-sozlesmeli-personel-alacak.html"
    },
    "noKPSS": false,
    "count": 255,
@@ -2277,869 +2264,6 @@ window.feed={
    "memTitle": "Çanakkale Onsekiz Mart Üniversitesi 2 Sözleşmeli Personel Alacak"
   },
   {
-   "name": "TARIM VE ORMAN BAKANLIĞI",
-   "title": "128 SÖZLEŞMELİ PERSONEL ALACAK",
-   "start": "2026-12-14",
-   "end": "2026-12-20",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Dj0xtVCueMD0l3rZy7%2f0d16%2bKLtlAthVsQovgjbLS7%2biWWHBxz9opVOYWu%2fn0B0QqTpRtJSK83iWyodHZ6BMwWQuXiRcSK2MwHZWn4xNNHFsWE0rdA9je7c0TjH5b1KO",
-   "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/32.png",
-   "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Dj0xtVCueMD0l3rZy7%2f0d16%2bKLtlAthVsQovgjbLS7%2biWWHBxz9opVOYWu%2fn0B0QqTpRtJSK83iWyodHZ6BMwWQuXiRcSK2MwHZWn4xNNHFsWE0rdA9je7c0TjH5b1KO",
-    "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=43ffacf3-c573-4469-8108-08b63a69ae6d"
-   },
-   "noKPSS": false,
-   "count": 128,
-   "cities": [
-    "Adana",
-    "Amasya",
-    "Ankara",
-    "Antalya",
-    "Ardahan",
-    "Artvin",
-    "Aydın",
-    "Ağrı",
-    "Balıkesir",
-    "Bingöl",
-    "Bitlis",
-    "Bolu",
-    "Burdur",
-    "Diyarbakır",
-    "Düzce",
-    "Edirne",
-    "Elazığ",
-    "Erzincan",
-    "Erzurum",
-    "Eskişehir",
-    "Gaziantep",
-    "Giresun",
-    "Gümüşhane",
-    "Hakkari",
-    "Iğdır",
-    "Kahramanmaraş",
-    "Karabük",
-    "Karaman",
-    "Kars",
-    "Kastamonu",
-    "Kocaeli",
-    "Kütahya",
-    "Kırıkkale",
-    "Kırşehir",
-    "Malatya",
-    "Manisa",
-    "Mardin",
-    "Mersin",
-    "Muğla",
-    "Niğde",
-    "Osmaniye",
-    "Rize",
-    "Samsun",
-    "Siirt",
-    "Sinop",
-    "Sivas",
-    "Tekirdağ",
-    "Trabzon",
-    "Tunceli",
-    "Uşak",
-    "Van",
-    "Yalova",
-    "Yozgat",
-    "Çankırı",
-    "İstanbul",
-    "İzmir",
-    "Şanlıurfa",
-    "Şırnak"
-   ],
-   "education": [
-    "Lisans",
-    "Lise",
-    "Ön lisans"
-   ],
-   "roles": [
-    "AVUKAT",
-    "AŞÇI",
-    "BÜRO PERSONELİ",
-    "BİYOLOG",
-    "GIDA MÜHENDİSİ",
-    "HARİTA MÜHENDİSİ",
-    "KORUMA VE GÜVENLİK GÖREVLİSİ",
-    "KİMYAGER",
-    "MÜHENDİS",
-    "SU ÜRÜNLERİ MÜHENDİSİ",
-    "Temizlik Görevlisi",
-    "VETERİNER HEKİM",
-    "ZİRAAT MÜHENDİSİ",
-    "ŞOFÖR"
-   ],
-   "scores": [],
-   "vacancies": [
-    [
-     "ZİRAAT MÜHENDİSİ",
-     "ARDAHAN İL TARIM VE ORMAN MÜDÜRLÜĞÜ / POSOF  İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "ZİRAAT MÜHENDİSİ",
-     "BOLU İL TARIM VE ORMAN MÜDÜRLÜĞÜ / KIBRISCIK  İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "ZİRAAT MÜHENDİSİ",
-     "BURDUR İL TARIM VE ORMAN MÜDÜRLÜĞÜ / TEFENNİ  İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "ZİRAAT MÜHENDİSİ",
-     "BURDUR İL TARIM VE ORMAN MÜDÜRLÜĞÜ / AĞLASUN  İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "ZİRAAT MÜHENDİSİ",
-     "ÇANKIRI İL TARIM VE ORMAN MÜDÜRLÜĞÜ / ŞABANÖZÜ  İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "ZİRAAT MÜHENDİSİ",
-     "ERZURUM İL TARIM VE ORMAN MÜDÜRLÜĞÜ / TEKMAN  İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "ZİRAAT MÜHENDİSİ",
-     "ESKİŞEHİR İL TARIM VE ORMAN MÜDÜRLÜĞÜ / MİHALGAZİ  İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "ZİRAAT MÜHENDİSİ",
-     "GİRESUN İL TARIM VE ORMAN MÜDÜRLÜĞÜ / ALUCRA İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "ZİRAAT MÜHENDİSİ",
-     "HAKKARİ İL TARIM VE ORMAN MÜDÜRLÜĞÜ / TARIMSAL ALTYAPI VE ARAZİ DEĞ. ŞUBE MÜD.",
-     1
-    ],
-    [
-     "ZİRAAT MÜHENDİSİ",
-     "KASTAMONU İL TARIM VE ORMAN MÜDÜRLÜĞÜ / ARAÇ  İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "ZİRAAT MÜHENDİSİ",
-     "KÜTAHYA İL TARIM VE ORMAN MÜDÜRLÜĞÜ / DOMANİÇ  İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "ZİRAAT MÜHENDİSİ",
-     "SİİRT İL TARIM VE ORMAN MÜDÜRLÜĞÜ / BAYKAN  İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "ZİRAAT MÜHENDİSİ",
-     "SİVAS  İL TARIM VE ORMAN MÜDÜRLÜĞÜ / DİVRİĞİ  İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "ZİRAAT MÜHENDİSİ",
-     "SİVAS İL TARIM VE ORMAN MÜDÜRLÜĞÜ / HAFİK  İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "ZİRAAT MÜHENDİSİ",
-     "SİVAS İL TARIM VE ORMAN MÜDÜRLÜĞÜ / KANGAL  İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "ZİRAAT MÜHENDİSİ",
-     "ŞIRNAK İL TARIM VE ORMAN MÜDÜRLÜĞÜ / İDİL  İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "ZİRAAT MÜHENDİSİ",
-     "ŞIRNAK İL TARIM VE ORMAN MÜDÜRLÜĞÜ / BEYTÜŞŞEBAP İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "ZİRAAT MÜHENDİSİ",
-     "UŞAK İL TARIM VE ORMAN MÜDÜRLÜĞÜ / BANAZ İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "GIDA MÜHENDİSİ",
-     "ANKARA İL TARIM VE ORMAN MÜDÜRLÜĞÜ / POLATLI İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "GIDA MÜHENDİSİ",
-     "İSTANBUL İL TARIM VE ORMAN MÜDÜRLÜĞÜ / FATİH İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "GIDA MÜHENDİSİ",
-     "MARDİN İL TARIM VE ORMAN MÜDÜRLÜĞÜ / KIZILTEPE İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "GIDA MÜHENDİSİ",
-     "SAMSUN İL TARIM VE ORMAN MÜDÜRLÜĞÜ / HAVZA İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "GIDA MÜHENDİSİ",
-     "SİVAS İL TARIM VE ORMAN MÜDÜRLÜĞÜ / GIDA VE YEM ŞUBE MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "GIDA MÜHENDİSİ",
-     "ŞANLIURFA İL TARIM VE ORMAN MÜDÜRLÜĞÜ / EYYÜBİYE İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "GIDA MÜHENDİSİ",
-     "TRABZON İL TARIM VE ORMAN MÜDÜRLÜĞÜ / ORTAHİSAR İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "GIDA MÜHENDİSİ",
-     "YOZGAT İL TARIM VE ORMAN MÜDÜRLÜĞÜ / BOĞAZLIYAN İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "SU ÜRÜNLERİ MÜHENDİSİ",
-     "ARTVİN İL TARIM VE ORMAN MÜDÜRLÜĞÜ / BALIKÇILIK VE SU ÜRÜNLERİ ŞUBE MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "SU ÜRÜNLERİ MÜHENDİSİ",
-     "KOCAELİ İL TARIM VE ORMAN MÜDÜRLÜĞÜ / İZMİT İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "MÜHENDİS",
-     "YALOVA İL TARIM VE ORMAN MÜDÜRLÜĞÜ / BALIKÇILIK VE SU ÜRÜNLERİ ŞUBE MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "HARİTA MÜHENDİSİ",
-     "AĞRI İL TARIM VE ORMAN MÜDÜRLÜĞÜ / TARIMSAL ALTYAPI VE ARAZİ DEĞERLENDİRME ŞUBE MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "HARİTA MÜHENDİSİ",
-     "AMASYA İL TARIM VE ORMAN MÜDÜRLÜĞÜ / TARIMSAL ALTYAPI VE ARAZİ DEĞERLENDİRME ŞUBE MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "HARİTA MÜHENDİSİ",
-     "BOLU İL TARIM VE ORMAN MÜDÜRLÜĞÜ / TARIMSAL ALTYAPI VE ARAZİ DEĞERLENDİRME ŞUBE MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "HARİTA MÜHENDİSİ",
-     "DÜZCE İL TARIM VE ORMAN MÜDÜRLÜĞÜ / TARIMSAL ALTYAPI VE ARAZİ DEĞERLENDİRME ŞUBE MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "HARİTA MÜHENDİSİ",
-     "GAZİANTEP İL TARIM VE ORMAN MÜDÜRLÜĞÜ / TARIMSAL ALTYAPI VE ARAZİ DEĞERLENDİRME ŞUBE MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "HARİTA MÜHENDİSİ",
-     "KAHRAMANMARAŞ İL TARIM VE ORMAN MÜDÜRLÜĞÜ / TARIMSAL ALTYAPI VE ARAZİ DEĞERLENDİRME ŞUBE MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "HARİTA MÜHENDİSİ",
-     "KÜTAHYA İL TARIM VE ORMAN MÜDÜRLÜĞÜ / TARIMSAL ALTYAPI VE ARAZİ DEĞERLENDİRME ŞUBE MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "HARİTA MÜHENDİSİ",
-     "ŞANLIURFA İL TARIM VE ORMAN MÜDÜRLÜĞÜ / TARIMSAL ALTYAPI VE ARAZİ DEĞERLENDİRME ŞUBE MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "HARİTA MÜHENDİSİ",
-     "TUNCELİ İL TARIM VE ORMAN MÜDÜRLÜĞÜ / TARIMSAL ALTYAPI VE ARAZİ DEĞERLENDİRME ŞUBE MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "HARİTA MÜHENDİSİ",
-     "YALOVA İL TARIM VE ORMAN MÜDÜRLÜĞÜ / TARIMSAL ALTYAPI VE ARAZİ DEĞERLENDİRME ŞUBE MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "VETERİNER HEKİM",
-     "ARDAHAN İL TARIM VE ORMAN MÜDÜRLÜĞÜ / ÇILDIR İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "VETERİNER HEKİM",
-     "ARDAHAN İL TARIM VE ORMAN MÜDÜRLÜĞÜ / GÖLE İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "VETERİNER HEKİM",
-     "ARTVİN İL TARIM VE ORMAN MÜDÜRLÜĞÜ / BORÇKA İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     2
-    ],
-    [
-     "VETERİNER HEKİM",
-     "BİTLİS İL TARIM VE ORMAN MÜDÜRLÜĞÜ / AHLAT İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "VETERİNER HEKİM",
-     "BOLU İL TARIM VE ORMAN MÜDÜRLÜĞÜ / SEBEN İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "VETERİNER HEKİM",
-     "BOLU İL TARIM VE ORMAN MÜDÜRLÜĞÜ / MENGEN İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "VETERİNER HEKİM",
-     "ÇANKIRI İL TARIM VE ORMAN MÜDÜRLÜĞÜ / KURŞUNLU İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "VETERİNER HEKİM",
-     "DİYARBAKIR İL TARIM VE ORMAN MÜDÜRLÜĞÜ / ÇÜNGÜŞ İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "VETERİNER HEKİM",
-     "EDİRNE İL TARIM VE ORMAN MÜDÜRLÜĞÜ / LALAPAŞA İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "VETERİNER HEKİM",
-     "ELAZIĞ İL TARIM VE ORMAN MÜDÜRLÜĞÜ / KOVANCILAR İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     2
-    ],
-    [
-     "VETERİNER HEKİM",
-     "ELAZIĞ İL TARIM VE ORMAN MÜDÜRLÜĞÜ / KARAKOÇAN İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "VETERİNER HEKİM",
-     "ELAZIĞ İL TARIM VE ORMAN MÜDÜRLÜĞÜ / AĞIN İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "VETERİNER HEKİM",
-     "ERZİNCAN İL TARIM VE ORMAN MÜDÜRLÜĞÜ / TERCAN İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     2
-    ],
-    [
-     "VETERİNER HEKİM",
-     "GAZİANTEP İL TARIM VE ORMAN MÜDÜRLÜĞÜ / İSLAHİYE İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "VETERİNER HEKİM",
-     "GÜMÜŞHANE İL TARIM VE ORMAN MÜDÜRLÜĞÜ / KELKİT İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "VETERİNER HEKİM",
-     "IĞDIR İL TARIM VE ORMAN MÜDÜRLÜĞÜ / ARALIK İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     2
-    ],
-    [
-     "VETERİNER HEKİM",
-     "IĞDIR İL TARIM VE ORMAN MÜDÜRLÜĞÜ / GIDA VE YEM ŞUBE MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "VETERİNER HEKİM",
-     "IĞDIR İL TARIM VE ORMAN MÜDÜRLÜĞÜ / HAYVAN SAĞLIĞI. YET. VE SU ÜR. ŞUBE MÜD.",
-     1
-    ],
-    [
-     "VETERİNER HEKİM",
-     "KARABÜK İL TARIM VE ORMAN MÜDÜRLÜĞÜ / OVACIK İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "VETERİNER HEKİM",
-     "KARAMAN İL TARIM VE ORMAN MÜDÜRLÜĞÜ / SARIVELİLER İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "VETERİNER HEKİM",
-     "KARAMAN İL TARIM VE ORMAN MÜDÜRLÜĞÜ / BAŞYAYLA İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "VETERİNER HEKİM",
-     "KARS İL TARIM VE ORMAN MÜDÜRLÜĞÜ / KAĞIZMAN İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "VETERİNER HEKİM",
-     "KARS İL TARIM VE ORMAN MÜDÜRLÜĞÜ / ARPAÇAY İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "VETERİNER HEKİM",
-     "KASTAMONU İL TARIM VE ORMAN MÜDÜRLÜĞÜ / DEVREKHANİ İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "VETERİNER HEKİM",
-     "KASTAMONU İL TARIM VE ORMAN MÜDÜRLÜĞÜ / DOĞANYURT İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "VETERİNER HEKİM",
-     "KIRIKKALE İL TARIM VE ORMAN MÜDÜRLÜĞÜ / SULAKYURT İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "VETERİNER HEKİM",
-     "KIRŞEHİR İL TARIM VE ORMAN MÜDÜRLÜĞÜ / BOZTEPE İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "VETERİNER HEKİM",
-     "KIRŞEHİR İL TARIM VE ORMAN MÜDÜRLÜĞÜ / AKÇAKENT İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "VETERİNER HEKİM",
-     "KÜTAHYA İL TARIM VE ORMAN MÜDÜRLÜĞÜ / HİSARCIK İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "VETERİNER HEKİM",
-     "MALATYA İL TARIM VE ORMAN MÜDÜRLÜĞÜ / ARGUVAN İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "VETERİNER HEKİM",
-     "MALATYA İL TARIM VE ORMAN MÜDÜRLÜĞÜ / DOĞANŞEHİR İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "VETERİNER HEKİM",
-     "MARDİN İL TARIM VE ORMAN MÜDÜRLÜĞÜ / DERİK İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "VETERİNER HEKİM",
-     "MARDİN İL TARIM VE ORMAN MÜDÜRLÜĞÜ / MAZIDAĞI İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "VETERİNER HEKİM",
-     "SİİRT İL TARIM VE ORMAN MÜDÜRLÜĞÜ / KURTALAN İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "VETERİNER HEKİM",
-     "SİVAS İL TARIM VE ORMAN MÜDÜRLÜĞÜ / ŞARKIŞLA İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     2
-    ],
-    [
-     "VETERİNER HEKİM",
-     "ŞANLIURFA İL TARIM VE ORMAN MÜDÜRLÜĞÜ / HARRAN İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "VETERİNER HEKİM",
-     "ŞIRNAK İL TARIM VE ORMAN MÜDÜRLÜĞÜ / İDİL İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "VETERİNER HEKİM",
-     "TUNCELİ İL TARIM VE ORMAN MÜDÜRLÜĞÜ / OVACIK İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "VETERİNER HEKİM",
-     "VAN İL TARIM VE ORMAN MÜDÜRLÜĞÜ / ÇATAK İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "VETERİNER HEKİM",
-     "VAN İL TARIM VE ORMAN MÜDÜRLÜĞÜ / GÜRPINAR İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "VETERİNER HEKİM",
-     "YOZGAT İL TARIM VE ORMAN MÜDÜRLÜĞÜ / AKDAĞMADENİ İLÇE TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "BİYOLOG",
-     "KARS GIDA KONTROL LABORATUVAR MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "BİYOLOG",
-     "RİZE GIDA KONTROL LABORATUVAR MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "AVUKAT",
-     "ARTVİN İL TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "AVUKAT",
-     "BİNGÖL İL TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "AVUKAT",
-     "BURDUR İL TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "AVUKAT",
-     "DÜZCE İL TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "AVUKAT",
-     "GAZİANTEP İL TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "AVUKAT",
-     "KASTAMONU İL TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "AVUKAT",
-     "KOCAELİ İL TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "AVUKAT",
-     "OSMANİYE İL TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "KİMYAGER",
-     "KASTAMONU GIDA KONTROL LABORATUVAR MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "KORUMA VE GÜVENLİK GÖREVLİSİ",
-     "ANKARA İL TARIM VE ORMAN MÜDÜRLÜĞÜ / İDARİ VE MALİ İŞLER ŞUBE MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "KORUMA VE GÜVENLİK GÖREVLİSİ",
-     "ANKARA TÜRKİYE MİLLİ BOTANİK BAHÇESİ MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "KORUMA VE GÜVENLİK GÖREVLİSİ",
-     "AYDIN NAZİLLİ PAMUK ARAŞTIRMA ENSTİTÜSÜ MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "KORUMA VE GÜVENLİK GÖREVLİSİ",
-     "ESKİŞEHİR GEÇİT KUŞAĞI TARIMSAL ARAŞTIRMA ENSTİTÜS",
-     1
-    ],
-    [
-     "KORUMA VE GÜVENLİK GÖREVLİSİ",
-     "ADANA İL TARIM VE ORMAN MÜDÜRLÜĞÜ / İDARİ VE MALİ İŞLER ŞUBE MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "KORUMA VE GÜVENLİK GÖREVLİSİ",
-     "MERSİN İL TARIM VE ORMAN MÜDÜRLÜĞÜ / İDARİ VE MALİ İŞLER ŞUBE MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "BÜRO PERSONELİ",
-     "AĞRI İL TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "BÜRO PERSONELİ",
-     "AMASYA İL TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "BÜRO PERSONELİ",
-     "ARDAHAN İL TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "BÜRO PERSONELİ",
-     "ARTVİN SARP VETERİNER SINIR KONTROL NOKTASI MÜD.",
-     1
-    ],
-    [
-     "BÜRO PERSONELİ",
-     "BALIKESİR BANDIRMA KOYUNCULUK ARŞ. ENST. MÜD.",
-     1
-    ],
-    [
-     "BÜRO PERSONELİ",
-     "ERZİNCAN İL TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "BÜRO PERSONELİ",
-     "ERZURUM İL TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "BÜRO PERSONELİ",
-     "HAKKARİ İL TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "BÜRO PERSONELİ",
-     "İZMİR BORNOVA VETERİNER KONTROL ENST. MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "BÜRO PERSONELİ",
-     "MANİSA İL TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "BÜRO PERSONELİ",
-     "NİĞDE İL TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "BÜRO PERSONELİ",
-     "ŞIRNAK ZİRAİ KARANTİNA MÜDÜRLÜĞÜ",
-     2
-    ],
-    [
-     "BÜRO PERSONELİ",
-     "TEKİRDAĞ İL TARIM VE ORMAN MÜD.",
-     1
-    ],
-    [
-     "ŞOFÖR",
-     "ANKARA MERKEZ İKMAL MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "ŞOFÖR",
-     "İZMİR İL TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "ŞOFÖR",
-     "KASTAMONU İL TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "ŞOFÖR",
-     "MUĞLA İL TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "ŞOFÖR",
-     "SİNOP İL TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "AŞÇI",
-     "ADANA İL TARIM VE ORMAN MÜDÜRLÜĞÜ / İDARİ VE MALİ İŞLER ŞUBE MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "AŞÇI",
-     "BİNGÖL İL TARIM VE ORMAN MÜDÜRLÜĞÜ / İDARİ VE MALİ İŞLER ŞUBE MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "AŞÇI",
-     "ERZURUM İL TARIM VE ORMAN MÜDÜRLÜĞÜ / İDARİ VE MALİ İŞLER ŞUBE MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "Temizlik Görevlisi",
-     "ANTALYA İL TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "Temizlik Görevlisi",
-     "ÇANKIRI İL TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "Temizlik Görevlisi",
-     "OSMANİYE İL TARIM VE ORMAN MÜDÜRLÜĞÜ",
-     1
-    ],
-    [
-     "KİMYAGER",
-     "ANKARA ULUSAL GIDA REFERANS LABORATUVAR MÜDÜRLÜĞÜ",
-     1
-    ]
-   ],
-   "rules": [
-    [
-     "ZİRAAT MÜHENDİSİ",
-     [
-      "Lisans"
-     ],
-     [
-      "KPSS P3"
-     ]
-    ],
-    [
-     "GIDA MÜHENDİSİ",
-     [
-      "Lisans"
-     ],
-     [
-      "KPSS P3"
-     ]
-    ],
-    [
-     "SU ÜRÜNLERİ MÜHENDİSİ",
-     [
-      "Lisans"
-     ],
-     [
-      "KPSS P3"
-     ]
-    ],
-    [
-     "MÜHENDİS",
-     [
-      "Lisans"
-     ],
-     [
-      "KPSS P3"
-     ]
-    ],
-    [
-     "HARİTA MÜHENDİSİ",
-     [
-      "Lisans"
-     ],
-     [
-      "KPSS P3"
-     ]
-    ],
-    [
-     "VETERİNER HEKİM",
-     [
-      "Lisans"
-     ],
-     [
-      "KPSS P3"
-     ]
-    ],
-    [
-     "BİYOLOG",
-     [
-      "Lisans"
-     ],
-     [
-      "KPSS P3"
-     ]
-    ],
-    [
-     "AVUKAT",
-     [
-      "Lisans"
-     ],
-     [
-      "KPSS P3"
-     ]
-    ],
-    [
-     "KİMYAGER",
-     [
-      "Lisans"
-     ],
-     [
-      "KPSS P3"
-     ]
-    ],
-    [
-     "KORUMA VE GÜVENLİK GÖREVLİSİ",
-     [
-      "Ön lisans"
-     ],
-     [
-      "KPSS P93"
-     ]
-    ],
-    [
-     "KORUMA VE GÜVENLİK GÖREVLİSİ",
-     [
-      "Ön lisans"
-     ],
-     [
-      "KPSS P93"
-     ]
-    ],
-    [
-     "BÜRO PERSONELİ",
-     [
-      "Ön lisans"
-     ],
-     [
-      "KPSS P93"
-     ]
-    ],
-    [
-     "ŞOFÖR",
-     [
-      "Ön lisans"
-     ],
-     [
-      "KPSS P93"
-     ]
-    ],
-    [
-     "AŞÇI",
-     [
-      "Ön lisans"
-     ],
-     [
-      "KPSS P93"
-     ]
-    ],
-    [
-     "Temizlik Görevlisi",
-     [
-      "Lise"
-     ],
-     [
-      "KPSS P94"
-     ]
-    ],
-    [
-     "KİMYAGER",
-     [
-      "Lisans"
-     ],
-     [
-      "KPSS P3"
-     ]
-    ]
-   ],
-   "portals": [
-    "Kariyer Kapısı",
-    "e-Devlet"
-   ],
-   "exams": [
-    "KPSS P3",
-    "KPSS P93",
-    "KPSS P94"
-   ]
-  },
-  {
    "name": "HAZİNE VE MALİYE BAKANLIĞI",
    "title": "10 STAJYER MUHASEBAT KONTROLÖRÜ ALACAK",
    "start": "2026-12-28",
@@ -3339,8 +2463,7 @@ window.feed={
    "sources": {
     "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=TDlvuXdHLZwhT%2fq1TAAuclKaBNaVmsmUDjSQNS%2fgDJltzRRPrGUPvso3IEVSG6cUg2OYY07bFTf%2f1aUFybS6qnEp%2bu5caXxIq69%2bipwLqmttkXrVacwSE0xw0swhOxhR",
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=1ddda58f-e0b0-4fd3-b59c-9c988e0b7fe5",
-    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2319341/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-munzur-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
-    "Memurlar.net": "https://www.memurlar.net/ilan/87200/munzur-universitesi-10-sozlesmeli-personel-alacak.html"
+    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2319341/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-munzur-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani"
    },
    "noKPSS": false,
    "count": 10,
@@ -3471,11 +2594,7 @@ window.feed={
     "KPSS P3",
     "KPSS P93",
     "KPSS P94"
-   ],
-   "categories": [
-    "4/B İlanları"
-   ],
-   "memTitle": "Munzur Üniversitesi 10 sözleşmeli personel alacak"
+   ]
   },
   {
    "name": "İNÖNÜ ÜNİVERSİTESİ",
@@ -3989,7 +3108,8 @@ window.feed={
    "sources": {
     "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=h8Z9kPweMvxNSDSLOqVXWX6ixNkQjClWXFuQBaiT2wQRkrMJreFhrcJjpkDPTTxmjjY30wMFQTg0m9n7XZsqNuw3La9Z0Z649Wi5eHeAus49RfDot3xP61hgfuu2n2DX",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2316166/kamu-akademik-personel-akademik-personel-alimlari-gebze teknik universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
-    "Memurlar.net": "https://www.memurlar.net/ilan/87179/gebze-teknik-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html"
+    "Memurlar.net": "https://www.memurlar.net/ilan/87179/gebze-teknik-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
+    "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-7.pdf"
    },
    "noKPSS": false,
    "count": 5,
@@ -4136,24 +3256,6 @@ window.feed={
    "portals": [
     "Kariyer Kapısı"
    ]
-  },
-  {
-   "name": "ADANA ALPARSLAN TÜRKEŞ BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ",
-   "title": "16 ÖĞRETİM ÜYESİ ALACAK",
-   "start": "2026-12-06",
-   "end": "2026-12-20",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=o7MCrEg%2fcbeOqooabf3XaeLDXZevL6CdwtGzgUM3pZWUoEtbSuNcpmogHYqsMAdn4gX%2bGc%2fQBdRcm%2f7hFOCWCnftceuKH%2fJOWaSGzVpfhgG2rVLIRQhb0dWyktNRHKO%2b",
-   "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/608.png",
-   "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=o7MCrEg%2fcbeOqooabf3XaeLDXZevL6CdwtGzgUM3pZWUoEtbSuNcpmogHYqsMAdn4gX%2bGc%2fQBdRcm%2f7hFOCWCnftceuKH%2fJOWaSGzVpfhgG2rVLIRQhb0dWyktNRHKO%2b",
-    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2316154/kamu-akademik-personel-akademik-personel-alimlari-adana-alparslan-turkes-bilim-ve-teknoloji-universitesi-rektorlugu-ogretim-uyesi-alim-ilani"
-   },
-   "noKPSS": false,
-   "count": 16,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": []
   },
   {
    "name": "İSTANBUL ÜNİVERSİTESİ-CERRAHPAŞA",
@@ -5137,6 +4239,7 @@ window.feed={
     "Lisans"
    ],
    "scores": [],
+   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=976153f5-4389-4e48-bbc9-15e646572b48",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2322615/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-turk-isbirligi-ve-koordinasyon-ajansi-baskanligi-sozlesmeli-alan-uzmani-alim-ilani"
@@ -5163,6 +4266,7 @@ window.feed={
    "cities": [],
    "education": [],
    "scores": [],
+   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=05df4018-1e84-446c-a0b1-df574f8647f1"
    },
@@ -5188,6 +4292,7 @@ window.feed={
    "cities": [],
    "education": [],
    "scores": [],
+   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=68b4a31f-65fc-48cc-bd15-eef8ff700446"
    },
@@ -5213,6 +4318,7 @@ window.feed={
    "cities": [],
    "education": [],
    "scores": [],
+   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=6fd982a6-5939-4288-890d-804a87695cba"
    },
@@ -5238,6 +4344,7 @@ window.feed={
    "cities": [],
    "education": [],
    "scores": [],
+   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=78c6412a-1faa-4e44-bfe7-d767ae715f85"
    },
@@ -5263,6 +4370,7 @@ window.feed={
    "cities": [],
    "education": [],
    "scores": [],
+   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=792f9c98-5650-4999-aa3d-b6505ed2e8b5"
    },
@@ -5288,6 +4396,7 @@ window.feed={
    "cities": [],
    "education": [],
    "scores": [],
+   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=850b21c2-6881-4ecb-bb15-eac61d3e1c15"
    },
@@ -5313,6 +4422,7 @@ window.feed={
    "cities": [],
    "education": [],
    "scores": [],
+   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=8949b5ba-6f26-4db5-add9-926544b07209"
    },
@@ -5338,6 +4448,7 @@ window.feed={
    "cities": [],
    "education": [],
    "scores": [],
+   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=97f45197-86c1-4dad-9c4a-b6a11663a76a"
    },
@@ -5363,6 +4474,7 @@ window.feed={
    "cities": [],
    "education": [],
    "scores": [],
+   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=a67b7a23-97ed-4db8-bba5-0b9924869e60"
    },
@@ -5388,6 +4500,7 @@ window.feed={
    "cities": [],
    "education": [],
    "scores": [],
+   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=dd1fa202-73fb-44d1-a821-be81544f05a9"
    },
@@ -5416,6 +4529,7 @@ window.feed={
    "cities": [],
    "education": [],
    "scores": [],
+   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=e90603ef-c6ca-40df-b139-392a9868c134"
    },
@@ -5467,6 +4581,7 @@ window.feed={
     "Lise"
    ],
    "scores": [],
+   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=69b5a525-b69a-4bc9-ae9e-a92c05fc3e9c"
    },
@@ -5524,6 +4639,7 @@ window.feed={
    "scores": [
     70
    ],
+   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=0e649e12-a1b8-4d2f-a855-540f983ac98e",
     "İŞKUR": "https://iskur.gov.tr/medya/nj5hnvh5/tuerkiye-su-enstituesue-başkanlığı-soezleşmeli-personel-alım-ilanı-26122026.pdf",
@@ -5601,6 +4717,7 @@ window.feed={
    "cities": [],
    "education": [],
    "scores": [],
+   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=5136b022-b233-438f-bba7-6bcfa2c22b13"
    },
@@ -5652,10 +4769,35 @@ window.feed={
    "scores": [
     70
    ],
+   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=378b8c4b-4957-4880-98fb-008725c4f164"
    },
    "count": 0
+  },
+  {
+   "name": "DEVLET ARŞİVLERİ BAŞKANLIĞI",
+   "title": "4/B SÖZLEŞMELİ PERSONEL ALIM İLANI-2",
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=e9394a26-0d25-46ec-8d9f-7ac072c1e6e0",
+   "start": "2026-12-21",
+   "end": "2026-12-31",
+   "logo": "",
+   "partial": true,
+   "sources": {
+    "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=e9394a26-0d25-46ec-8d9f-7ac072c1e6e0",
+    "Memurlar.net": "https://www.memurlar.net/ilan/87301/devlet-arsivleri-baskanligi-30-sozlesmeli-personel-alacak.html",
+    "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-1.pdf"
+   },
+   "noKPSS": false,
+   "count": 30,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": [],
+   "categories": [
+    "4/B İlanları"
+   ],
+   "memTitle": "Devlet Arşivleri Başkanlığı 30 sözleşmeli personel alacak"
   },
   {
    "name": "HAZİNE VE MALİYE BAKANLIĞI",
@@ -5708,6 +4850,7 @@ window.feed={
    "scores": [
     80
    ],
+   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=28d3c018-8533-4786-914c-4566328ad160"
    },
@@ -5770,6 +4913,7 @@ window.feed={
     "Lisans"
    ],
    "scores": [],
+   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=7022fcd3-a485-44ee-ab68-bb56896925a1",
     "İŞKUR": "https://iskur.gov.tr/medya/s0zhpsfw/ankara-kalkınma-ajansı-personel-alım-ilanı-11012027.pdf",
@@ -5845,6 +4989,7 @@ window.feed={
     "Lisans"
    ],
    "scores": [],
+   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=4090b0da-b407-421a-945e-53d9400f3571",
     "İŞKUR": "https://iskur.gov.tr/medya/wxucj2fs/kuzey-anadolu-kalkınma-ajansı-personel-alım-ilanı-14012027-kastamonu.pdf",
@@ -5913,12 +5058,12 @@ window.feed={
     70,
     80
    ],
+   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=6feffd44-bc2b-44ce-99d3-a71e39292cb4",
     "İŞKUR": "https://iskur.gov.tr/medya/iwllcje5/ipekyolu-kalkınma-ajansı-personel-alım-ilanı-20012027.pdf",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2324522/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ipekyolu-kalkinma-ajansi-personel-alim-ilani",
-    "Memurlar.net": "https://www.memurlar.net/ilan/87232/ipekyolu-kalkinma-ajansi-2-personel-alacak.html",
-    "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4-3.pdf"
+    "Memurlar.net": "https://www.memurlar.net/ilan/87232/ipekyolu-kalkinma-ajansi-2-personel-alacak.html"
    },
    "count": 2,
    "categories": [
@@ -5968,6 +5113,7 @@ window.feed={
    "cities": [],
    "education": [],
    "scores": [],
+   "partial": true,
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=9d784f37-317c-4daf-82c0-bbc483288d9f"
    },
@@ -6034,6 +5180,66 @@ window.feed={
    "scores": []
   },
   {
+   "name": "Afyonkarahisar Sinanpaşa Sosyal Yardımlaşma ve Dayanışma Vakfı 25.12.2026",
+   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "url": "https://iskur.gov.tr/medya/j3elwopf/afyonkarahisar-sinanpaşa-sosyal-yardımlaşma-ve-dayanışma-vakfı-25122026.pdf",
+   "start": "",
+   "end": "2026-12-26",
+   "logo": "",
+   "cities": [
+    "Afyonkarahisar"
+   ],
+   "kind": "İşçi",
+   "sources": {
+    "İŞKUR": "https://iskur.gov.tr/medya/j3elwopf/afyonkarahisar-sinanpaşa-sosyal-yardımlaşma-ve-dayanışma-vakfı-25122026.pdf"
+   },
+   "noKPSS": false,
+   "count": 0,
+   "education": [],
+   "roles": [],
+   "scores": []
+  },
+  {
+   "name": "Afyonkarahisar İscehisar Sosyal Yardımlaşma ve Dayanışma Vakfı 25.12.2026",
+   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "url": "https://iskur.gov.tr/medya/p3lprtaj/afyonkarahisar-iscehisar-sosyal-yardımlaşma-ve-dayanışma-vakfı-25122026.pdf",
+   "start": "",
+   "end": "2026-12-26",
+   "logo": "",
+   "cities": [
+    "Afyonkarahisar"
+   ],
+   "kind": "İşçi",
+   "sources": {
+    "İŞKUR": "https://iskur.gov.tr/medya/p3lprtaj/afyonkarahisar-iscehisar-sosyal-yardımlaşma-ve-dayanışma-vakfı-25122026.pdf"
+   },
+   "noKPSS": false,
+   "count": 0,
+   "education": [],
+   "roles": [],
+   "scores": []
+  },
+  {
+   "name": "Ağrı Eleşkirt Belediyesi Pers.Ltd.Şti 21.12.2026",
+   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "url": "https://iskur.gov.tr/medya/ah1fq5pd/ağrı-eleşkirt-belediyesi-persltdşti-21122026.pdf",
+   "start": "",
+   "end": "2026-12-21",
+   "logo": "",
+   "cities": [
+    "Ağrı"
+   ],
+   "kind": "İşçi",
+   "sources": {
+    "İŞKUR": "https://iskur.gov.tr/medya/ah1fq5pd/ağrı-eleşkirt-belediyesi-persltdşti-21122026.pdf"
+   },
+   "noKPSS": false,
+   "count": 0,
+   "education": [],
+   "roles": [],
+   "scores": []
+  },
+  {
    "name": "Amasya Göynücek Sosyal Yardımlaşma ve Dayanışma Vakfı",
    "title": "Kurum Dışı Kamu İşçi Alımı",
    "url": "https://iskur.gov.tr/medya/ddxbmois/goeynuecek-sosyal-yardımlaşma-ve-dayanışma-vakfı.pdf",
@@ -6074,29 +5280,24 @@ window.feed={
    "scores": []
   },
   {
-   "name": "TÜRKİYE BELEDİYELER BİRLİĞİ BAŞKANLIĞI",
+   "name": "USHAŞ Uluslararası Sağlık Hizmetleri A.Ş.",
    "title": "Kurum Dışı Kamu İşçi Alımı",
-   "url": "https://iskur.gov.tr/medya/dytlmek1/tbb-kurum-d.pdf",
+   "url": "https://iskur.gov.tr/medya/zqfjxnqa/ushaş111pdf.pdf",
    "start": "",
-   "end": "2026-12-20",
+   "end": "2026-12-24",
    "logo": "",
    "cities": [
     "Ankara"
    ],
    "kind": "İşçi",
    "sources": {
-    "İŞKUR": "https://iskur.gov.tr/medya/dytlmek1/tbb-kurum-d.pdf",
-    "Memurlar.net": "https://www.memurlar.net/ilan/87261/turkiye-belediyeler-birligi-1-isci-alacak.html"
+    "İŞKUR": "https://iskur.gov.tr/medya/zqfjxnqa/ushaş111pdf.pdf"
    },
    "noKPSS": false,
-   "count": 1,
+   "count": 0,
    "education": [],
    "roles": [],
-   "scores": [],
-   "categories": [
-    "Daimi İşçi İlanları"
-   ],
-   "memTitle": "Türkiye Belediyeler Birliği 1 İşçi Alacak"
+   "scores": []
   },
   {
    "name": "YENİMAHALLE SOSYAL YARDIMLAŞMA VE DAYANIŞMA VAKFI",
@@ -6479,6 +5680,26 @@ window.feed={
    "scores": []
   },
   {
+   "name": "Aydın Efeler Sosyal Yardımlaşma ve Dayanışma Vakfı 23.12.2026",
+   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "url": "https://iskur.gov.tr/medya/scabgawy/aydın-efeler-sosyal-yardımlaşma-ve-dayanışma-vakfı-23122026.pdf",
+   "start": "",
+   "end": "2026-12-23",
+   "logo": "",
+   "cities": [
+    "Aydın"
+   ],
+   "kind": "İşçi",
+   "sources": {
+    "İŞKUR": "https://iskur.gov.tr/medya/scabgawy/aydın-efeler-sosyal-yardımlaşma-ve-dayanışma-vakfı-23122026.pdf"
+   },
+   "noKPSS": false,
+   "count": 0,
+   "education": [],
+   "roles": [],
+   "scores": []
+  },
+  {
    "name": "Balıkesir Havran Sosyal Yardımlaşma ve Dayanışma Vakfı Başkanlığı 21.12.2026",
    "title": "Kurum Dışı Kamu İşçi Alımı",
    "url": "https://iskur.gov.tr/medya/lfcbw0am/havran-sydv.pdf",
@@ -6511,6 +5732,26 @@ window.feed={
    "kind": "İşçi",
    "sources": {
     "İŞKUR": "https://iskur.gov.tr/medya/rchnxcnm/kepsut-sosyal-yardımlaşma-ve-dayanışma-vakfı-25122026.pdf"
+   },
+   "noKPSS": false,
+   "count": 0,
+   "education": [],
+   "roles": [],
+   "scores": []
+  },
+  {
+   "name": "Bilecik Gölpazarı Sosyal Yardımlaşma ve Dayanışma Vakfı Temizlik Görevlisi",
+   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "url": "https://iskur.gov.tr/medya/gkndujcm/goelpazarı-sydv.pdf",
+   "start": "",
+   "end": "2026-12-23",
+   "logo": "",
+   "cities": [
+    "Bilecik"
+   ],
+   "kind": "İşçi",
+   "sources": {
+    "İŞKUR": "https://iskur.gov.tr/medya/gkndujcm/goelpazarı-sydv.pdf"
    },
    "noKPSS": false,
    "count": 0,
@@ -6579,38 +5820,18 @@ window.feed={
    "scores": []
   },
   {
-   "name": "Burdur Burdur Akaryakıt Hiz. ve Paz. Tic. A.Ş. 20.12.2026",
+   "name": "Çanakkale Kentsel Hiz. Müh. Müt. Tic. ve San. A.Ş.",
    "title": "Kurum Dışı Kamu İşçi Alımı",
-   "url": "https://iskur.gov.tr/medya/hagbnc4p/burdur-burdur-akaryakıt-hiz-ve-paz-tic-aş-16122026-20122026.pdf",
+   "url": "https://iskur.gov.tr/medya/pr5hv5v2/doc09789420261221062220.pdf",
    "start": "",
-   "end": "2026-12-20",
-   "logo": "",
-   "cities": [
-    "Burdur"
-   ],
-   "kind": "İşçi",
-   "sources": {
-    "İŞKUR": "https://iskur.gov.tr/medya/hagbnc4p/burdur-burdur-akaryakıt-hiz-ve-paz-tic-aş-16122026-20122026.pdf"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "education": [],
-   "roles": [],
-   "scores": []
-  },
-  {
-   "name": "Çanakkale Ezine 22 Eylül Destek Turizm San.Tic.Ltd.Şti",
-   "title": "Kurum Dışı Kamu İşçi Alımı",
-   "url": "https://iskur.gov.tr/medya/cl0jzfgc/ezine-22-eyluel-temizlik-çoep-kamyon-sueruecue.pdf",
-   "start": "",
-   "end": "2026-12-20",
+   "end": "2026-12-25",
    "logo": "",
    "cities": [
     "Çanakkale"
    ],
    "kind": "İşçi",
    "sources": {
-    "İŞKUR": "https://iskur.gov.tr/medya/cl0jzfgc/ezine-22-eyluel-temizlik-çoep-kamyon-sueruecue.pdf"
+    "İŞKUR": "https://iskur.gov.tr/medya/pr5hv5v2/doc09789420261221062220.pdf"
    },
    "noKPSS": false,
    "count": 0,
@@ -6884,7 +6105,7 @@ window.feed={
    "roles": [],
    "scores": [],
    "categories": [
-    "Daimi İşçi İlanları"
+    "Daimi İşçi Alım İlanları"
    ],
    "memTitle": "Erzurum Türkiye Ulusal Gözlemevleri 1 İşçi Alacak"
   },
@@ -6941,26 +6162,6 @@ window.feed={
    "kind": "İşçi",
    "sources": {
     "İŞKUR": "https://iskur.gov.tr/medya/npyogmu5/esker.pdf"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "education": [],
-   "roles": [],
-   "scores": []
-  },
-  {
-   "name": "BELKENT AŞ",
-   "title": "Kurum Dışı Kamu İşçi Alımı",
-   "url": "https://iskur.gov.tr/medya/h2xd5sqv/belkent-eleman-ilanı.pdf",
-   "start": "",
-   "end": "2026-12-21",
-   "logo": "",
-   "cities": [
-    "Eskişehir"
-   ],
-   "kind": "İşçi",
-   "sources": {
-    "İŞKUR": "https://iskur.gov.tr/medya/h2xd5sqv/belkent-eleman-ilanı.pdf"
    },
    "noKPSS": false,
    "count": 0,
@@ -7109,46 +6310,6 @@ window.feed={
    "scores": []
   },
   {
-   "name": "Mersin Mutlu Mezitli Tarım Turizm Gıda Organ. San. ve Tic. Ltd. Şti.",
-   "title": "Kurum Dışı Kamu İşçi Alımı",
-   "url": "https://iskur.gov.tr/medya/tipkp34q/el-te-us-mut.pdf",
-   "start": "",
-   "end": "2026-12-20",
-   "logo": "",
-   "cities": [
-    "Mersin"
-   ],
-   "kind": "İşçi",
-   "sources": {
-    "İŞKUR": "https://iskur.gov.tr/medya/tipkp34q/el-te-us-mut.pdf"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "education": [],
-   "roles": [],
-   "scores": []
-  },
-  {
-   "name": "MERSİN İL SAĞLIK MÜDÜRLÜĞÜ YEMEKHANE İŞLETMESİ",
-   "title": "Kurum Dışı Kamu İşçi Alımı",
-   "url": "https://iskur.gov.tr/medya/s0ind3po/mersin-il-sağlik-3.pdf",
-   "start": "",
-   "end": "2026-12-20",
-   "logo": "",
-   "cities": [
-    "Mersin"
-   ],
-   "kind": "İşçi",
-   "sources": {
-    "İŞKUR": "https://iskur.gov.tr/medya/s0ind3po/mersin-il-sağlik-3.pdf"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "education": [],
-   "roles": [],
-   "scores": []
-  },
-  {
    "name": "MERSİN MEZİTLİ SOSYAL YARDIMLAŞMA VE DAYANIŞMA VAKFI",
    "title": "Kurum Dışı Kamu İşçi Alımı",
    "url": "https://iskur.gov.tr/medya/1qgha2qt/m-s-y-d-v.pdf",
@@ -7161,46 +6322,6 @@ window.feed={
    "kind": "İşçi",
    "sources": {
     "İŞKUR": "https://iskur.gov.tr/medya/1qgha2qt/m-s-y-d-v.pdf"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "education": [],
-   "roles": [],
-   "scores": []
-  },
-  {
-   "name": "KASDAŞ KADIKÖY SAĞ. TUR. EĞİTİM ÇEVRE TEM. OTOPARK HİZMETLERİ İNŞ. YAY. SAN. VE TİC. A.Ş.",
-   "title": "Kurum Dışı Kamu İşçi Alımı",
-   "url": "https://iskur.gov.tr/medya/3l3fysjb/kasdaş-16-aralık.pdf",
-   "start": "",
-   "end": "2026-12-20",
-   "logo": "",
-   "cities": [
-    "İstanbul"
-   ],
-   "kind": "İşçi",
-   "sources": {
-    "İŞKUR": "https://iskur.gov.tr/medya/3l3fysjb/kasdaş-16-aralık.pdf"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "education": [],
-   "roles": [],
-   "scores": []
-  },
-  {
-   "name": "İsper İstanbul Personel Yönetim A.Ş.",
-   "title": "Kurum Dışı Kamu İşçi Alımı",
-   "url": "https://iskur.gov.tr/medya/y1bihxvb/isper-kurum-dışı-kamu-işçi-alım-ilan-formları-hk.pdf",
-   "start": "",
-   "end": "2026-12-20",
-   "logo": "",
-   "cities": [
-    "İstanbul"
-   ],
-   "kind": "İşçi",
-   "sources": {
-    "İŞKUR": "https://iskur.gov.tr/medya/y1bihxvb/isper-kurum-dışı-kamu-işçi-alım-ilan-formları-hk.pdf"
    },
    "noKPSS": false,
    "count": 0,
@@ -7389,26 +6510,6 @@ window.feed={
    "scores": []
   },
   {
-   "name": "Kınyaybel İnşaat San.VeTemizlik Hizmetleri Tic.Şti.",
-   "title": "Kurum Dışı Kamu İşçi Alımı",
-   "url": "https://iskur.gov.tr/medya/cufmuagl/iş-kur-beden-işçisi-ilani.pdf",
-   "start": "",
-   "end": "2026-12-20",
-   "logo": "",
-   "cities": [
-    "İzmir"
-   ],
-   "kind": "İşçi",
-   "sources": {
-    "İŞKUR": "https://iskur.gov.tr/medya/cufmuagl/iş-kur-beden-işçisi-ilani.pdf"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "education": [],
-   "roles": [],
-   "scores": []
-  },
-  {
    "name": "İzmir Karaburun Belediyesi Personel Ltd. Şti.",
    "title": "Kurum Dışı Kamu İşçi Alımı",
    "url": "https://iskur.gov.tr/medya/cs2amubs/izmir-karaburun-belediyesi-personel-ltd-şti.pdf",
@@ -7474,6 +6575,26 @@ window.feed={
    "scores": []
   },
   {
+   "name": "Kayseri İncesu SYDV İlanı",
+   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "url": "https://iskur.gov.tr/medya/knwfups1/incesu-sydv-ilanı.pdf",
+   "start": "",
+   "end": "2026-12-25",
+   "logo": "",
+   "cities": [
+    "Kayseri"
+   ],
+   "kind": "İşçi",
+   "sources": {
+    "İŞKUR": "https://iskur.gov.tr/medya/knwfups1/incesu-sydv-ilanı.pdf"
+   },
+   "noKPSS": false,
+   "count": 0,
+   "education": [],
+   "roles": [],
+   "scores": []
+  },
+  {
    "name": "Kayseri Turizm Eğitim Kültür Ticaret A.Ş. KAY-TUR",
    "title": "Kurum Dışı Kamu İşçi Alımı",
    "url": "https://iskur.gov.tr/medya/xwnnhked/kay-tur.pdf",
@@ -7514,26 +6635,6 @@ window.feed={
    "scores": []
   },
   {
-   "name": "ARGEN ORGANİZASYON TAŞIMACILIK İNŞAAT GIDA SOSYAL HİZMETLER SANAYİ VE TİCARET ANONİM ŞİRKETİ",
-   "title": "Kurum Dışı Kamu İşçi Alımı",
-   "url": "https://iskur.gov.tr/medya/rcjhpn5u/1-argen.docx",
-   "start": "",
-   "end": "2026-12-21",
-   "logo": "",
-   "cities": [
-    "Kocaeli"
-   ],
-   "kind": "İşçi",
-   "sources": {
-    "İŞKUR": "https://iskur.gov.tr/medya/rcjhpn5u/1-argen.docx"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "education": [],
-   "roles": [],
-   "scores": []
-  },
-  {
    "name": "Konya Seydişehir Sosyal Yardımlaşma ve Dayanışma Vakfı",
    "title": "Kurum Dışı Kamu İşçi Alımı",
    "url": "https://iskur.gov.tr/medya/4t0ljktn/tarama20261217_080242.pdf",
@@ -7554,98 +6655,18 @@ window.feed={
    "scores": []
   },
   {
-   "name": "AHBEL Ahmetli Belediyesi Danışmanlık Gıda Tarım Hayvancılık İnşaat Taahhüt Akaryakıt Turizm Ulaşım Basın Enerji San. ve Tic. A.Ş 20.12.2026",
+   "name": "Kütahya Pazarlar İlçesi Sosyal Yardımlaşma ve Dayanışma Vakfı 25.12.2026",
    "title": "Kurum Dışı Kamu İşçi Alımı",
-   "url": "https://iskur.gov.tr/medya/xqsjb3ke/ahbel-kurum-dışı-ilan-15122026.pdf",
+   "url": "https://iskur.gov.tr/medya/ga5fjh3o/tarama20261218_15074491_0078.pdf",
    "start": "",
-   "end": "2026-12-20",
+   "end": "2026-12-25",
    "logo": "",
    "cities": [
-    "Manisa"
+    "Kütahya"
    ],
    "kind": "İşçi",
    "sources": {
-    "İŞKUR": "https://iskur.gov.tr/medya/xqsjb3ke/ahbel-kurum-dışı-ilan-15122026.pdf"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "education": [],
-   "roles": [],
-   "scores": []
-  },
-  {
-   "name": "Turgutlu Belediye Başkanlığı-Turgutlu Turistik ve Tarımsal Tesisler A.Ş-20.12.2026",
-   "title": "Kurum Dışı Kamu İşçi Alımı",
-   "url": "https://iskur.gov.tr/medya/1zadjhdv/turgutlu-bld-1.pdf",
-   "start": "",
-   "end": "2026-12-20",
-   "logo": "",
-   "cities": [
-    "Manisa"
-   ],
-   "kind": "İşçi",
-   "sources": {
-    "İŞKUR": "https://iskur.gov.tr/medya/1zadjhdv/turgutlu-bld-1.pdf"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "education": [],
-   "roles": [],
-   "scores": []
-  },
-  {
-   "name": "Turgutlu Belediye Başkanlığı-Turgutlu Gıda Turz Taah İşleri-20.12.2026",
-   "title": "Kurum Dışı Kamu İşçi Alımı",
-   "url": "https://iskur.gov.tr/medya/gstj22dm/turgutlu-bld-2.pdf",
-   "start": "",
-   "end": "2026-12-20",
-   "logo": "",
-   "cities": [
-    "Manisa"
-   ],
-   "kind": "İşçi",
-   "sources": {
-    "İŞKUR": "https://iskur.gov.tr/medya/gstj22dm/turgutlu-bld-2.pdf"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "education": [],
-   "roles": [],
-   "scores": []
-  },
-  {
-   "name": "Turgutlu Belediye Başkanlığı-İnşaat Taah A.Ş-20.12.2026",
-   "title": "Kurum Dışı Kamu İşçi Alımı",
-   "url": "https://iskur.gov.tr/medya/joebtaer/turgutlu-bld-3.pdf",
-   "start": "",
-   "end": "2026-12-20",
-   "logo": "",
-   "cities": [
-    "Manisa"
-   ],
-   "kind": "İşçi",
-   "sources": {
-    "İŞKUR": "https://iskur.gov.tr/medya/joebtaer/turgutlu-bld-3.pdf"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "education": [],
-   "roles": [],
-   "scores": []
-  },
-  {
-   "name": "Turgutlu Belediye Personel A.Ş-20.12.2026",
-   "title": "Kurum Dışı Kamu İşçi Alımı",
-   "url": "https://iskur.gov.tr/medya/qhrbkinn/turgutlu-bld-4.pdf",
-   "start": "",
-   "end": "2026-12-20",
-   "logo": "",
-   "cities": [
-    "Manisa"
-   ],
-   "kind": "İşçi",
-   "sources": {
-    "İŞKUR": "https://iskur.gov.tr/medya/qhrbkinn/turgutlu-bld-4.pdf"
+    "İŞKUR": "https://iskur.gov.tr/medya/ga5fjh3o/tarama20261218_15074491_0078.pdf"
    },
    "noKPSS": false,
    "count": 0,
@@ -7694,6 +6715,26 @@ window.feed={
    "scores": []
   },
   {
+   "name": "Kahramanmaraş Göksun Sosyal Yardımlaşma ve Dayanışma Vakfı",
+   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "url": "https://iskur.gov.tr/medya/noymitz2/goeksun-sydv.pdf",
+   "start": "",
+   "end": "2026-12-25",
+   "logo": "",
+   "cities": [
+    "Kahramanmaraş"
+   ],
+   "kind": "İşçi",
+   "sources": {
+    "İŞKUR": "https://iskur.gov.tr/medya/noymitz2/goeksun-sydv.pdf"
+   },
+   "noKPSS": false,
+   "count": 0,
+   "education": [],
+   "roles": [],
+   "scores": []
+  },
+  {
    "name": "Muğla Büyükşehir Belediyesi Emek Personel Ltd.Şti.-22.12.2026",
    "title": "Kurum Dışı Kamu İşçi Alımı",
    "url": "https://iskur.gov.tr/medya/nwjegqkx/muğla-bueyuekşehir-belediyesi-emek-personel-ltdşti-22122026.pdf",
@@ -7714,23 +6755,23 @@ window.feed={
    "roles": [],
    "scores": [],
    "categories": [
-    "Daimi İşçi İlanları"
+    "Daimi İşçi Alım İlanları"
    ],
    "memTitle": "Muğla Büyükşehir Belediyesi 1 İşçi Alacak"
   },
   {
-   "name": "SAMSUN ONDOKUZ MAYIS ÜNİVERSİTESİ SAĞLIK KÜLTÜR VE SPOR DAİRE BAŞKANLIĞI İKTİSADİ İŞLETMESİ",
+   "name": "Nevşehir Merkez İlçe Sosyal Yardımlaşma ve Dayanışma Vakfı Başkanlığı / Temizlik Personeli",
    "title": "Kurum Dışı Kamu İşçi Alımı",
-   "url": "https://iskur.gov.tr/medya/zwyl3pb2/kurum-dışı-kamu-işçi-alımı-ilan-formu-omue-5.pdf",
+   "url": "https://iskur.gov.tr/medya/ofbptqln/nevşehir-merkez-ilçe-sosyal-yardımlaşma-ve-dayanışma-vakfı-başkanlığı.pdf",
    "start": "",
-   "end": "2026-12-20",
+   "end": "2026-12-25",
    "logo": "",
    "cities": [
-    "Samsun"
+    "Nevşehir"
    ],
    "kind": "İşçi",
    "sources": {
-    "İŞKUR": "https://iskur.gov.tr/medya/zwyl3pb2/kurum-dışı-kamu-işçi-alımı-ilan-formu-omue-5.pdf"
+    "İŞKUR": "https://iskur.gov.tr/medya/ofbptqln/nevşehir-merkez-ilçe-sosyal-yardımlaşma-ve-dayanışma-vakfı-başkanlığı.pdf"
    },
    "noKPSS": false,
    "count": 0,
@@ -7951,6 +6992,26 @@ window.feed={
    "kind": "İşçi",
    "sources": {
     "İŞKUR": "https://iskur.gov.tr/medya/bufekusd/zonguldak-merkez-sydv-aralık-2026.pdf"
+   },
+   "noKPSS": false,
+   "count": 0,
+   "education": [],
+   "roles": [],
+   "scores": []
+  },
+  {
+   "name": "Eflani Sosyal Yardımlaşma ve Dayanışma Vakfı",
+   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "url": "https://iskur.gov.tr/medya/vocbsyst/eflani-sosyal-yardımlaşma.pdf",
+   "start": "",
+   "end": "2026-12-25",
+   "logo": "",
+   "cities": [
+    "Karabük"
+   ],
+   "kind": "İşçi",
+   "sources": {
+    "İŞKUR": "https://iskur.gov.tr/medya/vocbsyst/eflani-sosyal-yardımlaşma.pdf"
    },
    "noKPSS": false,
    "count": 0,
@@ -8717,8 +7778,7 @@ window.feed={
    "logo": "",
    "sources": {
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2324501/kamu-akademik-personel-akademik-personel-alimlari-istanbul atlas universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
-    "Memurlar.net": "https://www.memurlar.net/ilan/87228/istanbul-atlas-universitesi-ogretim-uyesi-alim-ilani.html",
-    "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4-9.pdf"
+    "Memurlar.net": "https://www.memurlar.net/ilan/87228/istanbul-atlas-universitesi-ogretim-uyesi-alim-ilani.html"
    },
    "noKPSS": false,
    "count": 0,
@@ -9128,50 +8188,6 @@ window.feed={
    }
   },
   {
-   "name": "İSTANBUL BEYKENT ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "title": "İstanbul Beykent Üniversitesi Rektörlüğü Araştırma Görevlisi Alım İlanı",
-   "url": "https://www.ilan.gov.tr/ilan/2316169/kamu-akademik-personel-akademik-personel-alimlari-istanbul-beykent-universitesi-rektorlugu-arastirma-gorevlisi-alim-ilani",
-   "start": "",
-   "end": "2026-12-20",
-   "logo": "",
-   "sources": {
-    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2316169/kamu-akademik-personel-akademik-personel-alimlari-istanbul-beykent-universitesi-rektorlugu-arastirma-gorevlisi-alim-ilani"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": [],
-   "dateSources": {
-    "İlan.gov.tr": [
-     "2026-12-20"
-    ]
-   }
-  },
-  {
-   "name": "İSTANBUL BEYKENT ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "title": "İstanbul Beykent Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
-   "url": "https://www.ilan.gov.tr/ilan/2316165/kamu-akademik-personel-akademik-personel-alimlari-istanbul-beykent-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-   "start": "",
-   "end": "2026-12-20",
-   "logo": "",
-   "sources": {
-    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2316165/kamu-akademik-personel-akademik-personel-alimlari-istanbul-beykent-universitesi-rektorlugu-ogretim-uyesi-alim-ilani"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": [],
-   "dateSources": {
-    "İlan.gov.tr": [
-     "2026-12-20"
-    ]
-   }
-  },
-  {
    "name": "MUCUR BELEDİYE BAŞKANLIĞI",
    "title": "Kırşehir İli Mucur Belediye Başkanlığından Memur Alım İlanı",
    "url": "https://www.ilan.gov.tr/ilan/2312483/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kirsehir ili mucur belediye baskanligindan-memur-alim-ilani",
@@ -9326,7 +8342,7 @@ window.feed={
    "logo": "",
    "published": "2026-12-19",
    "categories": [
-    "Daimi İşçi İlanları"
+    "Daimi İşçi Alım İlanları"
    ],
    "sources": {
     "Memurlar.net": "https://www.memurlar.net/ilan/87299/tunceli-gemisgezek-belediyesi-2-isci-alacak.html"
@@ -9347,7 +8363,7 @@ window.feed={
    "logo": "",
    "published": "2026-12-15",
    "categories": [
-    "Daimi İşçi İlanları"
+    "Daimi İşçi Alım İlanları"
    ],
    "sources": {
     "Memurlar.net": "https://www.memurlar.net/ilan/87253/istanbul-halk-ekmek-5-isci-alacak.html"
@@ -9498,27 +8514,6 @@ window.feed={
    ],
    "sources": {
     "Memurlar.net": "https://www.memurlar.net/ilan/87296/sivas-sarkisla-koylere-hizmet-goturme-birligi-gecici-1-isci-alacak.html"
-   },
-   "noKPSS": false,
-   "count": 1,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": []
-  },
-  {
-   "name": "Memurlar.net",
-   "title": "Mersin İl Sağlık Müdürlüğü Geçici 1 İşçi Alacak",
-   "url": "https://www.memurlar.net/ilan/87293/mersin-il-saglik-mudurlugu-gecici-1-isci-alacak.html",
-   "start": "",
-   "end": "2026-12-20",
-   "logo": "",
-   "published": "2026-12-19",
-   "categories": [
-    "Geçici İşçi İlanları"
-   ],
-   "sources": {
-    "Memurlar.net": "https://www.memurlar.net/ilan/87293/mersin-il-saglik-mudurlugu-gecici-1-isci-alacak.html"
    },
    "noKPSS": false,
    "count": 1,
@@ -9805,6 +8800,56 @@ window.feed={
   },
   {
    "name": "Memurlar.net",
+   "title": "Kapadokya Alan Başkanlığı 15 sürekli işçi alacak",
+   "url": "https://www.memurlar.net/ilan/87306/kapadokya-alan-baskanligi-15-surekli-isci-alacak.html",
+   "start": "2026-12-28",
+   "end": "2027-01-11",
+   "logo": "",
+   "published": "2026-12-21",
+   "categories": [
+    "KPSS-B İlanları"
+   ],
+   "sources": {
+    "Memurlar.net": "https://www.memurlar.net/ilan/87306/kapadokya-alan-baskanligi-15-surekli-isci-alacak.html"
+   },
+   "noKPSS": false,
+   "count": 15,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": []
+  },
+  {
+   "name": "Memurlar.net",
+   "title": "TCDD İşletmesi KPSS şartsız 77 işçi alacak: Başvurular İŞKUR'dan",
+   "url": "https://www.memurlar.net/ilan/87302/tcdd-i-sletmesi-kpss-sartsiz-77-isci-alacak-basvurular-i-skur-dan.html",
+   "start": "2026-12-21",
+   "end": "2026-12-25",
+   "logo": "",
+   "published": "2026-12-21",
+   "categories": [
+    "Daimi İşçi Alım İlanları"
+   ],
+   "sources": {
+    "Memurlar.net": "https://www.memurlar.net/ilan/87302/tcdd-i-sletmesi-kpss-sartsiz-77-isci-alacak-basvurular-i-skur-dan.html"
+   },
+   "noKPSS": false,
+   "count": 77,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": [],
+   "dateSources": {
+    "Memurlar.net": [
+     "2026-12-25"
+    ]
+   },
+   "portals": [
+    "e-Devlet"
+   ]
+  },
+  {
+   "name": "Memurlar.net",
    "title": "Doğa Koruma ve Milli Parklar Genel Müdürlüğü 8 Sözleşmeli Personel Alacak",
    "url": "https://www.memurlar.net/ilan/87273/doga-koruma-ve-milli-parklar-genel-mudurlugu-8-sozlesmeli-personel-alacak.html",
    "start": "",
@@ -9888,63 +8933,85 @@ window.feed={
    "scores": []
   },
   {
-   "name": "Memurlar.net",
-   "title": "Türk İşbirliği ve Koordinasyon Ajansı 20 sözleşmeli personel alacak",
-   "url": "https://www.memurlar.net/ilan/87211/turk-isbirligi-ve-koordinasyon-ajansi-20-sozlesmeli-personel-alacak.html",
+   "name": "İzmir Ekonomi Üniversitesi Rektörlüğü",
+   "title": "Öğretim Üyesi Alımı",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-3.pdf",
    "start": "",
-   "end": "2026-12-25",
+   "end": "2027-01-04",
    "logo": "",
-   "published": "2026-12-11",
-   "categories": [
-    "4/B İlanları"
-   ],
-   "sources": {
-    "Memurlar.net": "https://www.memurlar.net/ilan/87211/turk-isbirligi-ve-koordinasyon-ajansi-20-sozlesmeli-personel-alacak.html"
-   },
    "noKPSS": false,
-   "count": 20,
+   "sources": {
+    "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-3.pdf"
+   },
+   "count": 0,
    "cities": [],
    "education": [],
    "roles": [],
    "scores": []
   },
   {
-   "name": "Memurlar.net",
-   "title": "Hazine ve Maliye Bakanlığı 10 Muhasebat Kontrolörü alımı Yapacak",
-   "url": "https://www.memurlar.net/ilan/87208/hazine-ve-maliye-bakanligi-10-muhasebat-kontroloru-alimi-yapacak.html",
-   "start": "",
-   "end": "2027-01-08",
+   "name": "Kültür ve Turizm Bakanlığı Kapadokya Alan Başkanlığı",
+   "title": "Memur Alımı",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-4.pdf",
+   "start": "2026-12-28",
+   "end": "2027-01-11",
    "logo": "",
-   "published": "2026-12-11",
-   "categories": [
-    "KPSS-A İlanları"
-   ],
+   "noKPSS": true,
    "sources": {
-    "Memurlar.net": "https://www.memurlar.net/ilan/87208/hazine-ve-maliye-bakanligi-10-muhasebat-kontroloru-alimi-yapacak.html"
+    "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-4.pdf"
    },
-   "noKPSS": false,
-   "count": 10,
+   "count": 0,
    "cities": [],
    "education": [],
    "roles": [],
    "scores": []
   },
   {
-   "name": "Memurlar.net",
-   "title": "Nükleer Düzenleme Kurumu 7 VKHİ Alacak",
-   "url": "https://www.memurlar.net/ilan/87203/nukleer-duzenleme-kurumu-7-vkhi-alacak.html",
+   "name": "Necmettin Erbakan Üniversitesi Rektörlüğü",
+   "title": "Öğretim Üyesi Alımı",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-5.pdf",
    "start": "",
-   "end": "2026-12-31",
+   "end": "2027-01-05",
    "logo": "",
-   "published": "2026-12-10",
-   "categories": [
-    "4/B İlanları"
-   ],
-   "sources": {
-    "Memurlar.net": "https://www.memurlar.net/ilan/87203/nukleer-duzenleme-kurumu-7-vkhi-alacak.html"
-   },
    "noKPSS": false,
-   "count": 7,
+   "sources": {
+    "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-5.pdf"
+   },
+   "count": 0,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": []
+  },
+  {
+   "name": "İzmir Demokrasi Üniversitesi Rektörlüğü",
+   "title": "Öğretim Üyesi Alımı",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-8.pdf",
+   "start": "",
+   "end": "2027-01-04",
+   "logo": "",
+   "noKPSS": false,
+   "sources": {
+    "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-8.pdf"
+   },
+   "count": 0,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": []
+  },
+  {
+   "name": "Yaşar Üniversitesi Rektörlüğü",
+   "title": "Öğretim Üyesi Alımı",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-14.pdf",
+   "start": "",
+   "end": "2027-01-04",
+   "logo": "",
+   "noKPSS": false,
+   "sources": {
+    "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-14.pdf"
+   },
+   "count": 0,
    "cities": [],
    "education": [],
    "roles": [],
@@ -10106,14 +9173,88 @@ window.feed={
    "scores": []
   },
   {
-   "name": "Kafkas Üniversitesi Rektörlüğü",
-   "title": "Öğretim Üyesi Alımı",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4-10.pdf",
+   "name": "TÜRKİYE ELEKTRİK İLETİM A.Ş. GENEL MÜDÜRLÜĞÜ (TEİAŞ)",
+   "title": "ÖSYM Merkezi Yerleştirme",
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=0ae7c3a2-7bb6-4593-a1e0-63f967f8b7f5",
    "start": "",
-   "end": "2026-12-28",
+   "end": "",
    "logo": "",
+   "partial": true,
    "sources": {
-    "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4-10.pdf"
+    "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=0ae7c3a2-7bb6-4593-a1e0-63f967f8b7f5"
+   },
+   "noKPSS": false,
+   "count": 0,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": []
+  },
+  {
+   "name": "TÜRKİYE CUMHURİYETİ DEVLET DEMİRYOLLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
+   "title": "77 SÜREKLİ İŞÇİ ALIMI",
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=8ca8433e-0245-4e67-b8e2-391d25512311",
+   "start": "",
+   "end": "",
+   "logo": "",
+   "partial": true,
+   "sources": {
+    "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=8ca8433e-0245-4e67-b8e2-391d25512311"
+   },
+   "noKPSS": false,
+   "count": 77,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": []
+  },
+  {
+   "name": "TRABZON ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+   "title": "SÖZLEŞMELİ PERSONEL ALIM İLANI (2026/2)",
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=8b68c185-3965-4745-8d95-c855af9ef0ca",
+   "start": "",
+   "end": "",
+   "logo": "",
+   "partial": true,
+   "sources": {
+    "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=8b68c185-3965-4745-8d95-c855af9ef0ca",
+    "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-13.pdf"
+   },
+   "noKPSS": false,
+   "count": 0,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": []
+  },
+  {
+   "name": "DEVLET TİYATROLARI GENEL MÜDÜRLÜĞÜ",
+   "title": "DEVLET TİYATROLARI GENEL MÜDÜRLÜĞÜ 4/B SÖZLEŞMELİ PERSONEL ALIMI İLANI",
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=915adc42-fec7-44d3-8d32-e06ee2a1b327",
+   "start": "",
+   "end": "",
+   "logo": "",
+   "partial": true,
+   "sources": {
+    "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=915adc42-fec7-44d3-8d32-e06ee2a1b327"
+   },
+   "noKPSS": false,
+   "count": 0,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": []
+  },
+  {
+   "name": "KÜLTÜR VE TURİZM BAKANLIĞI",
+   "title": "KAPADOKYA ALAN BAŞKANLIĞI 15 SÜREKLİ İŞÇİ PERSONEL ALIM İLANI",
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=3b413041-ee84-4df1-994e-a41d7838ac79",
+   "start": "",
+   "end": "",
+   "logo": "",
+   "partial": true,
+   "sources": {
+    "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=3b413041-ee84-4df1-994e-a41d7838ac79"
    },
    "noKPSS": false,
    "count": 0,
@@ -10436,6 +9577,175 @@ window.feed={
    "roles": [],
    "scores": [],
    "notice": true
+  },
+  {
+   "name": "Memurlar.net",
+   "title": "Kıyı Emniyeti 12 daimi işçi alacak: 8'i tahlisiyeci",
+   "url": "https://www.memurlar.net/ilan/87304/kiyi-emniyeti-12-daimi-isci-alacak-8-i-tahlisiyeci.html",
+   "start": "",
+   "end": "",
+   "logo": "",
+   "published": "2026-12-21",
+   "categories": [
+    "Daimi İşçi Alım İlanları"
+   ],
+   "sources": {
+    "Memurlar.net": "https://www.memurlar.net/ilan/87304/kiyi-emniyeti-12-daimi-isci-alacak-8-i-tahlisiyeci.html"
+   },
+   "noKPSS": false,
+   "count": 12,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": [],
+   "exams": [
+    "KPSS P3",
+    "KPSS P93"
+   ],
+   "historical": false
+  },
+  {
+   "name": "Memurlar.net",
+   "title": "Devlet Tiyatroları sınavsız 3 sözleşmeli personel alacak",
+   "url": "https://www.memurlar.net/ilan/87303/devlet-tiyatrolari-sinavsiz-3-sozlesmeli-personel-alacak.html",
+   "start": "",
+   "end": "",
+   "logo": "",
+   "published": "2026-12-21",
+   "categories": [
+    "KPSS-B İlanları"
+   ],
+   "sources": {
+    "Memurlar.net": "https://www.memurlar.net/ilan/87303/devlet-tiyatrolari-sinavsiz-3-sozlesmeli-personel-alacak.html"
+   },
+   "noKPSS": false,
+   "count": 3,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": [],
+   "portals": [
+    "Kariyer Kapısı",
+    "e-Devlet"
+   ],
+   "exams": [
+    "KPSS P93",
+    "KPSS P94"
+   ],
+   "historical": false
+  },
+  {
+   "name": "Memurlar.net",
+   "title": "PAEM 8. dönem sivil kaynaklı ilan: 75 komiser yardımcısı alınacak",
+   "url": "https://www.memurlar.net/ilan/87300/paem-8-donem-sivil-kaynakli-ilan-75-komiser-yardimcisi-alinacak.html",
+   "start": "",
+   "end": "",
+   "logo": "",
+   "published": "2026-12-20",
+   "categories": [
+    "Genel İlanlar"
+   ],
+   "sources": {
+    "Memurlar.net": "https://www.memurlar.net/ilan/87300/paem-8-donem-sivil-kaynakli-ilan-75-komiser-yardimcisi-alinacak.html"
+   },
+   "noKPSS": false,
+   "count": 8,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": [],
+   "portals": [
+    "e-Devlet"
+   ],
+   "exams": [
+    "KPSS P3"
+   ],
+   "historical": false
+  },
+  {
+   "name": "İstanbul Medipol Üniversitesi Rektörlüğü",
+   "title": "Öğretim Üyesi Alımı",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-2.pdf",
+   "start": "",
+   "end": "",
+   "logo": "",
+   "noKPSS": false,
+   "sources": {
+    "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-2.pdf"
+   },
+   "count": 0,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": []
+  },
+  {
+   "name": "Kıyı Emniyeti Genel Müdürlüğü",
+   "title": "İşçi Alımı",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-9.pdf",
+   "start": "",
+   "end": "",
+   "logo": "",
+   "noKPSS": false,
+   "sources": {
+    "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-9.pdf"
+   },
+   "count": 0,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": []
+  },
+  {
+   "name": "Kültür ve Turizm Bakanlığı Devlet Tiyatroları Genel Müdürlüğü",
+   "title": "Sözleşmeli Personel Alımı",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-10.pdf",
+   "start": "",
+   "end": "",
+   "logo": "",
+   "noKPSS": false,
+   "sources": {
+    "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-10.pdf"
+   },
+   "count": 0,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": []
+  },
+  {
+   "name": "Tarsus Üniversitesi Rektörlüğü",
+   "title": "Öğretim Üyesi Alımı",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-11.pdf",
+   "start": "",
+   "end": "",
+   "logo": "",
+   "noKPSS": false,
+   "sources": {
+    "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-11.pdf"
+   },
+   "count": 0,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": []
+  },
+  {
+   "name": "TCDD İşletmesi Genel Müdürlüğü",
+   "title": "İşçi Alımı",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-12.pdf",
+   "start": "",
+   "end": "",
+   "logo": "",
+   "noKPSS": false,
+   "sources": {
+    "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-12.pdf"
+   },
+   "count": 0,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": []
   },
   {
    "name": "Necmettin Erbakan Üniversitesi Rektörlüğü",
@@ -11134,7 +10444,7 @@ window.feed={
    "logo": "",
    "published": "2026-12-07",
    "categories": [
-    "Daimi İşçi İlanları"
+    "Daimi İşçi Alım İlanları"
    ],
    "sources": {
     "Memurlar.net": "https://www.memurlar.net/ilan/87187/tekirdag-saraykent-turizm-1-isci-alacak.html"
@@ -11160,7 +10470,7 @@ window.feed={
    "logo": "",
    "published": "2026-11-04",
    "categories": [
-    "Daimi İşçi İlanları"
+    "Daimi İşçi Alım İlanları"
    ],
    "sources": {
     "Memurlar.net": "https://www.memurlar.net/ilan/86878/manisa-besot-6-isci-alacak.html"
@@ -11186,7 +10496,7 @@ window.feed={
    "logo": "",
    "published": "2026-10-10",
    "categories": [
-    "Daimi İşçi İlanları"
+    "Daimi İşçi Alım İlanları"
    ],
    "sources": {
     "Memurlar.net": "https://www.memurlar.net/ilan/86678/osmaniye-yarbasi-personel-1-isci-alacak.html"
@@ -11212,7 +10522,7 @@ window.feed={
    "logo": "",
    "published": "2026-10-10",
    "categories": [
-    "Daimi İşçi İlanları"
+    "Daimi İşçi Alım İlanları"
    ],
    "sources": {
     "Memurlar.net": "https://www.memurlar.net/ilan/86674/malatya-hekimhan-taahhut-insaat-3-isci-alacak.html"
@@ -11238,7 +10548,7 @@ window.feed={
    "logo": "",
    "published": "2026-10-09",
    "categories": [
-    "Daimi İşçi İlanları"
+    "Daimi İşçi Alım İlanları"
    ],
    "sources": {
     "Memurlar.net": "https://www.memurlar.net/ilan/86670/inebolu-belediyesi-1-isci-alacak.html"
@@ -11562,7 +10872,7 @@ window.feed={
    "logo": "",
    "published": "2026-11-23",
    "categories": [
-    "Daimi İşçi İlanları"
+    "Daimi İşçi Alım İlanları"
    ],
    "deadlineEvidence": "https://kamuilanlar.com/ilanlar/ondokuz-mayis-universitesi-21-surekli-isci-alimi",
    "sources": {
@@ -11584,7 +10894,7 @@ window.feed={
    "logo": "",
    "published": "2026-09-29",
    "categories": [
-    "Daimi İşçi İlanları"
+    "Daimi İşçi Alım İlanları"
    ],
    "deadlineEvidence": "https://memuralim.com.tr/ilanlar/afyonkarahisar-belediyesi-afbelsan-30-daimi-copcu-alimi-yapacak/",
    "sources": {
@@ -11838,6 +11148,346 @@ window.feed={
    "education": [],
    "roles": [],
    "scores": []
+  },
+  {
+   "name": "TARIM VE ORMAN BAKANLIĞI",
+   "title": "128 SÖZLEŞMELİ PERSONEL ALACAK",
+   "start": "2026-12-14",
+   "end": "2026-12-20",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Dj0xtVCueMD0l3rZy7%2f0d16%2bKLtlAthVsQovgjbLS7%2biWWHBxz9opVOYWu%2fn0B0QqTpRtJSK83iWyodHZ6BMwWQuXiRcSK2MwHZWn4xNNHFsWE0rdA9je7c0TjH5b1KO",
+   "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/32.png",
+   "sources": {
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Dj0xtVCueMD0l3rZy7%2f0d16%2bKLtlAthVsQovgjbLS7%2biWWHBxz9opVOYWu%2fn0B0QqTpRtJSK83iWyodHZ6BMwWQuXiRcSK2MwHZWn4xNNHFsWE0rdA9je7c0TjH5b1KO"
+   },
+   "noKPSS": false,
+   "count": 128,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": []
+  },
+  {
+   "name": "ADANA ALPARSLAN TÜRKEŞ BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ",
+   "title": "16 ÖĞRETİM ÜYESİ ALACAK",
+   "start": "2026-12-06",
+   "end": "2026-12-20",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=o7MCrEg%2fcbeOqooabf3XaeLDXZevL6CdwtGzgUM3pZWUoEtbSuNcpmogHYqsMAdn4gX%2bGc%2fQBdRcm%2f7hFOCWCnftceuKH%2fJOWaSGzVpfhgG2rVLIRQhb0dWyktNRHKO%2b",
+   "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/608.png",
+   "sources": {
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=o7MCrEg%2fcbeOqooabf3XaeLDXZevL6CdwtGzgUM3pZWUoEtbSuNcpmogHYqsMAdn4gX%2bGc%2fQBdRcm%2f7hFOCWCnftceuKH%2fJOWaSGzVpfhgG2rVLIRQhb0dWyktNRHKO%2b"
+   },
+   "noKPSS": false,
+   "count": 16,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": []
+  },
+  {
+   "name": "TÜRKİYE BELEDİYELER BİRLİĞİ BAŞKANLIĞI",
+   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "url": "https://iskur.gov.tr/medya/dytlmek1/tbb-kurum-d.pdf",
+   "start": "",
+   "end": "2026-12-20",
+   "logo": "",
+   "cities": [
+    "Ankara"
+   ],
+   "kind": "İşçi",
+   "sources": {
+    "İŞKUR": "https://iskur.gov.tr/medya/dytlmek1/tbb-kurum-d.pdf",
+    "Memurlar.net": "https://www.memurlar.net/ilan/87261/turkiye-belediyeler-birligi-1-isci-alacak.html"
+   },
+   "noKPSS": false,
+   "count": 1,
+   "education": [],
+   "roles": [],
+   "scores": [],
+   "categories": [
+    "Daimi İşçi İlanları"
+   ],
+   "memTitle": "Türkiye Belediyeler Birliği 1 İşçi Alacak"
+  },
+  {
+   "name": "Burdur Burdur Akaryakıt Hiz. ve Paz. Tic. A.Ş. 20.12.2026",
+   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "url": "https://iskur.gov.tr/medya/hagbnc4p/burdur-burdur-akaryakıt-hiz-ve-paz-tic-aş-16122026-20122026.pdf",
+   "start": "",
+   "end": "2026-12-20",
+   "logo": "",
+   "cities": [
+    "Burdur"
+   ],
+   "kind": "İşçi",
+   "sources": {
+    "İŞKUR": "https://iskur.gov.tr/medya/hagbnc4p/burdur-burdur-akaryakıt-hiz-ve-paz-tic-aş-16122026-20122026.pdf"
+   },
+   "noKPSS": false,
+   "count": 0,
+   "education": [],
+   "roles": [],
+   "scores": []
+  },
+  {
+   "name": "Çanakkale Ezine 22 Eylül Destek Turizm San.Tic.Ltd.Şti",
+   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "url": "https://iskur.gov.tr/medya/cl0jzfgc/ezine-22-eyluel-temizlik-çoep-kamyon-sueruecue.pdf",
+   "start": "",
+   "end": "2026-12-20",
+   "logo": "",
+   "cities": [
+    "Çanakkale"
+   ],
+   "kind": "İşçi",
+   "sources": {
+    "İŞKUR": "https://iskur.gov.tr/medya/cl0jzfgc/ezine-22-eyluel-temizlik-çoep-kamyon-sueruecue.pdf"
+   },
+   "noKPSS": false,
+   "count": 0,
+   "education": [],
+   "roles": [],
+   "scores": []
+  },
+  {
+   "name": "Mersin Mutlu Mezitli Tarım Turizm Gıda Organ. San. ve Tic. Ltd. Şti.",
+   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "url": "https://iskur.gov.tr/medya/tipkp34q/el-te-us-mut.pdf",
+   "start": "",
+   "end": "2026-12-20",
+   "logo": "",
+   "cities": [
+    "Mersin"
+   ],
+   "kind": "İşçi",
+   "sources": {
+    "İŞKUR": "https://iskur.gov.tr/medya/tipkp34q/el-te-us-mut.pdf"
+   },
+   "noKPSS": false,
+   "count": 0,
+   "education": [],
+   "roles": [],
+   "scores": []
+  },
+  {
+   "name": "MERSİN İL SAĞLIK MÜDÜRLÜĞÜ YEMEKHANE İŞLETMESİ",
+   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "url": "https://iskur.gov.tr/medya/s0ind3po/mersin-il-sağlik-3.pdf",
+   "start": "",
+   "end": "2026-12-20",
+   "logo": "",
+   "cities": [
+    "Mersin"
+   ],
+   "kind": "İşçi",
+   "sources": {
+    "İŞKUR": "https://iskur.gov.tr/medya/s0ind3po/mersin-il-sağlik-3.pdf"
+   },
+   "noKPSS": false,
+   "count": 0,
+   "education": [],
+   "roles": [],
+   "scores": []
+  },
+  {
+   "name": "KASDAŞ KADIKÖY SAĞ. TUR. EĞİTİM ÇEVRE TEM. OTOPARK HİZMETLERİ İNŞ. YAY. SAN. VE TİC. A.Ş.",
+   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "url": "https://iskur.gov.tr/medya/3l3fysjb/kasdaş-16-aralık.pdf",
+   "start": "",
+   "end": "2026-12-20",
+   "logo": "",
+   "cities": [
+    "İstanbul"
+   ],
+   "kind": "İşçi",
+   "sources": {
+    "İŞKUR": "https://iskur.gov.tr/medya/3l3fysjb/kasdaş-16-aralık.pdf"
+   },
+   "noKPSS": false,
+   "count": 0,
+   "education": [],
+   "roles": [],
+   "scores": []
+  },
+  {
+   "name": "İsper İstanbul Personel Yönetim A.Ş.",
+   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "url": "https://iskur.gov.tr/medya/y1bihxvb/isper-kurum-dışı-kamu-işçi-alım-ilan-formları-hk.pdf",
+   "start": "",
+   "end": "2026-12-20",
+   "logo": "",
+   "cities": [
+    "İstanbul"
+   ],
+   "kind": "İşçi",
+   "sources": {
+    "İŞKUR": "https://iskur.gov.tr/medya/y1bihxvb/isper-kurum-dışı-kamu-işçi-alım-ilan-formları-hk.pdf"
+   },
+   "noKPSS": false,
+   "count": 0,
+   "education": [],
+   "roles": [],
+   "scores": []
+  },
+  {
+   "name": "Kınyaybel İnşaat San.VeTemizlik Hizmetleri Tic.Şti.",
+   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "url": "https://iskur.gov.tr/medya/cufmuagl/iş-kur-beden-işçisi-ilani.pdf",
+   "start": "",
+   "end": "2026-12-20",
+   "logo": "",
+   "cities": [
+    "İzmir"
+   ],
+   "kind": "İşçi",
+   "sources": {
+    "İŞKUR": "https://iskur.gov.tr/medya/cufmuagl/iş-kur-beden-işçisi-ilani.pdf"
+   },
+   "noKPSS": false,
+   "count": 0,
+   "education": [],
+   "roles": [],
+   "scores": []
+  },
+  {
+   "name": "AHBEL Ahmetli Belediyesi Danışmanlık Gıda Tarım Hayvancılık İnşaat Taahhüt Akaryakıt Turizm Ulaşım Basın Enerji San. ve Tic. A.Ş 20.12.2026",
+   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "url": "https://iskur.gov.tr/medya/xqsjb3ke/ahbel-kurum-dışı-ilan-15122026.pdf",
+   "start": "",
+   "end": "2026-12-20",
+   "logo": "",
+   "cities": [
+    "Manisa"
+   ],
+   "kind": "İşçi",
+   "sources": {
+    "İŞKUR": "https://iskur.gov.tr/medya/xqsjb3ke/ahbel-kurum-dışı-ilan-15122026.pdf"
+   },
+   "noKPSS": false,
+   "count": 0,
+   "education": [],
+   "roles": [],
+   "scores": []
+  },
+  {
+   "name": "Turgutlu Belediye Başkanlığı-Turgutlu Turistik ve Tarımsal Tesisler A.Ş-20.12.2026",
+   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "url": "https://iskur.gov.tr/medya/1zadjhdv/turgutlu-bld-1.pdf",
+   "start": "",
+   "end": "2026-12-20",
+   "logo": "",
+   "cities": [
+    "Manisa"
+   ],
+   "kind": "İşçi",
+   "sources": {
+    "İŞKUR": "https://iskur.gov.tr/medya/1zadjhdv/turgutlu-bld-1.pdf"
+   },
+   "noKPSS": false,
+   "count": 0,
+   "education": [],
+   "roles": [],
+   "scores": []
+  },
+  {
+   "name": "Turgutlu Belediye Başkanlığı-Turgutlu Gıda Turz Taah İşleri-20.12.2026",
+   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "url": "https://iskur.gov.tr/medya/gstj22dm/turgutlu-bld-2.pdf",
+   "start": "",
+   "end": "2026-12-20",
+   "logo": "",
+   "cities": [
+    "Manisa"
+   ],
+   "kind": "İşçi",
+   "sources": {
+    "İŞKUR": "https://iskur.gov.tr/medya/gstj22dm/turgutlu-bld-2.pdf"
+   },
+   "noKPSS": false,
+   "count": 0,
+   "education": [],
+   "roles": [],
+   "scores": []
+  },
+  {
+   "name": "Turgutlu Belediye Başkanlığı-İnşaat Taah A.Ş-20.12.2026",
+   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "url": "https://iskur.gov.tr/medya/joebtaer/turgutlu-bld-3.pdf",
+   "start": "",
+   "end": "2026-12-20",
+   "logo": "",
+   "cities": [
+    "Manisa"
+   ],
+   "kind": "İşçi",
+   "sources": {
+    "İŞKUR": "https://iskur.gov.tr/medya/joebtaer/turgutlu-bld-3.pdf"
+   },
+   "noKPSS": false,
+   "count": 0,
+   "education": [],
+   "roles": [],
+   "scores": []
+  },
+  {
+   "name": "Turgutlu Belediye Personel A.Ş-20.12.2026",
+   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "url": "https://iskur.gov.tr/medya/qhrbkinn/turgutlu-bld-4.pdf",
+   "start": "",
+   "end": "2026-12-20",
+   "logo": "",
+   "cities": [
+    "Manisa"
+   ],
+   "kind": "İşçi",
+   "sources": {
+    "İŞKUR": "https://iskur.gov.tr/medya/qhrbkinn/turgutlu-bld-4.pdf"
+   },
+   "noKPSS": false,
+   "count": 0,
+   "education": [],
+   "roles": [],
+   "scores": []
+  },
+  {
+   "name": "SAMSUN ONDOKUZ MAYIS ÜNİVERSİTESİ SAĞLIK KÜLTÜR VE SPOR DAİRE BAŞKANLIĞI İKTİSADİ İŞLETMESİ",
+   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "url": "https://iskur.gov.tr/medya/zwyl3pb2/kurum-dışı-kamu-işçi-alımı-ilan-formu-omue-5.pdf",
+   "start": "",
+   "end": "2026-12-20",
+   "logo": "",
+   "cities": [
+    "Samsun"
+   ],
+   "kind": "İşçi",
+   "sources": {
+    "İŞKUR": "https://iskur.gov.tr/medya/zwyl3pb2/kurum-dışı-kamu-işçi-alımı-ilan-formu-omue-5.pdf"
+   },
+   "noKPSS": false,
+   "count": 0,
+   "education": [],
+   "roles": [],
+   "scores": []
+  },
+  {
+   "name": "Memurlar.net",
+   "title": "Mersin İl Sağlık Müdürlüğü Geçici 1 İşçi Alacak",
+   "url": "https://www.memurlar.net/ilan/87293/mersin-il-saglik-mudurlugu-gecici-1-isci-alacak.html",
+   "start": "",
+   "end": "2026-12-20",
+   "logo": "",
+   "published": "2026-12-19",
+   "categories": [
+    "Geçici İşçi İlanları"
+   ],
+   "sources": {
+    "Memurlar.net": "https://www.memurlar.net/ilan/87293/mersin-il-saglik-mudurlugu-gecici-1-isci-alacak.html"
+   },
+   "noKPSS": false,
+   "count": 1,
+   "cities": [],
+   "education": [],
+   "roles": [],
+   "scores": []
   }
  ],
  "status": {
@@ -11846,65 +11496,81 @@ window.feed={
    "updated": "2026-12-20T11:12:10.352662+03:00",
    "count": 109,
    "failed": true,
-   "partial": 0
+   "partial": 0,
+   "lastSuccess": "2026-12-20T11:12:10.352662+03:00",
+   "lastAttempt": "2026-12-21T09:29:17.721501+03:00",
+   "errorKind": "access_denied"
   },
   "Kariyer Kapısı": {
    "url": "https://kariyerkapisi.gov.tr/isealim",
-   "updated": "2026-12-20T13:10:42.667252+03:00",
-   "count": 53,
+   "updated": "2026-12-21T09:29:45.700688+03:00",
+   "count": 58,
    "failed": false,
-   "partial": 0
+   "partial": 58,
+   "lastSuccess": "2026-12-20T13:10:42.667252+03:00",
+   "lastAttempt": "2026-12-21T09:29:20.233879+03:00"
   },
   "İŞKUR": {
    "url": "https://iskur.gov.tr/ilanlar/",
-   "updated": "2026-12-20T13:12:15.308717+03:00",
-   "count": 136,
+   "updated": "2026-12-21T09:31:08.122527+03:00",
+   "count": 132,
    "failed": false,
-   "partial": 0
+   "partial": 0,
+   "lastSuccess": "2026-12-21T09:31:08.122527+03:00",
+   "lastAttempt": "2026-12-21T09:29:45.700723+03:00"
   },
   "ÖSYM": {
    "url": "https://www.osym.gov.tr/",
-   "updated": "2026-12-20T13:12:15.308760+03:00",
+   "updated": "2026-12-21T09:31:08.122586+03:00",
    "count": 3,
    "failed": false,
-   "partial": 0
+   "partial": 0,
+   "lastSuccess": "2026-12-21T09:31:08.122586+03:00",
+   "lastAttempt": "2026-12-21T09:31:08.122569+03:00"
   },
   "Yerel Yönetimler": {
    "url": "https://yerelyonetimler.csb.gov.tr/duyurular",
    "updated": "2026-12-19T09:55:59.927827+03:00",
    "count": 23,
    "failed": true,
-   "manual": "2026-12-19T10:39:15.739730+03:00"
+   "manual": "2026-12-19T10:39:15.739730+03:00",
+   "lastSuccess": "2026-12-19T09:55:59.927827+03:00",
+   "lastAttempt": "2026-12-21T09:31:08.122597+03:00",
+   "errorKind": "timeout"
   },
   "MSB": {
    "url": "https://personeltemin.msb.gov.tr/",
-   "updated": "2026-12-20T13:12:15.308809+03:00",
+   "updated": "2026-12-21T09:31:08.122644+03:00",
    "count": 3,
    "failed": false,
-   "partial": 0
+   "partial": 0,
+   "lastSuccess": "2026-12-21T09:31:08.122644+03:00",
+   "lastAttempt": "2026-12-21T09:31:08.122629+03:00"
   },
   "İlan.gov.tr": {
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel?ats=5",
-   "updated": "2026-12-20T13:12:15.308886+03:00",
-   "count": 142,
+   "updated": "2026-12-21T09:31:08.122760+03:00",
+   "count": 139,
    "failed": false,
-   "partial": 0
+   "partial": 0,
+   "lastSuccess": "2026-12-21T09:31:08.122760+03:00",
+   "lastAttempt": "2026-12-21T09:31:08.122654+03:00"
   },
   "Memurlar.net": {
    "url": "https://www.memurlar.net/ilan/",
-   "updated": "2026-12-20T13:12:15.308965+03:00",
-   "count": 122,
+   "updated": "2026-12-21T09:31:08.122917+03:00",
+   "count": 121,
    "failed": false,
    "categories": {
-    "Daimi İşçi İlanları": 13,
+    "Daimi İşçi Alım İlanları": 14,
     "Akademik İlanlar (Devlet)": 29,
-    "KPSS-A İlanları": 4,
-    "4/B İlanları": 24,
+    "KPSS-A İlanları": 3,
+    "4/B İlanları": 21,
     "Mahalli İlanlar": 7,
-    "Geçici İşçi İlanları": 12,
+    "Geçici İşçi İlanları": 11,
     "Askeri İlanlar": 0,
-    "Genel İlanlar": 0,
-    "KPSS-B İlanları": 2,
+    "Genel İlanlar": 1,
+    "KPSS-B İlanları": 4,
     "Engelli İlanları": 1,
     "Yüksek Lisans ve Doktora": 0,
     "Yatay Geçiş İlanları": 0,
@@ -11921,14 +11587,18 @@ window.feed={
    "partial": 0,
    "excludedCategories": [
     "Sınav Sonuçları"
-   ]
+   ],
+   "lastSuccess": "2026-12-21T09:31:08.122917+03:00",
+   "lastAttempt": "2026-12-21T09:31:08.122773+03:00"
   },
   "Resmî Gazete": {
    "url": "https://www.resmigazete.gov.tr/",
-   "updated": "2026-12-20T13:12:15.308997+03:00",
-   "count": 48,
+   "updated": "2026-12-21T09:31:08.122976+03:00",
+   "count": 51,
    "failed": false,
-   "partial": 0
+   "partial": 0,
+   "lastSuccess": "2026-12-21T09:31:08.122976+03:00",
+   "lastAttempt": "2026-12-21T09:31:08.122930+03:00"
   }
  }
 }
