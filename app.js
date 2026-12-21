@@ -62,7 +62,7 @@ for(const [name,count] of Object.entries(feed.status['Memurlar.net']?.categories
 options('#city',Object.keys(window.provinces))
 options('#education',jobs.flatMap(j=>j.education))
 const closing=j=>!j.expired&&!j.notice&&!j.warnings&&!j.positionDeadlines?.length&&j.end&&Date.parse(j.end)-Date.parse(today)<=3*86400000
-$('#checkTime').textContent='Son güncelleme '+new Date(feed.updated).toLocaleString('tr',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Istanbul'})
+$('#checkTime').textContent='Liste güncellemesi '+new Date(feed.updated).toLocaleString('tr',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Istanbul'})
 $('#mapOpen').innerHTML=icon('map')+'Harita'
 $('#follow').innerHTML=icon('save')+'<span>Kayıtlı aramalar</span>'
 $('#urgent').onclick=()=>{
@@ -479,18 +479,25 @@ const scope={
  'Memurlar.net':'Son 90 günü kapsayan kategori taraması. Sınav Sonuçları kapsam dışı.',
  'Resmî Gazete':'Son 7 günün çeşitli ilanlar bölümündeki metin içeren PDF belgeleri. Taranmış sayfalarda OCR kullanılır. Okuma hataları olabilir.'
 }
+const sourceTime=value=>value?new Date(value).toLocaleString('tr',{day:'numeric',month:'long',year:'numeric',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Istanbul'}):'Bilinmiyor'
+const sourceErrors={access_denied:'Erişim reddedildi',timeout:'Bağlantı zaman aşımına uğradı',unavailable:'Kaynağa erişilemedi'}
 $('#sources').onclick=()=>show('İlan kaynakları',
- (feed.status['Yerel Yönetimler']?.failed?'<p class="noticeText">Yerel Yönetimler sayfası son kontrolde yanıt vermedi. Önceki liste korunuyor.</p>':'')+'<p>KamuFind bağımsız bir takip sitesidir. Kayıtlar kaynaklar arasında tekrarlanabilir. Tarihi belirsiz duyurular da listelenir.</p>'+
+ '<p>KamuFind bağımsız bir takip sitesidir.</p>'+
  Object.entries(feed.status).map(([k,v])=>{
  const entries=jobs.filter(j=>j.sources[k])
  const archived=entries.filter(j=>j.expired).length
- const time=v.failed&&v.manual?v.manual:v.updated
+ const time=v.lastSuccess||(!v.partial&&!v.unreadDocuments?v.updated:null)
+ const warning=v.failed||v.partial||v.unreadDocuments
+ const alternatives=v.failed&&['SBB','Yerel Yönetimler'].includes(k)?entries.filter(j=>
+  Object.keys(j.sources).some(source=>source!==k&&officialSources.includes(source))).length:0
  return link(k,v.url)+'<p>'+esc(scope[k]||'')+'</p><p><b>'+(entries.length-archived)+' listede · '+archived+' arşivde</b><br>'+
  (v.excludedCategories?.length?esc(String(Object.keys(v.categories||{}).length))+' ilan kategorisi taranıyor. ':'')+
  (v.partial?esc(String(v.partial))+' kayıt için ayrıntılar yenilenemedi. ':'')+
  (v.unreadDocuments?esc(String(v.unreadDocuments))+' belge okunamadı. ':'')+
- (v.failed?'Son otomatik kontrol başarısız. '+(v.manual?'Elle güncellendi. ':'Önceki liste korunuyor. '):'')+
- (time?new Date(time).toLocaleString('tr'):'Veri alınamadı')+'</p>'
+ 'Son başarılı tarama · '+esc(sourceTime(time))+'</p>'+
+ (warning?'<p class="noticeText">'+esc(v.failed?(sourceErrors[v.errorKind]||'Son tarama başarısız')+'. Önceki liste korunuyor.':'Tarama eksik tamamlandı.')+
+ (v.lastAttempt?'<br>Son deneme · '+esc(sourceTime(v.lastAttempt)):'')+
+ (alternatives?'<br>'+alternatives+' kayıtta başka resmî kaynak bağlantısı da var.':'')+'</p>':'')
  }).join(''))
 function showAdvanced(open){
  $('#advanced').hidden=!open
