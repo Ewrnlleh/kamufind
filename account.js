@@ -145,10 +145,14 @@ function upcomingApplications() {
 function openApplicationReminders() {
   const reminders = upcomingApplications();
   if (!reminders.length) return;
-  show('Son başvuru hatırlatmaları',`<ul class="account-list">${reminders.map(({job,tracking,deadline}) =>
-    `<li><button type="button" data-reminder-job="${job.i}">${esc(tracking.position || job.role)}</button>
-      <small>${esc(pretty(job.name))} · Son başvuru ${esc(date(deadline))}</small></li>`
-  ).join('')}</ul>`);
+  show('Son başvuru hatırlatmaları',`<ul class="reminders">${reminders.map(({job,tracking,deadline}) => {
+    const title = tracking.position || job.role;
+    const urgent = Date.parse(deadline) - Date.parse(today) <= 86400000;
+    return `<li><div class="reminder-head"><div><h4>${esc(title)}</h4><p>${esc(pretty(job.name))}</p></div>
+      <div class="due ${urgent ? 'soon' : ''}"><b>${daysText(deadline)}</b><span>Son başvuru <time datetime="${esc(deadline)}">${esc(date(deadline))}</time></span></div></div>
+      <div class="reminder-actions">${officialLink(job.sources).official}
+      <button type="button" data-reminder-job="${job.i}" aria-label="${esc('İlan ayrıntıları · '+title+' · '+pretty(job.name))}">İlan ayrıntıları</button></div></li>`;
+  }).join('')}</ul>`);
   for (const button of document.querySelectorAll('#detail [data-reminder-job]')) {
     button.onclick = () => showJob(jobs[Number(button.dataset.reminderJob)]);
   }

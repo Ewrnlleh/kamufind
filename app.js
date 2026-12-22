@@ -274,11 +274,13 @@ function renderFilterState(criterion,count){
  $('#unknownNotice').hidden=!missing
  if(missing)$('#unknownText').textContent=missing+' ilanda '+fields.join(' veya ')+' bilgisi yok, bu yüzden gizlendi. Bu ilanlar sana uygun olabilir.'
 }
-const daysLeft=j=>(Date.parse(j.end)-Date.parse(today))/86400000
 // A countdown is shown only when one reliable deadline covers the whole listing.
 const countdown=j=>{
  if(!j.end||j.expired||j.notice||j.warnings||j.positionDeadlines?.length)return ''
- const days=daysLeft(j)
+ return daysText(j.end)
+}
+const daysText=end=>{
+ const days=(Date.parse(end)-Date.parse(today))/86400000
  return days===0?'Bugün son gün':days===1?'Yarın son gün':days+' gün kaldı'
 }
 const shortDate=s=>new Date(s+'T12:00').toLocaleDateString('tr',{day:'numeric',month:'short',...(s.slice(0,4)===today.slice(0,4)?{}:{year:'numeric'})})
@@ -406,7 +408,7 @@ const link=(name,url)=>{
  return `<a target="_blank" rel="noopener noreferrer" href="${esc(url)}">${esc(name)} ${icon('link')}</a>`
 }
 const officialSources=['Resmî Gazete','Kariyer Kapısı','SBB','İŞKUR','İlan.gov.tr','Yerel Yönetimler','MSB','ÖSYM']
-function jobSourceLinks(sources){
+function officialLink(sources){
  let official=''
  let officialName=''
  for(const name of officialSources){
@@ -418,6 +420,10 @@ function jobSourceLinks(sources){
    official=link('SBB ilan listesini aç','https://kamuilan.sbb.gov.tr/')
    officialName='SBB'
  }
+ return {official,officialName}
+}
+function jobSourceLinks(sources){
+ const {official,officialName}=officialLink(sources)
  const others=Object.entries(sources)
    .filter(([name])=>name!==officialName)
    .map(([name,url])=>name==='SBB'?link('SBB ilan listesi','https://kamuilan.sbb.gov.tr/'):link(name,url)).join('')
