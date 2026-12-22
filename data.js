@@ -1,15 +1,15 @@
 window.feed={
- "updated": "2026-12-22T21:19:10.220559+03:00",
+ "updated": "2026-12-22T22:07:43.091081+03:00",
  "jobs": [
   {
    "name": "AĞRI İBRAHİM ÇEÇEN ÜNİVERSİTESİ",
    "title": "44 ÖĞRETİM ÜYESİ ALACAK",
    "start": "2026-12-22",
    "end": "2027-01-06",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=VJwO9vWsaKnWMsc1zvWMHQJvdDjkDO1FaHk6CQaGc6NGR28tDOhEtJTTLQeImrJnOADXX1khSoj8x2JR2mmguxDj%2b0WXoUVIApB%2bLv227Tr64GbVHodvM4Wh2eC3Bs8c",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=TPiv9auHqFAEMMTNDfiP4wZOnYQSrSHiCXnRfPDEsOJBKt1ojzOWnZYf7tYhX0e6W8N1IH4KL9lfRuxuYQWy50JPHuPGDD1UswxYWaEsMXJq1OEe5O1jQtN9m6XLFpDP",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/558.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=VJwO9vWsaKnWMsc1zvWMHQJvdDjkDO1FaHk6CQaGc6NGR28tDOhEtJTTLQeImrJnOADXX1khSoj8x2JR2mmguxDj%2b0WXoUVIApB%2bLv227Tr64GbVHodvM4Wh2eC3Bs8c",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=TPiv9auHqFAEMMTNDfiP4wZOnYQSrSHiCXnRfPDEsOJBKt1ojzOWnZYf7tYhX0e6W8N1IH4KL9lfRuxuYQWy50JPHuPGDD1UswxYWaEsMXJq1OEe5O1jQtN9m6XLFpDP",
     "Memurlar.net": "https://www.memurlar.net/ilan/87308/agri-i-brahim-cecen-universitesi-ogretim-uyesi-ve-elemani-alim-i-lani.html",
     "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261222-4-13.pdf"
    },
@@ -29,10 +29,10 @@ window.feed={
    "title": "8 ÖĞRETİM ELEMANI ALACAK",
    "start": "2026-12-22",
    "end": "2027-01-06",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=TU3pRGfxBWvnnMHV%2fUO5t5q%2bX3cwXvB3pHaM6PJkCd9YRnaC%2bWuAr%2bveHkQ6woydOzNUG9zOEyfrSm3Sie70aE%2frfYxadaR7dSSYEa7MYEl7G3FlaoyuplbFHIc69C6s",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=CmY7FzkJRFvtkfj%2bgHwZjYikq8iqXyGOBBY5RHU2eho%2bIxSKOfSaKpTd%2fXc36jNVyOY56rwxMdMgx3ps0ddP1%2fOGgJ4a9MaDGQCUuuXMIYF5AKB6px5d6ZBMi7N8pwco",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/558.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=TU3pRGfxBWvnnMHV%2fUO5t5q%2bX3cwXvB3pHaM6PJkCd9YRnaC%2bWuAr%2bveHkQ6woydOzNUG9zOEyfrSm3Sie70aE%2frfYxadaR7dSSYEa7MYEl7G3FlaoyuplbFHIc69C6s"
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=CmY7FzkJRFvtkfj%2bgHwZjYikq8iqXyGOBBY5RHU2eho%2bIxSKOfSaKpTd%2fXc36jNVyOY56rwxMdMgx3ps0ddP1%2fOGgJ4a9MaDGQCUuuXMIYF5AKB6px5d6ZBMi7N8pwco"
    },
    "noKPSS": false,
    "count": 8,
@@ -46,10 +46,10 @@ window.feed={
    "title": "1 ÖĞRETİM ELEMANI ALACAK",
    "start": "2026-12-22",
    "end": "2027-01-06",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=SMl1Ao1AMCS%2bNuxytFYcovKe%2fpGU%2bveW30Q9QO8LkRjXO4og3yoPBFz0CNm9DSJgbwDVVnBLPK1s2oYe%2bUFJm1ntrV9vcWUl4cjsTI2tjsUSZaANqyhMIpACTqBPdhPW",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=WOKY5DtmiOk8rK3T9E7%2bmzYRjuNd9IWMDJVRRinTXXmzLETw5SSiylVEmih%2fV0ua4QkQHxYvdWGpFRMaEIqVG7IQlNsnJdmSTWU34mlrjsOpS2cpt%2fcQL8Ql4gz702IE",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/558.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=SMl1Ao1AMCS%2bNuxytFYcovKe%2fpGU%2bveW30Q9QO8LkRjXO4og3yoPBFz0CNm9DSJgbwDVVnBLPK1s2oYe%2bUFJm1ntrV9vcWUl4cjsTI2tjsUSZaANqyhMIpACTqBPdhPW"
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=WOKY5DtmiOk8rK3T9E7%2bmzYRjuNd9IWMDJVRRinTXXmzLETw5SSiylVEmih%2fV0ua4QkQHxYvdWGpFRMaEIqVG7IQlNsnJdmSTWU34mlrjsOpS2cpt%2fcQL8Ql4gz702IE"
    },
    "noKPSS": false,
    "count": 1,
@@ -63,12 +63,12 @@ window.feed={
    "title": "30 ÖĞRETİM ÜYESİ ALACAK",
    "start": "2026-12-22",
    "end": "2027-01-05",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=bsmSzEOdNabxXC0BBeldAfNZSr5Te%2f9uDeBtLye7tWD%2bs85chRD2goe7yqNKN4hC6wLeskL5RJnEHDdqq6PPVD%2fz6e2ftbWJdSLQXVHbkd%2fWZ28fwvJqfB%2bPf1tKlfmB",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ou3HPXqlc%2b1Ix3bF%2bUz4jioa2EOHvMzgfDWejYilCgiJgXFX5S3ZKXwsyWDZ%2fzG53AkiyOQkJs%2fFn2BZ6p1jMcHrNl3DJ%2fdOASTYRwoTzHeEqZloTIkqPY2gFDe0uNtZ",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/410.png",
    "sources": {
     "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261222-4-14.pdf",
     "Memurlar.net": "https://www.memurlar.net/ilan/87309/anadolu-universitesi-ogretim-uyesi-alim-i-lani.html",
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=bsmSzEOdNabxXC0BBeldAfNZSr5Te%2f9uDeBtLye7tWD%2bs85chRD2goe7yqNKN4hC6wLeskL5RJnEHDdqq6PPVD%2fz6e2ftbWJdSLQXVHbkd%2fWZ28fwvJqfB%2bPf1tKlfmB",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ou3HPXqlc%2b1Ix3bF%2bUz4jioa2EOHvMzgfDWejYilCgiJgXFX5S3ZKXwsyWDZ%2fzG53AkiyOQkJs%2fFn2BZ6p1jMcHrNl3DJ%2fdOASTYRwoTzHeEqZloTIkqPY2gFDe0uNtZ",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2333782/kamu-akademik-personel-akademik-personel-alimlari-anadolu-universitesi-rektorlugu-ogretim-uyesi-alim-ilani"
    },
    "noKPSS": false,
@@ -96,10 +96,10 @@ window.feed={
    "title": "KAFKAS ÜNİVERSİTESİ DÜZELTME İLANI",
    "start": "2026-12-22",
    "end": "2026-12-28",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=HmAtqrxvMs3obKB8yrmfTGotp%2bhQ0xgwdEXsApc591GzCRvcR47984oorBLuE3K9HV7gaGctfh7jkD2KeHqrhFEO7zV28oXgF%2blMs86ZsOzuQLaiX6ikO%2fZTnp%2ftHjcU",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=lJhhjljFxpejZWmyLWxcMoFSeR%2fSkhZhqDZMtZIaq4sh20wUBKPNCDDcpYS7oKrGi46ZPuKeqji7LCQiaBNXYNG3Vd1fBN3PmpXt7VFi%2b8VyL%2b1DxSfGB3UGHH9dti3%2f",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/573.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=HmAtqrxvMs3obKB8yrmfTGotp%2bhQ0xgwdEXsApc591GzCRvcR47984oorBLuE3K9HV7gaGctfh7jkD2KeHqrhFEO7zV28oXgF%2blMs86ZsOzuQLaiX6ikO%2fZTnp%2ftHjcU"
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=lJhhjljFxpejZWmyLWxcMoFSeR%2fSkhZhqDZMtZIaq4sh20wUBKPNCDDcpYS7oKrGi46ZPuKeqji7LCQiaBNXYNG3Vd1fBN3PmpXt7VFi%2b8VyL%2b1DxSfGB3UGHH9dti3%2f"
    },
    "noKPSS": false,
    "count": 0,
@@ -114,11 +114,11 @@ window.feed={
    "title": "8939 SüREKLİ İŞÇİ ALACAK",
    "start": "2026-12-22",
    "end": "2026-12-28",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=P04S3AY5G%2bn%2bWJiApZ7kOWOk2r4rqNpDteraK2VzAjmsMkR%2bH%2foyVT7nXR4PjZKxqItrB8GKvEU8hhCwgIQHqwIpyvH8OgvT6Bs77%2frPBqIA4YQDtX0lYQbS5JoWGs5a",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Qy06dcqkB1zJMnPhQ0RwJWuoRzOZGaaYjY1H2ivCBZAGShxoJ3m0LAnIU9GB%2bicC5wN62iXBsgKTUOlwmsY71GmysSOQxihpHyhu1KN4s2fnt1eRlscovlvEmf%2bnOZ57",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/50.png",
    "sources": {
     "Memurlar.net": "https://www.memurlar.net/ilan/87316/saglik-bakanligi-8-939-i-sci-alacak.html",
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=P04S3AY5G%2bn%2bWJiApZ7kOWOk2r4rqNpDteraK2VzAjmsMkR%2bH%2foyVT7nXR4PjZKxqItrB8GKvEU8hhCwgIQHqwIpyvH8OgvT6Bs77%2frPBqIA4YQDtX0lYQbS5JoWGs5a",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Qy06dcqkB1zJMnPhQ0RwJWuoRzOZGaaYjY1H2ivCBZAGShxoJ3m0LAnIU9GB%2bicC5wN62iXBsgKTUOlwmsY71GmysSOQxihpHyhu1KN4s2fnt1eRlscovlvEmf%2bnOZ57",
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=e4593a8e-7d37-47f6-b284-f40018c9b3b9",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2333795/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-saglik-bakanligi-8-939-surekli-isci-alacak",
     "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261222-4-3.pdf"
@@ -148,10 +148,10 @@ window.feed={
    "title": "58 ÖĞRETİM ELEMANI ALACAK",
    "start": "2026-12-22",
    "end": "2027-01-05",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=hiUD0rqC5PL%2fBN%2bdQ%2bY39Q%2bjUEQSjSgQ7zTPOkaP7TG%2fBGQj6DhO6m66G2PPe1Q4CKtIwRKr3aSIgMjV7dPwdWYDSzo71UfS3P9kLflcysvD6XbtdPu0hWn7XO0rBy5s",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=UsZSlDgYSdaMiqyYHWcXJluFnsN4Ja3haRqHWPRV1FNrCSazXN8dSxDbxv97SEkvAYxSQ5irKhQFeDXjHEq1k4TBeAfvQ8qS%2bYCN4Y%2fhjPrFXUhrZcFLGQx9gLXSIzbZ",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/562.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=hiUD0rqC5PL%2fBN%2bdQ%2bY39Q%2bjUEQSjSgQ7zTPOkaP7TG%2fBGQj6DhO6m66G2PPe1Q4CKtIwRKr3aSIgMjV7dPwdWYDSzo71UfS3P9kLflcysvD6XbtdPu0hWn7XO0rBy5s",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=UsZSlDgYSdaMiqyYHWcXJluFnsN4Ja3haRqHWPRV1FNrCSazXN8dSxDbxv97SEkvAYxSQ5irKhQFeDXjHEq1k4TBeAfvQ8qS%2bYCN4Y%2fhjPrFXUhrZcFLGQx9gLXSIzbZ",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2333837/kamu-akademik-personel-akademik-personel-alimlari-siirt-universitesi-rektorlugu-ogretim-elemani-alim-ilani"
    },
    "noKPSS": false,
@@ -166,13 +166,13 @@ window.feed={
    "title": "8 MÜFETTİŞ YARDIMCISI ALACAK",
    "start": "2026-12-28",
    "end": "2027-01-15",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=QEsjVHHuEL3M5N3bgj8iNmkiE93pdI1jAdnk23kNQlHREcynyIlMApousfgwvF68MtYZYbh4V2CEYRhjLOybSpIBpIZC8b5Jm5CwaWhJFNUnxzTgUCCEtDFKNKTzafVk",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=qeqacNUDVBrhLuyj9ESoPV6uS4ktVaE%2bGGYAN0GgsNNPCJhJDIWgAxKeSAb8mOx3R4nlnsoli%2bV7lb8dYT1G9w8wjgZj7foRowfFAT3zXdvbF5JdhDeqU3uv2163e%2fuz",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/615.png",
    "sources": {
     "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261222-4-5.pdf",
     "Memurlar.net": "https://www.memurlar.net/ilan/87307/vakiflar-genel-mudurlugu-8-mufettis-yardimcisi-alacak.html",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2333787/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur ve turizm bakanligi vakiflar genel mudurlugu-mufettis-yardimciligi-giris-sinavi-ilani",
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=QEsjVHHuEL3M5N3bgj8iNmkiE93pdI1jAdnk23kNQlHREcynyIlMApousfgwvF68MtYZYbh4V2CEYRhjLOybSpIBpIZC8b5Jm5CwaWhJFNUnxzTgUCCEtDFKNKTzafVk"
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=qeqacNUDVBrhLuyj9ESoPV6uS4ktVaE%2bGGYAN0GgsNNPCJhJDIWgAxKeSAb8mOx3R4nlnsoli%2bV7lb8dYT1G9w8wjgZj7foRowfFAT3zXdvbF5JdhDeqU3uv2163e%2fuz"
    },
    "noKPSS": false,
    "count": 8,
@@ -203,10 +203,10 @@ window.feed={
    "title": "2 ÖĞRETİM ELEMANI ALACAK",
    "start": "2026-12-22",
    "end": "2027-01-06",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=EZzMd7vHlGFAGU%2bafeC%2bq5bzkTEFTrMxLc8XYyWr1dGc4%2fkM5zVd3BPM6dwDUmA9iglNrByToCrQQ2OyWAowfRXKXP%2fMEOO7UCF9gzV4k68xoHYWmxMv3WNdrvbMG7jy",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=mB5mEQDRxoQ8KFxnYHykktJTgTL8lr32AraMYvlf%2feLyt8J%2by%2f1R7081pCErrpjsDwH7Fq79HaIy%2b42yVWEbNCEf%2fKivbnON%2fdSZGaeiFAyxjczRJpuTxkJk3Lre3DTT",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/407.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=EZzMd7vHlGFAGU%2bafeC%2bq5bzkTEFTrMxLc8XYyWr1dGc4%2fkM5zVd3BPM6dwDUmA9iglNrByToCrQQ2OyWAowfRXKXP%2fMEOO7UCF9gzV4k68xoHYWmxMv3WNdrvbMG7jy"
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=mB5mEQDRxoQ8KFxnYHykktJTgTL8lr32AraMYvlf%2feLyt8J%2by%2f1R7081pCErrpjsDwH7Fq79HaIy%2b42yVWEbNCEf%2fKivbnON%2fdSZGaeiFAyxjczRJpuTxkJk3Lre3DTT"
    },
    "noKPSS": false,
    "count": 2,
@@ -220,11 +220,11 @@ window.feed={
    "title": "17 ÖĞRETİM ÜYESİ ALACAK",
    "start": "2026-12-22",
    "end": "2027-01-05",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ghVKHNrThfkAeXqfqMISL254f%2bed88QnVlkMGhY2sp1wPX%2bkxHSWW3FivDPby1sPwzLTekq1C6xBEyiUGvjL3P9%2bBwFafvbIFcttNtlAMBMCI15AiuZ0NgbaYRjJVBnp",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=W6RpXsPLPL2bg7I1k48ZMwR%2fffb6Iik5leZDX9%2bzsTJCLscdQO7mYsfYonSfiOGdGahv8CyUYd5PMCoTmBtkWxaOwP82Y%2fOMou3FHc8Ne97Ck3O%2feXxJl7zfYCIepwbK",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/407.png",
    "sources": {
     "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261222-4-15.pdf",
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ghVKHNrThfkAeXqfqMISL254f%2bed88QnVlkMGhY2sp1wPX%2bkxHSWW3FivDPby1sPwzLTekq1C6xBEyiUGvjL3P9%2bBwFafvbIFcttNtlAMBMCI15AiuZ0NgbaYRjJVBnp",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=W6RpXsPLPL2bg7I1k48ZMwR%2fffb6Iik5leZDX9%2bzsTJCLscdQO7mYsfYonSfiOGdGahv8CyUYd5PMCoTmBtkWxaOwP82Y%2fOMou3FHc8Ne97Ck3O%2feXxJl7zfYCIepwbK",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2333858/kamu-akademik-personel-akademik-personel-alimlari-eskisehir-teknik-universitesi-ogretim-uyesi-alim-ilani"
    },
    "noKPSS": false,
@@ -239,10 +239,10 @@ window.feed={
    "title": "30 SÖZLEŞMELİ PERSONEL ALACAK",
    "start": "2026-12-21",
    "end": "2026-12-31",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=I05RkHixlqjSDcFIXz9AkybZ%2f7QMHuX1SGNoElrN6ky4hzxq24Evf1d9y4ziVYnAY%2f4f94YJIKgvWdO7I3d%2bT52QrgMH2O%2bKNy33KZT5Rp5DEiU6mbuMjWpASNYX5da%2f",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=I0t7S00Dx%2b%2bM0qDm9NkNXtX%2fm%2ba06a7Lc3MFaRQFk%2fIrdpDFjKWUCR8UhORyWccu%2bfk%2bCkgFEcY6lgUFXB90Mz1tOSI3M1LIGgVEmHMQ5D9zvBNQIVswLvYE3sP%2fla5z",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/368.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=I05RkHixlqjSDcFIXz9AkybZ%2f7QMHuX1SGNoElrN6ky4hzxq24Evf1d9y4ziVYnAY%2f4f94YJIKgvWdO7I3d%2bT52QrgMH2O%2bKNy33KZT5Rp5DEiU6mbuMjWpASNYX5da%2f",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=I0t7S00Dx%2b%2bM0qDm9NkNXtX%2fm%2ba06a7Lc3MFaRQFk%2fIrdpDFjKWUCR8UhORyWccu%2bfk%2bCkgFEcY6lgUFXB90Mz1tOSI3M1LIGgVEmHMQ5D9zvBNQIVswLvYE3sP%2fla5z",
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=e9394a26-0d25-46ec-8d9f-7ac072c1e6e0",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2332189/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-devlet-arsivleri-baskanligi-30-sozlesmeli-personel-alacak",
     "Memurlar.net": "https://www.memurlar.net/ilan/87301/devlet-arsivleri-baskanligi-30-sozlesmeli-personel-alacak.html",
@@ -478,10 +478,10 @@ window.feed={
    "title": "7 ÖĞRETİM ÜYESİ ALACAK",
    "start": "2026-12-21",
    "end": "2027-01-05",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=VFBDFDubUM4LdXF6P0cv3XESOcJ8fT4HSgWxsexAOUOc1Zk%2fPP7mrgBQip6nnrh1UTcgWSQ98uC4oU6b4q%2fSU%2bOyfvPFHJDFFNB6Jg9Oa19EA7dCM5GtrWY0H7%2bzMjjo",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=TFQYN6Tj1QXBDoQb358TGfe%2fhdmmTw7YAoDif94FLsioLpdFSYHDTDloO%2bhRqznR147l5LuBZnNKd4xLAHPkQKpPeTW4E7pPhGSzDOMpwuRDGttOPpaoLa%2bCRyVZ7ssG",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/402.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=VFBDFDubUM4LdXF6P0cv3XESOcJ8fT4HSgWxsexAOUOc1Zk%2fPP7mrgBQip6nnrh1UTcgWSQ98uC4oU6b4q%2fSU%2bOyfvPFHJDFFNB6Jg9Oa19EA7dCM5GtrWY0H7%2bzMjjo",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=TFQYN6Tj1QXBDoQb358TGfe%2fhdmmTw7YAoDif94FLsioLpdFSYHDTDloO%2bhRqznR147l5LuBZnNKd4xLAHPkQKpPeTW4E7pPhGSzDOMpwuRDGttOPpaoLa%2bCRyVZ7ssG",
     "Memurlar.net": "https://www.memurlar.net/ilan/87319/tarsus-universitesi-ogretim-uyesi-alim-i-lani.html",
     "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-11.pdf"
    },
@@ -501,12 +501,12 @@ window.feed={
    "title": "4 SÖZLEŞMELİ PERSONEL ALACAK",
    "start": "2026-12-21",
    "end": "2027-01-04",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=g14DIVyfjKzAOC4Mk01%2bncnwI8naGBnqkfQnuUFIc8KIG0%2b8f8XLfWn0GswGsGlBT%2bFluFOqbUVPlNM9Se6X55Rlj8gz8OlMripkT6RvnqHYw2YMsTXEzFi1MJX0Z5Ty",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=LTO03RXnLV6AlhfOVGjfv6kGKDlvGVbhRWYLoqxr5a9NoBE0YrNmLEfHVT75fJLDu5eDADUNGzKMscMjBCoIbEVhDWPaeVPT1yr8WSeqqZ0E1kS2Gh%2f569iebKbtPdeS",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/403.png",
    "sources": {
     "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-13.pdf",
     "Memurlar.net": "https://www.memurlar.net/ilan/87312/trabzon-universitesi-4-sozlesmeli-personel-alacak.html",
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=g14DIVyfjKzAOC4Mk01%2bncnwI8naGBnqkfQnuUFIc8KIG0%2b8f8XLfWn0GswGsGlBT%2bFluFOqbUVPlNM9Se6X55Rlj8gz8OlMripkT6RvnqHYw2YMsTXEzFi1MJX0Z5Ty",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=LTO03RXnLV6AlhfOVGjfv6kGKDlvGVbhRWYLoqxr5a9NoBE0YrNmLEfHVT75fJLDu5eDADUNGzKMscMjBCoIbEVhDWPaeVPT1yr8WSeqqZ0E1kS2Gh%2f569iebKbtPdeS",
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=8b68c185-3965-4745-8d95-c855af9ef0ca",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2332192/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-trabzon-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani"
    },
@@ -561,10 +561,10 @@ window.feed={
    "title": "6 ÖĞRETİM ÜYESİ ALACAK",
    "start": "2026-12-21",
    "end": "2027-01-04",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=OnRIpgoQ%2bjzAal15x328PNCx%2bauVlzAb%2bs7wF6XWi783N1LzXuQwmNy8%2bQQrqpP53ZjciNXQ9D7DvEgF5gGoCJKhtsNE4XyOlMZmAvPtmjy5Jyh%2fmnvk0MeGrqeCocbf",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=w9hhwE5C8HiMuI6N6omXzwbaZQ1fSRIH74VR5ZS%2fitlJDOkFtovfr%2ff3K26CwFnmjM3zmlevHiYRMOLB65GpbEG1%2fCXleoi4EHgwV3avgju8AXZfd6PRoykGZXFzKjUi",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/391.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=OnRIpgoQ%2bjzAal15x328PNCx%2bauVlzAb%2bs7wF6XWi783N1LzXuQwmNy8%2bQQrqpP53ZjciNXQ9D7DvEgF5gGoCJKhtsNE4XyOlMZmAvPtmjy5Jyh%2fmnvk0MeGrqeCocbf",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=w9hhwE5C8HiMuI6N6omXzwbaZQ1fSRIH74VR5ZS%2fitlJDOkFtovfr%2ff3K26CwFnmjM3zmlevHiYRMOLB65GpbEG1%2fCXleoi4EHgwV3avgju8AXZfd6PRoykGZXFzKjUi",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2332282/kamu-akademik-personel-akademik-personel-alimlari-izmir demokrasi universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
     "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-8.pdf"
    },
@@ -580,10 +580,10 @@ window.feed={
    "title": "6 ÖĞRETİM ELEMANI ALACAK",
    "start": "2026-12-21",
    "end": "2027-01-04",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=21LiZTJXX3ErgRqcTprDE7o1tMJtz5hXq0YgKlPTEHvdPX0i5EJkeIMgRSfoP%2b9J3RxkG%2bYUnIGeAS7qsUz37SnKa8Cf3xYQUmk8ZsGOecxrDn8EdjIuZdajXI9dPMTi",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=fUW8bpKzjaStsP1kBSEyFo%2bPQdDNhJgWJUsBYqktL8MoHxbwGe6SnUW8e%2bOXB9hawoAKq8Y71G8X8iowlV0i0i5E8YhaOER8twetCVyqi7jXhAENaYtCv8D99ghEEO4U",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/391.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=21LiZTJXX3ErgRqcTprDE7o1tMJtz5hXq0YgKlPTEHvdPX0i5EJkeIMgRSfoP%2b9J3RxkG%2bYUnIGeAS7qsUz37SnKa8Cf3xYQUmk8ZsGOecxrDn8EdjIuZdajXI9dPMTi",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=fUW8bpKzjaStsP1kBSEyFo%2bPQdDNhJgWJUsBYqktL8MoHxbwGe6SnUW8e%2bOXB9hawoAKq8Y71G8X8iowlV0i0i5E8YhaOER8twetCVyqi7jXhAENaYtCv8D99ghEEO4U",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2332281/kamu-akademik-personel-akademik-personel-alimlari-izmir demokrasi universitesi rektorlugunden-ogretim-elemani-alim-ilani"
    },
    "noKPSS": false,
@@ -598,13 +598,13 @@ window.feed={
    "title": "15 SÜREKLİ İŞÇİ ALACAK",
    "start": "2026-12-28",
    "end": "2027-01-11",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=t1K%2fFpsRkghfH5yh%2fLncA6qPEqO1Dy0y9h1MxTXBPihkmaARorzmjDbCf%2f1ianNyOPH%2bfp0miaPmnRlDoGvZ44MnozyuEyjCDB5Y8gG37OmMnCjSd4wDDklA61lzKdVX",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=7O9916aFA5jrAYauBz6drNbHVtHZaRlwkm9OMNCrjxe%2fcdHtZfduDNEV0zipWsWNhrEr7HFIYRygFV70oSYbVbgpWXorChaEOGl8JYbnrA0Y5%2f0WG3W0aW2Id7wjtYoE",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/819.png",
    "sources": {
     "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-4.pdf",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2332240/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur ve turizm bakanligi kapadokya alan baskanligi-personel-alim-ilani",
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=3b413041-ee84-4df1-994e-a41d7838ac79",
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=t1K%2fFpsRkghfH5yh%2fLncA6qPEqO1Dy0y9h1MxTXBPihkmaARorzmjDbCf%2f1ianNyOPH%2bfp0miaPmnRlDoGvZ44MnozyuEyjCDB5Y8gG37OmMnCjSd4wDDklA61lzKdVX",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=7O9916aFA5jrAYauBz6drNbHVtHZaRlwkm9OMNCrjxe%2fcdHtZfduDNEV0zipWsWNhrEr7HFIYRygFV70oSYbVbgpWXorChaEOGl8JYbnrA0Y5%2f0WG3W0aW2Id7wjtYoE",
     "Memurlar.net": "https://www.memurlar.net/ilan/87306/kapadokya-alan-baskanligi-15-surekli-isci-alacak.html"
    },
    "noKPSS": true,
@@ -894,10 +894,10 @@ window.feed={
    "title": "1 ARAŞTIRMA GÖREVLİSİ ALACAK",
    "start": "2026-12-21",
    "end": "2027-01-05",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=j3J9iqtlbFjCGzkJv5iEn3a%2bnCTUGUOykh3XKn06MAL1z3Afx6omeXs9ATfb4yQwWtAkEcmQvzuj90cgqiT9TfNDAdOv%2f8oMeXtmq5HBYpBrTF1kPj%2bamdb34WwcwzL7",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=eLkUD4uY80ENEixBkaN0SQnN1eu3GHwd0CbZnF8Syo2iYyMHGnJBxNzcL6PN69BSgOlaAWEsl2kDiz8mSyNYvintDxYyghdbEQ1k8YyXDjFfUsLkNwNo8AFxXPlQI9Aj",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/383.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=j3J9iqtlbFjCGzkJv5iEn3a%2bnCTUGUOykh3XKn06MAL1z3Afx6omeXs9ATfb4yQwWtAkEcmQvzuj90cgqiT9TfNDAdOv%2f8oMeXtmq5HBYpBrTF1kPj%2bamdb34WwcwzL7",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=eLkUD4uY80ENEixBkaN0SQnN1eu3GHwd0CbZnF8Syo2iYyMHGnJBxNzcL6PN69BSgOlaAWEsl2kDiz8mSyNYvintDxYyghdbEQ1k8YyXDjFfUsLkNwNo8AFxXPlQI9Aj",
     "Memurlar.net": "https://www.memurlar.net/ilan/87305/necmettin-erbakan-universitesi-arastirma-gorevlisi-alacak.html"
    },
    "noKPSS": false,
@@ -916,13 +916,13 @@ window.feed={
    "title": "77 SüREKLİ İŞÇİ ALACAK",
    "start": "2026-12-21",
    "end": "2026-12-25",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=jDXKox4vv35i0LsT4QzIihWeU0DOhjlJoiefei9aMBF3vuCn0LtNSAaEKYak4IL%2bsdYp0P6nkXc%2bgg0Ye6kzFhY%2fR99VDutOOFVLJlwv7nmUM9LrhJ7fDgtTMJ9Z3rgo",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ZAlBhSK%2bwlkXRg0CySKdA9WdRoGMq5HdbSu4%2fTLXpk4AkYZyWvR3j0aMkG0WUyxqcr%2fDvgjv1eHgASdIj%2fXNIFzGcC0esgm7cIXmelkgVuUphN%2fDE4bfgguzjPBiRop8",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/113200.png",
    "sources": {
     "Memurlar.net": "https://www.memurlar.net/ilan/87302/tcdd-i-sletmesi-kpss-sartsiz-77-isci-alacak-basvurular-i-skur-dan.html",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2332292/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tcdd isletmesi genel mudurlugu-isci-alim-ilani",
     "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-12.pdf",
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=jDXKox4vv35i0LsT4QzIihWeU0DOhjlJoiefei9aMBF3vuCn0LtNSAaEKYak4IL%2bsdYp0P6nkXc%2bgg0Ye6kzFhY%2fR99VDutOOFVLJlwv7nmUM9LrhJ7fDgtTMJ9Z3rgo",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ZAlBhSK%2bwlkXRg0CySKdA9WdRoGMq5HdbSu4%2fTLXpk4AkYZyWvR3j0aMkG0WUyxqcr%2fDvgjv1eHgASdIj%2fXNIFzGcC0esgm7cIXmelkgVuUphN%2fDE4bfgguzjPBiRop8",
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=8ca8433e-0245-4e67-b8e2-391d25512311"
    },
    "noKPSS": false,
@@ -950,14 +950,14 @@ window.feed={
    "title": "12 SÜREKLİ İŞÇİ ALACAK",
    "start": "2026-12-21",
    "end": "2026-12-25",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=qtV5w%2fid5UhYMiGejjuFT1VpDDxOlE8tmOjW7tXnqS%2flJ9qVf9u1fGfrCmzLoqy3fP1xIUuiDAneZH8%2bXwHdo146ZBF1iROb4%2bclB4ZmpFQ3gUBo5R8TZqc0OtusCDSX",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=OOqiUvH3G%2b1m5mBR9IQFRdvrNM5akg6oab%2bYiYqmG5G28jf38XShlaPqCGwx4gYz%2fndZmdpIVOv5obNHY2VeGJU7tWdozYVuDgMv35OsjK4WrFTbcosQ3FTIG2Qo9ILj",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/411907.png",
    "sources": {
     "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-9.pdf",
     "Memurlar.net": "https://www.memurlar.net/ilan/87304/kiyi-emniyeti-12-daimi-isci-alacak-8-i-tahlisiyeci.html",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2332288/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kiyi emniyeti genel mudurlugunden-daimi-isci-alim-ilani",
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=bb122087-4ebe-45f8-81b7-81511740466f",
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=qtV5w%2fid5UhYMiGejjuFT1VpDDxOlE8tmOjW7tXnqS%2flJ9qVf9u1fGfrCmzLoqy3fP1xIUuiDAneZH8%2bXwHdo146ZBF1iROb4%2bclB4ZmpFQ3gUBo5R8TZqc0OtusCDSX"
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=OOqiUvH3G%2b1m5mBR9IQFRdvrNM5akg6oab%2bYiYqmG5G28jf38XShlaPqCGwx4gYz%2fndZmdpIVOv5obNHY2VeGJU7tWdozYVuDgMv35OsjK4WrFTbcosQ3FTIG2Qo9ILj"
    },
    "noKPSS": false,
    "count": 12,
@@ -1053,13 +1053,13 @@ window.feed={
    "title": "3 SÖZLEŞMELİ PERSONEL ALACAK",
    "start": "2026-12-21",
    "end": "2027-01-04",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=26rD3He4O4dVbx28Ph4NgqU8ZIFsZzaE7GFQ4KR0B1JJ%2b3JgzCX0MxlcUA%2b%2bht1N1wv5SkVbX%2fQbfCPy5u8Pkt7XsBxHekdhvmRIl%2b4%2bfCIJRhi73m1KWuYDiXGq%2bvRQ",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=bRyt6OHxTjWRLapBcO13W6gngMMw2K2nQp6brophyaaiFhiQZI3hMgNjKRiOzlFHutINyRipVRDb7Stv5izZOKu95GwFD4ZWTRsssbKqEN3QWNsl7GSWdKoVfY8BxO3q",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/770.png",
    "sources": {
     "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-10.pdf",
     "Memurlar.net": "https://www.memurlar.net/ilan/87303/devlet-tiyatrolari-sinavsiz-3-sozlesmeli-personel-alacak.html",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2332293/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur ve turizm bakanligi devlet tiyatrolari genel mudurlugunden-sozlesmeli-personel-alim-ilani",
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=26rD3He4O4dVbx28Ph4NgqU8ZIFsZzaE7GFQ4KR0B1JJ%2b3JgzCX0MxlcUA%2b%2bht1N1wv5SkVbX%2fQbfCPy5u8Pkt7XsBxHekdhvmRIl%2b4%2bfCIJRhi73m1KWuYDiXGq%2bvRQ",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=bRyt6OHxTjWRLapBcO13W6gngMMw2K2nQp6brophyaaiFhiQZI3hMgNjKRiOzlFHutINyRipVRDb7Stv5izZOKu95GwFD4ZWTRsssbKqEN3QWNsl7GSWdKoVfY8BxO3q",
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=915adc42-fec7-44d3-8d32-e06ee2a1b327"
    },
    "noKPSS": false,
@@ -1145,12 +1145,12 @@ window.feed={
    "title": "5 ADET ÖĞRETİM ÜYESİ ALACAK",
    "start": "2026-12-21",
    "end": "2027-01-05",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ZjxS9yF6ZMwG%2f10t99KL1jE31F%2boRg5EAoYhfYUboTle%2fnt9zTyTDkdBYx3kPq2R5o%2fMrY0akIC32oKVOWOzEPviJ77Hc20QDQckgWE3N2sz6MDOqHzInOrusf%2baVSFt",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=aKHt4b2US5OvLX5ME67ZcuCPYagUgAgETO6Dw35zCxOTI8VXiqk4M7NqOFD%2bRQsPNPUOjzrupGVpdKL9A8L4JfAMa9QSo0h8sU5%2fFO5kc%2f2GXSHU8EpPfFmmMGsnoY7j",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/590_1.png",
    "sources": {
     "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-7.pdf",
     "Memurlar.net": "https://www.memurlar.net/ilan/87317/gebze-teknik-universitesi-ogretim-uyesi-alim-i-lani.html",
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ZjxS9yF6ZMwG%2f10t99KL1jE31F%2boRg5EAoYhfYUboTle%2fnt9zTyTDkdBYx3kPq2R5o%2fMrY0akIC32oKVOWOzEPviJ77Hc20QDQckgWE3N2sz6MDOqHzInOrusf%2baVSFt",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=aKHt4b2US5OvLX5ME67ZcuCPYagUgAgETO6Dw35zCxOTI8VXiqk4M7NqOFD%2bRQsPNPUOjzrupGVpdKL9A8L4JfAMa9QSo0h8sU5%2fFO5kc%2f2GXSHU8EpPfFmmMGsnoY7j",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2332274/kamu-akademik-personel-akademik-personel-alimlari-gebze teknik universitesi rektorlugunden-ogretim-uyesi-alim-ilani"
    },
    "noKPSS": false,
@@ -1178,12 +1178,12 @@ window.feed={
    "title": "75 KOMİSER YARDIMCISI ALACAK",
    "start": "2026-12-23",
    "end": "2026-12-28",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=O7aH%2fnokLnMYrU7SD7932UEi%2bA5%2ftmGbQJLhwfUfWwiU6fqtVgCnIfT1LY75sgdOd4NnftvH5eJgJyzuaPIDLNkL8%2bleQ5rOKU3pC3Z3IsYwcF%2bjjnB2IGydiMeSILoK",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=YI0et3sYF1FKhdQS%2fRniY5TxntFUgc1oxOfOOIjT3Pbw9VDonYXTx%2fE1UIYJMvHFOeEXrTkT47I%2fV3%2bnPZkg6dPiHKMbplC2qg2CdMfOURkMP%2bvtK6Y3UE87P4mWsrnE",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/275.png",
    "sources": {
     "Memurlar.net": "https://www.memurlar.net/ilan/87300/paem-8-donem-sivil-kaynakli-ilan-75-komiser-yardimcisi-alinacak.html",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2332353/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ankara-emniyet-genel-mudurlugu-polis-akademisi-baskanligi-8-donem-paem-sivil-kaynakli-adaylarin-giris-sinav-ilani",
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=O7aH%2fnokLnMYrU7SD7932UEi%2bA5%2ftmGbQJLhwfUfWwiU6fqtVgCnIfT1LY75sgdOd4NnftvH5eJgJyzuaPIDLNkL8%2bleQ5rOKU3pC3Z3IsYwcF%2bjjnB2IGydiMeSILoK",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=YI0et3sYF1FKhdQS%2fRniY5TxntFUgc1oxOfOOIjT3Pbw9VDonYXTx%2fE1UIYJMvHFOeEXrTkT47I%2fV3%2bnPZkg6dPiHKMbplC2qg2CdMfOURkMP%2bvtK6Y3UE87P4mWsrnE",
     "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261220-4-1.pdf"
    },
    "noKPSS": false,
@@ -1210,10 +1210,10 @@ window.feed={
    "title": "95 ÖĞRETİM ÜYESİ ALACAK",
    "start": "2026-12-20",
    "end": "2027-01-04",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=mW8sw%2flMIviYwIiq8Sc23K4%2fAStfq3BzlEQCUclgyqeAhYFparmhAZq0S5bQ4ueALUZ5E0B8WjJvQQe6w3ljUVZ2lPgeP747WDoQJD%2bGg9kiptHBvEaYlNYYECNZ3Wdr",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=J1lcY6AnnXP6%2bvdZ89hhL0Nko3Jwh%2fTmJHU%2byYg1rDLhBcgM8qr2G1A7%2bjG%2fiQ19HEEVqyYQiWawWhz%2f3YnHI%2bshVJp%2bViSqcPNOya%2bhJSdW983Vz9EQBZulDQkipCQ5",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/547.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=mW8sw%2flMIviYwIiq8Sc23K4%2fAStfq3BzlEQCUclgyqeAhYFparmhAZq0S5bQ4ueALUZ5E0B8WjJvQQe6w3ljUVZ2lPgeP747WDoQJD%2bGg9kiptHBvEaYlNYYECNZ3Wdr",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=J1lcY6AnnXP6%2bvdZ89hhL0Nko3Jwh%2fTmJHU%2byYg1rDLhBcgM8qr2G1A7%2bjG%2fiQ19HEEVqyYQiWawWhz%2f3YnHI%2bshVJp%2bViSqcPNOya%2bhJSdW983Vz9EQBZulDQkipCQ5",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2332338/kamu-akademik-personel-akademik-personel-alimlari-zonguldak-bulent-ecevit-universitesi-ogretim-uyesi-alim-ilani",
     "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261220-4-3.pdf"
    },
@@ -1229,13 +1229,13 @@ window.feed={
    "title": "1 ÖĞRETİM ÜYESİ ALACAK",
    "start": "2026-12-18",
    "end": "2027-01-01",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=nXmulTXd6DUvsJ53qVCeEvrNieKOQKo%2bjl%2bH2uHudlT5MZpT54VQzwaUq4wIPW%2ftdjaTB9XwzA3gY8Gp7LUFFpC1md97ePXTD4WWvlv3zAfzdvexC2%2bWSWL5WNCjDSOk",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=JuyDCGY2YUCKOwUDZJsjCr0av0wdfkpnDp7E1DIlzz0%2bq0Ix2GNg0mKygXgYwV92B7ujZHMe3pyxX70hbZ%2f9Olqr4UT6oiDIN0BfAdFEgOXF8pXWuU0AY21gumziJyjD",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/380.png",
    "sources": {
     "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-11.pdf",
     "Memurlar.net": "https://www.memurlar.net/ilan/87281/bursa-teknik-universitesi-ogretim-uyesi-alim-ilani.html",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2330430/kamu-akademik-personel-akademik-personel-alimlari-bursa-teknik-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=nXmulTXd6DUvsJ53qVCeEvrNieKOQKo%2bjl%2bH2uHudlT5MZpT54VQzwaUq4wIPW%2ftdjaTB9XwzA3gY8Gp7LUFFpC1md97ePXTD4WWvlv3zAfzdvexC2%2bWSWL5WNCjDSOk"
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=JuyDCGY2YUCKOwUDZJsjCr0av0wdfkpnDp7E1DIlzz0%2bq0Ix2GNg0mKygXgYwV92B7ujZHMe3pyxX70hbZ%2f9Olqr4UT6oiDIN0BfAdFEgOXF8pXWuU0AY21gumziJyjD"
    },
    "noKPSS": false,
    "count": 1,
@@ -1259,10 +1259,10 @@ window.feed={
    "title": "18 ÖĞRETİM ÜYESİ ALACAK",
    "start": "2026-12-18",
    "end": "2027-01-04",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=NolDczArTPgqNRDIdL5sIk8i%2fO7i9UR6VzTnN7dDUh0SPPkS5aEzgetX%2bmyxHvYmde2Alok6IM91R%2bIDquOnKBF53EE9zx%2fJxDnv4gSMkVOQaOhE7pidNRFDCyAhx%2bgA",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=7pVJO8ARtBG1eRW70KJz7YSSmAvKSW6j2He%2bRn2x3rfpFE5k%2bcO8FQY3pazDNV6%2f72SFzfiKtU5bU0x7cu8SJVxe817Ujs7iq2z7G1m1mXyUImaqjXG7n8lwVBW0VGob",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/599.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=NolDczArTPgqNRDIdL5sIk8i%2fO7i9UR6VzTnN7dDUh0SPPkS5aEzgetX%2bmyxHvYmde2Alok6IM91R%2bIDquOnKBF53EE9zx%2fJxDnv4gSMkVOQaOhE7pidNRFDCyAhx%2bgA",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=7pVJO8ARtBG1eRW70KJz7YSSmAvKSW6j2He%2bRn2x3rfpFE5k%2bcO8FQY3pazDNV6%2f72SFzfiKtU5bU0x7cu8SJVxe817Ujs7iq2z7G1m1mXyUImaqjXG7n8lwVBW0VGob",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2330431/kamu-akademik-personel-akademik-personel-alimlari-erzincan-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
     "Memurlar.net": "https://www.memurlar.net/ilan/87283/erzincan-binali-yildirim-universitesi-ogretim-uyesi-alim-ilani.html",
     "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-6.pdf"
@@ -1284,10 +1284,10 @@ window.feed={
    "title": "40 ÖĞRETİM ÜYESİ ALACAK",
    "start": "2026-12-18",
    "end": "2027-01-04",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=uh7v7DfIfv47C%2f4yd661aiJHyuEQz8pb2r2ZFpMuOwNdXP06oUfW6WeHMUYzd67oBeQbr8qKTV79YpuVfi%2fvkZC5tIS0i83P4Zjsir47BywCfqzTKQMwcQZ8rq7xMS7J",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=zCfcGaSNxUQtsYIO0Z7mIv3%2bY%2frzPppC%2bog7ToLqtoRttlEgqBZNi%2b5o5L1tyxNyOJAi2QqMlPgeNwGoMoQZEp8HjzBonkBEyfX%2fj%2f4ZjFlqQLDN6svjdqMYqUB4dj2%2b",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/468.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=uh7v7DfIfv47C%2f4yd661aiJHyuEQz8pb2r2ZFpMuOwNdXP06oUfW6WeHMUYzd67oBeQbr8qKTV79YpuVfi%2fvkZC5tIS0i83P4Zjsir47BywCfqzTKQMwcQZ8rq7xMS7J",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=zCfcGaSNxUQtsYIO0Z7mIv3%2bY%2frzPppC%2bog7ToLqtoRttlEgqBZNi%2b5o5L1tyxNyOJAi2QqMlPgeNwGoMoQZEp8HjzBonkBEyfX%2fj%2f4ZjFlqQLDN6svjdqMYqUB4dj2%2b",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2330438/kamu-akademik-personel-akademik-personel-alimlari-gaziantep-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
     "Memurlar.net": "https://www.memurlar.net/ilan/87280/gaziantep-universitesi-ogretim-uyesi-alim-ilani.html",
     "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-14.pdf"
@@ -1309,10 +1309,10 @@ window.feed={
    "title": "6 ÖĞRETİM ÜYESİ ALACAK",
    "start": "2026-12-18",
    "end": "2027-01-01",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=HDgvUzP%2f6l8YKH0mKtNKcjaw%2beVvRfjurh3N9%2fHrI35x2f8x4GN244ch0jMmOlPy39p2Lz%2bcxsIgNII9SYhWaGTfVa4zPYQtiVoXl2PiPSXh1Nv2aItMTOC13v3U7w5%2f",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=r3AxYDQByYohCvt6n3kn%2f8THbWwqng5GMXS5x4EwqOh5iePXRIhUimQsYhJ5Yvebv%2fro6KZ1qGls4Cy%2b9CCpasbBFMkzN571%2fz2Ik5FLQ2Gky9bQ3tGz%2blwYutWYyIzN",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/587.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=HDgvUzP%2f6l8YKH0mKtNKcjaw%2beVvRfjurh3N9%2fHrI35x2f8x4GN244ch0jMmOlPy39p2Lz%2bcxsIgNII9SYhWaGTfVa4zPYQtiVoXl2PiPSXh1Nv2aItMTOC13v3U7w5%2f",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=r3AxYDQByYohCvt6n3kn%2f8THbWwqng5GMXS5x4EwqOh5iePXRIhUimQsYhJ5Yvebv%2fro6KZ1qGls4Cy%2b9CCpasbBFMkzN571%2fz2Ik5FLQ2Gky9bQ3tGz%2blwYutWYyIzN",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2330543/kamu-akademik-personel-akademik-personel-alimlari-izmir-yuksek-teknoloji-enstitusu-rektorlugu-ogretim-uyesi-alim-ilani",
     "Memurlar.net": "https://www.memurlar.net/ilan/87285/izmir-yuksek-teknoloji-enstitusu-ogretim-uyesi-alim-ilani.html",
     "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-2.pdf"
@@ -1333,10 +1333,10 @@ window.feed={
    "title": "2 SÖZLEŞMELİ GEMİ ADAMI ALACAK",
    "start": "2026-12-21",
    "end": "2026-12-27",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=sNCHRk8wQyySM1Hm762SgKLC3%2b2wNHkeYeFE3G5eBGwM9inCjNFeeFOkgT9Tm8LFNJkU1aUBxnWmI4kKvOn%2fjwg2fdxyq4MaKxwX8V5%2bRCQ7AIfWIq491wKwcQtK27LV",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=gnKRwyrK85iC6XUnR6ddITJnCQGULtuS5B9YGuuo6koCLP4QlQp58sNMeitmPpiZ%2bietL9l2fB%2fVbq8ed0jF%2b5imzA02nsq8yhBMg4dyjUzc5K7o%2fa1QiU1BhwDlnZ%2bZ",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/32.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=sNCHRk8wQyySM1Hm762SgKLC3%2b2wNHkeYeFE3G5eBGwM9inCjNFeeFOkgT9Tm8LFNJkU1aUBxnWmI4kKvOn%2fjwg2fdxyq4MaKxwX8V5%2bRCQ7AIfWIq491wKwcQtK27LV",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=gnKRwyrK85iC6XUnR6ddITJnCQGULtuS5B9YGuuo6koCLP4QlQp58sNMeitmPpiZ%2bietL9l2fB%2fVbq8ed0jF%2b5imzA02nsq8yhBMg4dyjUzc5K7o%2fa1QiU1BhwDlnZ%2bZ",
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=94601122-d801-4b92-903d-5af34ac94338"
    },
    "noKPSS": false,
@@ -1383,10 +1383,10 @@ window.feed={
    "title": "6 HAZİNE VE MALİYE MÜFETTİŞ YARDIMCISI ALACAKTIR",
    "start": "2027-01-04",
    "end": "2027-01-15",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=vpiaIIP884SlEFEQy4G%2fRG3DmEAUb0LVt3IeryuDEHRoB%2bjTPxLanxw%2b6dZAwvHKpmHRFMVsSOND4e9Mo90HO7ePtXSr0ljKBrLBMIlQMo6lmiCj%2f7OvvEqVbnxSltBq",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=r0SOumm7lyQTGqUDYngUpAp6167mSEHBWHSG95yfMD0QtSOdFVXcO%2bQtnTdU6FilM1hBtudFU2yHMSnaBqr%2fFTb8I%2bK754MDHt4WqnxBs3ecDIhDJvMW0YjRklGRerK%2f",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/36.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=vpiaIIP884SlEFEQy4G%2fRG3DmEAUb0LVt3IeryuDEHRoB%2bjTPxLanxw%2b6dZAwvHKpmHRFMVsSOND4e9Mo90HO7ePtXSr0ljKBrLBMIlQMo6lmiCj%2f7OvvEqVbnxSltBq",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=r0SOumm7lyQTGqUDYngUpAp6167mSEHBWHSG95yfMD0QtSOdFVXcO%2bQtnTdU6FilM1hBtudFU2yHMSnaBqr%2fFTb8I%2bK754MDHt4WqnxBs3ecDIhDJvMW0YjRklGRerK%2f",
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=c2246833-293c-4aac-afe2-f450cb5d58ec",
     "İŞKUR": "https://iskur.gov.tr/medya/qxeaildw/hazine-ve-maliye-bakanlığı-hazine-ve-maliye-muefettiş-yardımcılığı-sınav-ilanı-15012027.pdf",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2330529/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-hazine-ve-maliye-bakanligi-teftis-baskanligi-mufettis-yardimciligi-giris-sinav-ilani",
@@ -1435,10 +1435,10 @@ window.feed={
    "title": "1 SüREKLİ İŞÇİ ALACAK",
    "start": "2026-12-18",
    "end": "2026-12-22",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=bEy7nfQjo033vIN0qaYi%2bobMVIcDQ0YaER5Dt1Sow8pUOBt73sIw9DZXCIpcrr0AVBNnWovBHaou%2baDpJRrvZH6FGyE28AohD42CvL%2bUjQOt2%2bsPRjM45UPMOPaAghO%2b",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=hMsV6OfR2vMhNknufAlImEVqo5Aba%2bCjMWJW41ro9eFNpTXfPr0wgP2nZ%2bsfp1ZTtcMG0j8z3JZRq5GerIZ4zACus93BSgJfLK%2b2y85yijfBLNNUQezd52LrRVJomIDg",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/BEL2.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=bEy7nfQjo033vIN0qaYi%2bobMVIcDQ0YaER5Dt1Sow8pUOBt73sIw9DZXCIpcrr0AVBNnWovBHaou%2baDpJRrvZH6FGyE28AohD42CvL%2bUjQOt2%2bsPRjM45UPMOPaAghO%2b",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=hMsV6OfR2vMhNknufAlImEVqo5Aba%2bCjMWJW41ro9eFNpTXfPr0wgP2nZ%2bsfp1ZTtcMG0j8z3JZRq5GerIZ4zACus93BSgJfLK%2b2y85yijfBLNNUQezd52LrRVJomIDg",
     "Memurlar.net": "https://www.memurlar.net/ilan/87287/konya-yunak-belediyesi-1-isci-alacak.html"
    },
    "noKPSS": false,
@@ -1457,10 +1457,10 @@ window.feed={
    "title": "8 ÖĞRETİM ÜYESİ ALACAK",
    "start": "2026-12-17",
    "end": "2026-12-31",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=CGOxwsrevH5p2EUtZmV%2fHpLAJQMnJXH%2bfdJEwtUKabKahRnSMN7dmGUUdd3fkq8jqygjqyahaAfd%2fMzNkU0LyHz%2flQng5Ft3zLfo%2bBYUPy459gEihLrPr3mcyzWseUsZ",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ALdYjHIOI7%2bE4mVYpZEZ6DDyN7fgEgkwkJ3tnpti0lXIVwWbNf0JSUl68l1imJZ35mrXJ1YRsgFY4c9aIC9kCJKbXwIlZyaCouaDlLFgEXfci5BAwhfgQC2LPWDTlp%2bd",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/400.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=CGOxwsrevH5p2EUtZmV%2fHpLAJQMnJXH%2bfdJEwtUKabKahRnSMN7dmGUUdd3fkq8jqygjqyahaAfd%2fMzNkU0LyHz%2flQng5Ft3zLfo%2bBYUPy459gEihLrPr3mcyzWseUsZ",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ALdYjHIOI7%2bE4mVYpZEZ6DDyN7fgEgkwkJ3tnpti0lXIVwWbNf0JSUl68l1imJZ35mrXJ1YRsgFY4c9aIC9kCJKbXwIlZyaCouaDlLFgEXfci5BAwhfgQC2LPWDTlp%2bd",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2329458/kamu-akademik-personel-akademik-personel-alimlari-samsun-universitesi-ogretim-uyesi-alim-ilani",
     "Memurlar.net": "https://www.memurlar.net/ilan/87276/samsun-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
     "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-11.pdf"
@@ -1481,10 +1481,10 @@ window.feed={
    "title": "2 ARAŞTIRMA GÖREVLİSİ ALACAK",
    "start": "2026-12-17",
    "end": "2026-12-31",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ExtrIHsiPkrvnv9PtMeRsEWbl3Oxeb0PLNRmp9BquHHmOGjMTyF64H1MZG4Vwi5uQc6cCrZ60%2fZ6lm4BKjNST2g0clrznQjIRIuhIm%2feC7BLpifpFXfRuf9vgXbhpFVA",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=YCpoZBtuDLBYWB6YfPnyuH3N1yE9VtK9WsAONSbQv33YCoIH%2fAshZge9KWunR2bqQGPqVpkFdHmIJ%2fWfARIj%2bvtkvjB%2bEmzpyg81%2bSmCp4AzY0jes9WV7%2f8yhdDV6HNc",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/400.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ExtrIHsiPkrvnv9PtMeRsEWbl3Oxeb0PLNRmp9BquHHmOGjMTyF64H1MZG4Vwi5uQc6cCrZ60%2fZ6lm4BKjNST2g0clrznQjIRIuhIm%2feC7BLpifpFXfRuf9vgXbhpFVA"
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=YCpoZBtuDLBYWB6YfPnyuH3N1yE9VtK9WsAONSbQv33YCoIH%2fAshZge9KWunR2bqQGPqVpkFdHmIJ%2fWfARIj%2bvtkvjB%2bEmzpyg81%2bSmCp4AzY0jes9WV7%2f8yhdDV6HNc"
    },
    "noKPSS": false,
    "count": 2,
@@ -1498,14 +1498,14 @@ window.feed={
    "title": "8 SÖZLEŞMELİ BİLİŞİM PERSONELİ ALACAK",
    "start": "2026-12-17",
    "end": "2026-12-27",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ZokFvueOmwsRm060xZpg0igsSTSlM2Jzgg3L9sm3HmXCajUGOv3BomG8aWIV%2f2PIY9nrRkRczK1LSnNli3nuEPUhEDVU58UdTdvMjUEKXzJygVGrOhTw7uIaO0AmrgQq",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Ngir%2fy6896oBUTSV3dHqdM%2fMU%2bWykycIlwAEF%2bNNPeNswMGxTmdAx%2f39omVcCEgaLiCRw9edptze2uDRIP6Rsmet2xPJ2rqQv1b2msfRRjaVRBfrD9wy7d0VsbadCSLq",
    "logo": "",
    "sources": {
     "Memurlar.net": "https://www.memurlar.net/ilan/87273/doga-koruma-ve-milli-parklar-genel-mudurlugu-8-sozlesmeli-personel-alacak.html",
     "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-5.pdf",
     "İŞKUR": "https://iskur.gov.tr/medya/mjhdlau5/doğa-ve-milli-parklar-genel-mueduerlueğue-soezleşmeli-bilişim-personeli-alım-ilanı-27122026.pdf",
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=5136b022-b233-438f-bba7-6bcfa2c22b13",
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ZokFvueOmwsRm060xZpg0igsSTSlM2Jzgg3L9sm3HmXCajUGOv3BomG8aWIV%2f2PIY9nrRkRczK1LSnNli3nuEPUhEDVU58UdTdvMjUEKXzJygVGrOhTw7uIaO0AmrgQq"
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Ngir%2fy6896oBUTSV3dHqdM%2fMU%2bWykycIlwAEF%2bNNPeNswMGxTmdAx%2f39omVcCEgaLiCRw9edptze2uDRIP6Rsmet2xPJ2rqQv1b2msfRRjaVRBfrD9wy7d0VsbadCSLq"
    },
    "noKPSS": false,
    "count": 8,
@@ -1578,11 +1578,11 @@ window.feed={
    "title": "100 VERGİ MÜFETTİŞ YARDIMCISI ALACAK",
    "start": "2027-03-01",
    "end": "2027-03-12",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Kaqpdx7GPcaVU%2blKeFuZQOBNpSRhDLunRDWGir4cgN7QlipaaSZCMsA1fMuskdct3fmQXjVXUOXYm6%2b5fthGGvkiHqsD3LUvtQ0%2fusHYY1YqsLWtCKHUtRDqA6hXe4ek",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=6BFx%2b6tfQNtoiH6lTgShx%2fW61vzhhV1RwRR1lRYku7j2vuyPWb4QsBDKgcnNoRPsnnn0ErdbEcO25SiAhbMq%2bHpLVL%2b5drY%2bQyjgGEW0WpvfIqTJBKjHjWAlCzHgfhfU",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/36.png",
    "sources": {
     "Memurlar.net": "https://www.memurlar.net/ilan/87271/vdk-100-vergi-mufettis-yardimcisi-alacak.html",
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Kaqpdx7GPcaVU%2blKeFuZQOBNpSRhDLunRDWGir4cgN7QlipaaSZCMsA1fMuskdct3fmQXjVXUOXYm6%2b5fthGGvkiHqsD3LUvtQ0%2fusHYY1YqsLWtCKHUtRDqA6hXe4ek",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=6BFx%2b6tfQNtoiH6lTgShx%2fW61vzhhV1RwRR1lRYku7j2vuyPWb4QsBDKgcnNoRPsnnn0ErdbEcO25SiAhbMq%2bHpLVL%2b5drY%2bQyjgGEW0WpvfIqTJBKjHjWAlCzHgfhfU",
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=45d71c25-ba9a-4c3c-ba52-f008548990c9",
     "İŞKUR": "https://iskur.gov.tr/medya/xhlkn3hr/hazine-ve-maliye-bakanlığı-vergi-muefettiş-yardımcılığı-sınav-ilanı-12032027.pdf",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2329129/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-vergi-denetim-kurulu-baskanligi-100-vergi-mufettis-yardimcisi-alacak",
@@ -1663,10 +1663,10 @@ window.feed={
    "title": "273 SÖZLEŞMELİ PERSONEL ALACAK",
    "start": "2026-12-17",
    "end": "2026-12-24",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=L7H7Ge3prdc9aMFMdFFANxlWnqWzzkDirEwWwyO35r6L8mWbOdu7L7rBQ3yGHc9ANLnMtIrEpjuBQdC%2fXKaLjFUxp1N8orjNVXE6HlWMaV2MO3KHs1MugGuYd%2fPuatzx",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=fjIL7DfygFwrHNhI88OA4fq97XkjUFpPdoTy9%2bwMRbrsSJdolv3fptLcSrcZM6v4zoh7C2mJM7%2fiN6plIYhTH5DMP1dw29JLdGJKkWA9CSxrMu90OIQ1nGIcCGu6MK9m",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/450.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=L7H7Ge3prdc9aMFMdFFANxlWnqWzzkDirEwWwyO35r6L8mWbOdu7L7rBQ3yGHc9ANLnMtIrEpjuBQdC%2fXKaLjFUxp1N8orjNVXE6HlWMaV2MO3KHs1MugGuYd%2fPuatzx",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=fjIL7DfygFwrHNhI88OA4fq97XkjUFpPdoTy9%2bwMRbrsSJdolv3fptLcSrcZM6v4zoh7C2mJM7%2fiN6plIYhTH5DMP1dw29JLdGJKkWA9CSxrMu90OIQ1nGIcCGu6MK9m",
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=f47c1f01-069e-42b9-b3f6-d656c9633777"
    },
    "noKPSS": false,
@@ -1681,10 +1681,10 @@ window.feed={
    "title": "31 ZABITA MEMURU ALACAK",
    "start": "2027-03-15",
    "end": "2027-03-19",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=vw75EsPChjnCb7ZQ6NdLr1oDmg80sdbVC7NilJEehSs6rcEynD%2fS191DoixK9y7pW1QKUO9DUQjiwuRYsoC2RSfkZTNuCJy14ImMyTAnUQTqeb%2b5fq5HZC7oTNLccfN%2b",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=8JEWlqFMrXl3Ufllv1U8QcDus3uPpyMjSnX5YmFWxT9x2CudQd5kK9N1UBWO0Gt9hqzLsudW2u%2fj84tP%2fVazwUG4vzKRU4Vd6cUBwkprDuaRPTQy%2fTbG0AGwoA%2fQkwR%2f",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/BEL2.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=vw75EsPChjnCb7ZQ6NdLr1oDmg80sdbVC7NilJEehSs6rcEynD%2fS191DoixK9y7pW1QKUO9DUQjiwuRYsoC2RSfkZTNuCJy14ImMyTAnUQTqeb%2b5fq5HZC7oTNLccfN%2b",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=8JEWlqFMrXl3Ufllv1U8QcDus3uPpyMjSnX5YmFWxT9x2CudQd5kK9N1UBWO0Gt9hqzLsudW2u%2fj84tP%2fVazwUG4vzKRU4Vd6cUBwkprDuaRPTQy%2fTbG0AGwoA%2fQkwR%2f",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2332389/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kadikoy-belediye-baskanligi-zabita-memur-alim-ilani",
     "Memurlar.net": "https://www.memurlar.net/ilan/87279/istanbul-kadikoy-belediyesi-31-zabita-memuru-alacak.html",
     "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261220-4-2.pdf",
@@ -1708,10 +1708,10 @@ window.feed={
    "title": "15 SÖZLEŞMELİ PERSONEL ALACAK",
    "start": "2026-12-17",
    "end": "2026-12-24",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ZTcn%2f%2btHqDnqrrAVIkgscSy1E%2fP2bPs1o7uc%2f9MKjqpxupBYoO4BfH9ZJnhLpGtgvlFKyQdE49bCOYzgiL0wtBgmEgBcBmrkH%2fpTvcryY4sya6eQC6UYcNq9rtgP8KDT",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ER5VuFKMKJxoWdbncGn3UlaPNp8iLQfbS%2fJZUPld6Wjz767fyLoancRM2BlJ0qusohggp69fxZB9eCcWnz9A4bB%2btoaIXU10YrkGUVEX4csrqH1CcKJk4BN8j%2bEe7N%2fp",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/379.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ZTcn%2f%2btHqDnqrrAVIkgscSy1E%2fP2bPs1o7uc%2f9MKjqpxupBYoO4BfH9ZJnhLpGtgvlFKyQdE49bCOYzgiL0wtBgmEgBcBmrkH%2fpTvcryY4sya6eQC6UYcNq9rtgP8KDT"
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ER5VuFKMKJxoWdbncGn3UlaPNp8iLQfbS%2fJZUPld6Wjz767fyLoancRM2BlJ0qusohggp69fxZB9eCcWnz9A4bB%2btoaIXU10YrkGUVEX4csrqH1CcKJk4BN8j%2bEe7N%2fp"
    },
    "noKPSS": false,
    "count": 15,
@@ -1725,10 +1725,10 @@ window.feed={
    "title": "24 SÖZLEŞMELİ PERSONEL ALACAK",
    "start": "2026-12-17",
    "end": "2026-12-24",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=PWprpipkylBNnClV1NhFHaM9DeX8JshIFq1S6q6y5idvvynJAOUbuD%2f%2bbFB4SrVf651XgNh%2faIIbLQ5PvCvex4447Ti8Qx0z5Ry7uA6lnZoUgGDHmTMpE969p3wpVwcH",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=oyJMjhJ708aCkv10FM5uplGar6CpDwcVKlh1kvEv31VgHif%2b5e8sKm6IXNlYpv5HdbMtD3e1SbYaJHDDujTtWM%2fYEbtvtSk%2f5egyflY96eDgA0LopIUduHKt2oSlQMue",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/553.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=PWprpipkylBNnClV1NhFHaM9DeX8JshIFq1S6q6y5idvvynJAOUbuD%2f%2bbFB4SrVf651XgNh%2faIIbLQ5PvCvex4447Ti8Qx0z5Ry7uA6lnZoUgGDHmTMpE969p3wpVwcH"
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=oyJMjhJ708aCkv10FM5uplGar6CpDwcVKlh1kvEv31VgHif%2b5e8sKm6IXNlYpv5HdbMtD3e1SbYaJHDDujTtWM%2fYEbtvtSk%2f5egyflY96eDgA0LopIUduHKt2oSlQMue"
    },
    "noKPSS": false,
    "count": 24,
@@ -1742,10 +1742,10 @@ window.feed={
    "title": "9 SÖZLEŞMELİ BİLİŞİM PERSONELİ ALACAK",
    "start": "2026-12-17",
    "end": "2027-01-04",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=QT5Y6%2bp40%2byG%2fLHQcyqDXn3oO4JUOoZ4s6M65typuj4Wbi1c0G6fMSeH5LFK9sxyqIsLJ8cmYPz%2f0ax48GcEqkDucXVKYtsWgLAvK7C6tiC8I8POGnReIji5sIWL8rI1",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=SFjkv2qJDGVw9JFPr3jHD8FoEL27SW050OnqxALRBrIr%2bUuDIlBxwsvzkIff0IXkqCR7ZCzi3fp74h5E0xLaxSzjUQ7ajIpKAHLWbqtA2in0QCgsUUIlQUsAQcFCm3g0",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/50.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=QT5Y6%2bp40%2byG%2fLHQcyqDXn3oO4JUOoZ4s6M65typuj4Wbi1c0G6fMSeH5LFK9sxyqIsLJ8cmYPz%2f0ax48GcEqkDucXVKYtsWgLAvK7C6tiC8I8POGnReIji5sIWL8rI1",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=SFjkv2qJDGVw9JFPr3jHD8FoEL27SW050OnqxALRBrIr%2bUuDIlBxwsvzkIff0IXkqCR7ZCzi3fp74h5E0xLaxSzjUQ7ajIpKAHLWbqtA2in0QCgsUUIlQUsAQcFCm3g0",
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=cf61ced7-43f8-45d4-ba72-ba73e2a2327e",
     "İŞKUR": "https://iskur.gov.tr/medya/2kseottt/sağlık-bakanlığı-soezleşmeli-bilişim-personeli-alım-ilanı-04012027.pdf",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2329288/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-saglik-bakanligi-saglik-bilgi-sistemleri-sozlesmeli-bilisim-personeli-alim-ilani",
@@ -1806,10 +1806,10 @@ window.feed={
    "title": "3 MİMAR ALACAK",
    "start": "2027-01-25",
    "end": "2027-01-27",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=SueDJDjyFt5fUTUrVXy7OQYbhviY%2fjruUNRL4pK1FEva%2bMHlFcTxHZcgL%2b0zx6JgGU%2fkm7%2bC7gJ4HlnA4zRdPeeRLh%2fl5yUzpLz%2beNqID7sxQ9e2GCBoYtLqlcXbWdx2",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=o1aFupuIm%2bH3Nb9grZusGixgGLRWJmbJbtuLMgMR1VySPw%2b4KHBcr0h8evmZyjvdFBBROGU6fUVg1osA9gUxD%2f%2b%2flp0dZNcRTQ7kVA6DIsw4L%2f7VQKH%2fg5iLFqHW1RUp",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/BEL2.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=SueDJDjyFt5fUTUrVXy7OQYbhviY%2fjruUNRL4pK1FEva%2bMHlFcTxHZcgL%2b0zx6JgGU%2fkm7%2bC7gJ4HlnA4zRdPeeRLh%2fl5yUzpLz%2beNqID7sxQ9e2GCBoYtLqlcXbWdx2",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=o1aFupuIm%2bH3Nb9grZusGixgGLRWJmbJbtuLMgMR1VySPw%2b4KHBcr0h8evmZyjvdFBBROGU6fUVg1osA9gUxD%2f%2b%2flp0dZNcRTQ7kVA6DIsw4L%2f7VQKH%2fg5iLFqHW1RUp",
     "Memurlar.net": "https://www.memurlar.net/ilan/87278/adiyaman-belediyesi-3-mimar-alacak.html"
    },
    "noKPSS": false,
@@ -1828,10 +1828,10 @@ window.feed={
    "title": "2 ÖĞRETİM ELEMANI ALACAK",
    "start": "2026-12-16",
    "end": "2026-12-30",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=VGq6sQ0k2KB3wqSrNku%2fpwHVs2%2bQGaZMOpak6m1gTk5wsDdD2dH218xWZazuyzVXnR5GZjREZJVvqC%2bKm3eNKC0b%2fs7xItyL9t1vvEFMFez%2bsDcMopmiXbCwAh%2b%2b%2fso4",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=TzOXTLmY9QDUC1KHi4loGWZbe%2fBN2S2DWNGa3QqzxNKwAtzmh6ATzF6DiUqXmYeOaOqCKkGQ7WYgOepBF12Z41RZjl%2b54s8%2ftfGvK9REcpNbJNyKb4rhPzH9UqZ%2bqyop",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/425.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=VGq6sQ0k2KB3wqSrNku%2fpwHVs2%2bQGaZMOpak6m1gTk5wsDdD2dH218xWZazuyzVXnR5GZjREZJVvqC%2bKm3eNKC0b%2fs7xItyL9t1vvEFMFez%2bsDcMopmiXbCwAh%2b%2b%2fso4",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=TzOXTLmY9QDUC1KHi4loGWZbe%2fBN2S2DWNGa3QqzxNKwAtzmh6ATzF6DiUqXmYeOaOqCKkGQ7WYgOepBF12Z41RZjl%2b54s8%2ftfGvK9REcpNbJNyKb4rhPzH9UqZ%2bqyop",
     "Memurlar.net": "https://www.memurlar.net/ilan/87264/bogazici-universitesi-ogretim-elemani-alim-ilani.html"
    },
    "noKPSS": false,
@@ -1850,11 +1850,11 @@ window.feed={
    "title": "10 DİYANET İŞLERİ UZMAN YARDIMCISI ALACAK",
    "start": "2026-12-18",
    "end": "2026-12-28",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=C5LGVGol7gTzv7nnHtCpfXlv26I0U8WpKDH3CGCbEQibYapICkU8SeR0vNCiVQkBWiePN05imIGgjtuEbmczTBpxb6CQgireNpb2bvr91mmnoSj3s6HIi39%2bOLHUBIcq",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=L%2f%2b0A02Cf%2bk7g25Ltm0OhiHWxhX%2f0XBbyfzeVXwaY4wl2a3W6y6zQVx2AZdeHFGByvw1ahK%2bkDXEZpcMW4%2bZnmVSu48D35WlcjtYEfxn8X6dqsz159tgbKk52S%2f3nFKI",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/225.png",
    "sources": {
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2329060/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-diyanet-isleri-baskanligi-diyanet-isleri-uzman-yardimcisi-alim-ilani",
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=C5LGVGol7gTzv7nnHtCpfXlv26I0U8WpKDH3CGCbEQibYapICkU8SeR0vNCiVQkBWiePN05imIGgjtuEbmczTBpxb6CQgireNpb2bvr91mmnoSj3s6HIi39%2bOLHUBIcq"
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=L%2f%2b0A02Cf%2bk7g25Ltm0OhiHWxhX%2f0XBbyfzeVXwaY4wl2a3W6y6zQVx2AZdeHFGByvw1ahK%2bkDXEZpcMW4%2bZnmVSu48D35WlcjtYEfxn8X6dqsz159tgbKk52S%2f3nFKI"
    },
    "noKPSS": false,
    "count": 10,
@@ -1876,11 +1876,11 @@ window.feed={
    "title": "7 DİN İŞLERİ YÜKSEK KURULU UZMAN YARDIMCISI ALACAK",
    "start": "2026-12-18",
    "end": "2026-12-28",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=%2fFjCDSZp7%2bUBMlg2sSFoKeNsmHvXs6ZqfFfJdDh8rbiI6prs4bzVKlcoZBCSFC%2fzCJChkatko5LLCEqGEt052Cg0%2biTkEgE3hO4Ne5%2bEqLvOkuhxPcxhcM%2fzjHVlVDIe",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=a77xWZGSs5AUTsHkoHyu0yt4kY1YPiYoKSluTFfJIWI4DTxqc5CCnyYFrY0TgEUHkn3QSKSH1cCo0F%2ffUyLU4ihAAkWJH2lfF4qO4zcjioWhkc6zIyjiJjM4xk%2fQ4X7w",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/225.png",
    "sources": {
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2329053/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-diyanet-isleri-baskanligi-din-isleri-yuksek-kurulu-uzman-yardimcisi-alim-ilani",
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=%2fFjCDSZp7%2bUBMlg2sSFoKeNsmHvXs6ZqfFfJdDh8rbiI6prs4bzVKlcoZBCSFC%2fzCJChkatko5LLCEqGEt052Cg0%2biTkEgE3hO4Ne5%2bEqLvOkuhxPcxhcM%2fzjHVlVDIe"
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=a77xWZGSs5AUTsHkoHyu0yt4kY1YPiYoKSluTFfJIWI4DTxqc5CCnyYFrY0TgEUHkn3QSKSH1cCo0F%2ffUyLU4ihAAkWJH2lfF4qO4zcjioWhkc6zIyjiJjM4xk%2fQ4X7w"
    },
    "noKPSS": false,
    "count": 7,
@@ -1902,11 +1902,11 @@ window.feed={
    "title": "3 MUHASEBECİ ALACAK",
    "start": "2026-12-18",
    "end": "2026-12-28",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=yPHjdKUClWXv24pORCBsjX9A%2byehLJYprRL3P7dglmKbKvVMDracRjkkQoAYF4dwlq1lmVpMc3EcGJNIIk3Fu5a5UrLn4p2Juk2zaK32W9DWiqGSoVF5rQPFCSeDsVf4",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=SP0N6%2bjw%2bJyRvkG6eTpUSPSDh33TuzDKnQNsFfbnbgAVmJ042KaP6PeitH18PwYtpOmls4bamNqsT8vhVJ%2fuCXzwOt2r4Sa7QRfFS20hzSo3Kawi94qKJpk8D4smF83u",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/225.png",
    "sources": {
     "İŞKUR": "https://iskur.gov.tr/medya/t52hslta/diyanet-işleri-başkanlığı-muhasebeci-alım-ilanı-28122026.pdf",
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=yPHjdKUClWXv24pORCBsjX9A%2byehLJYprRL3P7dglmKbKvVMDracRjkkQoAYF4dwlq1lmVpMc3EcGJNIIk3Fu5a5UrLn4p2Juk2zaK32W9DWiqGSoVF5rQPFCSeDsVf4"
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=SP0N6%2bjw%2bJyRvkG6eTpUSPSDh33TuzDKnQNsFfbnbgAVmJ042KaP6PeitH18PwYtpOmls4bamNqsT8vhVJ%2fuCXzwOt2r4Sa7QRfFS20hzSo3Kawi94qKJpk8D4smF83u"
    },
    "noKPSS": false,
    "count": 3,
@@ -1922,10 +1922,10 @@ window.feed={
    "title": "64 ÖĞRETİM ÜYESİ ALACAK",
    "start": "2026-12-16",
    "end": "2026-12-30",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Wm%2bJEbAekE5gWztPn6KtN9PQqw84ZLmdJv32QrvvxPX4%2fb3qJnFIFVKPK1u%2f85wKazMISA5QRzmF6jttMCdmnkCRFUYdAs3UiaeVjjyu%2b1XePGnEqHFQD%2by%2fLXGzyR7i",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Is4wtlmaInrGwwDOMUdpXA8bL3UxgxOzSCPqz%2b408c6Wfxu%2fsGMo7I1d%2b58m8dJQ0c0oOwaHn4uQJ5WPJCvY4F5ou8ui0Je%2b9mvObsnjha7OLJ9cpqKE%2bfOksPtY7wnU",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/565.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Wm%2bJEbAekE5gWztPn6KtN9PQqw84ZLmdJv32QrvvxPX4%2fb3qJnFIFVKPK1u%2f85wKazMISA5QRzmF6jttMCdmnkCRFUYdAs3UiaeVjjyu%2b1XePGnEqHFQD%2by%2fLXGzyR7i",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Is4wtlmaInrGwwDOMUdpXA8bL3UxgxOzSCPqz%2b408c6Wfxu%2fsGMo7I1d%2b58m8dJQ0c0oOwaHn4uQJ5WPJCvY4F5ou8ui0Je%2b9mvObsnjha7OLJ9cpqKE%2bfOksPtY7wnU",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2327465/kamu-akademik-personel-akademik-personel-alimlari-bolu-abant-izzet-baysal-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
     "Memurlar.net": "https://www.memurlar.net/ilan/87263/bolu-abant-izzet-baysal-universitesi-ogretim-uyesi-alim-ilani.html",
     "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261216-4-16.pdf"
@@ -1946,10 +1946,10 @@ window.feed={
    "title": "40 İTFAİYE ERİ ALACAK",
    "start": "2027-02-15",
    "end": "2027-02-19",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=qyKUUiPBJFOoHP3VgVmJisoJLxZPAWr8n5C9k78b9JQy%2f%2fIQ3nZbBoTOjCEAytmADbuXnwWqYgkgFSfpQDeyaYlz23MjX2WfKpmSypvkuwCP6lMFQz%2fZ4R7IJlPlsT94",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=P9FooVc1q3SVi6ZFyi1uGpYx%2byoJvVjMg53D8fEPKKOHnw1OC2meb%2fnI6NsQZfydl7ma3D08kf7Y3b6brqfko6CWMjSkuShpVd9mtgNQYbztd%2ff5jvHbCPvhz2rubDCn",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/BEL2.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=qyKUUiPBJFOoHP3VgVmJisoJLxZPAWr8n5C9k78b9JQy%2f%2fIQ3nZbBoTOjCEAytmADbuXnwWqYgkgFSfpQDeyaYlz23MjX2WfKpmSypvkuwCP6lMFQz%2fZ4R7IJlPlsT94",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=P9FooVc1q3SVi6ZFyi1uGpYx%2byoJvVjMg53D8fEPKKOHnw1OC2meb%2fnI6NsQZfydl7ma3D08kf7Y3b6brqfko6CWMjSkuShpVd9mtgNQYbztd%2ff5jvHbCPvhz2rubDCn",
     "İŞKUR": "https://iskur.gov.tr/medya/5ykfiz34/mersin-bueyuekşehir-belediyesi-itfaiye-eri-alım-ilanı-19022027.pdf",
     "Memurlar.net": "https://www.memurlar.net/ilan/87243/mersin-buyuksehir-belediyesi-40-itfaiye-eri-alacak.html",
     "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-8.pdf",
@@ -1973,10 +1973,10 @@ window.feed={
    "title": "100 İTFAİYE ERİ ALACAK",
    "start": "2027-01-25",
    "end": "2027-01-29",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=DVuhKAkHqzdDldD9ox1utbLypVGD3ErI28s34TRoNOjbiqydw%2bkI3glqoLnkGfzZxrpJyX0YvNmDNz5iUeLRlXzBqJCjdc6r1X7vkqGhBhj2uWbOSLbYqkFTfka14PYA",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ZFsRbMIP5oRipUz9sQ4i1y39eigEk0Lca8jV3F8LzEe%2bxZbPs1AgVf6bUS%2bKVF7WApPV%2bIJAe7LEMw9BpekuEwb2TK5Zmvf63a3PaZsEl1wGmImjMPZkZQM%2bZIAZRMVn",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/BEL2.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=DVuhKAkHqzdDldD9ox1utbLypVGD3ErI28s34TRoNOjbiqydw%2bkI3glqoLnkGfzZxrpJyX0YvNmDNz5iUeLRlXzBqJCjdc6r1X7vkqGhBhj2uWbOSLbYqkFTfka14PYA",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ZFsRbMIP5oRipUz9sQ4i1y39eigEk0Lca8jV3F8LzEe%2bxZbPs1AgVf6bUS%2bKVF7WApPV%2bIJAe7LEMw9BpekuEwb2TK5Zmvf63a3PaZsEl1wGmImjMPZkZQM%2bZIAZRMVn",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2332299/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-konya-buyuksehir-belediye-baskanligi-itfaiye-eri-alim-ilani",
     "Memurlar.net": "https://www.memurlar.net/ilan/87269/konya-buyuksehir-belediyesi-246-memur-muhendis-ve-itfaiye-eri-alacak.html",
     "Yerel Yönetimler": "https://yerelyonetimler.csb.gov.tr/konya-buyuksehir-belediye-baskanligina-ilk-defa-atanmak-uzere-itfaiye-eri-alim-ilani-duyuru-479817"
@@ -1995,10 +1995,10 @@ window.feed={
    "title": "146 MEMUR ALACAK",
    "start": "2027-02-09",
    "end": "2027-02-11",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=K7GO3ON2rWwzOc%2b1RsboFQF0jHLZjXYZEml2R1KkLn65bodUMPwqB0H9YeicHdSrh91Yd1UUiDKaxfulYgfQlu0wVgJhKjELInH0uhBohK5xymXQmWx0EpPRQyI7ma6p",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=xYjHwEjXER%2fzFkid9x52jAgjfUGM4D7%2b27l5ltJ%2f5ZosQ7jmBVPiffkEdS3zxNGLj3BiJH0MOzHTaJ9qblKNMu14A2HkBA4lYg9Uce40knn1cPQ5QcLc57uXzwY%2f64b4",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/BEL2.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=K7GO3ON2rWwzOc%2b1RsboFQF0jHLZjXYZEml2R1KkLn65bodUMPwqB0H9YeicHdSrh91Yd1UUiDKaxfulYgfQlu0wVgJhKjELInH0uhBohK5xymXQmWx0EpPRQyI7ma6p",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=xYjHwEjXER%2fzFkid9x52jAgjfUGM4D7%2b27l5ltJ%2f5ZosQ7jmBVPiffkEdS3zxNGLj3BiJH0MOzHTaJ9qblKNMu14A2HkBA4lYg9Uce40knn1cPQ5QcLc57uXzwY%2f64b4",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2332225/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-konya-buyuksehir-belediye-baskanligi-memur-alim-ilani",
     "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4-12.pdf",
     "Memurlar.net": "https://www.memurlar.net/ilan/87269/konya-buyuksehir-belediyesi-246-memur-muhendis-ve-itfaiye-eri-alacak.html",
@@ -2018,10 +2018,10 @@ window.feed={
    "title": "1 ÖĞRETİM ELEMANI ALACAK",
    "start": "2026-12-16",
    "end": "2026-12-30",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=V95L0X0C%2fwgSPyJ7gAGuVsyMpV6kN0SnAof%2blvueGS3%2fkVtpxjpzoumErTvvi3Kn91qZNdc64gszPkjw86lde9aZ6rm5E84%2f1rIgAAofVSxDX3vENC0Sg%2bsCOUGmg4pl",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=MfrDByeFL4K2fC6t6wt5700hyWd4d3Y%2f%2bI9kRXDiY1ubw8Yx%2bqK81fR0b1by3I1VFjbr5TsvXXSiZAR3hz1YgmQwYUxgLlDfN5ECfF3N3nfeROaro6AJSyFNBxAbaCvo",
    "logo": "",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=V95L0X0C%2fwgSPyJ7gAGuVsyMpV6kN0SnAof%2blvueGS3%2fkVtpxjpzoumErTvvi3Kn91qZNdc64gszPkjw86lde9aZ6rm5E84%2f1rIgAAofVSxDX3vENC0Sg%2bsCOUGmg4pl",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=MfrDByeFL4K2fC6t6wt5700hyWd4d3Y%2f%2bI9kRXDiY1ubw8Yx%2bqK81fR0b1by3I1VFjbr5TsvXXSiZAR3hz1YgmQwYUxgLlDfN5ECfF3N3nfeROaro6AJSyFNBxAbaCvo",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2327459/kamu-akademik-personel-akademik-personel-alimlari-turkiye-uluslararasi-islam-bilim-ve-teknoloji-universitesi-rektorlugu-ogretim-elemani-alim-ilani",
     "Memurlar.net": "https://www.memurlar.net/ilan/87267/turkiye-uluslararasi-islam-bilim-ve-teknoloji-universitesi-ogretim-elemani-alim.html"
    },
@@ -2041,10 +2041,10 @@ window.feed={
    "title": "30 ARAŞTIRMA GÖREVLİSİ ALACAK",
    "start": "2026-12-15",
    "end": "2026-12-29",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=EcQK2x%2bH3k96%2bfaEn7XJlgoYVQIHaVFpHUoikKSxl%2bSW%2fg%2bAriJbFPLbD463Sm9QDwqFnpkvmgHDuvhrOi%2bnsJzBA4KD4Eprlz21xVRgkEIYIsJACxAqEzrp67hzzQ%2bt",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=zRzJtf%2fWeTSyCdGBjA2UvMo9LE4XCP8KhNC3Bki8ik8Q34QBTLf7xXb2V2PY6%2fdlvUWah2LhlV4Om1o6Zx5tvyygAXCvLZr4vhuDHAj3NYkFgfTMIe%2f0Hy1dMdRFAXkt",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/510.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=EcQK2x%2bH3k96%2bfaEn7XJlgoYVQIHaVFpHUoikKSxl%2bSW%2fg%2bAriJbFPLbD463Sm9QDwqFnpkvmgHDuvhrOi%2bnsJzBA4KD4Eprlz21xVRgkEIYIsJACxAqEzrp67hzzQ%2bt",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=zRzJtf%2fWeTSyCdGBjA2UvMo9LE4XCP8KhNC3Bki8ik8Q34QBTLf7xXb2V2PY6%2fdlvUWah2LhlV4Om1o6Zx5tvyygAXCvLZr4vhuDHAj3NYkFgfTMIe%2f0Hy1dMdRFAXkt",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2326223/kamu-akademik-personel-akademik-personel-alimlari-orta dogu teknik universitesi rektorlugunden-arastirma-gorevlisi-alim-ilani"
    },
    "noKPSS": false,
@@ -2059,10 +2059,10 @@ window.feed={
    "title": "5 UYGULAMALI BİRİM ÖĞRETİM ELEMANI ALACAK",
    "start": "2026-12-15",
    "end": "2026-12-29",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=5jOkKHVvutDNWx1t9FrDHTQK137b4l2fPmUc%2f5lEo8wYpgSFYH3x1tl%2bLyFOGGgumB7QnJGsIsO07Jo1Oj7K3IEcbe2UJqgZdy%2f2ecrNmd86EnkAA4wwBNzfx0VYUaJD",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=lqjHfcc9DzlPe%2bk2BlRpO5ggeA31%2btYbWlXMuc%2by7CxdiQj1u%2f2FJFuzQ5CTiQb9jl2gz%2b7NTHuJ8GrNisP847WhbN1s60m81osrOKxxRI3YHqTfCzq4GmByvVE4pIfE",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/510.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=5jOkKHVvutDNWx1t9FrDHTQK137b4l2fPmUc%2f5lEo8wYpgSFYH3x1tl%2bLyFOGGgumB7QnJGsIsO07Jo1Oj7K3IEcbe2UJqgZdy%2f2ecrNmd86EnkAA4wwBNzfx0VYUaJD"
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=lqjHfcc9DzlPe%2bk2BlRpO5ggeA31%2btYbWlXMuc%2by7CxdiQj1u%2f2FJFuzQ5CTiQb9jl2gz%2b7NTHuJ8GrNisP847WhbN1s60m81osrOKxxRI3YHqTfCzq4GmByvVE4pIfE"
    },
    "noKPSS": false,
    "count": 5,
@@ -2076,10 +2076,10 @@ window.feed={
    "title": "4 ÖĞRETİM ÜYESİ ALACAK",
    "start": "2026-12-15",
    "end": "2026-12-29",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=lzEL1F55IWO3U5OsryXAYEs7eQpZ4lteXxXN6HKS9l9dD85BDsUHnIvgvxLwFDhLV9repMQBxfsQ8kt8HGQ%2fArbCTPq%2fN3DfUjYsYgOh20qLts7gtzIgzQeEDLCGXRP4",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=1g6H6EzwspCeZF2NciLGOWft8IVsg%2fzuZp%2fPRA75X8e5dO%2bx7xxFV4IV5nq4BJ8RJ6fHNwc0gEW2i8rnAXvdcP0LY9L7BpkxqqqktZsNzO5ga7Az42L4I3P%2b0cQcwHtj",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/510.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=lzEL1F55IWO3U5OsryXAYEs7eQpZ4lteXxXN6HKS9l9dD85BDsUHnIvgvxLwFDhLV9repMQBxfsQ8kt8HGQ%2fArbCTPq%2fN3DfUjYsYgOh20qLts7gtzIgzQeEDLCGXRP4",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=1g6H6EzwspCeZF2NciLGOWft8IVsg%2fzuZp%2fPRA75X8e5dO%2bx7xxFV4IV5nq4BJ8RJ6fHNwc0gEW2i8rnAXvdcP0LY9L7BpkxqqqktZsNzO5ga7Az42L4I3P%2b0cQcwHtj",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2326189/kamu-akademik-personel-akademik-personel-alimlari-orta dogu teknik universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
     "Memurlar.net": "https://www.memurlar.net/ilan/87242/orta-dogu-teknik-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html"
    },
@@ -2099,10 +2099,10 @@ window.feed={
    "title": "2 SÖZLEŞMELİ PERSONEL ALACAK",
    "start": "2026-12-15",
    "end": "2026-12-29",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=jrD3Rr%2f%2fOc%2b70Lniiru6UmmM9UI5W9i1aXmLxLvYmOjlEziqtJ166Q5QEoUfwhAGYSnB3HdBEHFrEcvyo%2ft4WzEluteq3AiZ1DPLOi6QUWKdDmORHYLQjYsP69gmwwvU",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=%2bSvok4aPAQNK1W77qsxcla7owaeTCl9ehG21ehdTxlMbNFUHZttjmGdEV0LsWiJVaeW060gfG6hFCW2KC6YTtFucSNgufg9geuKtEWaeeKGQbUGNn5KFBynT%2bUAyWX48",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/582.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=jrD3Rr%2f%2fOc%2b70Lniiru6UmmM9UI5W9i1aXmLxLvYmOjlEziqtJ166Q5QEoUfwhAGYSnB3HdBEHFrEcvyo%2ft4WzEluteq3AiZ1DPLOi6QUWKdDmORHYLQjYsP69gmwwvU",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=%2bSvok4aPAQNK1W77qsxcla7owaeTCl9ehG21ehdTxlMbNFUHZttjmGdEV0LsWiJVaeW060gfG6hFCW2KC6YTtFucSNgufg9geuKtEWaeeKGQbUGNn5KFBynT%2bUAyWX48",
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=80bfcf58-ee4c-42de-b2e1-55d33812395e",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2326068/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mardin-artuklu-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
     "Memurlar.net": "https://www.memurlar.net/ilan/87239/mardin-artuklu-universitesi-2-sozlesmeli-personel-alacak.html"
@@ -2160,10 +2160,10 @@ window.feed={
    "title": "16 ÖĞRETİM ÜYESİ ALACAK",
    "start": "2026-12-15",
    "end": "2026-12-29",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=inXbpb6tVNUi9m924PtcB3oVKQOTJ20qnAA%2f%2f84E9ug%2bqknxEWommbPHdbU7Wh5FEzjH8VYv1FuvoPp8sEcwrb8OjVUYmRnEE91viu%2f58cLHWTg%2bkTvbgPi1r05owOrx",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=iHQP%2fTyeZG6FRgxz4v4nU2jp%2b1GjwWFppMVf06FENSGiS%2fPNFGDHPaYRsx6TgdbcUTwLzIvBYDfExu%2fI3GjknbnE2nwciZf2O1dgw5faMig707w09d1kP5c3SfrHjojo",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/601.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=inXbpb6tVNUi9m924PtcB3oVKQOTJ20qnAA%2f%2f84E9ug%2bqknxEWommbPHdbU7Wh5FEzjH8VYv1FuvoPp8sEcwrb8OjVUYmRnEE91viu%2f58cLHWTg%2bkTvbgPi1r05owOrx",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=iHQP%2fTyeZG6FRgxz4v4nU2jp%2b1GjwWFppMVf06FENSGiS%2fPNFGDHPaYRsx6TgdbcUTwLzIvBYDfExu%2fI3GjknbnE2nwciZf2O1dgw5faMig707w09d1kP5c3SfrHjojo",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2326099/kamu-akademik-personel-akademik-personel-alimlari-giresun-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
     "Memurlar.net": "https://www.memurlar.net/ilan/87235/giresun-universitesi-ogretim-uyesi-alim-ilani.html"
    },
@@ -2183,11 +2183,11 @@ window.feed={
    "title": "3 SÖZLEŞMELİ BİLİŞİM PERSONELİ ALACAK",
    "start": "2026-12-15",
    "end": "2026-12-30",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=BmZYCdq70epIfd82PNHptL4SnsLtWBXpomAdzoLw4ZM88fCCZla5T01zSnCmCwXyZ07GCCTKzDCCSv9sV2xZ6zM1FuRiaW1ovemmY3DxhppR4WathFVdqUjuXpOrcazO",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=pmZgPEzpTiJEKqLXupzO11BFubrNzvJaEtAsQHJ4dlS8etXTApIotrxK1J%2f8mqLkZJZKcJQFIrACaA%2b%2bTtZwderZOdOryGUfHBgfz22WefNHv2uSW74u%2bWlQIZE9WktN",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/470.png",
    "sources": {
     "Memurlar.net": "https://www.memurlar.net/ilan/87236/hacettepe-universitesi-3-sozlesmeli-personel-alacak.html",
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=BmZYCdq70epIfd82PNHptL4SnsLtWBXpomAdzoLw4ZM88fCCZla5T01zSnCmCwXyZ07GCCTKzDCCSv9sV2xZ6zM1FuRiaW1ovemmY3DxhppR4WathFVdqUjuXpOrcazO",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=pmZgPEzpTiJEKqLXupzO11BFubrNzvJaEtAsQHJ4dlS8etXTApIotrxK1J%2f8mqLkZJZKcJQFIrACaA%2b%2bTtZwderZOdOryGUfHBgfz22WefNHv2uSW74u%2bWlQIZE9WktN",
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=55f1bfc2-2536-4118-a2e9-70d470bbcc50",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2326128/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-hacettepe-universitesi-rektorlugu-sozlesmeli-bilisim-personeli-alim-ilani"
    },
@@ -2242,10 +2242,10 @@ window.feed={
    "title": "22 SÖZLEŞMELİ BİLİŞİM PERSONELİ ALINACAKTIR.",
    "start": "2026-12-15",
    "end": "2026-12-29",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=RU2rJSqAoo2OUuvN8pL8xQehRSZOs%2fvXEgBjoaGRjqY2zNY0ldltLqzVsxGB3e7iNgqxLQE%2f3IUj3zw8orcoUZj5ISIQiglMq2SVSWlEuZqfJUW02Wl73f5PknkumH2X",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=gffrdVcG0EB8G2eaxT9Vt%2f4tgI9Um0dLNnVL0xFm9ERqeKwmv4cUiAidWxVccOtyA8sWUYCSbQKTvFKNzvrtnmG%2bLs3z4pBPMlFV4TSrc39rM9V%2bpHcKAL%2bTxxO2zntr",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/15.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=RU2rJSqAoo2OUuvN8pL8xQehRSZOs%2fvXEgBjoaGRjqY2zNY0ldltLqzVsxGB3e7iNgqxLQE%2f3IUj3zw8orcoUZj5ISIQiglMq2SVSWlEuZqfJUW02Wl73f5PknkumH2X",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=gffrdVcG0EB8G2eaxT9Vt%2f4tgI9Um0dLNnVL0xFm9ERqeKwmv4cUiAidWxVccOtyA8sWUYCSbQKTvFKNzvrtnmG%2bLs3z4pBPMlFV4TSrc39rM9V%2bpHcKAL%2bTxxO2zntr",
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=362da3b6-7f28-42d7-abb0-fd8c9d7ceee2",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2326086/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-adalet-bakanligi-sozlesmeli-bilisim-personeli-alim-ilani"
    },
@@ -2302,10 +2302,10 @@ window.feed={
    "title": "18 SÖZLEŞMELİ MÜHENDİS ALINACAKTIR.",
    "start": "2026-12-15",
    "end": "2026-12-29",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=OXT%2f09TMd3zzxZhu56JeO8nrTmtyQ9GimA8W9J2fghwblUPSkWuTggvAflc%2bY5AgEKlfo9NSM5ziXD%2ffWDQrrETgX0VB6bfkcnfrtKrJPDqFQz5YIHJaodlGtEbMjmk6",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=cqLG5YdC6J3p2pqVjGieCJ58v6eabIXQbb8dx1cjsvZvnRV0o9PrkY5oy3XnvzgwnowChm9Owk9DNDUKN%2f1SwAa1llp%2bXSZZ9XrO5BFQuqX65UvGUMgpzXLt4B56sbBX",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/15.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=OXT%2f09TMd3zzxZhu56JeO8nrTmtyQ9GimA8W9J2fghwblUPSkWuTggvAflc%2bY5AgEKlfo9NSM5ziXD%2ffWDQrrETgX0VB6bfkcnfrtKrJPDqFQz5YIHJaodlGtEbMjmk6",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=cqLG5YdC6J3p2pqVjGieCJ58v6eabIXQbb8dx1cjsvZvnRV0o9PrkY5oy3XnvzgwnowChm9Owk9DNDUKN%2f1SwAa1llp%2bXSZZ9XrO5BFQuqX65UvGUMgpzXLt4B56sbBX",
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=53df86f7-69bf-484f-819f-3ae498355b41",
     "İŞKUR": "https://iskur.gov.tr/medya/dxub2ra1/adalet-bakanlığı-soezleşmeli-muehendis-alım-ilanı-29122026.pdf",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2326061/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-adalet-bakanligi-sozlesmeli-muhendis-alim-ilani"
@@ -2360,10 +2360,10 @@ window.feed={
    "title": "2 SÖZLEŞMELİ PERSONEL ALACAK",
    "start": "2027-01-20",
    "end": "2027-01-22",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=UhK6iF5yW1sVaisNtxPxvaPDs4ayTewC%2b7BBpRjTzmYz9ff%2fggnExwCbVQD6jocgiaLPq4DBR8FvMBuXqOM5MpgRIBWsN00uvxHsxCr37C%2bbrVekLnF8LH8wQ%2bUkE2fD",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=bRiMELLB6WUUZUT9PlNvEAOCG4sNP0jGPFDJ6QXw2jfaBTQYmvguAVvqk%2bjARu1shlklYSRth3iODtf4f90COko91xN0cbJDJzAov7BVsW5FXYCp4icciSpNopW1MqMu",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/BEL2.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=UhK6iF5yW1sVaisNtxPxvaPDs4ayTewC%2b7BBpRjTzmYz9ff%2fggnExwCbVQD6jocgiaLPq4DBR8FvMBuXqOM5MpgRIBWsN00uvxHsxCr37C%2bbrVekLnF8LH8wQ%2bUkE2fD",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=bRiMELLB6WUUZUT9PlNvEAOCG4sNP0jGPFDJ6QXw2jfaBTQYmvguAVvqk%2bjARu1shlklYSRth3iODtf4f90COko91xN0cbJDJzAov7BVsW5FXYCp4icciSpNopW1MqMu",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2332197/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-afyonkarahisar-ili-emirdag-belediye-baskanligi-sozlesmeli-personel-alim-ilani",
     "Memurlar.net": "https://www.memurlar.net/ilan/87268/emirdag-belediyesi-2-sozlesmeli-personel-alacak.html",
     "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4-11.pdf",
@@ -2387,10 +2387,10 @@ window.feed={
    "title": "6 ÖĞRETİM ÜYESİ ALACAK",
    "start": "2026-12-14",
    "end": "2026-12-28",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=lBebMV5HoAcfKwB7UO9PCDbZGrtnq4rmowC1hpKbYBtG%2bs%2bv%2bVtsUkNRxFgpzb8UJAVJqjO%2fJ3OKmH10LX3wOaSldXGCtaKVbTnKtNM3zq3vUPJwJfPUHFQbpQ4SDsNL",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=LqOzlUtCVISR2Zjcp6%2frPZWrxZLqzQRXKW8kzAfOybspPh75Tbom%2frrcfuzHyphm6Z%2fl%2bTy4%2fi%2f%2b806xKY88YfX9ix3TS3lop%2bS6DOKMgow4exVbkgTBO17HqDOgZPdz",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/543.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=lBebMV5HoAcfKwB7UO9PCDbZGrtnq4rmowC1hpKbYBtG%2bs%2bv%2bVtsUkNRxFgpzb8UJAVJqjO%2fJ3OKmH10LX3wOaSldXGCtaKVbTnKtNM3zq3vUPJwJfPUHFQbpQ4SDsNL",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=LqOzlUtCVISR2Zjcp6%2frPZWrxZLqzQRXKW8kzAfOybspPh75Tbom%2frrcfuzHyphm6Z%2fl%2bTy4%2fi%2f%2b806xKY88YfX9ix3TS3lop%2bS6DOKMgow4exVbkgTBO17HqDOgZPdz",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2324510/kamu-akademik-personel-akademik-personel-alimlari-suleyman demirel universitesi rektorlugunden-ogretim-uyesi-alim-ilani"
    },
    "noKPSS": false,
@@ -2405,10 +2405,10 @@ window.feed={
    "title": "7 ÖĞRETİM ELEMANI ALACAK",
    "start": "2026-12-14",
    "end": "2026-12-28",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=%2bEKH2IdTVL57vV2n0h7AtwtyF1mskqO1H%2b%2b8%2bGxMXmBsAijpoX6lytty6MHn8CONC24dhp0ad0ZQO%2b9EMBYKmqYKVFN51J6TSbnTDTmy9QwLt6z3q01GWlazSoHc6pe0",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=mVNy3xg2IxwmZDG6q9VOx6fX%2bP47scG500lZ1MdM43Oq7nzzFWMUIYvNbTMlwgg%2fr88V1vS7y0IEgPKp4VFtIjZgmGrFfGJh9alhl%2bug5iyQac1CjyMLqCZH9OQDo5w7",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/543.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=%2bEKH2IdTVL57vV2n0h7AtwtyF1mskqO1H%2b%2b8%2bGxMXmBsAijpoX6lytty6MHn8CONC24dhp0ad0ZQO%2b9EMBYKmqYKVFN51J6TSbnTDTmy9QwLt6z3q01GWlazSoHc6pe0",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=mVNy3xg2IxwmZDG6q9VOx6fX%2bP47scG500lZ1MdM43Oq7nzzFWMUIYvNbTMlwgg%2fr88V1vS7y0IEgPKp4VFtIjZgmGrFfGJh9alhl%2bug5iyQac1CjyMLqCZH9OQDo5w7",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2324514/kamu-akademik-personel-akademik-personel-alimlari-suleyman demirel universitesi rektorlugunden-ogretim-elemani-alim-ilani"
    },
    "noKPSS": false,
@@ -2423,10 +2423,10 @@ window.feed={
    "title": "6 ÖĞRETİM ÜYESİ ALACAK",
    "start": "2026-12-14",
    "end": "2026-12-28",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=bzTzoKHVcaVT5TgtsNrYRJY2Xv8U%2b3ylWgneZtZhYbIwvpaJi3fXiPYREyy9PQ1ySSfDdWj2vOWybNzOchullCpWAqYqnbWo4Nbeix4C%2fYBf9%2fBV2yigDJgG388O3Df4",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ngt3%2fRkMXycQ1eyLotci7wCJBspwQAqsyWY3PRkYdNWwL3C7%2bzZjGxwagNqxN39uuceLirgkg1TIIraQBu1q1yqxn9rsFbN7Gxmv3zfB7WJi3eMkL0KrsiYmMVUG1POp",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/376.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=bzTzoKHVcaVT5TgtsNrYRJY2Xv8U%2b3ylWgneZtZhYbIwvpaJi3fXiPYREyy9PQ1ySSfDdWj2vOWybNzOchullCpWAqYqnbWo4Nbeix4C%2fYBf9%2fBV2yigDJgG388O3Df4",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ngt3%2fRkMXycQ1eyLotci7wCJBspwQAqsyWY3PRkYdNWwL3C7%2bzZjGxwagNqxN39uuceLirgkg1TIIraQBu1q1yqxn9rsFbN7Gxmv3zfB7WJi3eMkL0KrsiYmMVUG1POp",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2324521/kamu-akademik-personel-akademik-personel-alimlari-sirnak universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
     "Memurlar.net": "https://www.memurlar.net/ilan/87230/sirnak-universitesi-ogretim-uyesi-alim-ilani.html"
    },
@@ -2446,10 +2446,10 @@ window.feed={
    "title": "5 SÖZLEŞMELİ PERSONEL ALACAK",
    "start": "2026-12-14",
    "end": "2026-12-28",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=KavENGqzQIs7yV8IegfLXcdnp2UuLpBgHzKFKqIrk8EJ8qe91Rhdi2OBQj1S%2bqVfYABCACp%2bpNkFCSOlrELSWFAn5flFisJLTWqsKhLb0LjcJbiF6UEUs5ZYL1RqQhEb",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=nHqzqmlW4goILULntrFQYZ5RmBtJ2LhA5pHQMdpX9nOSXTaUJePYhOoyJI5eZhcVeWqO20CHRP4LUioKVFG1hbsfm0ffDhY27AbQ5ulUUqbt5NMAQzpIUhUeunhBxCFW",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/420.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=KavENGqzQIs7yV8IegfLXcdnp2UuLpBgHzKFKqIrk8EJ8qe91Rhdi2OBQj1S%2bqVfYABCACp%2bpNkFCSOlrELSWFAn5flFisJLTWqsKhLb0LjcJbiF6UEUs5ZYL1RqQhEb",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=nHqzqmlW4goILULntrFQYZ5RmBtJ2LhA5pHQMdpX9nOSXTaUJePYhOoyJI5eZhcVeWqO20CHRP4LUioKVFG1hbsfm0ffDhY27AbQ5ulUUqbt5NMAQzpIUhUeunhBxCFW",
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=6c29ceff-ac22-42b4-8f81-d71c4cea21d4",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2324484/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ataturk universitesi rektorlugunden-sozlesmeli-personel-alim-ilani",
     "Memurlar.net": "https://www.memurlar.net/ilan/87226/ataturk-universitesi-5-sozlesmeli-personel-alacak.html"
@@ -2516,10 +2516,10 @@ window.feed={
    "title": "5 ÖĞRETİM ÜYESİ ALACAK",
    "start": "2026-12-14",
    "end": "2026-12-28",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=hzrfSNgvKOSwrkAVHhY6yRCCJUEN1YT0XBvu2UHiX%2bvbb1cSHEd9PHNlf2zTIlkcohF5ZkeePJ2VjTZSeQfkAVI6dTdxS%2bOPNaFW1AcSyXmRa%2b23xqNPvEhK4FrPnyg3",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=KACwnuubdYzhUBGSUV7zdAg3zaHNCOdLpW3ixvw%2bI9jojD3dLJe7U1gzh9TEQ3HGzUIVOdHjWhz7dP5a9VMadgxjHU%2bMELHMy6bdoGlOrzhqhMZoCSZK5zYa7VcN7W%2b8",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/555.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=hzrfSNgvKOSwrkAVHhY6yRCCJUEN1YT0XBvu2UHiX%2bvbb1cSHEd9PHNlf2zTIlkcohF5ZkeePJ2VjTZSeQfkAVI6dTdxS%2bOPNaFW1AcSyXmRa%2b23xqNPvEhK4FrPnyg3",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=KACwnuubdYzhUBGSUV7zdAg3zaHNCOdLpW3ixvw%2bI9jojD3dLJe7U1gzh9TEQ3HGzUIVOdHjWhz7dP5a9VMadgxjHU%2bMELHMy6bdoGlOrzhqhMZoCSZK5zYa7VcN7W%2b8",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2324480/kamu-akademik-personel-akademik-personel-alimlari-balikesir universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
     "Memurlar.net": "https://www.memurlar.net/ilan/87030/balikesir-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html"
    },
@@ -2539,10 +2539,10 @@ window.feed={
    "title": "20 SÖZLEŞMELİ PERSONEL ALACAK",
    "start": "2026-12-14",
    "end": "2026-12-29",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=3tdKwGXY5eDnKW4OD5Zz69DHvOpGIPSIkyXm2f143Yle0B9gQJpKY%2f1OdhhgQXo4HQCsB83qv5dtMqGG3GOhBHhs3HYSnBKf2lF2uzeEk5XTjWpTpibzVmsRqCyPnwym",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=QmULEZvwN1Ai2hsyOjaVgqIPrDQMT8RY3RsI1qmA7KY5K8vbC7nJV%2fLFO5wjSS94BmbmeDeNVz3qBoc88R92sZGmMMezSCeXvQqRj8tSWKvNZ0BaOGU6jmDm9MmRpgdP",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/465.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=3tdKwGXY5eDnKW4OD5Zz69DHvOpGIPSIkyXm2f143Yle0B9gQJpKY%2f1OdhhgQXo4HQCsB83qv5dtMqGG3GOhBHhs3HYSnBKf2lF2uzeEk5XTjWpTpibzVmsRqCyPnwym",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=QmULEZvwN1Ai2hsyOjaVgqIPrDQMT8RY3RsI1qmA7KY5K8vbC7nJV%2fLFO5wjSS94BmbmeDeNVz3qBoc88R92sZGmMMezSCeXvQqRj8tSWKvNZ0BaOGU6jmDm9MmRpgdP",
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=445bafe2-59af-4147-8dc8-0c895c85c746",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2324500/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gazi universitesi rektorlugunden-sozlesmeli-personel-alim-ilani",
     "Memurlar.net": "https://www.memurlar.net/ilan/87227/gazi-universitesi-20-sozlesmeli-personel-alacak.html"
@@ -2670,10 +2670,10 @@ window.feed={
    "title": "KAFKAS ÜNİVERSİTESİ 24 ÖĞRETİM ELEMANI ALACAK",
    "start": "2026-12-14",
    "end": "2026-12-28",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=X71e39sLTjlSqV87Z9ONYPyO%2f2IV9E3pEx%2bmfHdwZecCNcW%2bJwebAutogX%2fvxUOQPt5KUMFiSCCvQdaZjIqupMcjrgA%2f4yx7tJmHSZ8JUp%2bFHZ51u2VC76eqRI2X%2b5Kh",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=zhnsnJ%2fZKctY1HlqXbFGFRF01HCs7cOw0z9Sqdpfo%2fgBUiEgRmAV3nSCidJpUkHc8A8s%2brxtgsPa3IzPspjns4ekBEGkv3J0f4L1k9sUD7g42wPix8orVNT%2bw7CxyIDE",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/573.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=X71e39sLTjlSqV87Z9ONYPyO%2f2IV9E3pEx%2bmfHdwZecCNcW%2bJwebAutogX%2fvxUOQPt5KUMFiSCCvQdaZjIqupMcjrgA%2f4yx7tJmHSZ8JUp%2bFHZ51u2VC76eqRI2X%2b5Kh",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=zhnsnJ%2fZKctY1HlqXbFGFRF01HCs7cOw0z9Sqdpfo%2fgBUiEgRmAV3nSCidJpUkHc8A8s%2brxtgsPa3IzPspjns4ekBEGkv3J0f4L1k9sUD7g42wPix8orVNT%2bw7CxyIDE",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2324508/kamu-akademik-personel-akademik-personel-alimlari-kafkas universitesi rektorlugunden-ogretim-elemani-alim-ilani",
     "Memurlar.net": "https://www.memurlar.net/ilan/87229/kafkas-universitesi-ogretim-elemani-alim-ilani.html"
    },
@@ -2693,10 +2693,10 @@ window.feed={
    "title": "76 SÖZLEŞMELİ PERSONEL ALACAK",
    "start": "2026-12-14",
    "end": "2026-12-28",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=TJbAuoMLDTCx3YDV95GvNdPdHkxGnv4EIFKTq%2fAB%2bAMgMPD3uBPmWO4IlwZQCVzW%2bq2qTBu5yMA07RvZT9UaEMS8Nz%2b7BFEBCmSWDK5QwxbmW7tQmSzhMc7MX8D65hHy",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=h%2f4BMRf1Yyq3GzDtLIPlQeawiGf41UpK5q7grI%2bojmGAzDNp9k6AFA7uW%2bW%2bkvRUESiptM6nqSIzpo3yfHLAkr152dw4%2bHBGuNSWM%2fQbvILm2yhQOmGuxiJM9Tujbk5b",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/640.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=TJbAuoMLDTCx3YDV95GvNdPdHkxGnv4EIFKTq%2fAB%2bAMgMPD3uBPmWO4IlwZQCVzW%2bq2qTBu5yMA07RvZT9UaEMS8Nz%2b7BFEBCmSWDK5QwxbmW7tQmSzhMc7MX8D65hHy",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=h%2f4BMRf1Yyq3GzDtLIPlQeawiGf41UpK5q7grI%2bojmGAzDNp9k6AFA7uW%2bW%2bkvRUESiptM6nqSIzpo3yfHLAkr152dw4%2bHBGuNSWM%2fQbvILm2yhQOmGuxiJM9Tujbk5b",
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=324b137e-63a5-49ac-a384-3205bdc9ce21",
     "İŞKUR": "https://iskur.gov.tr/medya/wfbjq1z0/orman-genel-mueduerlueğue-soezleşmeli-koruma-ve-guevenlik-goerevlisi-alım-ilanı-28122026.pdf",
     "Memurlar.net": "https://www.memurlar.net/ilan/87224/orman-genel-mudurlugu-76-sozlesmeli-guvenlik-gorevlisi-alacak.html"
@@ -2764,14 +2764,14 @@ window.feed={
    "title": "2 SÖZLEŞMELİ PERSONEL ALACAK",
    "start": "2027-01-06",
    "end": "2027-01-20",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Uz9yZ631w26noxFFP2su%2b9DVET6MDBHE5HYzmKnvoB8obKD2SrANxJ%2bkEBKqhtZgk9NcyJdnn1zEI%2bO1lErQlP1bpxflmpGXuprEDc87MtOpeg%2fPPJ4vKgMp16u23fz2",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=MWJbe3jRRxpD5wE%2bUWGHoCuksjdWZkPDj4ndiei1NU9snBHlfnq54xZeSGSzAv3jp%2fqSQ6nG%2bYiXJqBybxZ3DOM9hnJFqjCs7JYqlxW16KVqclpEMdKx%2fmSJ2iy7%2fs4J",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/A1027.png",
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=6feffd44-bc2b-44ce-99d3-a71e39292cb4",
     "İŞKUR": "https://iskur.gov.tr/medya/iwllcje5/ipekyolu-kalkınma-ajansı-personel-alım-ilanı-20012027.pdf",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2324522/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ipekyolu-kalkinma-ajansi-personel-alim-ilani",
     "Memurlar.net": "https://www.memurlar.net/ilan/87232/ipekyolu-kalkinma-ajansi-2-personel-alacak.html",
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Uz9yZ631w26noxFFP2su%2b9DVET6MDBHE5HYzmKnvoB8obKD2SrANxJ%2bkEBKqhtZgk9NcyJdnn1zEI%2bO1lErQlP1bpxflmpGXuprEDc87MtOpeg%2fPPJ4vKgMp16u23fz2"
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=MWJbe3jRRxpD5wE%2bUWGHoCuksjdWZkPDj4ndiei1NU9snBHlfnq54xZeSGSzAv3jp%2fqSQ6nG%2bYiXJqBybxZ3DOM9hnJFqjCs7JYqlxW16KVqclpEMdKx%2fmSJ2iy7%2fs4J"
    },
    "noKPSS": false,
    "count": 2,
@@ -2832,10 +2832,10 @@ window.feed={
    "title": "HAVA KUVVETLERİ KOMUTANLIĞINA EN AZ DÖRT YIL SÜRELİ FAKÜLTE VEYA YÜKSEKOKUL MEZUNLARINDAN 2026 YILI PİLOT SINIFI MUVAZZAF SUBAY ADAYI TEMİNİ",
    "start": "2026-12-14",
    "end": "2026-12-28",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=bAUD%2bHkzKp6JREV2U%2bP8S7V8CmXWvvQGNudduQqKHXnyLlQCUH%2bCRx%2f6Nbh1AwnYEKb2p5rJgohhKMH6MaJ6y%2f39H6xZ5VFT9XWFRRNKS%2byMWKsV48LzMNkfM8MoRw9%2b",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=MzieI8UvkftL48rKA3D7AjCQHjPCc35K0YChieLn%2bkrvuA1sNEdZLA032e6lOGigyi4ZIIPuJhZ8UisAC65LAGOUrLA02%2bHGi0FBk0Yqi%2biC8WA2Uetarq8rRFEyyY2s",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/808.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=bAUD%2bHkzKp6JREV2U%2bP8S7V8CmXWvvQGNudduQqKHXnyLlQCUH%2bCRx%2f6Nbh1AwnYEKb2p5rJgohhKMH6MaJ6y%2f39H6xZ5VFT9XWFRRNKS%2byMWKsV48LzMNkfM8MoRw9%2b",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=MzieI8UvkftL48rKA3D7AjCQHjPCc35K0YChieLn%2bkrvuA1sNEdZLA032e6lOGigyi4ZIIPuJhZ8UisAC65LAGOUrLA02%2bHGi0FBk0Yqi%2biC8WA2Uetarq8rRFEyyY2s",
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=e6e1b388-fcb5-4bfc-9adf-412e0da757d3",
     "MSB": "https://personeltemin.msb.gov.tr/AnaSayfa/DuyuruDetay/?id=2ad7fa26-4e94-41c5-9022-364c51fd3db8"
    },
@@ -2851,10 +2851,10 @@ window.feed={
    "title": "SÖZLEŞMELİ (4/B) PERSONEL ALIMI İLANI",
    "start": "2026-12-14",
    "end": "2026-12-25",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=bvB55zMEaMVfxOg5pOf%2bp66LI%2bHHd4y5%2bRFoQsTyXPZ0DKWiqwC%2fty5Hod8uui8q3X%2boIdIyr3JYVAHCpa%2fL72hz1ymxf1KhfU85OwYL2mqyqy%2firJTE1cv5ZVmrKQqr",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=kG4fIprqvdvGuQrlT5WHH1WhaQipHh9lwsZPFZwv3xJq1MydTecPAzlPRznf3CgxizY%2b4JuObHidsWmXc0mfQqgg8YikS0g427fjDrkkehJh2lEPJF6ZGLTE7PjY%2fQ%2f7",
    "logo": "",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=bvB55zMEaMVfxOg5pOf%2bp66LI%2bHHd4y5%2bRFoQsTyXPZ0DKWiqwC%2fty5Hod8uui8q3X%2boIdIyr3JYVAHCpa%2fL72hz1ymxf1KhfU85OwYL2mqyqy%2firJTE1cv5ZVmrKQqr",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=kG4fIprqvdvGuQrlT5WHH1WhaQipHh9lwsZPFZwv3xJq1MydTecPAzlPRznf3CgxizY%2b4JuObHidsWmXc0mfQqgg8YikS0g427fjDrkkehJh2lEPJF6ZGLTE7PjY%2fQ%2f7",
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=54ca1398-d1f3-4153-b224-432afdb2fbfc",
     "İŞKUR": "https://iskur.gov.tr/medya/400d0taa/cumhurbaşkanlığı-siber-guevenlik-başkanlığı-soezleşmeli-personel-alım-ilanı-25122026.pdf",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2324575/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-cumhurbaskanligi-siber-guvenlik-baskanligi-sozlesmeli-personel-alim-ilani",
@@ -3342,10 +3342,10 @@ window.feed={
    "title": "25 ÖĞRETİM ELEMANI ALACAK",
    "start": "2026-12-12",
    "end": "2026-12-26",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=pZ%2bCM4DQ1dQmEix9910LUNh7ogjgTHK1mGQmGh48OytRj8aB1VhRkYcgwjD4xf4zhENeeEBDuURCntGSQ7%2biuEDsCQ5kDuSmWltARyvqvd87KQX4Z7%2b1CBzPZccICp6M",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=wETjjdLwPnUItDZfTXkuW0dDqSlreehgTlb1N2VchaZy9oGOek8cnHy7ferkZ8HJMi8hvCEKTHPELdW5gU2Rkiuh4DF2AzoSvT0or0m9b7O4flwtWG7pjD702e3o1uwT",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/576.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=pZ%2bCM4DQ1dQmEix9910LUNh7ogjgTHK1mGQmGh48OytRj8aB1VhRkYcgwjD4xf4zhENeeEBDuURCntGSQ7%2biuEDsCQ5kDuSmWltARyvqvd87KQX4Z7%2b1CBzPZccICp6M",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=wETjjdLwPnUItDZfTXkuW0dDqSlreehgTlb1N2VchaZy9oGOek8cnHy7ferkZ8HJMi8hvCEKTHPELdW5gU2Rkiuh4DF2AzoSvT0or0m9b7O4flwtWG7pjD702e3o1uwT",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2324509/kamu-akademik-personel-akademik-personel-alimlari-kirklareli-universitesi-rektorlugu-ogretim-elemani-alim-ilani"
    },
    "noKPSS": false,
@@ -3360,10 +3360,10 @@ window.feed={
    "title": "SÜRE UZATIM İLANI",
    "start": "2026-12-14",
    "end": "2026-12-24",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=3jbCp0krwP1UNQ9eyLsDy6UcdKVl2kjTHa8LQ4uzn0J%2b8p7deVEpXVDCx1ONz4jp2%2fjLQxcgEJypTwRbFhPXMXBOsj31VQ9qibiEkwaLTNgS4hw5XQKIn4n3z2a%2bnvvu",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=zG9%2bwu3U%2b4W1IpYt03Uo349jOoXIbLqr9KWi0bV6BW5MAdTQ%2fZF%2bwRKBN%2bmVipM%2bDOWW18uqZs6TQiplTHyVRsTLI6SNG2Ax%2bt43ecFmBoYbpA4MG8x3r7JhmboJCt98",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/25.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=3jbCp0krwP1UNQ9eyLsDy6UcdKVl2kjTHa8LQ4uzn0J%2b8p7deVEpXVDCx1ONz4jp2%2fjLQxcgEJypTwRbFhPXMXBOsj31VQ9qibiEkwaLTNgS4hw5XQKIn4n3z2a%2bnvvu"
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=zG9%2bwu3U%2b4W1IpYt03Uo349jOoXIbLqr9KWi0bV6BW5MAdTQ%2fZF%2bwRKBN%2bmVipM%2bDOWW18uqZs6TQiplTHyVRsTLI6SNG2Ax%2bt43ecFmBoYbpA4MG8x3r7JhmboJCt98"
    },
    "noKPSS": false,
    "count": 0,
@@ -3377,10 +3377,10 @@ window.feed={
    "title": "5 ÖĞRETİM ÜYESİ ALACAK",
    "start": "2026-12-11",
    "end": "2026-12-25",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=uJkP5q%2fN08zCKCdJEzEwz4su97FYLBNp%2f7tYNH3NBlyIi6QTJpdBqyr8a6deMYYlSnuaWxB5oMnBG7ggims907UzVqKi2jjW1GAzPnx3EFMBjNcQ2vJTOa36v4aMw4%2bx",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=8vq84%2fiqVw0e%2fm8ZdI0KtPsv%2b9kxbFvxS8RTzrsT%2fkKbnb3%2fEf7sq2RTU7NV9ikxLb18DsE8xQ3kOJNDbfnETkhd%2f%2bXY0pqBsXJRfSQPSJRJ%2fYRahsESdPT2OwJz5Lgw",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/425.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=uJkP5q%2fN08zCKCdJEzEwz4su97FYLBNp%2f7tYNH3NBlyIi6QTJpdBqyr8a6deMYYlSnuaWxB5oMnBG7ggims907UzVqKi2jjW1GAzPnx3EFMBjNcQ2vJTOa36v4aMw4%2bx",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=8vq84%2fiqVw0e%2fm8ZdI0KtPsv%2b9kxbFvxS8RTzrsT%2fkKbnb3%2fEf7sq2RTU7NV9ikxLb18DsE8xQ3kOJNDbfnETkhd%2f%2bXY0pqBsXJRfSQPSJRJ%2fYRahsESdPT2OwJz5Lgw",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2322475/kamu-akademik-personel-akademik-personel-alimlari-bogazici-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
     "Memurlar.net": "https://www.memurlar.net/ilan/87210/bogazici-universitesi-ogretim-uyesi-alim-ilani.html"
    },
@@ -3400,10 +3400,10 @@ window.feed={
    "title": "2 SÖZLEŞMELİ PERSONEL ALACAK",
    "start": "2026-12-11",
    "end": "2026-12-25",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=p9a6sKkJIYP4UUOvmpruwhFtw%2bK%2b6S2w0crjgJx0xeP5Vkhfk1VgrPoCneRpfuSOKuptVQy%2fVU%2fKjLFOEbiWRmREXyjj7DfjR2wthxUr4tgR5WsxeW0OCiwwjZhId3WD",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=TRQIbd%2fDEsyWX7vydbMLTyZ7%2fbjCiEoSJP07PHkGUtWqQ%2fQkkqZ7BN1dn61XdqGh12rC3kvxNrxIETi%2bO8Co233f2Zmm%2bcc%2bytXaP35gEZ4NqYns%2bQKv7ezNPyrAmnr3",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/541.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=p9a6sKkJIYP4UUOvmpruwhFtw%2bK%2b6S2w0crjgJx0xeP5Vkhfk1VgrPoCneRpfuSOKuptVQy%2fVU%2fKjLFOEbiWRmREXyjj7DfjR2wthxUr4tgR5WsxeW0OCiwwjZhId3WD",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=TRQIbd%2fDEsyWX7vydbMLTyZ7%2fbjCiEoSJP07PHkGUtWqQ%2fQkkqZ7BN1dn61XdqGh12rC3kvxNrxIETi%2bO8Co233f2Zmm%2bcc%2bytXaP35gEZ4NqYns%2bQKv7ezNPyrAmnr3",
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=01f35120-635f-49f9-9d46-3dc18e983087",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2322487/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-canakkale onsekiz mart universitesi rektorlugunden-sozlesmeli-personel-alim-ilani",
     "Memurlar.net": "https://www.memurlar.net/ilan/87207/canakkale-onsekiz-mart-universitesi-2-sozlesmeli-personel-alacak.html"
@@ -3453,10 +3453,10 @@ window.feed={
    "title": "3 SÖZLEŞMELİ PERSONEL ALACAK",
    "start": "2026-12-11",
    "end": "2026-12-25",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=K%2bCmMBSRYIT%2fLmeMknGaW4RhGojmwmZrcVRMzjf9P%2fKQ9t6NBuKP%2bP9n2NML%2bicOgZ%2bo4Zys9kYu2TxSeWSm035VP21NXJTue5U4IDU%2fUO3l%2b9JSN9OB0YPbnvFaInsT",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=5e%2bGSXVgeSLd3BaZdTktn%2fuCl7Z05g9wGQc%2fAoSJTOcTnqmYkNw%2bQpONS3KDRYPH7tJCBMUodTK64hQcS4GG%2fCyTdcs9AcqYOxwzvSlLcU%2basaz6DbzLiZoHIzAAo2YB",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/495.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=K%2bCmMBSRYIT%2fLmeMknGaW4RhGojmwmZrcVRMzjf9P%2fKQ9t6NBuKP%2bP9n2NML%2bicOgZ%2bo4Zys9kYu2TxSeWSm035VP21NXJTue5U4IDU%2fUO3l%2b9JSN9OB0YPbnvFaInsT",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=5e%2bGSXVgeSLd3BaZdTktn%2fuCl7Z05g9wGQc%2fAoSJTOcTnqmYkNw%2bQpONS3KDRYPH7tJCBMUodTK64hQcS4GG%2fCyTdcs9AcqYOxwzvSlLcU%2basaz6DbzLiZoHIzAAo2YB",
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=a2f9194e-d8e2-4525-97a9-452b8e2d2f18",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2322540/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-marmara-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
     "Memurlar.net": "https://www.memurlar.net/ilan/87209/marmara-universitesi-3-sozlesmeli-personel-alacak.html"
@@ -3507,13 +3507,13 @@ window.feed={
    "title": "10 STAJYER MUHASEBAT KONTROLÖRÜ ALACAK",
    "start": "2026-12-28",
    "end": "2027-01-08",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=xgKW2HY71TgCAAPTS6HPTjCagKZ%2fR8jAlMCBdeqGtGdjGicm5dCbG8%2frLwsMffbY3Stipf%2ft7EWHq2dqpB%2fc6gxIipxq5h08HV8BFGjpXZOoRn5oP0%2bQQIH6lRuneSkY",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=0erBbQBi12am6wNNtJEd0sfl9gCMx2189IV%2fk19iIqpq%2fmyNebBuW3mdNnG6bY31nt%2fCz%2bYr0%2bKwER2FdKJTJr7e5JtL%2b7RGGv1KSHVyRYYMXddV%2bFAKj%2f%2fB6I5G0oIN",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/36.png",
    "sources": {
     "Memurlar.net": "https://www.memurlar.net/ilan/87208/hazine-ve-maliye-bakanligi-10-muhasebat-kontroloru-alimi-yapacak.html",
     "İŞKUR": "https://iskur.gov.tr/medya/u2lhjogt/hazine-ve-maliye-bakanlığı-stajyer-muhasebat-kontroloerlueğue-sınav-ilanı-08012027.pdf",
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=28d3c018-8533-4786-914c-4566328ad160",
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=xgKW2HY71TgCAAPTS6HPTjCagKZ%2fR8jAlMCBdeqGtGdjGicm5dCbG8%2frLwsMffbY3Stipf%2ft7EWHq2dqpB%2fc6gxIipxq5h08HV8BFGjpXZOoRn5oP0%2bQQIH6lRuneSkY"
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=0erBbQBi12am6wNNtJEd0sfl9gCMx2189IV%2fk19iIqpq%2fmyNebBuW3mdNnG6bY31nt%2fCz%2bYr0%2bKwER2FdKJTJr7e5JtL%2b7RGGv1KSHVyRYYMXddV%2bFAKj%2f%2fB6I5G0oIN"
    },
    "noKPSS": false,
    "count": 10,
@@ -3565,14 +3565,14 @@ window.feed={
    "title": "20 ALAN UZMANI ALACAK",
    "start": "2026-12-14",
    "end": "2026-12-23",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=j49aA9YW1oOin7A%2bLSiTkikbrZW4U3MLHjaEf%2bw91DKJTsekfxANTQBUK5zp08YxQ3OfhgQzOmak17AnoyZqw1c4dt2bp9TD4oDb%2bNGhV1S5kStsbolmdl4uU%2bu0Wl%2bB",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=1Qao48KsB5rNrax4thLctemsn6NTYbXE%2bGsUL9KrZr3vu3v9rOcgReTnlKHT7ci7EnsN0u6kQPcxSifQjS7AJ2oVJcBarlxvIv%2bYjTS3ec7nj970riZdzr%2bEwMtiggx9",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/331.png",
    "sources": {
     "Memurlar.net": "https://www.memurlar.net/ilan/87211/turk-isbirligi-ve-koordinasyon-ajansi-20-sozlesmeli-personel-alacak.html",
     "İŞKUR": "https://iskur.gov.tr/medya/fq3nm521/tika-tuerk-işbirliği-ve-koordinasyon-ajansı-soezleşmeli-alan-uzmanı-alım-ilanı-23122026.pdf",
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=976153f5-4389-4e48-bbc9-15e646572b48",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2322615/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-turk-isbirligi-ve-koordinasyon-ajansi-baskanligi-sozlesmeli-alan-uzmani-alim-ilani",
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=j49aA9YW1oOin7A%2bLSiTkikbrZW4U3MLHjaEf%2bw91DKJTsekfxANTQBUK5zp08YxQ3OfhgQzOmak17AnoyZqw1c4dt2bp9TD4oDb%2bNGhV1S5kStsbolmdl4uU%2bu0Wl%2bB"
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=1Qao48KsB5rNrax4thLctemsn6NTYbXE%2bGsUL9KrZr3vu3v9rOcgReTnlKHT7ci7EnsN0u6kQPcxSifQjS7AJ2oVJcBarlxvIv%2bYjTS3ec7nj970riZdzr%2bEwMtiggx9"
    },
    "noKPSS": true,
    "count": 20,
@@ -3661,10 +3661,10 @@ window.feed={
    "title": "16 ÖĞRETİM ÜYESİ ALACAK",
    "start": "2026-12-10",
    "end": "2026-12-24",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=KzQfRThZXJ7XrjoC6qdAlfuqcUf5IMy%2fAM6ti1Fu%2bOe44wokpSDDfFg1nMSIhZDYKdHrv22kcMXRyrwKGOXTDt0q0mFViiACPDLtIgcS4EwGiM4zrSdqNIc2hudnDF8R",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=4qknq6ZOgg3DlcCaWncQbSiDu6Cm%2f6mKyACvq%2fDMhmhN3TQC2Z84Ml0dkVnpP6NlCYwTZVRsVwxSZdYucdutFKopHCpVGj%2f1pk3E5YGG9JsFnrEkuVfSNrHx7bzcrIhy",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/388.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=KzQfRThZXJ7XrjoC6qdAlfuqcUf5IMy%2fAM6ti1Fu%2bOe44wokpSDDfFg1nMSIhZDYKdHrv22kcMXRyrwKGOXTDt0q0mFViiACPDLtIgcS4EwGiM4zrSdqNIc2hudnDF8R",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=4qknq6ZOgg3DlcCaWncQbSiDu6Cm%2f6mKyACvq%2fDMhmhN3TQC2Z84Ml0dkVnpP6NlCYwTZVRsVwxSZdYucdutFKopHCpVGj%2f1pk3E5YGG9JsFnrEkuVfSNrHx7bzcrIhy",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2320894/kamu-akademik-personel-akademik-personel-alimlari-alanya-alaaddin-keykubat-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
     "Memurlar.net": "https://www.memurlar.net/ilan/87204/alanya-alaaddin-keykubat-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html"
    },
@@ -3684,10 +3684,10 @@ window.feed={
    "title": "3 ÖĞRETİM ELEMANI ALACAK",
    "start": "2026-12-10",
    "end": "2026-12-24",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Ri3wM8pcPEM58i5C9O%2fcmm9G33oLZt6URc1aIWZS1LFQEvDVrMvA6ct9TsbHtw3iSpc2AYDCBs2a5fqoTWQsIi0mNeMNdR3tU7HP3HT%2bWNjvtEU1gefSk8f%2bl2U2fGDZ",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=R0bNsCp%2f9SoIbxJu7yzrrLL8ezc33UuymRBoaLRhiX2sHmn7i5QmSH%2b5Ka4kG%2fI%2f%2fqR1ee%2fo8CuOCspFA0x3ayexMKbFxybys3lbZvFRwFlJbxtQeVLJMEd4s%2f6ilG4G",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/388.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Ri3wM8pcPEM58i5C9O%2fcmm9G33oLZt6URc1aIWZS1LFQEvDVrMvA6ct9TsbHtw3iSpc2AYDCBs2a5fqoTWQsIi0mNeMNdR3tU7HP3HT%2bWNjvtEU1gefSk8f%2bl2U2fGDZ",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=R0bNsCp%2f9SoIbxJu7yzrrLL8ezc33UuymRBoaLRhiX2sHmn7i5QmSH%2b5Ka4kG%2fI%2f%2fqR1ee%2fo8CuOCspFA0x3ayexMKbFxybys3lbZvFRwFlJbxtQeVLJMEd4s%2f6ilG4G",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2320895/kamu-akademik-personel-akademik-personel-alimlari-alanya-alaaddin-keykubat-universitesi-rektorlugu-ogretim-elemani-alim-ilani"
    },
    "noKPSS": false,
@@ -3702,14 +3702,14 @@ window.feed={
    "title": "7 VERİ HAZIRLAMA VE KONTROL İŞLETMENİ ALACAK",
    "start": "2026-12-21",
    "end": "2026-12-31",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=h7CjzkIFfnuSiShNxkvW%2bfCMVe3vFGtSQ94AueWwHTp4BSEd8yeXFMIMcHKvGXHZmfSPVgEsZvun40Ms9FhcLO8bnUDvtXXnLjK1Geu4idD5E5VeMMWoFdWx1g7ema1m",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=z10bhCODiPDmf%2fGyVqshPc2QQOQ%2bJr%2flYRMIq4fM%2flxDaJ2pya5FK8GZXDRt%2fsE%2f%2fVnNHv72AXod%2fVU2FBXQc0R7p1CQqPVjUSvZkrq9J2MgeGJX3lVKFdQfwaghmz%2bs",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/711.png",
    "sources": {
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2320958/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-nukleer duzenleme kurumundan-personel-alim-ilani",
     "İŞKUR": "https://iskur.gov.tr/medya/munnkkim/nuekleer-duezenleme-kurumu-personel-alımı-sınav-ilanı-31122026.pdf",
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=378b8c4b-4957-4880-98fb-008725c4f164",
     "Memurlar.net": "https://www.memurlar.net/ilan/87203/nukleer-duzenleme-kurumu-7-vkhi-alacak.html",
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=h7CjzkIFfnuSiShNxkvW%2bfCMVe3vFGtSQ94AueWwHTp4BSEd8yeXFMIMcHKvGXHZmfSPVgEsZvun40Ms9FhcLO8bnUDvtXXnLjK1Geu4idD5E5VeMMWoFdWx1g7ema1m"
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=z10bhCODiPDmf%2fGyVqshPc2QQOQ%2bJr%2flYRMIq4fM%2flxDaJ2pya5FK8GZXDRt%2fsE%2f%2fVnNHv72AXod%2fVU2FBXQc0R7p1CQqPVjUSvZkrq9J2MgeGJX3lVKFdQfwaghmz%2bs"
    },
    "noKPSS": false,
    "count": 7,
@@ -3764,10 +3764,10 @@ window.feed={
    "title": "7 ÖĞRETİM ÜYESİ ALACAK",
    "start": "2026-12-10",
    "end": "2026-12-24",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Z1rqSXo4SggDvgwS7m3ZuzGJYvbFM9TKgHnZa909D9KEhMJQQ7rnZ3e7Ef8ip6n5G7uU%2fNnAm087Bdyvtnh63ejRvVn9UnQA%2fPQI%2f6iFe%2fALtsffV3hLvMCn8RWTU%2fuY",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=asXcf7u3kkh60I21HJNxt5CZ%2bUNZOGB5C2pULTVD5usgq%2fDcyXypPAdeSqz5rxF0tYGhL%2bCw1Cq17UBItiTg2SBZ4bMofTGHO5FQZNerQa32p6w7a%2fY0mJct%2fyfWF9pT",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/559.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Z1rqSXo4SggDvgwS7m3ZuzGJYvbFM9TKgHnZa909D9KEhMJQQ7rnZ3e7Ef8ip6n5G7uU%2fNnAm087Bdyvtnh63ejRvVn9UnQA%2fPQI%2f6iFe%2fALtsffV3hLvMCn8RWTU%2fuY",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=asXcf7u3kkh60I21HJNxt5CZ%2bUNZOGB5C2pULTVD5usgq%2fDcyXypPAdeSqz5rxF0tYGhL%2bCw1Cq17UBItiTg2SBZ4bMofTGHO5FQZNerQa32p6w7a%2fY0mJct%2fyfWF9pT",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2321025/kamu-akademik-personel-akademik-personel-alimlari-sinop universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
     "Memurlar.net": "https://www.memurlar.net/ilan/87206/sinop-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html"
    },
@@ -3787,10 +3787,10 @@ window.feed={
    "title": "7 ÖĞRETİM ELEMANI ALACAK",
    "start": "2026-12-10",
    "end": "2026-12-24",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=H686y0vmnVF3rh38d16v9jLGVWIQ3b7pPxzJkE796VmSoBFNzKTZLj7gASxecKCoHQOZFFf6hmW9AAnX92HblgphGytvpBnNgvFnm7ZGK4ZKVa2w2T5E4GUtNmtLXuwE",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Hfq%2f782zYsEvG20AdY%2bT6vpCh8LN2hkMGPPNKVX8IEZxvpwEivYXy6G%2bK4ldf8g96hllRcEuiolddJgieYwakrFZXln3zgm3ygKL0%2f6KCycvmwWykkGL4G7SFENzmUb8",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/559.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=H686y0vmnVF3rh38d16v9jLGVWIQ3b7pPxzJkE796VmSoBFNzKTZLj7gASxecKCoHQOZFFf6hmW9AAnX92HblgphGytvpBnNgvFnm7ZGK4ZKVa2w2T5E4GUtNmtLXuwE",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Hfq%2f782zYsEvG20AdY%2bT6vpCh8LN2hkMGPPNKVX8IEZxvpwEivYXy6G%2bK4ldf8g96hllRcEuiolddJgieYwakrFZXln3zgm3ygKL0%2f6KCycvmwWykkGL4G7SFENzmUb8",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2321038/kamu-akademik-personel-akademik-personel-alimlari-sinop universitesi rektorlugunden-ogretim-elemani-alim-ilani"
    },
    "noKPSS": false,
@@ -3805,10 +3805,10 @@ window.feed={
    "title": "2 SÖZLEŞMELİ DESTEK PERSONELİ ALACAK",
    "start": "2026-12-10",
    "end": "2026-12-28",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=UKEkbRD2J1QF%2foYLEUeBH%2fkiTtFNLcWjglnsLfWmFH1MeVY0AqGhCLZ54FJ2q6PcizEZsbhQeH3EsXxLQ0IQOPStNznYfhgr1%2b9pgC7aunrFCu3JX87tegn7PUgbs5ZV",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=NCOny4QFpX8rucV5NHFuIYghKtP4KU1M%2bpZV3iOps15MuSjxau6Pt6w1PbQjJGHjTGVP6eZmSY7hMHktqU9eEoAPI4qjmaBzTxehTbGDwafwzIlJgmx%2bb2UtAcS0z5Ua",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/380.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=UKEkbRD2J1QF%2foYLEUeBH%2fkiTtFNLcWjglnsLfWmFH1MeVY0AqGhCLZ54FJ2q6PcizEZsbhQeH3EsXxLQ0IQOPStNznYfhgr1%2b9pgC7aunrFCu3JX87tegn7PUgbs5ZV",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=NCOny4QFpX8rucV5NHFuIYghKtP4KU1M%2bpZV3iOps15MuSjxau6Pt6w1PbQjJGHjTGVP6eZmSY7hMHktqU9eEoAPI4qjmaBzTxehTbGDwafwzIlJgmx%2bb2UtAcS0z5Ua",
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=821e19f7-68cb-4a86-ab43-808a1aa7ee69",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2320896/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bursa-teknik-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
     "Memurlar.net": "https://www.memurlar.net/ilan/87201/bursa-teknik-universitesi-2-sozlesmeli-personel-alacak.html"
@@ -3862,10 +3862,10 @@ window.feed={
    "title": "10 SÖZLEŞMELİ PERSONEL ALACAK",
    "start": "2026-12-09",
    "end": "2026-12-23",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=czZX6RMORDGnZ6rI%2bmxp%2frB8Gs%2f6%2fMjZ%2b9aNszwQeYA5z6xkFaxWSFsObkkD25k3joJpWxCYF%2fItAs9cYwCepgP0dAKQrswSFkxx%2fYZu0PnYy0MZ3cucEttj%2bgzKrC8g",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=9BC1JFwcjVH6dc9mJJBvDAMmoyHOd6dTN37kLh8X6oMDLrX26VbpkJSYIaQJ2%2bPSBXYEahrkf%2bW2amMNUBoSMXGzIst2So12uD00QEDXVAMr%2btw7irKjxbU36UBB4PIE",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/377.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=czZX6RMORDGnZ6rI%2bmxp%2frB8Gs%2f6%2fMjZ%2b9aNszwQeYA5z6xkFaxWSFsObkkD25k3joJpWxCYF%2fItAs9cYwCepgP0dAKQrswSFkxx%2fYZu0PnYy0MZ3cucEttj%2bgzKrC8g",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=9BC1JFwcjVH6dc9mJJBvDAMmoyHOd6dTN37kLh8X6oMDLrX26VbpkJSYIaQJ2%2bPSBXYEahrkf%2bW2amMNUBoSMXGzIst2So12uD00QEDXVAMr%2btw7irKjxbU36UBB4PIE",
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=1ddda58f-e0b0-4fd3-b59c-9c988e0b7fe5",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2319341/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-munzur-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
     "Memurlar.net": "https://www.memurlar.net/ilan/87200/munzur-universitesi-10-sozlesmeli-personel-alacak.html"
@@ -4010,10 +4010,10 @@ window.feed={
    "title": "4 ÖĞRETİM ELEMANI ALACAK",
    "start": "2026-12-09",
    "end": "2026-12-23",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=28YJQFShq6RR0ADVht%2fPqs7id7kYsG4k1bUfV%2bd1o3qlyaD06qvFD0X1Zsfu4jXlzMrD3UxT3C9XB14lokE%2bo%2bUqLPo1XSo6rAJRrariZ4aCAsDykoLhVEyWSgZYs8e%2f",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=3iMM%2fHDEHePsGLGHVbugn%2f%2bKX%2b1no6lfwIW1snROrBrjOld%2bTQqXDJRoQkBbJWFHv5Dw4W7Ki1s8iIpwD%2f5NjHYOs%2fmtOfUWAfZwcWVm5Aqp9mKUbw7e87lttgEt8rIF",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/475.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=28YJQFShq6RR0ADVht%2fPqs7id7kYsG4k1bUfV%2bd1o3qlyaD06qvFD0X1Zsfu4jXlzMrD3UxT3C9XB14lokE%2bo%2bUqLPo1XSo6rAJRrariZ4aCAsDykoLhVEyWSgZYs8e%2f",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=3iMM%2fHDEHePsGLGHVbugn%2f%2bKX%2b1no6lfwIW1snROrBrjOld%2bTQqXDJRoQkBbJWFHv5Dw4W7Ki1s8iIpwD%2f5NjHYOs%2fmtOfUWAfZwcWVm5Aqp9mKUbw7e87lttgEt8rIF",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2319318/kamu-akademik-personel-akademik-personel-alimlari-inonu-universitesi-rektorlugu-ogretim-elemani-alim-ilani"
    },
    "noKPSS": false,
@@ -4028,10 +4028,10 @@ window.feed={
    "title": "23 ÖĞRETİM ÜYESİ ALACAK",
    "start": "2026-12-09",
    "end": "2026-12-23",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=LtUAUkmRb85dz8RdyPI1hBU39M9zoB6d%2fhGTH7luqpxEMc%2bNpc%2fqvB7tgMzumyjQ3PvzJymY6okDKseVvk0DxBs8JKo2zIbuol%2bN0BWEmhUBh7BMQ%2b%2fq61DYoR%2bH5rbh",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=50mSuJDBaTy1REhku0QyCQzQBBa9KrB8Mat2Bk6KuSsybPn0TgicQ%2fJ9QxYFBIkcabVqknFqTKeLcyVGNosPqNibt2%2fSTDlaAx1XvKj7QXGlCwrnLgKBP%2bzfqKgYwuRk",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/475.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=LtUAUkmRb85dz8RdyPI1hBU39M9zoB6d%2fhGTH7luqpxEMc%2bNpc%2fqvB7tgMzumyjQ3PvzJymY6okDKseVvk0DxBs8JKo2zIbuol%2bN0BWEmhUBh7BMQ%2b%2fq61DYoR%2bH5rbh",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=50mSuJDBaTy1REhku0QyCQzQBBa9KrB8Mat2Bk6KuSsybPn0TgicQ%2fJ9QxYFBIkcabVqknFqTKeLcyVGNosPqNibt2%2fSTDlaAx1XvKj7QXGlCwrnLgKBP%2bzfqKgYwuRk",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2319316/kamu-akademik-personel-akademik-personel-alimlari-inonu-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
     "Memurlar.net": "https://www.memurlar.net/ilan/87199/inonu-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html"
    },
@@ -4051,10 +4051,10 @@ window.feed={
    "title": "KARA KUVVETLERİ KOMUTANLIĞI 2026 YILI (2026/5 DÖNEM) UZMAN ERBAŞ TEMİNİ",
    "start": "2026-12-09",
    "end": "2026-12-29",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=%2fH3moJkJNX9UvmEBUG7emXO47ejGl4RygnxLbW8E8YSp9tk6UOs4ajlanUj%2fTpAuZQnYb5bIIref983ev1UC8vKBqQh0LtBNBIbPLIcXKfA4amHia3ifWb%2b7%2fGKzgs5d",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=R3br2ZAHJ9z%2b8p22Ezv5%2fTk4LIkdxvbHlUlXAutwyZVYIO4%2f%2fEG8aeiKYhVk3sxb2nTQ%2fc9abJEXQdCInh1srHSaMmIcHGgzPvlojMeViMICDspf0erKYTxwFkKwfTVr",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/808.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=%2fH3moJkJNX9UvmEBUG7emXO47ejGl4RygnxLbW8E8YSp9tk6UOs4ajlanUj%2fTpAuZQnYb5bIIref983ev1UC8vKBqQh0LtBNBIbPLIcXKfA4amHia3ifWb%2b7%2fGKzgs5d",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=R3br2ZAHJ9z%2b8p22Ezv5%2fTk4LIkdxvbHlUlXAutwyZVYIO4%2f%2fEG8aeiKYhVk3sxb2nTQ%2fc9abJEXQdCInh1srHSaMmIcHGgzPvlojMeViMICDspf0erKYTxwFkKwfTVr",
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=fd2c023e-494f-4d6f-a5f5-d1248ec0f650",
     "MSB": "https://personeltemin.msb.gov.tr/AnaSayfa/DuyuruDetay/?id=6793313b-94eb-4b92-beb7-690cc4137f61"
    },
@@ -4070,10 +4070,10 @@ window.feed={
    "title": "KARA KUVVETLERİ KOMUTANLIĞI 2026 YILI (2026/3 DÖNEM) SÖZLEŞMELİ ER TEMİNİ",
    "start": "2026-12-09",
    "end": "2026-12-29",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=RL8TKlMQAdfX3mSHOHkyZv3eaQhy%2fyu4wImXvyoLSQa%2fuIyniQGJxHULsGgFa%2fO81EIKFO8fXbWgoVp631JeLRJ34vVD0gupp%2bpA4JYe6PXR9bFTYJ9msS8lFsKGhOhQ",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=nWO3SwxIk92kHnIhVCDuout6gyBz5xbT5LqvsQ9ML46C8V0s6pBU%2bDf2QJ62BHtOWP9EqilJn0mifBpU9UmBeD9dwlNHzb89xVNwa209%2f%2fijj%2bmA%2fBOQy43Ai%2fyYfEQx",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/808.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=RL8TKlMQAdfX3mSHOHkyZv3eaQhy%2fyu4wImXvyoLSQa%2fuIyniQGJxHULsGgFa%2fO81EIKFO8fXbWgoVp631JeLRJ34vVD0gupp%2bpA4JYe6PXR9bFTYJ9msS8lFsKGhOhQ",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=nWO3SwxIk92kHnIhVCDuout6gyBz5xbT5LqvsQ9ML46C8V0s6pBU%2bDf2QJ62BHtOWP9EqilJn0mifBpU9UmBeD9dwlNHzb89xVNwa209%2f%2fijj%2bmA%2fBOQy43Ai%2fyYfEQx",
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=92135805-df9f-4c53-b2c8-4ef7f03e7595",
     "MSB": "https://personeltemin.msb.gov.tr/AnaSayfa/DuyuruDetay/?id=1847e026-a92e-4416-b30b-ef1e8e20a6ba"
    },
@@ -4089,10 +4089,10 @@ window.feed={
    "title": "20 ÖĞRETİM ÜYESİ ALACAK",
    "start": "2026-12-09",
    "end": "2026-12-23",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=iKtN9DpFNfpghUPdz0pAsbXnJLPD1VK3umYS%2b4E8STOpYjMXyX2wk3%2b3ITR5vX%2f3uwpqT%2bIKFyOowwkNLM%2bUqAnAGjP%2f1qsP6QWUAkFVYIhZ0ClsWAOYsAqEwzpYO7Ky",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=z9rIXt9ru3CHiIFIXLC4qv1NPIqTTWvHrXGwvkr1x1vEW8vlFww584%2b%2fRuCztNpSNeYwPa5pOLA2jBTnPg0XUq58E6o1e720010EllnjxcBeYEDbGHDLC935jlXKXBwT",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/398.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=iKtN9DpFNfpghUPdz0pAsbXnJLPD1VK3umYS%2b4E8STOpYjMXyX2wk3%2b3ITR5vX%2f3uwpqT%2bIKFyOowwkNLM%2bUqAnAGjP%2f1qsP6QWUAkFVYIhZ0ClsWAOYsAqEwzpYO7Ky",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=z9rIXt9ru3CHiIFIXLC4qv1NPIqTTWvHrXGwvkr1x1vEW8vlFww584%2b%2fRuCztNpSNeYwPa5pOLA2jBTnPg0XUq58E6o1e720010EllnjxcBeYEDbGHDLC935jlXKXBwT",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2319323/kamu-akademik-personel-akademik-personel-alimlari-ankara haci bayram veli universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
     "Memurlar.net": "https://www.memurlar.net/ilan/87197/ankara-haci-bayram-veli-universitesi-ogretim-uyesi-alim-ilani.html"
    },
@@ -4112,10 +4112,10 @@ window.feed={
    "title": "2 (İKİ) ADET SÖZLEŞMELİ PERSONEL ALACAK",
    "start": "2026-12-08",
    "end": "2026-12-22",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ylSWpEnCMObKknc2JTO6Cp60Dt51DSLgIx3rPBaR%2fPRNTs8mtixTWIQrtIP%2bBVRgSIaMHlZdas9ESaMH4pmorbc9U0c3LIl5WPGHHyepmB5IQYj20VutGJDl3hVLfC6C",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=tlF05FNeQp3hHnY%2fH5rAJXM1IR0ul5NdB1XbDmln7i3P7IDOQoocLu2pN4%2bo%2bIvY8mIqAxIodCWATb9ZifSDqwJrypzDfZQp5vkzK%2brK3XgHzh87wFZkhbNicLGt1J38",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/401.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ylSWpEnCMObKknc2JTO6Cp60Dt51DSLgIx3rPBaR%2fPRNTs8mtixTWIQrtIP%2bBVRgSIaMHlZdas9ESaMH4pmorbc9U0c3LIl5WPGHHyepmB5IQYj20VutGJDl3hVLfC6C",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=tlF05FNeQp3hHnY%2fH5rAJXM1IR0ul5NdB1XbDmln7i3P7IDOQoocLu2pN4%2bo%2bIvY8mIqAxIodCWATb9ZifSDqwJrypzDfZQp5vkzK%2brK3XgHzh87wFZkhbNicLGt1J38",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2317757/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-sivas-bilim-ve-teknoloji-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
     "Memurlar.net": "https://www.memurlar.net/ilan/87194/sivas-bilim-ve-teknoloji-universitesi-2-sozlesmeli-personel-alacak.html"
    },
@@ -4135,10 +4135,10 @@ window.feed={
    "title": "23 SÖZLEŞMELİ PERSONEL ALACAK",
    "start": "2026-12-08",
    "end": "2026-12-22",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=X1yeULDFnzGJaIBhcsFikUFZsKSZIhdcmyOGtH5fV1lErvpq0gMadA39S1UwyrHNYMkiCyG%2fC9hDrWfzptsbu%2fnmXGptzU6FSeDTtxUrsqRbQjL%2bifKT%2bSoAfn4fevL%2b",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=MtHSU60RfKwjaaQS7z2Wziet%2f2vFDGRIL4hcyGojeL1Km5E3iHnMOrAnMw8h0%2fMSKBcZOm%2b%2fKNsQhgTWJdTbwjJrexBm0eQ86xDgY91IHWZY7WhjPg7NbMGqw8n%2fDwTO",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/388.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=X1yeULDFnzGJaIBhcsFikUFZsKSZIhdcmyOGtH5fV1lErvpq0gMadA39S1UwyrHNYMkiCyG%2fC9hDrWfzptsbu%2fnmXGptzU6FSeDTtxUrsqRbQjL%2bifKT%2bSoAfn4fevL%2b",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=MtHSU60RfKwjaaQS7z2Wziet%2f2vFDGRIL4hcyGojeL1Km5E3iHnMOrAnMw8h0%2fMSKBcZOm%2b%2fKNsQhgTWJdTbwjJrexBm0eQ86xDgY91IHWZY7WhjPg7NbMGqw8n%2fDwTO",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2317721/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-alanya alaaddin keykubat universitesi rektorlugunden-sozlesmeli-personel-alim-ilani",
     "Memurlar.net": "https://www.memurlar.net/ilan/87189/alanya-alaaddin-keykubat-universitesi-23-sozlesmeli-personel-alacak.html"
    },
@@ -4158,10 +4158,10 @@ window.feed={
    "title": "1 ZABITA MEMURU ALACAK",
    "start": "2027-01-18",
    "end": "2027-01-20",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=weUW85MBEHqWxkg9U41ddKhJwLvgqUDWOSGEyGU9zeOeRghYplvlJULNTVE3g9LbRnhMQ1f32DcaRdRDFx0TFexxS3M5vSA%2fYSSb8gOpgJjmAcDVNL3fyOldajCB0jdd",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=WV0U%2boIRMB5r73kzpTdu9T2OSaQzfuHzV0rXN%2fcj66kcnC6p359RwFHV4yYQvC%2bDvwPcmsHmXb9CCvLvkP9ozLhIrlmnxqLo6FE2FkbSBQnJ4tXwxy40kNPEA2fN93JW",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/BEL2.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=weUW85MBEHqWxkg9U41ddKhJwLvgqUDWOSGEyGU9zeOeRghYplvlJULNTVE3g9LbRnhMQ1f32DcaRdRDFx0TFexxS3M5vSA%2fYSSb8gOpgJjmAcDVNL3fyOldajCB0jdd",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=WV0U%2boIRMB5r73kzpTdu9T2OSaQzfuHzV0rXN%2fcj66kcnC6p359RwFHV4yYQvC%2bDvwPcmsHmXb9CCvLvkP9ozLhIrlmnxqLo6FE2FkbSBQnJ4tXwxy40kNPEA2fN93JW",
     "İŞKUR": "https://iskur.gov.tr/medya/05tidsqb/niğde-bozkoey-belediyesi-zabıta-memuru-alım-ilanı-20012027.pdf",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2320946/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-nigde ili bozkoy belediye baskanligindan-zabita-memuru-alim-ilani",
     "Memurlar.net": "https://www.memurlar.net/ilan/87196/bozkoy-belediyesi-1-zabita-memuru-alacak.html",
@@ -4185,10 +4185,10 @@ window.feed={
    "title": "6 SÖZLEŞMELİ RESTORATÖR ALACAK",
    "start": "2026-12-16",
    "end": "2026-12-30",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=PeMcssfELG%2b1%2f%2fpWbWxZ0fb%2ftwbukCUYs0BcGyDOD6x%2f4c7Xscp%2bsho973GxiWoeKsYIWkeQbkMRgdtzmIfBSh3ybVnofhWkLM%2bQwZa6%2f7G6ldIxw%2fyi6zmKZXInpXYf",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=prICBDCsR4QSX2FqHl7Owid7PZTxqBcn81ma0j5pmPjBNKLE%2bPNv3pgLH3j2pj2ZFUPUXjPxRehNqvMy8x0B%2bdgw9UD3lkS2AJ%2fznTLJF76qm8p9lVQgSFMxXmoHrHjj",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/90.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=PeMcssfELG%2b1%2f%2fpWbWxZ0fb%2ftwbukCUYs0BcGyDOD6x%2f4c7Xscp%2bsho973GxiWoeKsYIWkeQbkMRgdtzmIfBSh3ybVnofhWkLM%2bQwZa6%2f7G6ldIxw%2fyi6zmKZXInpXYf",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=prICBDCsR4QSX2FqHl7Owid7PZTxqBcn81ma0j5pmPjBNKLE%2bPNv3pgLH3j2pj2ZFUPUXjPxRehNqvMy8x0B%2bdgw9UD3lkS2AJ%2fznTLJF76qm8p9lVQgSFMxXmoHrHjj",
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=45383e1b-0989-4dd0-9af9-f32cec0b63b5",
     "İŞKUR": "https://iskur.gov.tr/medya/34kdpfqb/kueltuer-ve-turizm-bakanlığı-soezleşmeli-restoratoer-alım-ilanı-30122026.pdf",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2317758/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur ve turizm bakanligindan-sozlesmeli-restorator-alim-ilani",
@@ -4252,11 +4252,11 @@ window.feed={
    "title": "11 ÖĞRETİM ÜYESİ ALACAK",
    "start": "2026-12-08",
    "end": "2026-12-22",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=8Cw3pB4X3WOokCWpNIAZh%2f4znEPEb90Tk1rj235RGe48xBmQv4HNPnEuuiXFbVtA8hYer0JUNQc4cC1CXvsw%2bTcGz1I%2bDGWTWq7bQeb9MnsxZen%2b9mz6bZoT8ofW8GwF",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=7ZIRE8IYFNVNtoRXYHUvwl0S%2b1NSN48MO2WKEQAZHRXFzLiIGloZHzKtHE4E4%2bJuWddzV%2bRfIkYttDNI2swvHbjdVF78SJiKjj3POVXclFUuB02155QFJyG8BklU2RbL",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/380.png",
    "sources": {
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2317722/kamu-akademik-personel-akademik-personel-alimlari-bursa teknik universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=8Cw3pB4X3WOokCWpNIAZh%2f4znEPEb90Tk1rj235RGe48xBmQv4HNPnEuuiXFbVtA8hYer0JUNQc4cC1CXvsw%2bTcGz1I%2bDGWTWq7bQeb9MnsxZen%2b9mz6bZoT8ofW8GwF"
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=7ZIRE8IYFNVNtoRXYHUvwl0S%2b1NSN48MO2WKEQAZHRXFzLiIGloZHzKtHE4E4%2bJuWddzV%2bRfIkYttDNI2swvHbjdVF78SJiKjj3POVXclFUuB02155QFJyG8BklU2RbL"
    },
    "noKPSS": false,
    "count": 11,
@@ -4275,10 +4275,10 @@ window.feed={
    "title": "3 ALACAK",
    "start": "2026-12-08",
    "end": "2026-12-22",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=NLVjL5YW08mp2jluFkdHZ2xECfqpUpoKPhYvuVCzUnGeY8zwZ7vToMy3wMHEOAQzVNDMd8yiLZlplwBvIlfQ29lOzZ6BzYQbXTltXVIAyn6Tbr1EqsOcUxxwHndtmMNE",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=EaseS3I2W4EBd2VsYonSbiN28BhKXsMf2PR56g9XglTzilb8SpuxVFM%2boC%2b%2bqJVzUz6BKwkPpQIkDTwrevHHQqoQKfk%2fne3fR5ZXR6zavj9TrlB5RyWutbHOmyVzmsaV",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/380.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=NLVjL5YW08mp2jluFkdHZ2xECfqpUpoKPhYvuVCzUnGeY8zwZ7vToMy3wMHEOAQzVNDMd8yiLZlplwBvIlfQ29lOzZ6BzYQbXTltXVIAyn6Tbr1EqsOcUxxwHndtmMNE"
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=EaseS3I2W4EBd2VsYonSbiN28BhKXsMf2PR56g9XglTzilb8SpuxVFM%2boC%2b%2bqJVzUz6BKwkPpQIkDTwrevHHQqoQKfk%2fne3fR5ZXR6zavj9TrlB5RyWutbHOmyVzmsaV"
    },
    "noKPSS": false,
    "count": 3,
@@ -4292,13 +4292,13 @@ window.feed={
    "title": "3 MÜFETTİŞ YARDIMCISI ALACAK",
    "start": "2026-12-08",
    "end": "2027-01-08",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=izClueiu29CsCi5xbrT%2by6LsLYdK2KtCFnUxwKKt9bW4zlaPzhDzuzyaj9mJdTmA%2b%2fwDb1o2TKrfUbbORHvgBfeaOhhfIXL91XvskzApu0UZX2G2lSfxaWGRfGqTULyf",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=KMavgg1a%2fgggdXxQKkao1WdnNa1jjTmoMj47wE0zBcdSu1Ktuzdzm7Ehd8EokJwIar8b8usix8aXY6GAtWWvsR9Un5vBpSpXngv9h2XPQpETDVdcFxbSy6oSbXLX1eUn",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/113200.png",
    "sources": {
     "Memurlar.net": "https://www.memurlar.net/ilan/87193/tcdd-isletmesi-genel-mudurlugu-3-mufettis-yardimcisi-alacak.html",
     "İŞKUR": "https://iskur.gov.tr/medya/5bnj0oqi/tcdd-işletmesi-genel-mueduerlueğue-muefettiş-yardımcılığı-sınav-ilanı-08012027.pdf",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2318538/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mufettis-yardimciligi-giris-sinavi-duyurusu",
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=izClueiu29CsCi5xbrT%2by6LsLYdK2KtCFnUxwKKt9bW4zlaPzhDzuzyaj9mJdTmA%2b%2fwDb1o2TKrfUbbORHvgBfeaOhhfIXL91XvskzApu0UZX2G2lSfxaWGRfGqTULyf",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=KMavgg1a%2fgggdXxQKkao1WdnNa1jjTmoMj47wE0zBcdSu1Ktuzdzm7Ehd8EokJwIar8b8usix8aXY6GAtWWvsR9Un5vBpSpXngv9h2XPQpETDVdcFxbSy6oSbXLX1eUn",
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=1db8aa27-5562-4aba-9392-d02382e84c8f"
    },
    "noKPSS": false,
@@ -4320,10 +4320,10 @@ window.feed={
    "title": "24 TARIM VE ORMAN UZMAN YARDIMCISI ALACAK",
    "start": "2026-12-14",
    "end": "2026-12-31",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Ehf%2bb16hxhqPTwKZrslyN3Dmn0grTHgZAuUgnMgGLaM7LyYR%2bV%2fxCOCtfyq7TeG2JqgckRQ%2bs9HTKRs2Gf9VeZbCrvBJgrNZlKOozF7jC6T8Sjn91Arc1qeReQn9ITSx",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=0%2bF5w%2fN5eSFC6fKXlHlGCbhyy%2fCSKnFXvhwwjZ92q7uFyY5PZPDTlQtTabdCScl1Myl9zIjkqkhO8gJjqKR1BHbLkpel3zMIgoG5vBRxqaGIA1bekKQeravPA7NeTaF5",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/32.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Ehf%2bb16hxhqPTwKZrslyN3Dmn0grTHgZAuUgnMgGLaM7LyYR%2bV%2fxCOCtfyq7TeG2JqgckRQ%2bs9HTKRs2Gf9VeZbCrvBJgrNZlKOozF7jC6T8Sjn91Arc1qeReQn9ITSx",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=0%2bF5w%2fN5eSFC6fKXlHlGCbhyy%2fCSKnFXvhwwjZ92q7uFyY5PZPDTlQtTabdCScl1Myl9zIjkqkhO8gJjqKR1BHbLkpel3zMIgoG5vBRxqaGIA1bekKQeravPA7NeTaF5",
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=0c36199b-a675-4ed5-b418-7df9decea6fa",
     "İŞKUR": "https://iskur.gov.tr/medya/s23lea3x/tarım-ve-orman-bakanlığı-tarım-ve-orman-uzman-yardımcılığı-sınav-ilanı-31122026.pdf",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2316149/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tarim ve orman bakanligindan-uzman-yardimcisi-alim-ilani",
@@ -4442,10 +4442,10 @@ window.feed={
    "title": "59 ADET SÖZLEŞMELİ PERSONEL ALACAK",
    "start": "2026-12-05",
    "end": "2026-12-22",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=uKe0W6Je4j0OXHdXJ99v%2bO0OJtHLUu9ZvDRW1jj8dxaBeo3gEjI2ePV%2fR68ksqtkNjH0oGSdxuNReZn%2bDBBuHVch1O3FifliSflZQCdbAk0MHRhW%2fVH8fnhET%2bD%2fgI%2fC",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=KFUlVnIC0HWoJDnBt%2fu%2bEA%2fJZ9CBeh0d2Y2rRAD2W56PD4g23l6nq7TIi7Zm0J51Scrc3Lixw1j7jxIcbOR4XTkQ8ZbyJ0a2QjI44VTOfWi0fv%2bML0zf21n2JIs5JrUP",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/397.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=uKe0W6Je4j0OXHdXJ99v%2bO0OJtHLUu9ZvDRW1jj8dxaBeo3gEjI2ePV%2fR68ksqtkNjH0oGSdxuNReZn%2bDBBuHVch1O3FifliSflZQCdbAk0MHRhW%2fVH8fnhET%2bD%2fgI%2fC",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=KFUlVnIC0HWoJDnBt%2fu%2bEA%2fJZ9CBeh0d2Y2rRAD2W56PD4g23l6nq7TIi7Zm0J51Scrc3Lixw1j7jxIcbOR4XTkQ8ZbyJ0a2QjI44VTOfWi0fv%2bML0zf21n2JIs5JrUP",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2316219/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-t-c-istanbul-universitesi-cerrahpasa-rektorlugu-sozlesmeli-personel-alim-ilani"
    },
    "noKPSS": false,
@@ -4460,13 +4460,13 @@ window.feed={
    "title": "2 SüREKLİ İŞÇİ ALACAK",
    "start": "2026-12-25",
    "end": "2027-01-11",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=vnnQS%2bwPBOm1N%2bd2T2bZQK40EyfsHCHwJuv6dVgfqM1pZISGd%2f2%2blcnCmZMaeVdb%2bvheGwC93AJddHGtH8LOTjTd1e%2bc4wQ4Ax4nqO8KPXoopbShLgCL39ivRt1J6nu4",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ToJ5oCE3ZaJnugdZC3AFOIiGWWmmPa9Q1on%2b%2b5izKZaY1p2iaNwdgN2YP6qD1AI8HPnaFbjZTXy5arVL7wgtu%2fRVWHO4gqrlWMr3OyyP1Sw6W7UD%2fuindsQ6k45ITcsv",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/A1006.png",
    "sources": {
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=7022fcd3-a485-44ee-ab68-bb56896925a1",
     "İŞKUR": "https://iskur.gov.tr/medya/s0zhpsfw/ankara-kalkınma-ajansı-personel-alım-ilanı-11012027.pdf",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2316148/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ankara-kalkinma-ajansi-personel-alim-ilani",
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=vnnQS%2bwPBOm1N%2bd2T2bZQK40EyfsHCHwJuv6dVgfqM1pZISGd%2f2%2blcnCmZMaeVdb%2bvheGwC93AJddHGtH8LOTjTd1e%2bc4wQ4Ax4nqO8KPXoopbShLgCL39ivRt1J6nu4"
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ToJ5oCE3ZaJnugdZC3AFOIiGWWmmPa9Q1on%2b%2b5izKZaY1p2iaNwdgN2YP6qD1AI8HPnaFbjZTXy5arVL7wgtu%2fRVWHO4gqrlWMr3OyyP1Sw6W7UD%2fuindsQ6k45ITcsv"
    },
    "noKPSS": false,
    "count": 2,
@@ -4516,30 +4516,92 @@ window.feed={
   },
   {
    "name": "KUZEY ANADOLU KALKINMA AJANSI",
-   "title": "4 ALACAK",
+   "title": "4 UZMAN PERSONEL ALACAK",
    "start": "2026-12-24",
    "end": "2027-01-14",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=6bhc7eI586IL2E0ajW%2bDdfPURArPVp6xsYs9cTo18Ivs5iguFdFxXJ%2ba13jeez6CmiSIo5sT3wkFsELXcqshEv09zPqDkDio057U093LzFBYVcWApXy75vHGTNqgOksf",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=9gSrKFg8lA%2bQpYTyODyI1Pt77AaVCsmQQgK9Ym1ijdwhNIDMB6%2f0EzLS2vZW%2bRZulI0l85XWwocKwNkAfMzkdYuSH6RXfs1ISDZDlEmmJ5DwtGwgSF3pNU%2f4t3gBTBGB",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/A1037.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=6bhc7eI586IL2E0ajW%2bDdfPURArPVp6xsYs9cTo18Ivs5iguFdFxXJ%2ba13jeez6CmiSIo5sT3wkFsELXcqshEv09zPqDkDio057U093LzFBYVcWApXy75vHGTNqgOksf"
+    "İŞKUR": "https://iskur.gov.tr/medya/wxucj2fs/kuzey-anadolu-kalkınma-ajansı-personel-alım-ilanı-14012027-kastamonu.pdf",
+    "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=4090b0da-b407-421a-945e-53d9400f3571",
+    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2314171/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kuzey-anadolu-kalkinma-ajansi-personel-alim-ilani",
+    "Memurlar.net": "https://www.memurlar.net/ilan/87159/kuzey-anadolu-kalkinma-ajansi-4-personel-alacak.html",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=9gSrKFg8lA%2bQpYTyODyI1Pt77AaVCsmQQgK9Ym1ijdwhNIDMB6%2f0EzLS2vZW%2bRZulI0l85XWwocKwNkAfMzkdYuSH6RXfs1ISDZDlEmmJ5DwtGwgSF3pNU%2f4t3gBTBGB",
+    "İŞKUR (ikinci belge)": "https://iskur.gov.tr/medya/aowff4xx/kuzka_ilan_metni.pdf"
    },
    "noKPSS": false,
    "count": 4,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": []
+   "cities": [
+    "Kastamonu"
+   ],
+   "education": [
+    "Lisans"
+   ],
+   "roles": [
+    "UZMAN"
+   ],
+   "scores": [],
+   "portals": [
+    "Kariyer Kapısı",
+    "e-Devlet"
+   ],
+   "vacancies": [
+    [
+     "UZMAN",
+     "KASTAMONU / MERKEZ",
+     2
+    ],
+    [
+     "UZMAN",
+     "KASTAMONU / MERKEZ",
+     1
+    ],
+    [
+     "UZMAN",
+     "KASTAMONU / MERKEZ",
+     1
+    ]
+   ],
+   "rules": [
+    [
+     "UZMAN",
+     [
+      "Lisans"
+     ],
+     []
+    ],
+    [
+     "UZMAN",
+     [
+      "Lisans"
+     ],
+     []
+    ],
+    [
+     "UZMAN",
+     [
+      "Lisans"
+     ],
+     []
+    ]
+   ],
+   "categories": [
+    "Kalkınma Ajansı"
+   ],
+   "memTitle": "Kuzey Anadolu Kalkınma Ajansı 4 Personel Alacak",
+   "formerKeys": [
+    "KUZEY ANADOLU KALKINMA AJANSI|4 ALACAK|2027-01-14"
+   ]
   },
   {
    "name": "ZEYTİNBURNU BELEDİYE BAŞKANLIĞI",
    "title": "30 ZABITA MEMURU ALACAK",
    "start": "2027-01-11",
    "end": "2027-01-13",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=6HlTimzbGSKcdMK9rCK6EubL6%2f3SQqgh4Q1Sc8JrL%2fvVope94iogvT7CI5NIVmbDRPLNoB7uZEsN3fSmWBTbyO6SKEc6nFaowwU3EZssTJnrDpzesnsdQf2LczchIOMK",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=O6QjlOR49nnN8djktjoAcwNPNgdb6vBKJuch%2fvFQr8mYGtRVloLYFY%2fobFS%2f%2fa%2bPC38brt33CZlmac9RRm9ewLweGaVTTyWWz2fobrT5mw2cH2IoHVDKd7q4H%2btYdbNV",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/BEL2.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=6HlTimzbGSKcdMK9rCK6EubL6%2f3SQqgh4Q1Sc8JrL%2fvVope94iogvT7CI5NIVmbDRPLNoB7uZEsN3fSmWBTbyO6SKEc6nFaowwU3EZssTJnrDpzesnsdQf2LczchIOMK",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=O6QjlOR49nnN8djktjoAcwNPNgdb6vBKJuch%2fvFQr8mYGtRVloLYFY%2fobFS%2f%2fa%2bPC38brt33CZlmac9RRm9ewLweGaVTTyWWz2fobrT5mw2cH2IoHVDKd7q4H%2btYdbNV",
     "İŞKUR": "https://iskur.gov.tr/medya/rypdmuls/istanbul-zeytinburnu-belediyesi-zabıta-memuru-alım-ilanı-13012026.pdf",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2319321/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-istanbul ili zeytinburnu belediye baskanligindan-zabita-memuru-alim-ilani",
     "Memurlar.net": "https://www.memurlar.net/ilan/87174/istanbul-zeytinburnu-belediyesi-30-zabita-memuru-alacak.html",
@@ -4563,10 +4625,10 @@ window.feed={
    "title": "1 SÖZLEŞMELİ PERSONEL ALACAK",
    "start": "2027-01-25",
    "end": "2027-01-27",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=tz05Ad6wVTCZ8YYScSJCgCRXZtroNyluWP6O0TRUlfS9J4horn%2bhMLSS9gHg1dqRQVsAb3i7FmkCpoSENKZzOwBrDdayMF%2b3SwNrKiC%2fNYyuCna9jOyw1DkPhG%2b5FeC2",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=IIsAVXPiDtaQyA0GdHikmCN%2bb39QyWuvqcTFpfQDl9S6EXuNZbpj2AatdlCn1qb7tAefYx%2fjQUDmMi2Lod7isxmYwo7M3Yu8MuwJX7qC5M4PzL41BLkOwamIljgvbFAX",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/BEL2.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=tz05Ad6wVTCZ8YYScSJCgCRXZtroNyluWP6O0TRUlfS9J4horn%2bhMLSS9gHg1dqRQVsAb3i7FmkCpoSENKZzOwBrDdayMF%2b3SwNrKiC%2fNYyuCna9jOyw1DkPhG%2b5FeC2",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=IIsAVXPiDtaQyA0GdHikmCN%2bb39QyWuvqcTFpfQDl9S6EXuNZbpj2AatdlCn1qb7tAefYx%2fjQUDmMi2Lod7isxmYwo7M3Yu8MuwJX7qC5M4PzL41BLkOwamIljgvbFAX",
     "İŞKUR": "https://iskur.gov.tr/medya/f0ojgd12/karabuek-safranbolu-belediyesi-soezleşmeli-personel-alım-ilanı-27012027.pdf",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2320918/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-karabuk ili safranbolu belediye baskanligindan-sozlesmeli-personel-alim-ilani",
     "Memurlar.net": "https://www.memurlar.net/ilan/87173/safranbolu-belediyesi-1-sozlesmeli-alacak.html",
@@ -4590,13 +4652,13 @@ window.feed={
    "title": "1 MEMUR ALACAK",
    "start": "2027-01-06",
    "end": "2027-01-08",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=PEo8lj%2fHYF6QBJTDCozRi4wFYPc9HsLbqIbNU7MfHP%2fUL8VZiWLCJTw8H0zLxTRVuLe0x3hh41pkFvP6P1ESaAyO0AdASexbweWM6D0aNMri4aF9BG0G41SeDIi9ZLeU",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=klvW%2fFqrjZ4%2f1ZiOSNBoJrGJRfMCP0RGp8G9KnW2nUN6WI3qG4xzj5SFWrxcIEsYBwIwJUFaMQZ0Qu26Z93GskqMVAvBfn69pUwFuP5oxyd6ByULjZtfzuhGwHDFXxhx",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/BEL2.png",
    "sources": {
     "İŞKUR": "https://iskur.gov.tr/medya/4iki3qfl/bolu-gerede-belediyesi-zabıta-memuru-alım-ilanı-08012027.pdf",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2316160/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gerede-belediye-baskanligi-zabita-memuru-alim-ilani",
     "Memurlar.net": "https://www.memurlar.net/ilan/87169/gerede-belediyesi-1-zabita-memuru-alacak.html",
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=PEo8lj%2fHYF6QBJTDCozRi4wFYPc9HsLbqIbNU7MfHP%2fUL8VZiWLCJTw8H0zLxTRVuLe0x3hh41pkFvP6P1ESaAyO0AdASexbweWM6D0aNMri4aF9BG0G41SeDIi9ZLeU",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=klvW%2fFqrjZ4%2f1ZiOSNBoJrGJRfMCP0RGp8G9KnW2nUN6WI3qG4xzj5SFWrxcIEsYBwIwJUFaMQZ0Qu26Z93GskqMVAvBfn69pUwFuP5oxyd6ByULjZtfzuhGwHDFXxhx",
     "Yerel Yönetimler": "https://yerelyonetimler.csb.gov.tr/bolu-ili-gerede-belediye-baskanligina-ilk-defa-atanmak-uzere-zabita-memuru-alim-ilani-duyuru-479458"
    },
    "noKPSS": false,
@@ -4617,14 +4679,14 @@ window.feed={
    "title": "11 SÖZLEŞMELİ ALAN UZMANI ALACAK",
    "start": "2026-12-02",
    "end": "2026-12-25",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=IyrIaBoldhcj7fTmvt%2bViecA3TObNwKufPEEgH7YAJ1EmsVRxZLavpmzDhsd6%2bX4RNUGcLZmWqt0IMB%2b4ZFrf%2bYSedaLLU8KIj7YyDoAyNczYg1JN6%2f7QIKZp6Saz9NB",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=SrDbhdSa6Ue7b7LCMWj6TWwDdzbsXxJwFllVBWl%2bAFpSntR%2bmECfgTxv8hevaphhSkJH2KpWoge1EWgfVv8J1cmVHDnYGXzIpNvLPRlXiEm1dHqSyvNCJPzVz9YoIN%2fH",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/251.png",
    "sources": {
     "Memurlar.net": "https://www.memurlar.net/ilan/87143/yurtdisi-turkler-ve-akraba-topluluklar-baskanligi-11-alan-uzmani-alacak.html",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2310991/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-yurtdisi turkler ve akraba topluluklar baskanligindan-alan-uzmani-alim-ilani",
     "İŞKUR": "https://iskur.gov.tr/medya/0dwh3rr0/yurtdışı-tuerkler-ve-akraba-topluluklar-başkanlığı-alan-uzmanı-alım-ilanı-25122026.pdf",
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=69b5a525-b69a-4bc9-ae9e-a92c05fc3e9c",
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=IyrIaBoldhcj7fTmvt%2bViecA3TObNwKufPEEgH7YAJ1EmsVRxZLavpmzDhsd6%2bX4RNUGcLZmWqt0IMB%2b4ZFrf%2bYSedaLLU8KIj7YyDoAyNczYg1JN6%2f7QIKZp6Saz9NB"
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=SrDbhdSa6Ue7b7LCMWj6TWwDdzbsXxJwFllVBWl%2bAFpSntR%2bmECfgTxv8hevaphhSkJH2KpWoge1EWgfVv8J1cmVHDnYGXzIpNvLPRlXiEm1dHqSyvNCJPzVz9YoIN%2fH"
    },
    "noKPSS": false,
    "count": 11,
@@ -4676,11 +4738,11 @@ window.feed={
    "title": "1 MEMUR ALACAK",
    "start": "2027-01-18",
    "end": "2027-01-20",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ABVFXuh%2fBC9lJm3rlf0E2TfxwdykNufZzU3NBvWK17MckEemREvToDiwWEzeaj0pEQsbh87bDE6RVD1MFcE6%2bm5dMh%2fFXPJ8GeZPt9JaJRvABIfkEQaKDuoJzygBX6pQ",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=em%2fo3moGkCko%2bW%2f%2bCQ07xqH2VC6%2fyGHSxhkm%2b2EHy7lH50ObxvArjSQ4g2yi3TSL81Ut8BiIE8YoMNYWKozxCqqcQJRQciTAO1ghze8SUB%2fh1mzQ7hejQOEgnOLQDKid",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/BEL2.png",
    "sources": {
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2315317/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ilk-defa-atanmak-uzere-memur-alim-ilani",
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=ABVFXuh%2fBC9lJm3rlf0E2TfxwdykNufZzU3NBvWK17MckEemREvToDiwWEzeaj0pEQsbh87bDE6RVD1MFcE6%2bm5dMh%2fFXPJ8GeZPt9JaJRvABIfkEQaKDuoJzygBX6pQ",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=em%2fo3moGkCko%2bW%2f%2bCQ07xqH2VC6%2fyGHSxhkm%2b2EHy7lH50ObxvArjSQ4g2yi3TSL81Ut8BiIE8YoMNYWKozxCqqcQJRQciTAO1ghze8SUB%2fh1mzQ7hejQOEgnOLQDKid",
     "İŞKUR": "https://iskur.gov.tr/medya/sysiss4e/kırşehir-mucur-belediyesi-memur-alım-ilanı-20012027.pdf",
     "Memurlar.net": "https://www.memurlar.net/ilan/87149/mucur-belediyesi-1-memur-alacak.html",
     "İlan.gov.tr (önceki yayın)": "https://www.ilan.gov.tr/ilan/2312483/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kirsehir ili mucur belediye baskanligindan-memur-alim-ilani"
@@ -4710,10 +4772,10 @@ window.feed={
    "title": "90 MEMUR ALACAK",
    "start": "2027-01-04",
    "end": "2027-01-08",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=JOpHbw0AKckfWHjoYI3vndIphX4%2bhSNoBYjk8NKOCp9LJPJKI%2bNnEyGaBofqfUmRjKDsa0rISyHClEKKUq1LdGEyC62w%2bAdxAjjSMoYJQJbNvAcwf2VklnAzatAyw5Un",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=qCoVZNEVf9GvdP4nJVIWXz6y7BJae0JetWnwb6%2bgp6DPNeFCBNJWxt%2fz28dhiAgShYyJr4lylvkvxCV5QwiTRVb9dX88zdavo6vixBpSpMRXTk%2bW0bW%2bMjkdMOABiMYZ",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/BEL2.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=JOpHbw0AKckfWHjoYI3vndIphX4%2bhSNoBYjk8NKOCp9LJPJKI%2bNnEyGaBofqfUmRjKDsa0rISyHClEKKUq1LdGEyC62w%2bAdxAjjSMoYJQJbNvAcwf2VklnAzatAyw5Un",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=qCoVZNEVf9GvdP4nJVIWXz6y7BJae0JetWnwb6%2bgp6DPNeFCBNJWxt%2fz28dhiAgShYyJr4lylvkvxCV5QwiTRVb9dX88zdavo6vixBpSpMRXTk%2bW0bW%2bMjkdMOABiMYZ",
     "Memurlar.net": "https://www.memurlar.net/ilan/87124/bursa-buyuksehir-belediyesi-90-memur-alacak.html"
    },
    "noKPSS": false,
@@ -4734,10 +4796,10 @@ window.feed={
    "title": "5 MÜFETTİŞ YARDIMCISI ALACAK",
    "start": "2026-12-21",
    "end": "2026-12-28",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Y4cLmGKfZNWAvAJJ6U4FUZCdYCoWj9gDlLAbfD4UDoSiozuklQzoVuWHpCQ1RUvWi9IzjEXEJfOB%2bBrWLs7ow68AsHXjAtTxOa5bGFSLPrvtDc3naipsbvGosj6v3u%2fP",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=pvhbOnseqw1edOF3aa047gKM4X3R5OjP2jDM132aCEcqSSbg0CR9r90ls7Y51G018YXWfXkeqGG%2bFa67KqQImQNWQjByNqys7uKzTs9N0xvG6U6G9Y6ZBUWdO8A%2fVMy9",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/BEL2.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Y4cLmGKfZNWAvAJJ6U4FUZCdYCoWj9gDlLAbfD4UDoSiozuklQzoVuWHpCQ1RUvWi9IzjEXEJfOB%2bBrWLs7ow68AsHXjAtTxOa5bGFSLPrvtDc3naipsbvGosj6v3u%2fP",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=pvhbOnseqw1edOF3aa047gKM4X3R5OjP2jDM132aCEcqSSbg0CR9r90ls7Y51G018YXWfXkeqGG%2bFa67KqQImQNWQjByNqys7uKzTs9N0xvG6U6G9Y6ZBUWdO8A%2fVMy9",
     "İŞKUR": "https://iskur.gov.tr/medya/gviluesy/istanbul-bueyuekşehir-belediyesi-iski-genel-mueduerlueğue-muefettiş-yardımcısı-sınav-ilanı-28122026.pdf",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2308661/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mufettis-yardimcisi-alim-ilani",
     "Memurlar.net": "https://www.memurlar.net/ilan/87125/istanbul-su-ve-kanalizasyon-idaresi-5-mufettis-yardimcisi-alacak.html"
@@ -4761,10 +4823,10 @@ window.feed={
    "title": "35 MÜFETTİŞ YARDIMCISI ALACAK",
    "start": "2026-12-21",
    "end": "2026-12-31",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=0SJdL%2fvbA2uqU%2bI0LBGduhrBmGedKkb2gTBJc%2bAZUo0nsDRCmU2VKjvCScEEiDqKsiozTD33OfIzLPJzu%2fvXjq03ECvv3CH4XdsE9G%2fiZdrweEzXxKoE02Q6lF00cIRt",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Ecta4rQg%2bB5paHLAGqjhnMFvnzY%2fWUJTDftdFPHJDq2mgr7qciFTcetzlk%2frxilKwzPlvGoXqPxObShwcl7JgZ1mFjd%2fYfZhhEIDkgWSKLuBHTh3LM7MqSRd9eS4JOH5",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/50.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=0SJdL%2fvbA2uqU%2bI0LBGduhrBmGedKkb2gTBJc%2bAZUo0nsDRCmU2VKjvCScEEiDqKsiozTD33OfIzLPJzu%2fvXjq03ECvv3CH4XdsE9G%2fiZdrweEzXxKoE02Q6lF00cIRt",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Ecta4rQg%2bB5paHLAGqjhnMFvnzY%2fWUJTDftdFPHJDq2mgr7qciFTcetzlk%2frxilKwzPlvGoXqPxObShwcl7JgZ1mFjd%2fYfZhhEIDkgWSKLuBHTh3LM7MqSRd9eS4JOH5",
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=6e7b7a06-3751-4f66-9b99-23fc9c452aa6",
     "İŞKUR": "https://iskur.gov.tr/medya/q05mpr4a/sağlık-bakanlığı-muefettiş-yardımcılığı-sınav-ilanı-31122026.pdf",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2307844/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-saglik-bakanligi-teftis-kurulu-baskanligi-mufettis-yardimciligi-giris-sinavi-ilani"
@@ -4821,10 +4883,10 @@ window.feed={
    "title": "1 SÖZLEŞMELİ PERSONEL ALACAK",
    "start": "2027-01-06",
    "end": "2027-01-08",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=CDwjDOcNNBTkjHJjXpA0s2qaKk7s28bTGCv35VTlKfZPBzxYANOM5QSf%2fTTQyIO8FMkDsQJUmRGwg4W%2fP9coUVsYDtUXllm3id%2fM%2b9P9G352EQzI5BPE878TVZD7iOFY",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=CUVhz2y0d6YCib5HbmHvKvmzibtfwZzrMRzb%2fC6n05FPYqx4I0yzcCAyUm3v%2b55ooYU2lTcYkewjxMq3E3ZVwI3Agd679itN%2fSwDUIA7RroCyLnWcsXoX3PNodGzdDdj",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/BEL2.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=CDwjDOcNNBTkjHJjXpA0s2qaKk7s28bTGCv35VTlKfZPBzxYANOM5QSf%2fTTQyIO8FMkDsQJUmRGwg4W%2fP9coUVsYDtUXllm3id%2fM%2b9P9G352EQzI5BPE878TVZD7iOFY",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=CUVhz2y0d6YCib5HbmHvKvmzibtfwZzrMRzb%2fC6n05FPYqx4I0yzcCAyUm3v%2b55ooYU2lTcYkewjxMq3E3ZVwI3Agd679itN%2fSwDUIA7RroCyLnWcsXoX3PNodGzdDdj",
     "İŞKUR": "https://iskur.gov.tr/medya/k5jmkixm/karaman-başyayla-belediyesi-soezleşmeli-personel-alım-ilanı-08012027.pdf",
     "Memurlar.net": "https://www.memurlar.net/ilan/87123/basyayla-belediyesi-1-sozlesmeli-personel-alacak.html",
     "Yerel Yönetimler": "https://yerelyonetimler.csb.gov.tr/karaman-ili-basyayla-belediye-baskanligina-ilk-defa-atanmak-uzere-sozlesmeli-personel-alim-ilani-duyuru-479360"
@@ -4847,10 +4909,10 @@ window.feed={
    "title": "40 DEVLET GELİR UZMAN YARDIMCISI ALACAK",
    "start": "2027-01-13",
    "end": "2027-01-20",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=gKVlzdRqq9NO0MxFMfbggEMKKkEc%2bOPa1I630ztXArhxFWNGEAjaEz9cu4Q5mjNyYH72EAVVYTiJMmtjghQA4T%2fwqaWyp4OUGD1dlf%2b6Odm9THnYHkuYJE%2b6wefC%2fKpa",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=8L2weihHzW9HsazAsWHpQDOEFnJ2r3vU9gEhkySOUL3x2OQb4aa837J%2bEi%2b0tumqTp7VJ4YU6NEPH6tJ8WBkZMfMw9bkKmGjq2MYiXkqBijLv74YJRgM11jAiWm3cWWa",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/240.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=gKVlzdRqq9NO0MxFMfbggEMKKkEc%2bOPa1I630ztXArhxFWNGEAjaEz9cu4Q5mjNyYH72EAVVYTiJMmtjghQA4T%2fwqaWyp4OUGD1dlf%2b6Odm9THnYHkuYJE%2b6wefC%2fKpa",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=8L2weihHzW9HsazAsWHpQDOEFnJ2r3vU9gEhkySOUL3x2OQb4aa837J%2bEi%2b0tumqTp7VJ4YU6NEPH6tJ8WBkZMfMw9bkKmGjq2MYiXkqBijLv74YJRgM11jAiWm3cWWa",
     "İŞKUR": "https://iskur.gov.tr/medya/23znc1qa/gelir-idaresi-başkanlığı-devlet-gelir-uzman-yadımcılığı-sınav-ilanı-20012027.pdf",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2308476/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gelir-idaresi-baskanligindan-devlet-gelir-uzman-yardimcisi-alim-ilani",
     "Memurlar.net": "https://www.memurlar.net/ilan/87127/gelir-idaresi-baskanligi-40-devlet-gelir-uzman-yardimcisi-alacak.html"
@@ -4873,14 +4935,14 @@ window.feed={
    "title": "1 ALACAK",
    "start": "2026-11-26",
    "end": "2026-12-25",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=dagTEZZow5BO0bWXWVa5xPeAS4VoaO36pJ7VlZA%2bQa1GyqOw0Pd5lI8RLELlTmf6usYZwXdHwooFzqgJrf%2fKVKkbOjYXlRqCi5eOKLga%2f4JKJb%2fInvJzSvMdthAaMiNg",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=%2fRVDayInNbE8xied5hs362UntN20D7uNCbHXQS7%2b%2bFL%2bNNJoFagBtGxboO5ezMk2RUJNZi08yOxxwXoRHFLRfc78DOeyzreBWVosnTdzrnWV4Y1q6MHgDKykOswBF%2f7G",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/10900.png",
    "sources": {
     "Memurlar.net": "https://www.memurlar.net/ilan/87086/turkiye-su-enstitusu-baskanligi-1-sozlesmeli-personel-alacak.html",
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=0e649e12-a1b8-4d2f-a855-540f983ac98e",
     "İŞKUR": "https://iskur.gov.tr/medya/nj5hnvh5/tuerkiye-su-enstituesue-başkanlığı-soezleşmeli-personel-alım-ilanı-26122026.pdf",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2304234/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-tarim-ve-orman-bakanligi-turkiye-su-enstitusu-baskanligi-sozlesmeli-personel-alim-ilani",
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=dagTEZZow5BO0bWXWVa5xPeAS4VoaO36pJ7VlZA%2bQa1GyqOw0Pd5lI8RLELlTmf6usYZwXdHwooFzqgJrf%2fKVKkbOjYXlRqCi5eOKLga%2f4JKJb%2fInvJzSvMdthAaMiNg"
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=%2fRVDayInNbE8xied5hs362UntN20D7uNCbHXQS7%2b%2bFL%2bNNJoFagBtGxboO5ezMk2RUJNZi08yOxxwXoRHFLRfc78DOeyzreBWVosnTdzrnWV4Y1q6MHgDKykOswBF%2f7G"
    },
    "noKPSS": false,
    "count": 1,
@@ -4944,10 +5006,10 @@ window.feed={
    "title": "20 UZMAN YARDIMCISI ALACAK",
    "start": "2026-12-09",
    "end": "2026-12-23",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=JuFQPWxTCdqd6nMkEo2vYsJ83lL5oHdMhIte%2byji7bH0j%2b6nyb5L2B2LfbT1YBTNhSC%2fFzHO9cs9OIvzDjd7cPzyhuvZDGiKeuIhbfWYDzQJwcbouLoQ0QHtNOKZR7c%2f",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=mwFSc1z9Qf%2bhSFOAzec9K%2b%2fZsuB0hMHmxAxAzV19RzVxxDdjjWwg11F8bJ7luYvdf50z%2bsxG8ajGka%2fnEVsYB3sMveAxT0%2buOjjjHF1ClsAPOEcGRCWafz%2bkZsAfylGd",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/90.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=JuFQPWxTCdqd6nMkEo2vYsJ83lL5oHdMhIte%2byji7bH0j%2b6nyb5L2B2LfbT1YBTNhSC%2fFzHO9cs9OIvzDjd7cPzyhuvZDGiKeuIhbfWYDzQJwcbouLoQ0QHtNOKZR7c%2f",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=mwFSc1z9Qf%2bhSFOAzec9K%2b%2fZsuB0hMHmxAxAzV19RzVxxDdjjWwg11F8bJ7luYvdf50z%2bsxG8ajGka%2fnEVsYB3sMveAxT0%2buOjjjHF1ClsAPOEcGRCWafz%2bkZsAfylGd",
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=6d916fc5-05d8-4480-b0ba-fde8bce2c571",
     "İŞKUR": "https://iskur.gov.tr/medya/u4mgbezk/kueltuer-ve-turizm-bakanlığı-kueltuer-ve-turizm-uzman-yardımcılığı-sınav-ilanı-23122026.pdf",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2301151/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kultur-ve-turizm-bakanligi-kultur-ve-turizm-uzman-yardimciligi-yarisma-sinav-ilani",
@@ -5103,10 +5165,10 @@ window.feed={
    "title": "1 SÖZLEŞMELİ PERSONEL ALACAK",
    "start": "2026-12-14",
    "end": "2026-12-25",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=XRwzQMMApwhsjWbnghQV7CbG%2fKdb3GH3NFJdCLwB4C4Q3sAV1OrABHVNkPdDwiZfMs5jT2RqXn9XhA4QNJ3sb%2fUbHnVY09ghurlcx3yUXGKYhQLSsdXGb5NNlvyBB9B%2b",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=eZpuWRmgsCvDR6KsQnzkJzIXx2SKQePCQA%2fUc9W0Snw9UUbnaFOItGgzIygyrYcxZP6sMQkx3NWZu2YuJpW5BpZGa99e0FRKdBONcXKuIXYOIxvdlDpTWLABEevrGMqE",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/BEL2.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=XRwzQMMApwhsjWbnghQV7CbG%2fKdb3GH3NFJdCLwB4C4Q3sAV1OrABHVNkPdDwiZfMs5jT2RqXn9XhA4QNJ3sb%2fUbHnVY09ghurlcx3yUXGKYhQLSsdXGb5NNlvyBB9B%2b",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=eZpuWRmgsCvDR6KsQnzkJzIXx2SKQePCQA%2fUc9W0Snw9UUbnaFOItGgzIygyrYcxZP6sMQkx3NWZu2YuJpW5BpZGa99e0FRKdBONcXKuIXYOIxvdlDpTWLABEevrGMqE",
     "İŞKUR": "https://iskur.gov.tr/medya/xlknxj40/bolu-mudurnu-belediyesi-soezleşmeli-personel-alım-ilanı-25122026.pdf",
     "Memurlar.net": "https://www.memurlar.net/ilan/87022/bolu-mudurnu-belediyesi-1-sozlesmeli-personel-alacak.html",
     "Yerel Yönetimler": "https://yerelyonetimler.csb.gov.tr/mudurnu-belediye-baskanligina-ilk-defa-atanmak-uzere-sozlesmeli-personel-alim-ilani-duyuru-479031"
@@ -5129,10 +5191,10 @@ window.feed={
    "title": "1 MEMUR ALACAK",
    "start": "2026-12-21",
    "end": "2026-12-25",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=fEVpbwVYfyHpB5xCB1ugCSDOUquWQnb0gDmD%2fkFc9YdHU2NYligc6BN2xNjlfxEm3Ly1mMIZBN2xjeH6No2OP%2boGJpUm7hJkHzhsvhG1CJS%2f%2baDPpHKmBaN9s%2ftGQaWy",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=QlPw7vbBQXBowY4tZeaA8CHh4M%2bKm0VwGr%2fzIfYQupFPk3TSE%2b54U%2bJBc1u1g7%2fWb2J7suA8hRmwWAgBDAZQUEZsnxtJUwuoK5LbjzS9ZgFsa2n2%2bLOrsygGQx1%2bxMZY",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/BEL2.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=fEVpbwVYfyHpB5xCB1ugCSDOUquWQnb0gDmD%2fkFc9YdHU2NYligc6BN2xNjlfxEm3Ly1mMIZBN2xjeH6No2OP%2boGJpUm7hJkHzhsvhG1CJS%2f%2baDPpHKmBaN9s%2ftGQaWy",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=QlPw7vbBQXBowY4tZeaA8CHh4M%2bKm0VwGr%2fzIfYQupFPk3TSE%2b54U%2bJBc1u1g7%2fWb2J7suA8hRmwWAgBDAZQUEZsnxtJUwuoK5LbjzS9ZgFsa2n2%2bLOrsygGQx1%2bxMZY",
     "İŞKUR": "https://iskur.gov.tr/medya/st5kxr5x/antalya-akseki-belediyesi-memur-alım-ilanı-25122026.pdf",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2283081/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-akseki-belediye-baskanligi-memur-alim-ilani",
     "Yerel Yönetimler": "https://yerelyonetimler.csb.gov.tr/antalya-ili-akseki-belediye-baskanligina-ilk-defa-atanmak-uzere-memur-alim-ilani-duyuru-478744"
@@ -5151,10 +5213,10 @@ window.feed={
    "title": "4 MEMUR ALACAK",
    "start": "2026-12-21",
    "end": "2027-01-05",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=HQ%2b%2bHxRuIcJ7aaWolWBcFxc0GEgJ%2fkmIARIAI8aXJDOzPWGchy3OBCSWlAS55YWjrmnU7l0IlHrh5YjGnGfpVsXUTQtGriEYJMT%2fcV3VXiComefLFvwIV9tO7VG5MriX",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=iYn9eLMaxpYbB7JbR%2bI4csexJg4n%2bFTyVoeXYgwoW4TU7luWUMwZV3IlrcXI9WfOF3dPynNQd9A1gnSS3jyYOZqJKS3CfqCXqFniZy%2bYFa5mtmGYk8WyWYOFHrpeZhDB",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/BEL2.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=HQ%2b%2bHxRuIcJ7aaWolWBcFxc0GEgJ%2fkmIARIAI8aXJDOzPWGchy3OBCSWlAS55YWjrmnU7l0IlHrh5YjGnGfpVsXUTQtGriEYJMT%2fcV3VXiComefLFvwIV9tO7VG5MriX",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=iYn9eLMaxpYbB7JbR%2bI4csexJg4n%2bFTyVoeXYgwoW4TU7luWUMwZV3IlrcXI9WfOF3dPynNQd9A1gnSS3jyYOZqJKS3CfqCXqFniZy%2bYFa5mtmGYk8WyWYOFHrpeZhDB",
     "İŞKUR": "https://iskur.gov.tr/medya/mldd3swk/antalya-guendoğmuş-belediyesi-memur-alım-ilanı-05012027.pdf",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2283105/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-gundogmus-belediye-baskanligi-memur-alim-ilani",
     "Yerel Yönetimler": "https://yerelyonetimler.csb.gov.tr/antalya-ili-gundogmus-belediye-baskanligina-ilk-defa-atanmak-uzere-memur-alim-ilani-duyuru-478729"
@@ -5173,10 +5235,10 @@ window.feed={
    "title": "4 ZABITA MEMURU ALACAK",
    "start": "2026-12-21",
    "end": "2026-12-23",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=nnKsw8GeXsHFs8walpJ%2bcQCVY%2bI2zGyt%2bZYViguCkqGp%2fukOPJQEBdTGACleTpPJaHr4iQaD%2bNvIRv1djjmB7xUKEysRCFD2TYuaEYUsR4LyY19Rb1xkjATNWZCfCmMY",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=MRa9pxvRN74i6ULVtFkrYwyBM2oZqjgT2hAfFs%2bPZtjN%2fTIQzcmdyCPcXKPHZqzHVpAZmI4SCoK7TJPJFlnajm2QSpb6Mhc60XG%2f6fHsSVxZX%2bpsbTSWx50Ah3VEkGcS",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/BEL2.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=nnKsw8GeXsHFs8walpJ%2bcQCVY%2bI2zGyt%2bZYViguCkqGp%2fukOPJQEBdTGACleTpPJaHr4iQaD%2bNvIRv1djjmB7xUKEysRCFD2TYuaEYUsR4LyY19Rb1xkjATNWZCfCmMY",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=MRa9pxvRN74i6ULVtFkrYwyBM2oZqjgT2hAfFs%2bPZtjN%2fTIQzcmdyCPcXKPHZqzHVpAZmI4SCoK7TJPJFlnajm2QSpb6Mhc60XG%2f6fHsSVxZX%2bpsbTSWx50Ah3VEkGcS",
     "İŞKUR": "https://iskur.gov.tr/medya/o02d3fjp/muğla-ula-belediyesi-zabıta-memuru-alım-ilanı-23122026.pdf",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2283208/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-ula-belediye-baskanligi-zabita-memuru-alim-ilani",
     "Memurlar.net": "https://www.memurlar.net/ilan/86898/ula-belediyesi-4-zabita-memuru-alacak.html",
@@ -5522,86 +5584,6 @@ window.feed={
     "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=e90603ef-c6ca-40df-b139-392a9868c134"
    },
    "count": 0
-  },
-  {
-   "name": "KUZEY ANADOLU KALKINMA AJANSI",
-   "title": "KUZEY ANADOLU KALKINMA AJANSI - 4 UZMAN PERSONEL ALIMI",
-   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=4090b0da-b407-421a-945e-53d9400f3571",
-   "start": "2026-12-24",
-   "end": "2027-01-14",
-   "logo": "",
-   "rss": [
-    "KUZEY ANADOLU KALKINMA AJANSI - KUZEY ANADOLU KALKINMA AJANSI - 4 UZMAN PERSONEL ALIMI",
-    "Thu, 24 Dec 2026 00:01:00 +0300",
-    "KUZEY ANADOLU KALKINMA AJANSI - KUZEY ANADOLU KALKINMA AJANSI - 4 UZMAN PERSONEL ALIMI"
-   ],
-   "checked": "2026-12-22",
-   "portals": [
-    "Kariyer Kapısı",
-    "e-Devlet"
-   ],
-   "vacancies": [
-    [
-     "UZMAN",
-     "KASTAMONU / MERKEZ",
-     2
-    ],
-    [
-     "UZMAN",
-     "KASTAMONU / MERKEZ",
-     1
-    ],
-    [
-     "UZMAN",
-     "KASTAMONU / MERKEZ",
-     1
-    ]
-   ],
-   "noKPSS": false,
-   "rules": [
-    [
-     "UZMAN",
-     [
-      "Lisans"
-     ],
-     []
-    ],
-    [
-     "UZMAN",
-     [
-      "Lisans"
-     ],
-     []
-    ],
-    [
-     "UZMAN",
-     [
-      "Lisans"
-     ],
-     []
-    ]
-   ],
-   "roles": [
-    "UZMAN"
-   ],
-   "cities": [
-    "Kastamonu"
-   ],
-   "education": [
-    "Lisans"
-   ],
-   "scores": [],
-   "sources": {
-    "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=4090b0da-b407-421a-945e-53d9400f3571",
-    "İŞKUR": "https://iskur.gov.tr/medya/wxucj2fs/kuzey-anadolu-kalkınma-ajansı-personel-alım-ilanı-14012027-kastamonu.pdf",
-    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2314171/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-kuzey-anadolu-kalkinma-ajansi-personel-alim-ilani",
-    "Memurlar.net": "https://www.memurlar.net/ilan/87159/kuzey-anadolu-kalkinma-ajansi-4-personel-alacak.html"
-   },
-   "count": 4,
-   "categories": [
-    "Kalkınma Ajansı"
-   ],
-   "memTitle": "Kuzey Anadolu Kalkınma Ajansı 4 Personel Alacak"
   },
   {
    "name": "SERMAYE PİYASASI KURULU BAŞKANLIĞI",
@@ -9136,35 +9118,6 @@ window.feed={
    ]
   },
   {
-   "name": "Kuzey Anadolu Kalkınma Ajansı",
-   "title": "Uzman Personel (İşçi Alımı)",
-   "url": "https://iskur.gov.tr/medya/aowff4xx/kuzka_ilan_metni.pdf",
-   "start": "",
-   "end": "2027-01-14",
-   "logo": "",
-   "cities": [
-    "Kastamonu"
-   ],
-   "kind": "İşçi",
-   "sources": {
-    "İŞKUR": "https://iskur.gov.tr/medya/aowff4xx/kuzka_ilan_metni.pdf"
-   },
-   "noKPSS": false,
-   "count": 4,
-   "education": [],
-   "roles": [
-    "Uzman Personel"
-   ],
-   "scores": [],
-   "vacancies": [
-    [
-     "Uzman Personel",
-     "Kastamonu",
-     4
-    ]
-   ]
-  },
-  {
    "name": "Akkışla Sosyal Yardımlaşma ve Dayanışma Vakfı Kurum Dışı Kamu İşçi Alımı",
    "title": "Temizlik Görevlisi (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/odkbdrp3/akkışla-sosyal-yardımlaşma-ve-dayanışma-vakfı-kurum-dışı-kamu-işçi-alımı-ilan-formu.pdf",
@@ -10588,6 +10541,7 @@ window.feed={
    "end": "2027-01-04",
    "logo": "",
    "sources": {
+    "Memurlar.net": "https://www.memurlar.net/ilan/87313/yasar-universitesi-ogretim-elemani-alim-i-lani.html",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2332300/kamu-akademik-personel-akademik-personel-alimlari-yasar universitesi rektorlugu-ogretim-gorevlisi-alim-ilani"
    },
    "noKPSS": false,
@@ -10597,13 +10551,21 @@ window.feed={
    "roles": [],
    "scores": [],
    "dateSources": {
+    "Memurlar.net": [
+     "2027-01-06"
+    ],
     "İlan.gov.tr": [
      "2027-01-04"
     ]
    },
    "portals": [
     "e-Devlet"
-   ]
+   ],
+   "published": "2026-12-22",
+   "categories": [
+    "Akademik İlanlar (Vakıf)"
+   ],
+   "memTitle": "Yaşar Üniversitesi Öğretim Elemanı Alım İlanı"
   },
   {
    "name": "İSTANBUL MEDİPOL ÜNİVERSİTESİ REKTÖRLÜĞÜ",
@@ -10867,6 +10829,8 @@ window.feed={
    "end": "2026-12-31",
    "logo": "",
    "sources": {
+    "Memurlar.net": "https://www.memurlar.net/ilan/87274/beykoz-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
+    "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-7.pdf",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2329035/kamu-akademik-personel-akademik-personel-alimlari-beykoz-universitesi-rektorlugu-akademik-personel-alim-ilani"
    },
    "noKPSS": false,
@@ -10882,7 +10846,12 @@ window.feed={
    },
    "portals": [
     "e-Devlet"
-   ]
+   ],
+   "published": "2026-12-17",
+   "categories": [
+    "Akademik İlanlar (Vakıf)"
+   ],
+   "memTitle": "Beykoz Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı"
   },
   {
    "name": "İSTANBUL RUMELİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
@@ -10915,6 +10884,7 @@ window.feed={
    "end": "2026-12-30",
    "logo": "",
    "sources": {
+    "Memurlar.net": "https://www.memurlar.net/ilan/87266/ihsan-dogramaci-bilkent-universitesi-ogretim-elemani-alim-ilani.html",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2327500/kamu-akademik-personel-akademik-personel-alimlari-ihsan dogramaci bilkent universitesi rektorlugunden-ogretim-gorevlisi-alim-ilani"
    },
    "noKPSS": false,
@@ -10927,7 +10897,12 @@ window.feed={
     "İlan.gov.tr": [
      "2026-12-30"
     ]
-   }
+   },
+   "published": "2026-12-16",
+   "categories": [
+    "Akademik İlanlar (Vakıf)"
+   ],
+   "memTitle": "İhsan Doğramacı Bilkent Üniversitesi Öğretim Elemanı Alım İlanı"
   },
   {
    "name": "BOĞAZİÇİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
@@ -10959,6 +10934,7 @@ window.feed={
    "end": "2026-12-30",
    "logo": "",
    "sources": {
+    "Memurlar.net": "https://www.memurlar.net/ilan/87241/yuksek-ihtisas-universitesi-ogretim-uyesi-alim-ilani.html",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2326246/kamu-akademik-personel-akademik-personel-alimlari-yuksek ihtisas universitesi rektorlugunden-akademik-personel-alim-ilani"
    },
    "noKPSS": false,
@@ -10968,13 +10944,21 @@ window.feed={
    "roles": [],
    "scores": [],
    "dateSources": {
+    "Memurlar.net": [
+     "2026-12-29"
+    ],
     "İlan.gov.tr": [
      "2026-12-30"
     ]
    },
    "portals": [
     "e-Devlet"
-   ]
+   ],
+   "published": "2026-12-15",
+   "categories": [
+    "Akademik İlanlar (Devlet)"
+   ],
+   "memTitle": "Yüksek İhtisas Üniversitesi Öğretim Üyesi Alım İlanı"
   },
   {
    "name": "ORTA DOĞU TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ (ODTÜ)",
@@ -11218,6 +11202,7 @@ window.feed={
    "deadlineEvidence": "https://ilan.memurlar.net/ilan/87212/",
    "applicationNote": "İlk yayın tarihi 11 Aralık. Listelenen son tarihi kurumdan doğrula.",
    "sources": {
+    "Memurlar.net": "https://www.memurlar.net/ilan/87212/mudanya-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2322545/kamu-akademik-personel-akademik-personel-alimlari-mudanya-universitesi-rektorlugu-akademik-personel-alim-ilani"
    },
    "noKPSS": false,
@@ -11225,7 +11210,12 @@ window.feed={
    "cities": [],
    "education": [],
    "roles": [],
-   "scores": []
+   "scores": [],
+   "published": "2026-12-11",
+   "categories": [
+    "Akademik İlanlar (Vakıf)"
+   ],
+   "memTitle": "Mudanya Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı"
   },
   {
    "name": "ANKARA MALİYE BAKANLIĞI MUHASEBAT GENEL MÜDÜRLÜĞÜ",
@@ -11334,6 +11324,7 @@ window.feed={
    "logo": "",
    "deadlineEvidence": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210.pdf#page=120",
    "sources": {
+    "Memurlar.net": "https://www.memurlar.net/ilan/87202/istanbul-saglik-ve-sosyal-bilimler-meslek-yuksekokulu-ogretim-elemani-alim-ilani.html",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2320903/kamu-akademik-personel-akademik-personel-alimlari-istanbul-saglik-ve-sosyal-bilimler-myo-mudurlugu-ogretim-gorevlisi-alim-ilani"
    },
    "noKPSS": false,
@@ -11341,7 +11332,12 @@ window.feed={
    "cities": [],
    "education": [],
    "roles": [],
-   "scores": []
+   "scores": [],
+   "published": "2026-12-10",
+   "categories": [
+    "Akademik İlanlar (Vakıf)"
+   ],
+   "memTitle": "İstanbul Sağlık ve Sosyal Bilimler Meslek Yüksekokulu Öğretim Elemanı Alım İlanı"
   },
   {
    "name": "BİRUNİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
@@ -11373,6 +11369,7 @@ window.feed={
    "end": "2026-12-22",
    "logo": "",
    "sources": {
+    "Memurlar.net": "https://www.memurlar.net/ilan/87195/piri-reis-universitesi-ogretim-uyesi-ve-elemani-alacak.html",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2317763/kamu-akademik-personel-akademik-personel-alimlari-piri-reis-universitesi-rektorlugu-akademik-personel-alim-ilani"
    },
    "noKPSS": false,
@@ -11388,7 +11385,12 @@ window.feed={
    },
    "portals": [
     "e-Devlet"
-   ]
+   ],
+   "published": "2026-12-08",
+   "categories": [
+    "Akademik İlanlar (Vakıf)"
+   ],
+   "memTitle": "Piri Reis Üniversitesi Öğretim Üyesi ve Elemanı alacak"
   },
   {
    "name": "İSTİNYE ÜNİVERSİTESİ REKTÖRLÜĞÜ",
@@ -11535,7 +11537,7 @@ window.feed={
    ]
   },
   {
-   "name": "Memurlar.net",
+   "name": "Tunceli Gemişgezek Belediyesi",
    "title": "Tunceli Gemişgezek Belediyesi 2 İşçi Alacak",
    "url": "https://www.memurlar.net/ilan/87299/tunceli-gemisgezek-belediyesi-2-isci-alacak.html",
    "start": "",
@@ -11556,7 +11558,7 @@ window.feed={
    "scores": []
   },
   {
-   "name": "Memurlar.net",
+   "name": "Muğla Büyükşehir Belediyesi",
    "title": "Muğla Büyükşehir Belediyesi 1 İşçi Alacak",
    "url": "https://www.memurlar.net/ilan/87294/mugla-buyuksehir-belediyesi-1-isci-alacak.html",
    "start": "",
@@ -11577,7 +11579,7 @@ window.feed={
    "scores": []
   },
   {
-   "name": "Memurlar.net",
+   "name": "İzmir Demokrasi Üniversitesi",
    "title": "İzmir Demokrasi Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
    "url": "https://www.memurlar.net/ilan/87318/i-zmir-demokrasi-universitesi-ogretim-uyesi-ve-elemani-alim-i-lani.html",
    "start": "",
@@ -11598,7 +11600,7 @@ window.feed={
    "scores": []
   },
   {
-   "name": "Memurlar.net",
+   "name": "Eskişehir Teknik Üniversitesi",
    "title": "Eskişehir Teknik Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
    "url": "https://www.memurlar.net/ilan/87310/eskisehir-teknik-universitesi-ogretim-uyesi-ve-elemani-alim-i-lani.html",
    "start": "",
@@ -11619,28 +11621,7 @@ window.feed={
    "scores": []
   },
   {
-   "name": "Memurlar.net",
-   "title": "Yüksek İhtisas Üniversitesi Öğretim Üyesi Alım İlanı",
-   "url": "https://www.memurlar.net/ilan/87241/yuksek-ihtisas-universitesi-ogretim-uyesi-alim-ilani.html",
-   "start": "",
-   "end": "2026-12-29",
-   "logo": "",
-   "published": "2026-12-15",
-   "categories": [
-    "Akademik İlanlar (Devlet)"
-   ],
-   "sources": {
-    "Memurlar.net": "https://www.memurlar.net/ilan/87241/yuksek-ihtisas-universitesi-ogretim-uyesi-alim-ilani.html"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": []
-  },
-  {
-   "name": "Memurlar.net",
+   "name": "Bursa Teknik Üniversitesi",
    "title": "Bursa Teknik Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
    "url": "https://www.memurlar.net/ilan/87190/bursa-teknik-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
    "start": "",
@@ -11661,7 +11642,7 @@ window.feed={
    "scores": []
   },
   {
-   "name": "Memurlar.net",
+   "name": "Diyanet",
    "title": "Diyanet 20 Personel Alacak",
    "url": "https://www.memurlar.net/ilan/87270/diyanet-20-personel-alacak.html",
    "start": "",
@@ -11682,7 +11663,7 @@ window.feed={
    "scores": []
   },
   {
-   "name": "Memurlar.net",
+   "name": "Tarım ve Orman Bakanlığı",
    "title": "Tarım ve Orman Bakanlığı 3 sözleşmeli gemi adamı alacak",
    "url": "https://www.memurlar.net/ilan/87288/tarim-ve-orman-bakanligi-3-sozlesmeli-gemi-adami-alacak.html",
    "start": "",
@@ -11703,7 +11684,7 @@ window.feed={
    "scores": []
   },
   {
-   "name": "Memurlar.net",
+   "name": "Adalet Bakanlığı",
    "title": "Adalet Bakanlığı 40 Sözleşmeli Personel Alacak",
    "url": "https://www.memurlar.net/ilan/87234/adalet-bakanligi-40-sozlesmeli-personel-alacak.html",
    "start": "",
@@ -11724,7 +11705,7 @@ window.feed={
    "scores": []
   },
   {
-   "name": "Memurlar.net",
+   "name": "Kırşehir Boztepe SYDV",
    "title": "Kırşehir Boztepe SYDV Geçici 7 İşçi Alacak",
    "url": "https://www.memurlar.net/ilan/87289/kirsehir-boztepe-sydv-gecici-7-isci-alacak.html",
    "start": "",
@@ -11745,7 +11726,7 @@ window.feed={
    "scores": []
   },
   {
-   "name": "Memurlar.net",
+   "name": "Erzurum Uzundere Belediyesi",
    "title": "Erzurum Uzundere Belediyesi 1 İşçi Alacak",
    "url": "https://www.memurlar.net/ilan/87262/erzurum-uzundere-belediyesi-1-isci-alacak.html",
    "start": "",
@@ -11766,7 +11747,7 @@ window.feed={
    "scores": []
   },
   {
-   "name": "Memurlar.net",
+   "name": "İzmir Karaburun Belediyesi",
    "title": "İzmir Karaburun Belediyesi 1 İşçi Alacak",
    "url": "https://www.memurlar.net/ilan/87292/izmir-karaburun-belediyesi-1-isci-alacak.html",
    "start": "",
@@ -11787,28 +11768,7 @@ window.feed={
    "scores": []
   },
   {
-   "name": "Memurlar.net",
-   "title": "Yaşar Üniversitesi Öğretim Elemanı Alım İlanı",
-   "url": "https://www.memurlar.net/ilan/87313/yasar-universitesi-ogretim-elemani-alim-i-lani.html",
-   "start": "",
-   "end": "2027-01-06",
-   "logo": "",
-   "published": "2026-12-22",
-   "categories": [
-    "Akademik İlanlar (Vakıf)"
-   ],
-   "sources": {
-    "Memurlar.net": "https://www.memurlar.net/ilan/87313/yasar-universitesi-ogretim-elemani-alim-i-lani.html"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": []
-  },
-  {
-   "name": "Memurlar.net",
+   "name": "İstanbul Gelişim Üniversitesi",
    "title": "İstanbul Gelişim Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
    "url": "https://www.memurlar.net/ilan/87275/istanbul-gelisim-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
    "start": "",
@@ -11821,112 +11781,6 @@ window.feed={
    "sources": {
     "Memurlar.net": "https://www.memurlar.net/ilan/87275/istanbul-gelisim-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
     "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-10.pdf"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": []
-  },
-  {
-   "name": "Memurlar.net",
-   "title": "Beykoz Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
-   "url": "https://www.memurlar.net/ilan/87274/beykoz-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
-   "start": "",
-   "end": "2026-12-31",
-   "logo": "",
-   "published": "2026-12-17",
-   "categories": [
-    "Akademik İlanlar (Vakıf)"
-   ],
-   "sources": {
-    "Memurlar.net": "https://www.memurlar.net/ilan/87274/beykoz-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
-    "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-7.pdf"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": []
-  },
-  {
-   "name": "Memurlar.net",
-   "title": "İhsan Doğramacı Bilkent Üniversitesi Öğretim Elemanı Alım İlanı",
-   "url": "https://www.memurlar.net/ilan/87266/ihsan-dogramaci-bilkent-universitesi-ogretim-elemani-alim-ilani.html",
-   "start": "",
-   "end": "2026-12-30",
-   "logo": "",
-   "published": "2026-12-16",
-   "categories": [
-    "Akademik İlanlar (Vakıf)"
-   ],
-   "sources": {
-    "Memurlar.net": "https://www.memurlar.net/ilan/87266/ihsan-dogramaci-bilkent-universitesi-ogretim-elemani-alim-ilani.html"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": []
-  },
-  {
-   "name": "Memurlar.net",
-   "title": "Mudanya Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
-   "url": "https://www.memurlar.net/ilan/87212/mudanya-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
-   "start": "",
-   "end": "2026-12-25",
-   "logo": "",
-   "published": "2026-12-11",
-   "categories": [
-    "Akademik İlanlar (Vakıf)"
-   ],
-   "sources": {
-    "Memurlar.net": "https://www.memurlar.net/ilan/87212/mudanya-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": []
-  },
-  {
-   "name": "Memurlar.net",
-   "title": "İstanbul Sağlık ve Sosyal Bilimler Meslek Yüksekokulu Öğretim Elemanı Alım İlanı",
-   "url": "https://www.memurlar.net/ilan/87202/istanbul-saglik-ve-sosyal-bilimler-meslek-yuksekokulu-ogretim-elemani-alim-ilani.html",
-   "start": "",
-   "end": "2026-12-24",
-   "logo": "",
-   "published": "2026-12-10",
-   "categories": [
-    "Akademik İlanlar (Vakıf)"
-   ],
-   "sources": {
-    "Memurlar.net": "https://www.memurlar.net/ilan/87202/istanbul-saglik-ve-sosyal-bilimler-meslek-yuksekokulu-ogretim-elemani-alim-ilani.html"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": []
-  },
-  {
-   "name": "Memurlar.net",
-   "title": "Piri Reis Üniversitesi Öğretim Üyesi ve Elemanı alacak",
-   "url": "https://www.memurlar.net/ilan/87195/piri-reis-universitesi-ogretim-uyesi-ve-elemani-alacak.html",
-   "start": "",
-   "end": "2026-12-22",
-   "logo": "",
-   "published": "2026-12-08",
-   "categories": [
-    "Akademik İlanlar (Vakıf)"
-   ],
-   "sources": {
-    "Memurlar.net": "https://www.memurlar.net/ilan/87195/piri-reis-universitesi-ogretim-uyesi-ve-elemani-alacak.html"
    },
    "noKPSS": false,
    "count": 0,
@@ -12505,7 +12359,7 @@ window.feed={
    ]
   },
   {
-   "name": "Memurlar.net",
+   "name": "Konya Şehir Hizmetleri",
    "title": "Konya Şehir Hizmetleri 194 İşçi Alacak",
    "url": "https://www.memurlar.net/ilan/66164/konya-sehir-hizmetleri-194-isci-alacak.html",
    "start": "",
@@ -12530,7 +12384,7 @@ window.feed={
    }
   },
   {
-   "name": "Memurlar.net",
+   "name": "İstanbul Bilişim ve Akıllı Kent Teknolojileri",
    "title": "İstanbul Bilişim ve Akıllı Kent Teknolojileri 2 İşçi Alacak",
    "url": "https://www.memurlar.net/ilan/65311/istanbul-bilisim-ve-akilli-kent-teknolojileri-2-isci-alacak.html",
    "start": "",
@@ -12555,7 +12409,7 @@ window.feed={
    }
   },
   {
-   "name": "Memurlar.net",
+   "name": "İstanbul Personel Yönetim Aş.",
    "title": "İstanbul Personel Yönetim Aş. 79 İşçi Alacak",
    "url": "https://www.memurlar.net/ilan/63464/istanbul-personel-yonetim-as-79-isci-alacak.html",
    "start": "",
@@ -12580,7 +12434,7 @@ window.feed={
    }
   },
   {
-   "name": "Memurlar.net",
+   "name": "Antalya İl Gıda Tarım ve Hayvancılık Müd.",
    "title": "Antalya İl Gıda Tarım ve Hayvancılık Müd. Eski Hükümlü İşçi Alım İlanı",
    "url": "https://www.memurlar.net/ilan/43345/antalya-il-gida-tarim-ve-hayvancilik-mud-eski-hukumlu-isci-alim-ilani.html",
    "start": "",
@@ -12609,7 +12463,7 @@ window.feed={
    "published": "2018-10-17"
   },
   {
-   "name": "Memurlar.net",
+   "name": "Karacabey Belediyesi",
    "title": "Karacabey Belediyesi Geçici İşçi Alım İlanı",
    "url": "https://www.memurlar.net/ilan/42149/karacabey-belediyesi-gecici-isci-alim-ilani.html",
    "start": "",
@@ -12635,7 +12489,7 @@ window.feed={
    "published": "2018-05-25"
   },
   {
-   "name": "Memurlar.net",
+   "name": "Osmaniye Yağlı Tohumlar Araş. İst.",
    "title": "Osmaniye Yağlı Tohumlar Araş. İst. Geçici İşçi Alım İlanı",
    "url": "https://www.memurlar.net/ilan/29967/osmaniye-yagli-tohumlar-aras-ist-gecici-isci-alim-ilani.html",
    "start": "",
@@ -12661,7 +12515,7 @@ window.feed={
    "published": "2014-10-20"
   },
   {
-   "name": "Memurlar.net",
+   "name": "Karayolları Genel Müdürlüğü",
    "title": "Karayolları Genel Müdürlüğü 2 Müfettiş Yardımcısı Alacak",
    "url": "https://www.memurlar.net/ilan/87175/karayollari-genel-mudurlugu-2-mufettis-yardimcisi-alacak.html",
    "start": "",
@@ -12686,7 +12540,7 @@ window.feed={
    }
   },
   {
-   "name": "Memurlar.net",
+   "name": "Bursa Harmancık Belediyesi",
    "title": "Bursa Harmancık Belediyesi 3 İşçi Alacak",
    "url": "https://www.memurlar.net/ilan/55225/bursa-harmancik-belediyesi-3-isci-alacak.html",
    "start": "",
@@ -12708,7 +12562,7 @@ window.feed={
    "historical": true
   },
   {
-   "name": "Memurlar.net",
+   "name": "Aydın Koçarlı Belediyesi",
    "title": "Aydın Koçarlı Belediyesi 7 İşçi Alacak",
    "url": "https://www.memurlar.net/ilan/54862/aydin-kocarli-belediyesi-7-isci-alacak.html",
    "start": "",
@@ -12730,7 +12584,7 @@ window.feed={
    "historical": true
   },
   {
-   "name": "Memurlar.net",
+   "name": "Antalya Felez Çevre Yönetim",
    "title": "Antalya Felez Çevre Yönetim 1 İşçi Alacak",
    "url": "https://www.memurlar.net/ilan/54707/antalya-felez-cevre-yonetim-1-isci-alacak.html",
    "start": "",
@@ -12752,7 +12606,7 @@ window.feed={
    "historical": true
   },
   {
-   "name": "Memurlar.net",
+   "name": "Aydın Koçarlı Menderes Turizm",
    "title": "Aydın Koçarlı Menderes Turizm 2 İşçi Alacak",
    "url": "https://www.memurlar.net/ilan/45764/aydin-kocarli-menderes-turizm-2-isci-alacak.html",
    "start": "",
@@ -12774,7 +12628,7 @@ window.feed={
    "historical": true
   },
   {
-   "name": "Memurlar.net",
+   "name": "Afyonkarahisar ihsaniye İhsan Ören Taşımacılık",
    "title": "Afyonkarahisar ihsaniye İhsan Ören Taşımacılık Geçici 5 İşçi Alacak",
    "url": "https://www.memurlar.net/ilan/48143/afyonkarahisar-ihsaniye-ihsan-oren-tasimacilik-gecici-5-isci-alacak.html",
    "start": "",
@@ -12796,7 +12650,7 @@ window.feed={
    "historical": true
   },
   {
-   "name": "Memurlar.net",
+   "name": "Bursa Osmangazi Belediyesi",
    "title": "Bursa Osmangazi Belediyesi 3 İşçi Alacak",
    "url": "https://www.memurlar.net/ilan/46813/bursa-osmangazi-belediyesi-3-isci-alacak.html",
    "start": "",
@@ -12818,7 +12672,7 @@ window.feed={
    "historical": true
   },
   {
-   "name": "Memurlar.net",
+   "name": "Antalya Kaş Likya Turizm",
    "title": "Antalya Kaş Likya Turizm Geçici 76 İşçi Alacak",
    "url": "https://www.memurlar.net/ilan/46209/antalya-kas-likya-turizm-gecici-76-isci-alacak.html",
    "start": "",
@@ -12840,7 +12694,7 @@ window.feed={
    "historical": true
   },
   {
-   "name": "Memurlar.net",
+   "name": "Muğla Dal-Bel Günübirlik Turizm",
    "title": "Muğla Dal-Bel Günübirlik Turizm Geçici 10 İşçi Alacak",
    "url": "https://www.memurlar.net/ilan/46095/mugla-dal-bel-gunubirlik-turizm-gecici-10-isci-alacak.html",
    "start": "",
@@ -12862,7 +12716,7 @@ window.feed={
    "historical": true
   },
   {
-   "name": "Memurlar.net",
+   "name": "Mevlana Kalkınma Ajansı",
    "title": "Mevlana Kalkınma Ajansı 4 personel alacak",
    "url": "https://www.memurlar.net/ilan/55469/mevlana-kalkinma-ajansi-4-personel-alacak.html",
    "start": "",
@@ -12887,7 +12741,7 @@ window.feed={
    "historical": true
   },
   {
-   "name": "Memurlar.net",
+   "name": "Zonguldak Kilimli SYDV",
    "title": "Zonguldak Kilimli SYDV Geçici 2 İşçi Alacak",
    "url": "https://www.memurlar.net/ilan/50532/zonguldak-kilimli-sydv-gecici-2-isci-alacak.html",
    "start": "",
@@ -12989,7 +12843,7 @@ window.feed={
    "scores": []
   },
   {
-   "name": "Memurlar.net",
+   "name": "Tekirdağ Saraykent Turizm",
    "title": "Tekirdağ Saraykent Turizm 1 İşçi Alacak",
    "url": "https://www.memurlar.net/ilan/87187/tekirdag-saraykent-turizm-1-isci-alacak.html",
    "start": "",
@@ -13015,7 +12869,7 @@ window.feed={
    }
   },
   {
-   "name": "Memurlar.net",
+   "name": "Manisa Besot",
    "title": "Manisa Besot 6 İşçi Alacak",
    "url": "https://www.memurlar.net/ilan/86878/manisa-besot-6-isci-alacak.html",
    "start": "",
@@ -13041,7 +12895,7 @@ window.feed={
    }
   },
   {
-   "name": "Memurlar.net",
+   "name": "Osmaniye Yarbaşı Personel",
    "title": "Osmaniye Yarbaşı Personel 1 İşçi Alacak",
    "url": "https://www.memurlar.net/ilan/86678/osmaniye-yarbasi-personel-1-isci-alacak.html",
    "start": "",
@@ -13067,7 +12921,7 @@ window.feed={
    }
   },
   {
-   "name": "Memurlar.net",
+   "name": "Malatya Hekimhan Taahhüt İnşaat",
    "title": "Malatya Hekimhan Taahhüt İnşaat 3 İşçi Alacak",
    "url": "https://www.memurlar.net/ilan/86674/malatya-hekimhan-taahhut-insaat-3-isci-alacak.html",
    "start": "",
@@ -13093,7 +12947,7 @@ window.feed={
    }
   },
   {
-   "name": "Memurlar.net",
+   "name": "İnebolu Belediyesi",
    "title": "İnebolu Belediyesi 1 İşçi Alacak",
    "url": "https://www.memurlar.net/ilan/86670/inebolu-belediyesi-1-isci-alacak.html",
    "start": "",
@@ -13119,7 +12973,7 @@ window.feed={
    }
   },
   {
-   "name": "Memurlar.net",
+   "name": "Ordu Üniversitesi",
    "title": "Ordu Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
    "url": "https://www.memurlar.net/ilan/87117/ordu-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
    "start": "",
@@ -13148,7 +13002,7 @@ window.feed={
    ]
   },
   {
-   "name": "Memurlar.net",
+   "name": "Düzce Üniversitesi",
    "title": "Düzce Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
    "url": "https://www.memurlar.net/ilan/87060/duzce-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
    "start": "2026-11-23",
@@ -13177,7 +13031,7 @@ window.feed={
    ]
   },
   {
-   "name": "Memurlar.net",
+   "name": "Manisa Celal Bayar Üniversitesi",
    "title": "Manisa Celal Bayar Üniversitesi Öğretim Üyesi Alım İlanı",
    "url": "https://www.memurlar.net/ilan/86796/manisa-celal-bayar-universitesi-ogretim-uyesi-alim-ilani.html",
    "start": "",
@@ -13206,7 +13060,7 @@ window.feed={
    ]
   },
   {
-   "name": "Memurlar.net",
+   "name": "Atatürk Üniversitesi",
    "title": "Atatürk Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
    "url": "https://www.memurlar.net/ilan/86607/ataturk-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
    "start": "",
@@ -13235,7 +13089,7 @@ window.feed={
    ]
   },
   {
-   "name": "Memurlar.net",
+   "name": "Atalan Belediyesi",
    "title": "Atalan Belediyesi 1 Sözleşmeli Personel Alacak",
    "url": "https://www.memurlar.net/ilan/86515/atalan-belediyesi-1-sozlesmeli-personel-alacak.html",
    "start": "2026-10-23",
@@ -13264,7 +13118,7 @@ window.feed={
    ]
   },
   {
-   "name": "Memurlar.net",
+   "name": "Kayseri Felahiye İmar",
    "title": "Kayseri Felahiye İmar 1 İşçi Alacak",
    "url": "https://www.memurlar.net/ilan/86867/kayseri-felahiye-imar-1-isci-alacak.html",
    "start": "",
@@ -13290,7 +13144,7 @@ window.feed={
    }
   },
   {
-   "name": "Memurlar.net",
+   "name": "Ordu Fatsa Öğretmenevi",
    "title": "Ordu Fatsa Öğretmenevi 1 İşçi Alacak",
    "url": "https://www.memurlar.net/ilan/86866/ordu-fatsa-ogretmenevi-1-isci-alacak.html",
    "start": "",
@@ -13316,7 +13170,7 @@ window.feed={
    }
   },
   {
-   "name": "Memurlar.net",
+   "name": "Çanakkale Başiskele Kentsel Dönüşüm",
    "title": "Çanakkale Başiskele Kentsel Dönüşüm Geçici 12 İşçi Alacak",
    "url": "https://www.memurlar.net/ilan/86864/canakkale-basiskele-kentsel-donusum-gecici-12-isci-alacak.html",
    "start": "",
@@ -13342,7 +13196,7 @@ window.feed={
    }
   },
   {
-   "name": "Memurlar.net",
+   "name": "Adana Ceyhan SYDV",
    "title": "Adana Ceyhan SYDV 1 İşçi Alacak",
    "url": "https://www.memurlar.net/ilan/86919/adana-ceyhan-sydv-1-isci-alacak.html",
    "start": "",
@@ -13368,7 +13222,7 @@ window.feed={
    }
   },
   {
-   "name": "Memurlar.net",
+   "name": "Ankara Medipol Üniversitesi",
    "title": "Ankara Medipol Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
    "url": "https://www.memurlar.net/ilan/86466/ankara-medipol-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
    "start": "",
@@ -13401,11 +13255,11 @@ window.feed={
    "title": "1 İTFAİYE ERİ ALACAK",
    "start": "2026-12-21",
    "end": "2026-12-23",
-   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Tq7TDIyx1yMyr3l5GomCy4mb4kwNJkvHuwBOi%2fDLRMCyOLzrDJEnrXJZlpq%2fsCWvyBMG%2bV2hg%2fKPDLSoTU4WXp5zbthJuXom1V4OIv4lNBH0eyS%2faN3YCAzpo7FzWkhh",
+   "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=39KTJDey6LI4%2b7zE4LgwEbZoMQpGyVv4KoH3MemIv8ZSlgLigAzuRE1t%2fF9peFJi13xwh9eN6EEgLpJuy7muDCil2WTlYXLnFhTN3Vb%2fANGu5b3XjUg0JuWk9e%2b1QjhA",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/BEL2.png",
    "cancellation": "https://yerelyonetimler.csb.gov.tr/nigde-ili-bozkoy-belediye-baskanligina-ilk-defa-atanmak-uzere-itfaiye-eri-alimi-iptal-ilani-duyuru-479455",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Tq7TDIyx1yMyr3l5GomCy4mb4kwNJkvHuwBOi%2fDLRMCyOLzrDJEnrXJZlpq%2fsCWvyBMG%2bV2hg%2fKPDLSoTU4WXp5zbthJuXom1V4OIv4lNBH0eyS%2faN3YCAzpo7FzWkhh",
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=39KTJDey6LI4%2b7zE4LgwEbZoMQpGyVv4KoH3MemIv8ZSlgLigAzuRE1t%2fF9peFJi13xwh9eN6EEgLpJuy7muDCil2WTlYXLnFhTN3Vb%2fANGu5b3XjUg0JuWk9e%2b1QjhA",
     "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2283096/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-bozkoy-belediye-baskanligi-personel-alim-ilani",
     "Memurlar.net": "https://www.memurlar.net/ilan/86913/bozkoy-belediyesi-1-irfaiye-eri-alacak.html"
    },
@@ -13417,7 +13271,7 @@ window.feed={
    "scores": []
   },
   {
-   "name": "Memurlar.net",
+   "name": "Ondokuz Mayıs Üniversitesi",
    "title": "Ondokuz Mayıs Üniversitesi 21 İşçi Alacak",
    "url": "https://www.memurlar.net/ilan/87062/ondokuz-mayis-universitesi-21-isci-alacak.html",
    "start": "2026-11-23",
@@ -13439,7 +13293,7 @@ window.feed={
    "scores": []
   },
   {
-   "name": "Memurlar.net",
+   "name": "Afyonkarahisar Afbelsan İnşaat",
    "title": "Afyonkarahisar Afbelsan İnşaat 30 İşçi Alacak",
    "url": "https://www.memurlar.net/ilan/86579/afyonkarahisar-afbelsan-insaat-30-isci-alacak.html",
    "start": "2026-09-28",
@@ -13461,7 +13315,7 @@ window.feed={
    "scores": []
   },
   {
-   "name": "Memurlar.net",
+   "name": "Tarsus Üniversitesi",
    "title": "Tarsus Üniversitesi Öğretim Elemanı Alım İlanı",
    "url": "https://www.memurlar.net/ilan/87064/tarsus-universitesi-ogretim-elemani-alim-ilani.html",
    "start": "2026-11-23",
@@ -13483,7 +13337,7 @@ window.feed={
    "scores": []
   },
   {
-   "name": "Memurlar.net",
+   "name": "Kütahya Dumlupınar Üniversitesi",
    "title": "Kütahya Dumlupınar Üniversitesi Öğretim Üyesi Alım İlanı",
    "url": "https://www.memurlar.net/ilan/87061/kutahya-dumlupinar-universitesi-ogretim-uyesi-alim-ilani.html",
    "start": "2026-11-23",
@@ -13505,7 +13359,7 @@ window.feed={
    "scores": []
   },
   {
-   "name": "Memurlar.net",
+   "name": "Yozgat Bozok Üniversitesi",
    "title": "Yozgat Bozok Üniversitesi Öğretim Üyesi Alım İlanı",
    "url": "https://www.memurlar.net/ilan/87058/yozgat-bozok-universitesi-ogretim-uyesi-alim-ilani.html",
    "start": "2026-11-23",
@@ -13527,7 +13381,7 @@ window.feed={
    "scores": []
   },
   {
-   "name": "Memurlar.net",
+   "name": "Ankara Yıldırım Beyazıt Üniversitesi",
    "title": "Ankara Yıldırım Beyazıt Üniversitesi 1 sözleşmeli personel alacak",
    "url": "https://www.memurlar.net/ilan/87065/ankara-yildirim-beyazit-universitesi-1-sozlesmeli-personel-alacak.html",
    "start": "2026-11-23",
@@ -13549,7 +13403,7 @@ window.feed={
    "scores": []
   },
   {
-   "name": "Memurlar.net",
+   "name": "Türk Akreditasyon Kurumu",
    "title": "Türk Akreditasyon Kurumu sözleşmeli 3 personel alacak",
    "url": "https://www.memurlar.net/ilan/87056/turk-akreditasyon-kurumu-sozlesmeli-3-personel-alacak.html",
    "start": "2026-11-23",
@@ -13571,7 +13425,7 @@ window.feed={
    "scores": []
   },
   {
-   "name": "Memurlar.net",
+   "name": "Adana İmamoğlu SYDV",
    "title": "Adana İmamoğlu SYDV Geçici 1 İşçi Alacak",
    "url": "https://www.memurlar.net/ilan/87128/adana-imamoglu-sydv-gecici-1-isci-alacak.html",
    "start": "2026-11-30",
@@ -13593,7 +13447,7 @@ window.feed={
    "scores": []
   },
   {
-   "name": "Memurlar.net",
+   "name": "Artvin Belediyesi",
    "title": "Artvin Belediyesi Geçici 16 İşçi Alacak",
    "url": "https://www.memurlar.net/ilan/86640/artvin-belediyesi-gecici-16-isci-alacak.html",
    "start": "2026-09-29",
@@ -13615,7 +13469,7 @@ window.feed={
    "scores": []
   },
   {
-   "name": "Memurlar.net",
+   "name": "Kırşehir Akçakent SYDV",
    "title": "Kırşehir Akçakent SYDV 1 İşçi Alacak",
    "url": "https://www.memurlar.net/ilan/86873/kirsehir-akcakent-sydv-1-isci-alacak.html",
    "start": "2026-11-02",
@@ -13637,7 +13491,7 @@ window.feed={
    "scores": []
   },
   {
-   "name": "Memurlar.net",
+   "name": "Özyeğin Üniversitesi",
    "title": "Özyeğin Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
    "url": "https://www.memurlar.net/ilan/87063/ozyegin-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
    "start": "2026-11-23",
@@ -13659,7 +13513,7 @@ window.feed={
    "scores": []
   },
   {
-   "name": "Memurlar.net",
+   "name": "Antalya Belek Üniversitesi",
    "title": "Antalya Belek Üniversitesi Öğretim Elemanı Alım İlanı",
    "url": "https://www.memurlar.net/ilan/87059/antalya-belek-universitesi-ogretim-elemani-alim-ilani.html",
    "start": "2026-11-23",
@@ -13681,7 +13535,7 @@ window.feed={
    "scores": []
   },
   {
-   "name": "Memurlar.net",
+   "name": "Yaşar Üniversitesi",
    "title": "Yaşar Üniversitesi Öğretim Üyesi Alım İlanı",
    "url": "https://www.memurlar.net/ilan/87057/yasar-universitesi-ogretim-uyesi-alim-ilani.html",
    "start": "2026-11-23",
@@ -14022,7 +13876,7 @@ window.feed={
    "scores": []
   },
   {
-   "name": "Memurlar.net",
+   "name": "Mersin İl Sağlık Müdürlüğü",
    "title": "Mersin İl Sağlık Müdürlüğü Geçici 1 İşçi Alacak",
    "url": "https://www.memurlar.net/ilan/87293/mersin-il-saglik-mudurlugu-gecici-1-isci-alacak.html",
    "start": "",
@@ -14490,7 +14344,7 @@ window.feed={
    "scores": []
   },
   {
-   "name": "Memurlar.net",
+   "name": "İstanbul Halk Ekmek",
    "title": "İstanbul Halk Ekmek 5 İşçi Alacak",
    "url": "https://www.memurlar.net/ilan/87253/istanbul-halk-ekmek-5-isci-alacak.html",
    "start": "",
@@ -14511,7 +14365,7 @@ window.feed={
    "scores": []
   },
   {
-   "name": "Memurlar.net",
+   "name": "Antalya Demre Hizmet",
    "title": "Antalya Demre Hizmet Geçici 1 İşçi Alacak",
    "url": "https://www.memurlar.net/ilan/87290/antalya-demre-hizmet-gecici-1-isci-alacak.html",
    "start": "",
@@ -14532,7 +14386,7 @@ window.feed={
    "scores": []
   },
   {
-   "name": "Memurlar.net",
+   "name": "Adana Yüreğir SYDV",
    "title": "Adana Yüreğir SYDV Geçici 2 İşçi Alacak",
    "url": "https://www.memurlar.net/ilan/87297/adana-yuregir-sydv-gecici-2-isci-alacak.html",
    "start": "",
@@ -14553,7 +14407,7 @@ window.feed={
    "scores": []
   },
   {
-   "name": "Memurlar.net",
+   "name": "Kapadokya Üniversitesi",
    "title": "Kapadokya Üniversitesi Öğretim Elemanı Alım İlanı",
    "url": "https://www.memurlar.net/ilan/87177/kapadokya-universitesi-ogretim-elemani-alim-ilani.html",
    "start": "2026-12-07",
@@ -14575,7 +14429,7 @@ window.feed={
    "scores": []
   },
   {
-   "name": "Memurlar.net",
+   "name": "Haliç Üniversitesi",
    "title": "Haliç Üniversitesi Öğretim Üyesi Alım İlanı",
    "url": "https://www.memurlar.net/ilan/87161/halic-universitesi-ogretim-uyesi-alim-ilani.html",
    "start": "",
@@ -14596,7 +14450,7 @@ window.feed={
    "scores": []
   },
   {
-   "name": "Memurlar.net",
+   "name": "Yeditepe Üniversitesi",
    "title": "Yeditepe Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
    "url": "https://www.memurlar.net/ilan/87180/yeditepe-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
    "start": "",
@@ -14625,7 +14479,7 @@ window.feed={
    ]
   },
   {
-   "name": "Memurlar.net",
+   "name": "TÜRASAŞ Genel Müdürlüğü",
    "title": "TÜRASAŞ Genel Müdürlüğü 10 İşçi Alacak",
    "url": "https://www.memurlar.net/ilan/87122/turasas-genel-mudurlugu-10-isci-alacak.html",
    "start": "2026-11-30",
@@ -14654,7 +14508,7 @@ window.feed={
    ]
   },
   {
-   "name": "Memurlar.net",
+   "name": "Ziraat Bankası",
    "title": "Ziraat Bankası 150 Uzman Yardımcısı Alacak",
    "url": "https://www.memurlar.net/ilan/86582/ziraat-bankasi-150-uzman-yardimcisi-alacak.html",
    "start": "",
@@ -14680,7 +14534,7 @@ window.feed={
    }
   },
   {
-   "name": "Memurlar.net",
+   "name": "İçişleri Bakanlığı",
    "title": "İçişleri Bakanlığı 60 Kaymakam Adayı Alacak",
    "url": "https://www.memurlar.net/ilan/87027/icisleri-bakanligi-60-kaymakam-adayi-alacak.html",
    "start": "",
@@ -14712,7 +14566,7 @@ window.feed={
    ]
   },
   {
-   "name": "Memurlar.net",
+   "name": "İçişleri Bakanlığı",
    "title": "İçişleri Bakanlığı 1.170 sözleşmeli personel alacak",
    "url": "https://www.memurlar.net/ilan/87054/icisleri-bakanligi-1-170-sozlesmeli-personel-alacak.html",
    "start": "",
@@ -14746,7 +14600,7 @@ window.feed={
    ]
   },
   {
-   "name": "Memurlar.net",
+   "name": "BDDK",
    "title": "BDDK, 15 Sözleşmeli Personel Alacak",
    "url": "https://www.memurlar.net/ilan/86655/bddk-15-sozlesmeli-personel-alacak.html",
    "start": "",
@@ -14779,7 +14633,7 @@ window.feed={
    ]
   },
   {
-   "name": "Memurlar.net",
+   "name": "MSB",
    "title": "MSB 219 öğretmen ve mühendis subay alacak",
    "url": "https://www.memurlar.net/ilan/86638/msb-219-ogretmen-ve-muhendis-subay-alacak.html",
    "start": "",
@@ -14808,7 +14662,7 @@ window.feed={
    ]
   },
   {
-   "name": "Memurlar.net",
+   "name": "MSB",
    "title": "MSB 127 tabip, diş tabibi ve beden eğitimi öğretmeni alacak",
    "url": "https://www.memurlar.net/ilan/86639/msb-127-tabip-dis-tabibi-ve-beden-egitimi-ogretmeni-alacak.html",
    "start": "",
@@ -14837,7 +14691,7 @@ window.feed={
    ]
   },
   {
-   "name": "Memurlar.net",
+   "name": "Jandarma ve Sahil Güvenlik Akademisi Başkanlığı",
    "title": "Jandarma ve Sahil Güvenlik Akademisi Başkanlığı 30 Memur Alacak",
    "url": "https://www.memurlar.net/ilan/86850/jandarma-ve-sahil-guvenlik-akademisi-baskanligi-30-memur-alacak.html",
    "start": "",
@@ -14866,7 +14720,7 @@ window.feed={
    ]
   },
   {
-   "name": "Memurlar.net",
+   "name": "İŞKUR",
    "title": "İŞKUR 11 sözleşmeli bilişim personeli alacak",
    "url": "https://www.memurlar.net/ilan/86743/iskur-11-sozlesmeli-bilisim-personeli-alacak.html",
    "start": "2026-10-26",
@@ -14899,7 +14753,7 @@ window.feed={
    ]
   },
   {
-   "name": "Memurlar.net",
+   "name": "Milli Saraylar",
    "title": "Milli Saraylar 158 sözleşmeli personel alacak",
    "url": "https://www.memurlar.net/ilan/86701/milli-saraylar-158-sozlesmeli-personel-alacak.html",
    "start": "2026-10-12",
@@ -14932,7 +14786,7 @@ window.feed={
    ]
   },
   {
-   "name": "Memurlar.net",
+   "name": "Eti Maden İşletmesi Genel Müdürlüğü",
    "title": "Eti Maden İşletmesi Genel Müdürlüğü 13 Engelli ve Eski Hükümlü İşçi Alacak",
    "url": "https://www.memurlar.net/ilan/87121/eti-maden-isletmesi-genel-mudurlugu-13-engelli-ve-eski-hukumlu-isci-alacak.html",
    "start": "",
@@ -14954,7 +14808,7 @@ window.feed={
    "scores": []
   },
   {
-   "name": "Memurlar.net",
+   "name": "Milli Saraylar İdaresi Başkanlığı",
    "title": "Milli Saraylar İdaresi Başkanlığı 38 sözleşmeli personel alacak",
    "url": "https://www.memurlar.net/ilan/86915/milli-saraylar-idaresi-baskanligi-38-sozlesmeli-personel-alacak.html",
    "start": "2026-11-07",
@@ -14984,7 +14838,7 @@ window.feed={
    ]
   },
   {
-   "name": "Memurlar.net",
+   "name": "Jandarma",
    "title": "Jandarma 9 bin uzman erbaş alacak: Başvurular 7 Aralık'ta bitiyor",
    "url": "https://www.memurlar.net/ilan/87055/jandarma-9-bin-uzman-erbas-alacak-basvurular-7-aralikta-bitiyor.html",
    "start": "2026-11-23",
@@ -15016,61 +14870,61 @@ window.feed={
  "status": {
   "SBB": {
    "url": "https://kamuilan.sbb.gov.tr/",
-   "updated": "2026-12-22T21:16:44.858603+03:00",
+   "updated": "2026-12-22T22:06:28.962404+03:00",
    "count": 117,
    "failed": false,
    "partial": 0,
-   "lastSuccess": "2026-12-22T21:16:44.858603+03:00",
-   "lastAttempt": "2026-12-22T21:16:44.150813+03:00"
+   "lastSuccess": "2026-12-22T22:06:28.962404+03:00",
+   "lastAttempt": "2026-12-22T22:06:28.227658+03:00"
   },
   "Kariyer Kapısı": {
    "url": "https://kariyerkapisi.gov.tr/isealim",
-   "updated": "2026-12-22T21:16:44.858783+03:00",
+   "updated": "2026-12-22T22:06:28.962581+03:00",
    "count": 55,
    "failed": false,
    "partial": 0,
-   "lastSuccess": "2026-12-22T21:16:44.858783+03:00",
-   "lastAttempt": "2026-12-22T21:16:44.858636+03:00"
+   "lastSuccess": "2026-12-22T22:06:28.962581+03:00",
+   "lastAttempt": "2026-12-22T22:06:28.962453+03:00"
   },
   "İŞKUR": {
    "url": "https://iskur.gov.tr/ilanlar/",
-   "updated": "2026-12-22T21:18:33.897263+03:00",
+   "updated": "2026-12-22T22:07:41.125020+03:00",
    "count": 187,
    "failed": false,
    "partial": 0,
-   "lastSuccess": "2026-12-22T21:18:33.897263+03:00",
-   "lastAttempt": "2026-12-22T21:16:44.858793+03:00"
+   "lastSuccess": "2026-12-22T22:07:41.125020+03:00",
+   "lastAttempt": "2026-12-22T22:06:28.962590+03:00"
   },
   "ÖSYM": {
    "url": "https://www.osym.gov.tr/",
-   "updated": "2026-12-22T21:18:33.897309+03:00",
+   "updated": "2026-12-22T22:07:41.125051+03:00",
    "count": 3,
    "failed": false,
    "partial": 0,
-   "lastSuccess": "2026-12-22T21:18:33.897309+03:00",
-   "lastAttempt": "2026-12-22T21:18:33.897295+03:00"
+   "lastSuccess": "2026-12-22T22:07:41.125051+03:00",
+   "lastAttempt": "2026-12-22T22:07:41.125042+03:00"
   },
   "MSB": {
    "url": "https://personeltemin.msb.gov.tr/",
-   "updated": "2026-12-22T21:18:33.897329+03:00",
+   "updated": "2026-12-22T22:07:41.125064+03:00",
    "count": 3,
    "failed": false,
    "partial": 0,
-   "lastSuccess": "2026-12-22T21:18:33.897329+03:00",
-   "lastAttempt": "2026-12-22T21:18:33.897318+03:00"
+   "lastSuccess": "2026-12-22T22:07:41.125064+03:00",
+   "lastAttempt": "2026-12-22T22:07:41.125056+03:00"
   },
   "İlan.gov.tr": {
    "url": "https://www.ilan.gov.tr/ilan/kategori/8/kamu-akademik-personel?ats=5",
-   "updated": "2026-12-22T21:18:33.897420+03:00",
+   "updated": "2026-12-22T22:07:41.125117+03:00",
    "count": 153,
    "failed": false,
    "partial": 0,
-   "lastSuccess": "2026-12-22T21:18:33.897420+03:00",
-   "lastAttempt": "2026-12-22T21:18:33.897335+03:00"
+   "lastSuccess": "2026-12-22T22:07:41.125117+03:00",
+   "lastAttempt": "2026-12-22T22:07:41.125068+03:00"
   },
   "Memurlar.net": {
    "url": "https://www.memurlar.net/ilan/",
-   "updated": "2026-12-22T21:18:33.897516+03:00",
+   "updated": "2026-12-22T22:07:41.125174+03:00",
    "count": 149,
    "failed": false,
    "categories": {
@@ -15100,17 +14954,17 @@ window.feed={
    "excludedCategories": [
     "Sınav Sonuçları"
    ],
-   "lastSuccess": "2026-12-22T21:18:33.897516+03:00",
-   "lastAttempt": "2026-12-22T21:18:33.897428+03:00"
+   "lastSuccess": "2026-12-22T22:07:41.125174+03:00",
+   "lastAttempt": "2026-12-22T22:07:41.125122+03:00"
   },
   "Resmî Gazete": {
    "url": "https://www.resmigazete.gov.tr/",
-   "updated": "2026-12-22T21:19:06.796932+03:00",
+   "updated": "2026-12-22T22:07:41.125197+03:00",
    "count": 49,
    "failed": false,
    "partial": 0,
-   "lastSuccess": "2026-12-22T21:19:06.796932+03:00",
-   "lastAttempt": "2026-12-22T21:18:33.897524+03:00"
+   "lastSuccess": "2026-12-22T22:07:41.125197+03:00",
+   "lastAttempt": "2026-12-22T22:07:41.125178+03:00"
   }
  }
 }
