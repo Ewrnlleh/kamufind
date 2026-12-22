@@ -160,9 +160,9 @@ function openReviewAccount() {
     };
     return;
   }
-  show('Giriş yap', `<form class="review-login" id="reviewLogin">
+  show('Giriş yap', `<p>Giriş yapınca kaydettiğin ilanlar, başvuru takibin ve aramaların her cihazında görünür.</p><form class="review-login" id="reviewLogin">
     <label>E-posta <input type="email" name="email" autocomplete="email" required></label>
-    <label>Parola <input type="password" name="password" autocomplete="current-password" minlength="8" required></label>
+    <label>Şifre <input type="password" name="password" autocomplete="current-password" minlength="8" required></label>
     <div class="row"><button class="primary" value="login">Giriş yap</button><button value="signup">Hesap oluştur</button></div>
     <button type="button" id="forgotPassword">Şifremi unuttum</button>
     <p id="accountMessage" role="status"></p>
@@ -204,7 +204,7 @@ function openReviewAccount() {
           })
         : await reviewClient.auth.signInWithPassword(credentials);
       if (result.error) {
-        status.textContent = signup ? 'Hesap oluşturulamadı. E-posta ve parolanı kontrol et.' : 'Giriş başarısız. Bilgilerini ve e-posta onayını kontrol et.';
+        status.textContent = signup ? 'Hesap oluşturulamadı. E-postanı ve şifreni kontrol et. Şifre en az 8 karakter olmalı.' : 'Giriş başarısız. Bilgilerini ve e-posta onayını kontrol et.';
       } else if (signup && !result.data.session) {
         status.textContent = 'Gelen kutunu kontrol et. Doğrulama bağlantısını açtıktan sonra giriş yap.';
         form.password.value = '';

@@ -187,6 +187,45 @@ article:hover .open-job{color:var(--accent)}
  .top nav button{padding-inline:8px}
  .actions button{min-height:44px;min-width:44px}
 }
+
+/* Second usability round */
+#searchForm input:focus-visible{outline:0}
+#searchForm:has(input:focus-visible){outline:2px solid #00876d;outline-offset:2px}
+.source-card{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-top:10px}
+.source-card h4{margin:0;font-size:17px}#detail .source-card h4 a{display:inline-flex;align-items:center;gap:6px;border:0;padding:0}
+.source-card p{margin:6px 0 0;font-size:15px}
+.account-link{display:flex;justify-content:space-between;align-items:center;min-height:48px;text-align:left}
+#unavailableApplications{margin-top:22px}#unavailableApplications li{padding:12px 0}#unavailableApplications li button{margin-top:8px;min-height:44px}
+.saved-searches li{border:0;padding:4px 0}
+#cityNote:empty{display:none}
+.group{font-size:16px;margin:12px 0 2px;color:var(--muted)}
+.group small{font-size:14px;font-weight:500}
+.info>.roles{color:var(--muted);font-size:14px;margin-top:3px}
+#follow svg{color:var(--accent)}
+#toSearch{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:10px 18px;border-radius:24px;box-shadow:0 4px 16px #132c3340;z-index:1}
+.job-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px 20px;margin:14px 0}
+.job-facts dt{font-size:14px;color:var(--muted)}.job-facts dd{margin:0;font-weight:600}
+#detailSave{display:inline-flex;align-items:center;gap:6px;align-self:auto;padding:8px 12px;font-weight:650;color:var(--accent)}
+@media(min-width:900px){
+ #advanced{position:sticky;top:12px;max-height:calc(100dvh - 24px);overflow:auto}
+ #toSearch{display:none}
+}
+@media(max-width:899px){
+ .quick{grid-template-columns:minmax(0,1.3fr) auto minmax(0,1fr)}
+}
+@media(max-width:640px){
+ h1{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+ #mapOpen span{display:none}#mapOpen{width:48px}
+ .resultbar{gap:8px}
+ .resultbar .tools{display:contents}
+ .resultbar .tools>*{flex:1 1 calc(50% - 4px);width:auto;min-width:0;padding:6px 8px;font-size:14px}
+ .resultbar #heading{flex:1 1 calc(100% - 165px);min-width:0}
+ .resultbar .tools #follow{flex:none;border:0;background:none;color:var(--accent);font-weight:600;padding-right:0}
+ .follow-count{display:none}
+ .resultbar .tools #applicationReminders,.resultbar .tools #news{flex-basis:100%;order:1}
+ main{padding-bottom:64px}
+ dialog.job-detail[open]{width:100%;max-width:none;height:100dvh;margin:0;border:0;border-radius:0}
+}
 </style>
 <header class="top">
  <a class="brand" href="./index.html"><i data-icon="building"></i>KamuFind</a>
@@ -203,9 +242,8 @@ article:hover .open-job{color:var(--accent)}
   <select id="city" aria-label="Şehir"><option value="">Tüm şehirler</option></select>
   <button type="button" id="mapOpen" aria-label="Haritadan şehir seç" aria-haspopup="dialog">Harita</button>
   <button type="button" id="toggle" aria-expanded="false" aria-controls="advanced">Filtreler</button>
-  <button type="button" id="follow" aria-haspopup="dialog">Kayıtlı aramalar</button>
  </div>
- <div id="cityOptions" hidden><p class="filter-note">Şehri belirtilmeyen ilanlar da gösterilir.</p><label id="cityStrictLabel"><input id="cityStrict" type="checkbox"> Yalnızca şehir bilgisi eşleşenler</label></div>
+ <div id="cityOptions" hidden><p class="filter-note" id="cityNote" role="status"></p><label id="cityStrictLabel"><input id="cityStrict" type="checkbox"> Yalnızca şehir bilgisi eşleşenler</label></div>
  </div>
  <select id="quickType" aria-label="Alım türü" hidden><option value="">Tüm alım türleri</option></select>
  <div id="typeTabs" role="group" aria-label="Alım türü"></div>
@@ -236,7 +274,7 @@ article:hover .open-job{color:var(--accent)}
  <section class="results" aria-labelledby="heading">
  <div class="row resultbar">
   <h2 id="heading" tabindex="-1"></h2>
-  <div class="tools"><button id="urgent" type="button" aria-pressed="false"></button><button id="applicationReminders" type="button" aria-haspopup="dialog" hidden></button><button id="news" hidden></button><select id="sort" aria-label="Sıralama"><option>Varsayılan sıra</option><option>Son tarih en yakın</option><option>En çok kontenjan</option><option>En yeni ilanlar</option></select></div>
+  <div class="tools"><button type="button" id="follow" aria-haspopup="dialog"></button><button id="urgent" type="button" aria-pressed="false"></button><button id="applicationReminders" type="button" aria-haspopup="dialog" hidden></button><button id="news" hidden></button><select id="sort" aria-label="Sıralama"><option>Varsayılan sıra</option><option>Son tarih en yakın</option><option>En çok kontenjan</option><option>En yeni ilanlar</option></select></div>
  </div>
  <div id="chips" aria-label="Seçili filtreler"></div>
  <div id="unknownNotice" hidden><span id="unknownText"></span> <button type="button" id="unknownShow">Onları da göster</button></div>
@@ -246,6 +284,7 @@ article:hover .open-job{color:var(--accent)}
  </div>
  <footer class="row"><span id="checkTime"></span><button id="sources">Kaynaklar</button></footer>
 </main>
+<button type="button" id="toSearch" class="primary" hidden></button>
 <dialog aria-labelledby="title">
  <div class="row dialog-header"><h3 id="title"></h3><button type="button" id="closeDialog" aria-label="Kapat">✕</button></div>
  <div id="detail"></div>

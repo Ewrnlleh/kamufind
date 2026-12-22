@@ -164,7 +164,7 @@ function applicationSummary(job, tracking) {
   return `<div class="saved-application">
     <span class="badge">${esc(applicationStatuses[tracking.status] || 'Başvuru takibinde')}</span>
     ${tracking.position ? '<span>'+esc(tracking.position)+'</span>' : ''}
-    ${end ? '<span>Son başvuru '+esc(date(end))+'</span>' : ''}
+    ${end && (!job || job.positionDeadlines?.length) ? '<span>Son başvuru '+esc(date(end))+'</span>' : ''}
     ${tracking.note ? '<p class="private-note">'+esc(tracking.note)+'</p>' : ''}
   </div>`;
 }
@@ -277,8 +277,12 @@ function normalizeRole(value) {
 
 function dashboard() {
   if (!accountReady) return `<p>${accountLoading?'Hesap kayıtları yükleniyor…':'Hesap kayıtları şu anda alınamadı.'}</p>`;
-  if (!saved.size && !followRules.length) return '';
-  return `<div class="account-sections">
+  const links = [['saved','Kaydettiklerim',jobs.filter(job => favorite(job) || jobTracking(job)).length],
+    ['reviewedList','İncelenenler',jobs.filter(isReviewed).length],['searches','Kayıtlı aramalar',currentSearches().length]];
+  const list = `<div class="account-sections">${links.map(([id,label,count]) =>
+    `<button type="button" class="account-link" data-account-link="${id}"><span>${label}</span><b>${count}</b></button>`).join('')}</div>`;
+  if (!saved.size && !followRules.length) return list;
+  return `${list}<div class="account-sections">
     <button type="button" id="importLocalAccount">Bu tarayıcıdaki ilanları ve aramaları hesaba taşı</button>
     <p id="accountActionMessage" role="status"></p>
   </div>`;
@@ -286,6 +290,12 @@ function dashboard() {
 
 function setupAccountDashboard() {
   if (!accountReady) return;
+  for (const button of document.querySelectorAll('[data-account-link]')) button.onclick = () => {
+    if (button.dataset.accountLink === 'searches') { openSavedSearches(); return; }
+    $('dialog').close();
+    selectMode(button.dataset.accountLink);
+    $('#heading').focus();
+  };
   const message = $('#accountActionMessage');
   const importButton = $('#importLocalAccount');
   if (importButton) importButton.onclick = async () => {

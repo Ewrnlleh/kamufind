@@ -6,7 +6,7 @@ const paths={
  save:'M5 21V4q0-2 2-2h10q2 0 2 2v17l-7-5z',
  link:'M14 3h7v7m0-7L10 14m0-10H5q-2 0-2 2v13q0 2 2 2h13q2 0 2-2v-5',
  filter:'M3 6h4m4 0h10M3 17h10m4 0h4M7 6a2 2 0 1 0 4 0a2 2 0 1 0-4 0m6 11a2 2 0 1 0 4 0a2 2 0 1 0-4 0',
- check:'M4 12l5 5L20 6',
+ star:'M12 3l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.4 6.3 20.5l1.2-6.4L2.8 9.7l6.4-.8z',
  search:'M17 17l5 5M18 10a8 8 0 1 1-16 0a8 8 0 1 1 16 0'
 }
 const icon=k=>`<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="${paths[k]}"/></svg>`
@@ -22,7 +22,7 @@ function readLocal(key,fallback){
 function writeLocal(key,value){
  try {localStorage.setItem(key,JSON.stringify(value))}catch{}
 }
-const pretty=s=>s.toLocaleLowerCase('tr').replace(/(^|[ (/-])\p{L}/gu,x=>x.toLocaleUpperCase('tr')).replaceAll(' Ve ',' ve ')
+const pretty=s=>s.toLocaleLowerCase('tr').replace(/(^|[ (/.-])\p{L}/gu,x=>x.toLocaleUpperCase('tr')).replaceAll(' Ve ',' ve ')
 const esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;')
 const date=s=>new Date(s+'T12:00').toLocaleDateString('tr',{day:'numeric',month:'long',year:'numeric'})
 const today=new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Istanbul'})
@@ -36,12 +36,19 @@ function publicationDate(job){
  }
  return ''
 }
+// A university or municipality named after a province is in that province.
+const provinceNames=Object.keys(window.provinces).map(name=>[norm(name),name])
+function localCity(name){
+ const n=norm(name)
+ if(!/universite|belediye/.test(n))return []
+ return provinceNames.filter(([p])=>n.startsWith(p+' ')).map(([,name])=>name)
+}
 function prepare(j,i){
  const t=norm(j.title),n=norm(j.name)
- j={...j,roles:j.roles||[],cities:j.cities||[],scores:j.scores||[],education:j.education||[]}
+ j={...j,roles:j.roles||[],cities:j.cities?.length?j.cities:localCity(j.name),scores:j.scores||[],education:j.education||[]}
  const type=/ogretim|arastirma gorevlisi/.test(t)?'Akademik':t.includes('isci')?'İşçi':t.includes('sozlesmeli')?'Sözleşmeli Personel':/memur|itfaiye|uzman yardimci|mufettis/.test(t)?'Memur':j.kind||'Diğer'
  const org=(n+' '+t).includes('belediye')?'Belediye':n.includes('universite')?'Üniversite':n.includes('bakanli')?'Bakanlık':'Diğer kurumlar'
- const short=j.title.replace(j.name,'').trim().replace(/^\d+\s*/,'').replace(/\s*(?:ALACAK|ALICAK|ALINACAK)(?:TIR)?\.?$/i,'').trim()
+ const short=j.title.replace(j.name,'').trim().replace(/^\d+\s*(?:KİŞİLİK\s+)?/,'').replace(/\s*(?:ALACAK|ALICAK|ALINACAK)(?:TIR)?\.?$/i,'').trim()
  const role=j.sources.SBB?pretty(short||'Personel')+(/alimi|temini|ilani/.test(norm(short))?'':' Alımı'):j.title
  const expired=!!j.cancellation||!!j.historical||!!j.end&&j.end<today
  const status=j.cancellation?'İptal edildi':j.historical?'Eski duyuru':expired?'Süresi doldu':j.notice?'Duyuru':j.positionDeadlines?.length?'Kadroya göre tarih':j.dateSources&&!j.end?'Tarihler farklı':j.warnings?'Duyuruyu kontrol et':!j.end?'Tarih belirsiz':j.start>today?'Yakında başlayacak':!j.start?'Başlangıç belirsiz':'Başvuruya açık'
@@ -83,8 +90,7 @@ const educationFits=(j,wanted)=>{
 }
 const closing=j=>!j.expired&&!j.notice&&!j.warnings&&!j.positionDeadlines?.length&&j.end&&Date.parse(j.end)-Date.parse(today)<=3*86400000
 $('#checkTime').textContent='Liste güncellemesi '+new Date(feed.updated).toLocaleString('tr',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Istanbul'})
-$('#mapOpen').innerHTML=icon('map')+'Harita'
-$('#follow').innerHTML=icon('save')+'<span>Kayıtlı aramalar</span>'
+$('#mapOpen').innerHTML=icon('map')+'<span>Harita</span>'
 $('#urgent').onclick=()=>{
  const filters=selection(),sort=$('#sort').selectedIndex
  filters.deadline=''
@@ -215,7 +221,12 @@ function render(reset=true){
  if(sort===1||(sort===0&&mode==='urgent'))rows.sort((a,b)=>(a.end||'9999').localeCompare(b.end||'9999'))
  if(sort===2)rows.sort((a,b)=>b.count-a.count)
  if(sort===3)rows.sort((a,b)=>b.publishedOn.localeCompare(a.publishedOn))
- $('#urgent').innerHTML=icon('clock')+'<span>Yakında kapananlar · '+matching.filter(j=>!isReviewed(j)&&closing(j)).length+'</span>'
+ if(sort===0&&mode==='archive')rows.sort((a,b)=>(b.end||b.publishedOn).localeCompare(a.end||a.publishedOn))
+ if(sort===0&&mode==='saved')rows.sort((a,b)=>Number(a.expired)-Number(b.expired)||(a.end||'9999').localeCompare(b.end||'9999'))
+ const cityUnknown=criterion.city?rows.filter(j=>!j.cities.length).length:0
+ if(cityUnknown)rows.sort((a,b)=>Number(!a.cities.length)-Number(!b.cities.length))
+ $('#cityNote').textContent=cityUnknown?(rows.length-cityUnknown?'Önce '+criterion.city+' için '+(rows.length-cityUnknown)+' ilan, ardından':criterion.city+' için eşleşen ilan yok,')+' şehri belirtilmeyen '+cityUnknown+' ilan gösteriliyor.':''
+ $('#urgent').innerHTML=icon('clock')+'<span>Son 3 gün · '+matching.filter(j=>!isReviewed(j)&&closing(j)).length+'</span>'
  resultRows=rows
  const reminderCount=upcomingApplications().length
  const reminderButton=$('#applicationReminders')
@@ -261,7 +272,9 @@ function render(reset=true){
    $('#chips').append(clear)
  }
  $('#more').hidden=limit>=rows.length
- $('#list').innerHTML=rows.slice(0,limit).map(j=>jobCard(j,criterion,source,sort)).join('')
+ const firstUnknown=cityUnknown?rows.length-cityUnknown:-1
+ $('#list').innerHTML=rows.slice(0,limit).map((j,n)=>(n===firstUnknown?'<h3 class="group">Şehri belirtilmeyen ilanlar <small>'+cityUnknown+'</small></h3>':'')+jobCard(j,criterion,source,sort)).join('')
+ renderFollow(criterion)
  renderEmptyResults(rows.length+unavailable)
 }
 function renderTypeTabs(criterion){
@@ -288,6 +301,11 @@ const countdown=j=>{
  if(!j.end||j.expired||j.notice||j.warnings||j.positionDeadlines?.length)return ''
  return daysText(j.end)
 }
+function renderFollow(criterion){
+ const rules=currentSearches()
+ const unsaved=ruleName(criterion)&&!rules.some(rule=>searchKey(rule)===searchKey(criterion))
+ $('#follow').innerHTML=icon('star')+'<span>'+(unsaved?'Aramayı kaydet':'Kayıtlı aramalar'+(rules.length?' <span class="follow-count">· '+rules.length+'</span>':''))+'</span>'
+}
 const daysText=end=>{
  const days=(Date.parse(end)-Date.parse(today))/86400000
  return days===0?'Bugün son gün':days===1?'Yarın son gün':days+' gün kaldı'
@@ -296,12 +314,19 @@ const shortDate=s=>new Date(s+'T12:00').toLocaleDateString('tr',{day:'numeric',m
 function cardTitle(j,source){
  // İŞKUR gives every listing the same title, so the employer is what tells them apart.
  if(norm(j.title)==='kurum disi kamu isci alimi')return [pretty(j.name.replace(/\s*\(İşçi\)\s*$/i,'')),'İşçi alımı']
- return [source==='Memurlar.net'&&j.memTitle?j.memTitle:j.role,pretty(j.name)]
+ return [(source==='Memurlar.net'&&j.memTitle?j.memTitle:j.role).replace(/\s*\(İşçi Alımı\)$/,''),institution(j)]
+}
+// Some names carry the advert's date at the end.
+const institution=j=>pretty(j.name.replace(/[\s.-]*\d{1,2}\.\d{1,2}\.\d{2,4}\s*$/,''))
+function roleSummary(j,title){
+ const shown=norm(title)
+ const names=[...new Map(j.roles.map(role=>[norm(role).trim(),pretty(role.trim())])).values()].filter(role=>!shown.includes(norm(role)))
+ return names.length?names.slice(0,3).join(', ')+(names.length>3?' ve '+(names.length-3)+' kadro daha':''):''
 }
 function jobCard(j,criterion,source,sort){
- const sources=Object.keys(j.sources).sort((a,b)=>Number(b===source)-Number(a===source))
  const checked=isReviewed(j), left=countdown(j)
  const [title,subtitle]=cardTitle(j,source)
+ const roles=roleSummary(j,title)
  const tone=j.warnings?'alertDate':j.start>today?'infoDate':j.status==='Başvuruya açık'?'openDate':'inactive'
  const badge=['Başlangıç belirsiz','Tarih belirsiz'].includes(j.status)?'':j.status
  const facts=[
@@ -319,8 +344,8 @@ function jobCard(j,criterion,source,sort){
  ].filter(Boolean)
  return `<article class="${checked?'reviewed':''}" data-id="${j.i}">
  <div class="logo">${j.logo?`<img src="logos/${esc(j.logo.split('/').pop())}" alt="" onerror="this.hidden=true;this.nextElementSibling.hidden=false">`:''}<span class="emblem" ${j.logo?'hidden':''}>${icon('building')}</span></div>
- <div class="info"><h3><button type="button" class="open-job" aria-haspopup="dialog">${esc(title)}</button></h3><p>${esc(subtitle)}</p>
- <div class="meta">${facts.map(f=>'<span class="fact">'+esc(f)+'</span>').join('')}<span class="fact">${esc(sources[0])}${sources.length>1?' +'+(sources.length-1)+' kaynak':''}</span>${badge?`<span class="badge ${tone}">${badge}</span>`:''}${unknown.map(u=>'<span class="badge inactive">'+u+'</span>').join('')}</div>
+ <div class="info"><h3><button type="button" class="open-job" aria-haspopup="dialog">${esc(title)}</button></h3><p>${esc(subtitle)}</p>${roles?'<p class="roles">'+esc(roles)+'</p>':''}
+ <div class="meta">${facts.map(f=>'<span class="fact">'+esc(f)+'</span>').join('')}${source?`<span class="fact">${esc(source)}</span>`:''}${badge?`<span class="badge ${tone}">${badge}</span>`:''}${unknown.map(u=>'<span class="badge inactive">'+u+'</span>').join('')}</div>
  ${mode==='saved'?applicationSummary(j,jobTracking(j)):''}</div>
  <div class="due ${closing(j)?'soon':''}">${left?'<b>'+left+'</b>':''}${j.end?`<span>${j.positionDeadlines?.length?'En geç':'Son'} <time datetime="${esc(j.end)}">${shortDate(j.end)}</time></span>`:'<span>Son tarih belirtilmemiş</span>'}</div>
  <div class="actions"><button type="button" class="review-toggle" aria-pressed="${checked}" title="İncelediğin ilanı listeden ayır">İncelendi</button><button type="button" class="save ${favorite(j)?'active':''}" aria-label="İlanı kaydet" title="İlanı kaydet" aria-pressed="${favorite(j)}">${icon('save')}</button></div></article>`
@@ -345,7 +370,8 @@ function renderEmptyResults(count){
    action.textContent='İlanlara dön'
    action.onclick=()=>{selectMode('all');$('#heading').focus()}
  }else if($('#chips').childElementCount){
-   title.textContent='Bu filtrelerle eşleşen ilan yok'
+   title.textContent='Bu aramayla eşleşen ilan yok'
+   message.textContent='Daha kısa bir kelime dene, bir filtreyi kaldır veya hepsini temizle.'
    action.textContent='Filtreleri temizle'
    action.onclick=()=>{clearFilters();$('#heading').focus()}
  }else{
@@ -436,7 +462,8 @@ function jobSourceLinks(sources){
  const others=Object.entries(sources)
    .filter(([name])=>name!==officialName)
    .map(([name,url])=>name==='SBB'?link('SBB ilan listesi','https://kamuilan.sbb.gov.tr/'):link(name,url)).join('')
- return official||others?`<div class="job-sources" aria-label="İlan kaynakları">${official?'<div class="official-source">'+official+'</div>':''}${others}</div>`:''
+ return {official:official?'<div class="job-sources"><div class="official-source">'+official+'</div></div>':'',
+  others:others?'<div class="job-sources" aria-label="Diğer kaynaklar">'+others+'</div>':''}
 }
 function openSharedJob(){
  const key=new URLSearchParams(location.hash.slice(1)).get('ilan')
@@ -498,33 +525,49 @@ function showJob(j){
    nextJob.disabled=jobBrowse.index===jobBrowse.rows.length-1
    $('#jobPosition').textContent=(jobBrowse.index+1)+' / '+jobBrowse.rows.length
  }
- const fields=[['Başvuru portalları',j.portals||[]],['KPSS puan türleri',j.exams||[]],['Memurlar.net başlığı',j.memTitle&&j.memTitle!==j.title?[j.memTitle]:[]],['Memurlar.net kategorileri',j.categories||[]],['Şehir',j.cities],['Unvan',j.roles],['Eğitim',j.education],['En düşük KPSS puanları',j.scores]]
+ const fields=[['Şehir',j.cities],['Eğitim',educationLevels.filter(level=>j.education.includes(level))],['KPSS puan türü',j.exams||[]],['En düşük KPSS puanı',j.scores],['Başvuru yeri',j.portals||[]],['Kadrolar',j.vacancies?.length||j.rules?.length?[]:j.roles.map(pretty)]]
+ const links=jobSourceLinks(j.sources)
  const left=countdown(j)
  show(pretty(j.name),`<p class="job-title">${esc(j.title)}</p>
  <div class="badges"><span class="badge">${esc(j.type)}</span><span class="badge ${j.status==='Başvuruya açık'?'openDate':'inactive'}">${esc(j.status)}</span>${j.count?`<span class="badge">${j.count.toLocaleString('tr')} kişi</span>`:''}${left?`<span class="badge ${closing(j)?'alertDate':''}">${left}</span>`:''}</div>
  <div class="dates"><div>Başvuru başlangıcı<b>${j.start?date(j.start):'Belirtilmemiş'}</b></div><div>Son başvuru<b>${j.end?date(j.end):'Belirtilmemiş'}</b></div></div>
- ${jobSourceLinks(j.sources)}
- ${j.sources.SBB?'<p class="filter-note">SBB detayları kendi sayfasından açılıyor. SBB listesinde kurum adıyla ilanı bulabilirsin.</p>':''}
+ ${links.official}
  <div class="tools detail-actions">
-  <button type="button" id="copyJobLink">Bağlantıyı kopyala</button>
+  <button type="button" id="detailSave"></button>
   <button type="button" class="review-toggle" id="detailReview" aria-pressed="${isReviewed(j)}">İncelendi</button>
   ${applicationControls(j)}
+  <button type="button" id="copyJobLink">Bağlantıyı kopyala</button>
  </div>
  <p id="jobLinkStatus" role="status"></p>
  <input type="text" id="jobShareUrl" aria-label="İlan bağlantısı" readonly hidden>
  <p id="detailReviewMessage" role="status"></p>
  ${j.cancellation?link('Resmî iptal duyurusunu aç',j.cancellation):''}
  ${j.historical?'<p>Bu duyuru '+date(j.published)+' tarihinde yayımlandı. Son tarih doğrulanamadığı ve yayın üzerinden bir yıldan fazla geçtiği için arşivde.</p>':''}
- ${jobDetailList('Kadro koşulları','rules',j.rules,([role,education,tests])=>'<li><b>'+esc(role)+'</b><span>'+esc([...education,...tests].join(' · '))+'</span></li>')}
+ ${fields.some(([,v])=>v.length)?'<dl class="job-facts">'+fields.filter(([,v])=>v.length).map(([k,v])=>'<div><dt>'+k+'</dt><dd>'+esc(v.join(', '))+'</dd></div>').join('')+'</dl>':''}
+ ${jobDetailList('Kadro koşulları','rules',j.rules,([role,education,tests])=>'<li><b>'+esc(pretty(role))+'</b><span>'+esc([...education,...tests].join(' · '))+'</span></li>')}
  ${j.positionDeadlines?.length?'<p><b>Kadroya göre son başvuru tarihleri</b><br>'+j.positionDeadlines.map(date).join(' · ')+'</p>':''}
  ${j.applicationNote?'<p>'+esc(j.applicationNote)+'</p>':''}
  ${j.deadlineEvidence?link('Tarih kaynağı',j.deadlineEvidence):''}
  ${j.dateSources?'<p><b>'+(j.end?'Tarih kaynağı':'Tarihler farklı. Kurumdan doğrula.')+'</b><br>'+Object.entries(j.dateSources).map(([k,v])=>esc(k)+' · '+v.map(date).join(', ')).join('<br>')+'</p>':''}
  ${j.noKPSS?'<div class="facts">İlanda en az bir kadro veya aday grubu için KPSS muafiyeti belirtiliyor.</div>':''}
- ${jobDetailList('Kadro ve kontenjanlar','vacancies',j.vacancies,([role,city,count])=>'<li>'+esc([role,city].filter(Boolean).join(' · '))+' <b>'+esc(String(count))+' kişi</b></li>')}
- ${fields.filter(([,v])=>v.length).map(([k,v])=>'<p><b>'+k+'</b><br>'+esc(v.join(', '))+'</p>').join('')}
+ ${jobDetailList('Kadro ve kontenjanlar','vacancies',j.vacancies,([role,city,count])=>'<li>'+esc([role&&pretty(role),city].filter(Boolean).join(' · '))+' <b>'+esc(String(count))+' kişi</b></li>')}
  ${j.warnings?'<p>Bu kurum için iptal veya düzeltme duyurusu var. Hangi kadroyu kapsadığını kontrol et.</p>'+Object.entries(j.warnings).map(([name,url])=>link(name,url)).join(''):''}
+ ${links.others?'<h4>'+(links.official?'Diğer kaynaklar':'Kaynaklar')+'</h4>'+links.others:''}
+ ${j.sources.SBB?'<p class="filter-note">SBB detayları kendi sayfasından açılıyor. SBB listesinde kurum adıyla ilanı bulabilirsin.</p>':''}
  <p class="filter-note">Başvuru tarihini ve koşullarını kurumun duyurusundan doğrula.</p>`,true)
+ const saveButton=$('#detailSave')
+ const showSaved=()=>{
+  saveButton.className=favorite(j)?'save active':'save'
+  saveButton.setAttribute('aria-pressed',String(favorite(j)))
+  saveButton.innerHTML=icon('save')+(favorite(j)?'Kaydedildi':'Kaydet')
+ }
+ showSaved()
+ saveButton.onclick=async()=>{
+  saveButton.disabled=true
+  try{await toggleFavorite(j)}
+  catch{if(saveButton.isConnected)$('#detailReviewMessage').textContent='Kayıt güncellenemedi. Tekrar dene.'}
+  finally{saveButton.disabled=false;showSaved()}
+ }
  $('#editApplication').onclick=()=>editApplication(j)
  const share=$('#copyJobLink'), shareStatus=$('#jobLinkStatus'), shareField=$('#jobShareUrl')
  share.onclick=async()=>{
@@ -576,14 +619,14 @@ $('#sources').onclick=()=>show('İlan kaynakları',
  const warning=v.failed||v.partial||v.unreadDocuments
  const alternatives=v.failed&&['SBB','Yerel Yönetimler'].includes(k)?entries.filter(j=>
   Object.keys(j.sources).some(source=>source!==k&&officialSources.includes(source))).length:0
- return link(k,v.url)+'<p>'+esc(scope[k]||'')+'</p><p><b>'+(entries.length-archived)+' listede · '+archived+' arşivde</b><br>'+
+ return '<section class="source-card"><h4>'+link(k,v.url)+'</h4><p>'+esc(scope[k]||'')+'</p><p><b>'+(entries.length-archived)+' listede · '+archived+' arşivde</b><br>'+
  (v.excludedCategories?.length?esc(String(Object.keys(v.categories||{}).length))+' ilan kategorisi taranıyor. ':'')+
  (v.partial?esc(String(v.partial))+' kayıt için ayrıntılar yenilenemedi. ':'')+
  (v.unreadDocuments?esc(String(v.unreadDocuments))+' belge okunamadı. ':'')+
  'Son başarılı tarama · '+esc(sourceTime(time))+'</p>'+
  (warning?'<p class="noticeText">'+esc(v.failed?(sourceErrors[v.errorKind]||'Son tarama başarısız')+'. Önceki liste korunuyor.':'Tarama eksik tamamlandı.')+
  (v.lastAttempt?'<br>Son deneme · '+esc(sourceTime(v.lastAttempt)):'')+
- (alternatives?'<br>'+alternatives+' kayıtta başka resmî kaynak bağlantısı da var.':'')+'</p>':'')
+ (alternatives?'<br>'+alternatives+' kayıtta başka resmî kaynak bağlantısı da var.':'')+'</p>':'')+'</section>'
  }).join(''))
 const wide=matchMedia('(min-width:900px)')
 function showAdvanced(open){
@@ -591,6 +634,13 @@ function showAdvanced(open){
  open=open||wide.matches
  $('#advanced').hidden=!open
  $('#toggle').setAttribute('aria-expanded',String(open))
+}
+const toSearch=$('#toSearch')
+toSearch.innerHTML=icon('search')+'Ara ve filtrele'
+new IntersectionObserver(([entry])=>{toSearch.hidden=entry.isIntersecting||entry.boundingClientRect.top>0}).observe($('.search-panel'))
+toSearch.onclick=()=>{
+ $('#query').focus({preventScroll:true})
+ scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})
 }
 $('#toggle').onclick=()=>showAdvanced($('#advanced').hidden)
 wide.onchange=()=>showAdvanced(false)
@@ -616,7 +666,7 @@ $('#more').onclick=()=>{
  const firstNewRow=limit
  limit+=pageSize
  render(false)
- $('#list').children[firstNewRow]?.querySelector('.open-job').focus()
+ document.querySelectorAll('#list article')[firstNewRow]?.querySelector('.open-job').focus()
 }
 $('#clear').onclick=clearFilters
 for(const b of document.querySelectorAll('nav button'))b.onclick=()=>selectMode(b.id)
@@ -719,6 +769,7 @@ function openSavedSearches(){
     else followRules.push(rule)
     writeLocal('searchAlerts',followRules)
    }
+   renderFollow(selection())
    if(dialog.open&&button.isConnected){
     openSavedSearches()
     $('#ruleMessage').textContent=remove?'Arama kaldırıldı.':'Arama kaydedildi.'
