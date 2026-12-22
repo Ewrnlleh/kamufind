@@ -44,10 +44,20 @@ function prepare(j,i){
  const role=j.sources.SBB?pretty(short||'Personel')+(/alimi|temini|ilani/.test(norm(short))?'':' Alımı'):j.title
  const expired=!!j.cancellation||!!j.historical||!!j.end&&j.end<today
  const status=j.cancellation?'İptal edildi':j.historical?'Eski duyuru':expired?'Süresi doldu':j.notice?'Duyuru':j.positionDeadlines?.length?'Kadroya göre tarih':j.dateSources&&!j.end?'Tarihler farklı':j.warnings?'Duyuruyu kontrol et':!j.end?'Tarih belirsiz':j.start>today?'Yakında başlayacak':!j.start?'Başlangıç belirsiz':'Başvuruya açık'
- return {...j,i,type,org,role,status,expired,publishedOn:publicationDate(j),key:identity(j),search:searchTokens([n,t,type,j.memTitle||'',...(j.categories||[]),...j.roles,...(j.exams||[]),...j.cities,...Object.keys(j.sources)].join(' ')).join(' ')}
+ return {...j,i,type,org,role,status,expired,publishedOn:publicationDate(j),key:identity(j),keys:[identity(j)],search:searchTokens([n,t,type,j.memTitle||'',...(j.categories||[]),...j.roles,...(j.exams||[]),...j.cities,...Object.keys(j.sources)].join(' ')).join(' ')}
 }
 const jobs=feed.jobs.map(prepare)
 const jobKeys=new Set(jobs.map(j=>j.key))
+// A joined card also answers to the keys of the cards it replaced: its source addresses.
+// An address used by several cards is ambiguous and never resolves, unless only one is still open.
+const addressKey=url=>identity({url,sources:{}})
+const addressKeys=j=>Object.entries(j.sources).filter(([name])=>name!=='SBB'&&name!=='MSB').map(([,url])=>addressKey(url))
+const addressOwners=new Map()
+for(const j of jobs)for(const key of new Set(addressKeys(j)))addressOwners.set(key,[...(addressOwners.get(key)||[]),j])
+for(const [key,cards] of addressOwners){
+ const open=cards.filter(j=>!j.expired),owner=cards.length===1?cards[0]:open.length===1?open[0]:null
+ if(owner&&!jobKeys.has(key))owner.keys.push(key)
+}
 const groups={type:['Alım türü','Memur','Sözleşmeli Personel','İşçi','Akademik','Diğer'],status:['Başvuru durumu','Başvuruya açık','Yakında başlayacak','Başlangıç belirsiz','Tarih belirsiz','Duyuruyu kontrol et','Duyuru','Tarihler farklı','Kadroya göre tarih']}
 function options(id,values){
  for(const o of [...new Set(values)].sort((a,b)=>a.localeCompare(b,'tr')))$(id).add(new Option(o,o))
@@ -164,7 +174,7 @@ function updateSearchUrl(filters,sort){
 }
 function inMode(j){
  if(mode==='reviewedList')return isReviewed(j)
- if(mode==='saved')return favorite(j)||Boolean(accountValue('application',j.key))
+ if(mode==='saved')return favorite(j)||Boolean(jobTracking(j))
  if(isReviewed(j))return false
  return mode==='urgent'?closing(j):mode==='archive'?j.expired:mode==='news'?fresh.includes(j.key):!j.expired
 }
@@ -246,7 +256,7 @@ function render(reset=true){
  <div class="meta"><span>${j.type}</span>${j.count?`<span>${j.count} kişi</span>`:''}
  ${criterion.city&&!j.cities.length?'<span class="badge inactive">Şehir belirtilmemiş</span>':''}
  ${j.noKPSS?'<span>KPSS muafiyeti</span>':''}${j.end?`<span>${j.positionDeadlines?.length?'En geç':'Son başvuru'} <time datetime="${esc(j.end)}">${date(j.end)}</time></span>`:''}${sort===3&&j.publishedOn?`<span>Yayın <time datetime="${j.publishedOn}">${date(j.publishedOn)}</time></span>`:''}<span class="badge ${tone}">${badge}</span></div>
- ${mode==='saved'?applicationSummary(j,accountValue('application',j.key)):''}
+ ${mode==='saved'?applicationSummary(j,jobTracking(j)):''}
  <div class="origin"><span>${esc(sources[0])}${sources.length>1?' +'+(sources.length-1)+' kaynak':''}${j.cities.length?' · '+esc(j.cities.length>2?j.cities.length+' şehir':j.cities.join(', ')):''}</span><div class="card-review"><button type="button" class="open-job" aria-label="${esc('İlanı aç · '+j.role+' · '+pretty(j.name))}" aria-haspopup="dialog">İlanı aç</button><button type="button" class="review-toggle" aria-pressed="${checked}">İncelendi</button></div></div></div>
  <button class="save ${favorite(j)?'active':''}" aria-label="İlanı kaydet" aria-pressed="${favorite(j)}">${icon('save')}</button></article>`
  }).join('')
@@ -364,7 +374,7 @@ function jobSourceLinks(sources){
 function openSharedJob(){
  const key=new URLSearchParams(location.hash.slice(1)).get('ilan')
  if(!key)return
- const job=jobs.find(j=>j.key===key)
+ const job=jobs.find(j=>j.keys.includes(key))
  jobBrowse=null
  if(job)showJob(job)
  else show('İlan bulunamadı','<p>Bu bağlantıdaki ilan mevcut listede bulunmuyor. İlanları aramaya devam edebilirsin.</p>')
@@ -663,7 +673,7 @@ const current=jobs.filter(j=>!j.expired).map(j=>j.key)
 const failures=Object.keys(feed.status).filter(k=>feed.status[k].failed||feed.status[k].partial||feed.status[k].unreadDocuments)
 if(failures.length)$('#sources').textContent='Kaynaklar ('+failures.length+' uyarı)'
 const seen=readLocal('seenJobs',null)
-const fresh=seen?jobs.filter(j=>!j.expired&&!seen.includes(j.key)&&interested(j)).map(j=>j.key):[]
+const fresh=seen?jobs.filter(j=>!j.expired&&!j.keys.some(key=>seen.includes(key))&&interested(j)).map(j=>j.key):[]
 writeLocal('seenJobs',current)
 if(fresh.length){
  $('#news').hidden=false
@@ -673,7 +683,7 @@ if(fresh.length){
 const initialSearch=readSearchUrl()
 selectMode(initialSearch.mode,initialSearch)
 let last=feed.updated
-const announced=new Set(current)
+const announced=new Set(jobs.filter(j=>!j.expired).flatMap(j=>j.keys))
 if(location.protocol!=='file:')setInterval(async()=>{
  try{
  const response=await fetch('./data.js',{cache:'no-store'})
@@ -681,7 +691,7 @@ if(location.protocol!=='file:')setInterval(async()=>{
  const data=JSON.parse((await response.text()).replace(/^window.feed=/,''))
  if(data.updated===last)return
  last=data.updated
- const added=data.jobs.filter(j=>!j.cancellation&&!j.historical&&(!j.end||j.end>=today)&&!announced.has(identity(j))&&interested(prepare(j,0)))
+ const added=data.jobs.filter(j=>!j.cancellation&&!j.historical&&(!j.end||j.end>=today)&&![identity(j),...addressKeys(j)].some(key=>announced.has(key))&&interested(prepare(j,0)))
  for(const job of added)announced.add(identity(job))
  $('#news').hidden=false
  $('#news').textContent=added.length?added.length+' yeni ilan · Yenile':'Liste güncellendi · Yenile'

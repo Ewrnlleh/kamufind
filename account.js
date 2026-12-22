@@ -20,6 +20,19 @@ function accountValue(kind, key) {
   return accountRows.get(accountKey(kind, key))?.payload;
 }
 
+// Tracking rows stored under any key of a card, the current key first.
+function trackingRows(job) {
+  return job.keys.map(key => accountRows.get(accountKey('application', key))).filter(Boolean);
+}
+
+function sameTracking(a, b) {
+  return ['status', 'note', 'position', 'positionDeadline'].every(field => (a.payload[field] || '') === (b.payload[field] || ''));
+}
+
+function jobTracking(job) {
+  return trackingRows(job)[0]?.payload;
+}
+
 async function loadAccountItems(user) {
   const generation = ++accountGeneration;
   accountRows = new Map();
@@ -74,18 +87,19 @@ async function writeAccountItem(kind, key, payload) {
 }
 
 function favorite(job) {
-  return reviewUser ? Boolean(accountValue('favorite', job.key)) : saved.has(job.key);
+  return job.keys.some(key => reviewUser ? accountValue('favorite', key) : saved.has(key));
 }
 
 async function toggleFavorite(job) {
   if (!reviewUser) {
-    if (saved.has(job.key)) saved.delete(job.key);
+    if (favorite(job)) for (const key of job.keys) saved.delete(key);
     else saved.add(job.key);
     writeLocal('kamufind',[...saved]);
     render(false);
     return;
   }
-  await writeAccountItem('favorite', job.key, favorite(job) ? null : {});
+  if (!favorite(job)) return writeAccountItem('favorite', job.key, {});
+  for (const key of job.keys.filter(key => accountValue('favorite', key))) await writeAccountItem('favorite', key, null);
 }
 
 function currentSearches() {
@@ -120,9 +134,11 @@ function applicationReminder(job, tracking) {
 function upcomingApplications() {
   if (!reviewUser || !accountReady) return [];
   return jobs.flatMap(job => {
-    const tracking = accountValue('application',job.key);
-    const deadline = tracking && applicationReminder(job,tracking);
-    return deadline ? [{job,tracking,deadline}] : [];
+    const rows = trackingRows(job);
+    return rows.filter((row,i) => !rows.slice(0,i).some(other => sameTracking(other,row))).flatMap(({payload:tracking}) => {
+      const deadline = applicationReminder(job,tracking);
+      return deadline ? [{job,tracking,deadline}] : [];
+    });
   }).sort((a,b) => a.deadline.localeCompare(b.deadline));
 }
 
@@ -151,11 +167,18 @@ function applicationSummary(job, tracking) {
 
 function renderUnavailableApplications() {
   const section = $('#unavailableApplications');
-  const items = mode === 'saved' ? accountEntries('application').filter(item => !jobKeys.has(item.item_key)) : [];
+  // A joined card shows one tracking row; differing rows of the cards it replaced stay listed here.
+  const shown = new Set(), joined = new Set();
+  for (const job of jobs) {
+    const rows = trackingRows(job);
+    for (const row of rows) (sameTracking(row, rows[0]) ? shown : joined).add(row.item_key);
+  }
+  const items = mode === 'saved' ? accountEntries('application').filter(item => !shown.has(item.item_key)) : [];
   section.hidden = !items.length;
   section.innerHTML = items.length ? '<h3>Listede bulunmayan ilanlar</h3><ul class="account-list">'+items.map(item =>
     `<li><strong>${esc(item.payload.title || 'İlan')}</strong>
       ${item.payload.institution ? '<span> · '+esc(item.payload.institution)+'</span>' : ''}
+      ${joined.has(item.item_key) ? '<small>Bu ilan başka bir kartla birleşti. Bu, ayrı tuttuğun takip kaydı.</small>' : ''}
       ${applicationSummary(null,item.payload)}
       <button type="button" data-remove-application="${esc(item.item_key)}">Takibi kaldır</button></li>`
   ).join('')+'</ul>' : '';
@@ -176,7 +199,7 @@ async function removeUnavailableApplication(event) {
 }
 
 function applicationControls(job) {
-  const current = accountValue('application', job.key);
+  const current = jobTracking(job);
   const status = current?.status;
   return `<div class="application-action"><button type="button" id="editApplication">Başvuru takibi</button>
     ${status && applicationStatuses[status]?'<small>'+esc(applicationStatuses[status])+'</small>':''}</div>`;
@@ -188,7 +211,7 @@ function editApplication(job) {
     openReviewAccount();
     return;
   }
-  const old = accountValue('application', job.key) || {};
+  const rows = trackingRows(job), old = rows[0]?.payload || {};
   $('dialog').close();
   const positions = [...new Set([...(job.roles || []), ...(job.vacancies || []).map(([role])=>role)].filter(Boolean))];
   const deadlines = job.positionDeadlines || [];
@@ -205,7 +228,7 @@ function editApplication(job) {
         : !trackedDeadline(job,old)?'<p class="filter-note">Bu ilan için doğrulanmış bir hatırlatma tarihi yok.</p>':''}
       <label>Kişisel not <textarea name="note" rows="4" maxlength="1500"></textarea></label>
       <div class="tools"><button class="primary" type="submit">Kaydet</button>
-      ${accountValue('application',job.key)?'<button type="button" id="deleteApplication">Takibi kaldır</button>':''}
+      ${rows.length?'<button type="button" id="deleteApplication">Takibi kaldır</button>':''}
       <button type="button" id="backToJob">İlana dön</button></div>
       <p role="status" id="taskMessage"></p>
     </form>`);
@@ -226,11 +249,15 @@ function editApplication(job) {
     }
     form.dataset.busy = '1';
     try {
-      await writeAccountItem('application', job.key, remove ? null : {
+      const payload = remove ? null : {
         status, note, position: form.elements.position.value.trim(),
         positionDeadline: form.elements.positionDeadline?.value || '',
         title: job.role, institution: pretty(job.name), end: job.end || ''
-      });
+      };
+      // Keep the row where it is stored; identical copies under other old keys go away.
+      for (const copy of rows.slice(1).filter(row => sameTracking(row, rows[0])))
+        await writeAccountItem('application', copy.item_key, null);
+      await writeAccountItem('application', rows[0]?.item_key || job.key, payload);
       if (form.isConnected && $('dialog').open) { $('dialog').close(); showJob(job); }
     } catch {
       if (form.isConnected) message.textContent = 'Takip kaydedilemedi. Tekrar dene.';

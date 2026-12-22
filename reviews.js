@@ -46,7 +46,7 @@ function reviewElementsChanged() {
 }
 
 function isReviewed(job) {
-  return reviewed.has(job.key);
+  return job.keys.some(key => reviewed.has(key));
 }
 
 async function loadReviews(user) {
@@ -102,13 +102,16 @@ async function toggleReview(job) {
   const generation = syncGeneration;
   pendingReviews.add(job.key);
   try {
-    const table = reviewClient.from('reviewed_jobs');
-    const result = mark
-      ? await table.upsert({ user_id: user.id, job_key: job.key }, { onConflict: 'user_id,job_key', ignoreDuplicates: true })
-      : await table.delete().eq('user_id', user.id).eq('job_key', job.key);
-    if (result.error) throw result.error;
-    if (mark) target.add(job.key);
-    else target.delete(job.key);
+    // Unmarking also clears marks stored under the keys of joined cards.
+    for (const key of mark ? [job.key] : job.keys.filter(key => target.has(key))) {
+      const table = reviewClient.from('reviewed_jobs');
+      const result = mark
+        ? await table.upsert({ user_id: user.id, job_key: key }, { onConflict: 'user_id,job_key', ignoreDuplicates: true })
+        : await table.delete().eq('user_id', user.id).eq('job_key', key);
+      if (result.error) throw result.error;
+      if (mark) target.add(key);
+      else target.delete(key);
+    }
     if (generation === syncGeneration) {
       message.textContent = mark ? 'İlan İncelenenler listesine eklendi.' : 'İncelendi işareti kaldırıldı.';
       render(false);
