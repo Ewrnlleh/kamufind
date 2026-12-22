@@ -164,6 +164,7 @@ function openReviewAccount() {
     <label>E-posta <input type="email" name="email" autocomplete="email" required></label>
     <label>Parola <input type="password" name="password" autocomplete="current-password" minlength="8" required></label>
     <div class="row"><button class="primary" value="login">Giriş yap</button><button value="signup">Hesap oluştur</button></div>
+    <button type="button" id="forgotPassword">Şifremi unuttum</button>
     <p id="accountMessage" role="status"></p>
   </form><button type="button" id="googleLogin" ${googleAvailable?'':'hidden'}>Google ile giriş yap</button><p id="googleMessage" role="status"></p>`);
   const google = document.querySelector('#googleLogin');
@@ -183,6 +184,9 @@ function openReviewAccount() {
     }
   };
   const form = document.querySelector('#reviewLogin');
+  form.querySelector('#forgotPassword').onclick = () => {
+    if (!form.dataset.busy) openPasswordRequest(form.email.value.trim());
+  };
   form.onsubmit = async event => {
     event.preventDefault();
     const status = form.querySelector('#accountMessage');
@@ -216,10 +220,116 @@ function openReviewAccount() {
   };
 }
 
+// Recovery links use the implicit flow, so a link requested on one device also opens on another.
+function recoveryClient() {
+  const { url, publishableKey } = window.kamuFindSupabase;
+  return window.supabase.createClient(url, publishableKey, {
+    auth: { persistSession: false, autoRefreshToken: false, detectSessionInUrl: false, flowType: 'implicit', storageKey: 'kamufind-recovery' }
+  });
+}
+
+function openPasswordRequest(email = '', notice = '') {
+  show('Şifremi unuttum', `<p>E-posta adresini yaz. Sana yeni şifre belirleyebileceğin bir bağlantı gönderelim.</p>
+    <form class="review-login" id="passwordRequest">
+      <label>E-posta <input type="email" name="email" autocomplete="email" required></label>
+      <div class="row"><button class="primary" type="submit">Bağlantı gönder</button><button type="button" id="backToLogin">Girişe dön</button></div>
+      <p id="accountMessage" role="status"></p>
+    </form>`);
+  const form = document.querySelector('#passwordRequest');
+  const status = form.querySelector('#accountMessage');
+  const submit = form.querySelector('[type=submit]');
+  form.email.value = email;
+  status.textContent = notice;
+  form.querySelector('#backToLogin').onclick = openReviewAccount;
+  form.onsubmit = async event => {
+    event.preventDefault();
+    if (submit.disabled) return;
+    submit.disabled = true;
+    status.textContent = 'Gönderiliyor…';
+    try {
+      const { error } = await recoveryClient().auth.resetPasswordForEmail(form.email.value.trim(), {
+        redirectTo: location.origin + location.pathname
+      });
+      if (error) throw error;
+      status.textContent = 'Bu adresle bir hesap varsa bağlantı birazdan gelir. Gelen kutunu ve istenmeyen postaları kontrol et.';
+    } catch (error) {
+      status.textContent = error?.status === 429
+        ? 'Çok sık istek gönderildi. Biraz bekleyip tekrar dene.'
+        : 'Bağlantı gönderilemedi. Biraz sonra tekrar dene.';
+    } finally {
+      submit.disabled = false;
+    }
+  };
+}
+
+function openNewPassword(tokens) {
+  show('Yeni şifre belirle', `<form class="review-login" id="newPassword">
+      <label>Yeni şifre <input type="password" name="password" autocomplete="new-password" minlength="8" required></label>
+      <label>Yeni şifre (tekrar) <input type="password" name="repeat" autocomplete="new-password" minlength="8" required></label>
+      <button class="primary" type="submit">Şifreyi kaydet</button>
+      <p id="accountMessage" role="status"></p>
+    </form>`);
+  const form = document.querySelector('#newPassword');
+  const status = form.querySelector('#accountMessage');
+  const submit = form.querySelector('[type=submit]');
+  const client = recoveryClient();
+  let verified = false;
+  form.onsubmit = async event => {
+    event.preventDefault();
+    if (submit.disabled) return;
+    if (form.password.value !== form.repeat.value) {
+      status.textContent = 'İki şifre aynı değil.';
+      return;
+    }
+    submit.disabled = true;
+    status.textContent = 'Kaydediliyor…';
+    try {
+      if (!verified) {
+        const { error } = await client.auth.setSession(tokens);
+        if (error) throw error;
+        verified = true;
+      }
+      const { error } = await client.auth.updateUser({ password: form.password.value });
+      if (error) throw error;
+    } catch (error) {
+      submit.disabled = false;
+      if (error?.code === 'same_password') status.textContent = 'Yeni şifren eskisinden farklı olmalı.';
+      else if (error?.code === 'weak_password') status.textContent = 'Bu şifre yeterince güçlü değil. Daha uzun bir şifre dene.';
+      else if (error?.status >= 400 && error.status < 500 && error.status !== 429 && form.isConnected && document.querySelector('dialog').open)
+        openPasswordRequest('', 'Bağlantının süresi dolmuş. Yeni bir bağlantı iste.');
+      else status.textContent = 'Şifre kaydedilemedi. Tekrar dene.';
+      return;
+    }
+    // The password is saved; now sign in with the same session.
+    let signedIn = false;
+    try {
+      const { data } = await client.auth.getSession();
+      const { access_token, refresh_token } = data.session;
+      signedIn = !(await reviewClient.auth.setSession({ access_token, refresh_token })).error;
+    } catch {}
+    if (!form.isConnected || !document.querySelector('dialog').open) return;
+    show('Şifren yenilendi', signedIn ? '<p>Yeni şifren kaydedildi ve giriş yapıldı.</p>' : '<p>Yeni şifren kaydedildi. Yeni şifrenle giriş yapabilirsin.</p>');
+  };
+}
+
+// Reads a recovery link's result from the address and clears it from the address bar.
+function takeRecoveryLink() {
+  const params = new URLSearchParams(location.hash.slice(1));
+  const recovery = params.get('type') === 'recovery' && params.get('access_token') && params.get('refresh_token');
+  const expired = params.get('error_code') === 'otp_expired';
+  if (!recovery && !expired) return null;
+  const url = new URL(location.href);
+  url.hash = '';
+  for (const key of ['error', 'error_code', 'error_description']) url.searchParams.delete(key);
+  history.replaceState(history.state, '', url);
+  return recovery ? { access_token: params.get('access_token'), refresh_token: params.get('refresh_token') } : 'expired';
+}
+
 function setupReviews() {
   document.querySelector('#reviewAccount').onclick = openReviewAccount;
   const { url, publishableKey, allowGoogle = false } = window.kamuFindSupabase || {};
   if (url && publishableKey && window.supabase) {
+    const link = takeRecoveryLink();
     reviewClient = window.supabase.createClient(url, publishableKey, {
       auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true, flowType: 'pkce' }
     });
@@ -236,6 +346,8 @@ function setupReviews() {
         setTimeout(() => loadReviews(user), 0);
       }
     });
+    if (link === 'expired') openPasswordRequest('', 'Bağlantının süresi dolmuş veya bağlantı daha önce kullanılmış. Şifreni yenilemek istiyorsan yeni bir bağlantı iste.');
+    else if (link) openNewPassword(link);
   }
   reviewElementsChanged();
 }
