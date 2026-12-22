@@ -71,7 +71,16 @@ for(const [name,count] of Object.entries(feed.status['Memurlar.net']?.categories
  memcat.add(new Option(name+' ('+count+')',name))
 }
 options('#city',Object.keys(window.provinces))
-options('#education',jobs.flatMap(j=>j.education))
+const educationLevels=['İlköğretim','Lise','Ön lisans','Lisans']
+const usedLevels=new Set(jobs.flatMap(j=>j.education))
+for(const level of [...educationLevels,...[...usedLevels].filter(x=>!educationLevels.includes(x))])if(usedLevels.has(level))$('#education').add(new Option(level,level))
+// İŞKUR worker forms state the lowest level accepted. Other sources name the exact level of a position.
+const lowestEducation=j=>j.sources['İŞKUR']&&j.type==='İşçi'&&!j.rules?.length?educationLevels.find(level=>j.education.includes(level)):''
+const educationFits=(j,wanted)=>{
+ if(j.education.includes(wanted))return true
+ const lowest=lowestEducation(j)
+ return Boolean(lowest)&&educationLevels.indexOf(lowest)<educationLevels.indexOf(wanted)
+}
 const closing=j=>!j.expired&&!j.notice&&!j.warnings&&!j.positionDeadlines?.length&&j.end&&Date.parse(j.end)-Date.parse(today)<=3*86400000
 $('#checkTime').textContent='Liste güncellemesi '+new Date(feed.updated).toLocaleString('tr',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Istanbul'})
 $('#mapOpen').innerHTML=icon('map')+'Harita'
@@ -306,7 +315,7 @@ function jobCard(j,criterion,source,sort){
  const unknown=[
   criterion.city&&!j.cities.length?'Şehir belirtilmemiş':'',
   criterion.score&&!j.noKPSS&&!j.scores.length?'KPSS puanı belirtilmemiş':'',
-  criterion.education&&!j.education.length?'Eğitim belirtilmemiş':''
+  criterion.education&&!j.education.length?'Eğitim belirtilmemiş':criterion.education&&!j.education.includes(criterion.education)?'En az '+lowestEducation(j).toLocaleLowerCase('tr'):''
  ].filter(Boolean)
  return `<article class="${checked?'reviewed':''}" data-id="${j.i}">
  <div class="logo">${j.logo?`<img src="logos/${esc(j.logo.split('/').pop())}" alt="" onerror="this.hidden=true;this.nextElementSibling.hidden=false">`:''}<span class="emblem" ${j.logo?'hidden':''}>${icon('building')}</span></div>
@@ -676,7 +685,7 @@ function matches(j,v,skipCity=false){
  return matchesDeadline(j,v.deadline)&&(!v.org||v.org===j.org)&&query.every(w=>j.search.includes(w))
  &&Object.keys(groups).every(k=>!v[k]?.length||v[k].includes(j[k]))
  &&(!v.src||Object.hasOwn(j.sources,v.src))&&(!v.memcat||j.categories?.includes(v.memcat))
- &&(skipCity||!v.city||j.cities.includes(v.city)||(!v.cityStrict&&!j.cities.length))&&(!v.education||j.education.includes(v.education)||(v.unknown&&!j.education.length))
+ &&(skipCity||!v.city||j.cities.includes(v.city)||(!v.cityStrict&&!j.cities.length))&&(!v.education||educationFits(j,v.education)||(v.unknown&&!j.education.length))
  &&(!v.noKPSS||j.noKPSS)&&(!v.score||j.noKPSS||j.scores.some(s=>s<=score)||(v.unknown&&!j.scores.length))
 }
 const followRules=readLocal('searchAlerts',[]).filter(rule=>rule&&typeof rule==='object'&&!Array.isArray(rule))
