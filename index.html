@@ -9,43 +9,23 @@ button{border:1px solid var(--line);background:white;border-radius:8px;padding:8
 button:hover:enabled,a:hover{color:var(--accent);border-color:var(--accent)}
 a{color:var(--accent);text-decoration:none}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible,article:focus-visible{outline:2px solid #00876d;outline-offset:3px}
 svg{display:inline-block;vertical-align:middle;width:18px;height:18px;flex:none}
-.top{display:flex;gap:16px;align-items:center;justify-content:space-between;background:white;border-bottom:1px solid var(--line);padding:12px max(16px,calc((100% - 944px)/2))}
+.top{display:flex;gap:16px;align-items:center;justify-content:space-between;background:white;border-bottom:1px solid var(--line);padding:12px max(16px,calc((100% - 1120px)/2))}
 .brand{display:flex;align-items:center;gap:8px;font-size:20px;font-weight:800;color:var(--accent)}
 nav{display:flex;flex-wrap:wrap;gap:5px}nav button{border:0}nav button.active{background:#e0f1eb;color:#075e4d;font-weight:650}
-main{width:min(944px,calc(100% - 36px));margin:26px auto 30px}
-h1{font-size:clamp(27px,4vw,40px);line-height:1.16;margin:0 0 16px;letter-spacing:-.035em}
+main{width:min(1120px,calc(100% - 36px));margin:22px auto 30px}
+h1{font-size:clamp(24px,3vw,30px);line-height:1.2;margin:0 0 12px;letter-spacing:-.02em}
 h2{font-size:21px;margin:0;line-height:1.3}h3{margin:0;font-size:18px;line-height:1.35}p{margin:8px 0}
-.search-panel{background:white;border:1px solid var(--line);border-radius:14px;padding:12px;margin-bottom:18px}
 #searchForm{display:flex;align-items:center;gap:9px;border:1px solid #9abbb2;padding:4px 5px 4px 10px;background:#fff;border-radius:9px}
 #searchForm:focus-within{border-color:var(--accent)}
 #searchForm input{border:0;flex:1;min-width:0;padding:8px 4px}
 .primary,.primary:hover:enabled{background:var(--accent);color:white;border-color:var(--accent);font-weight:650}
 .quick,.tools{display:flex;align-items:center;flex-wrap:wrap;gap:7px}
-.quick{margin:8px 0}.filter-actions{margin-top:8px}
-.filter-actions button,.quick select{min-height:44px}
-.filter-actions button,.resultbar button{display:inline-flex;align-items:center;justify-content:center;gap:5px}
-.filter-actions button{color:var(--accent);font-weight:600}
-@media(min-width:820px){
- .search-panel{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:8px 12px}
- #searchForm{grid-column:1/-1}
- .search-panel .quick,.search-panel .filter-actions{margin:0}
-}
 #toggle[aria-expanded=true]{background:#e0f1eb;border-color:#93bcb1;color:#075e4d}
 select,#criteria input:not([type=checkbox]){border:1px solid var(--line);background:white;border-radius:8px;padding:8px 10px;min-width:0}
-#advanced{border:1px solid var(--line);background:white;border-radius:12px;padding:16px;margin-bottom:16px}
-#criteria,.source-filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin-top:12px}
-.extra-filters{margin-top:12px;border-top:1px solid var(--line);padding-top:10px}
-.extra-filters summary{cursor:pointer;font-weight:600;color:var(--accent)}
 #filters fieldset{min-width:0;border:0;margin:12px 0 0;padding:0}
 #filters legend{font-weight:650;padding:0;margin-bottom:4px}
 #filters label{display:inline-flex;align-items:center;gap:5px;margin:3px 14px 5px 0}
-#advanced .tools{margin-top:12px}#noScore{align-self:center}
 .row{display:flex;gap:10px;align-items:center;justify-content:space-between}
-.resultbar{min-height:44px;margin:6px 0 10px;flex-wrap:wrap}
-.resultbar small{margin-left:6px;color:var(--muted);font-size:14px;font-weight:500;white-space:nowrap}
-.deadline-filter{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 12px;font-size:14px}
-.deadline-filter label{font-weight:650;color:var(--muted)}
-.deadline-filter select{min-height:44px}
 #heading{scroll-margin-top:12px}
 #urgent{white-space:normal;text-align:left}
 #urgent[aria-pressed=true]{background:#e0f1eb;color:#075e4d}
@@ -53,20 +33,10 @@ select,#criteria input:not([type=checkbox]){border:1px solid var(--line);backgro
 #chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}#chips:empty,#reviewMessage:empty,#accountMessage:empty,#accountLoadStatus:empty,#detailReviewMessage:empty{display:none}
 #chips button{max-width:100%;overflow-wrap:anywhere;background:#e3f1ed;color:#075e4d;border:0;font-size:14px;padding:5px 10px}
 #chips .clear-filters{background:white;border:1px solid var(--line)}
-#list{display:grid;gap:10px}article{display:flex;gap:12px;padding:14px 16px;border:1px solid var(--line);background:white;border-radius:11px;cursor:pointer}
 #emptyResults{background:white;border:1px solid var(--line);border-radius:11px;padding:20px}
 #emptyResults p{color:var(--muted)}
 #emptyResults button{min-height:44px;color:var(--accent);font-weight:650}
 #emptyResults h3:has(+button){margin-bottom:10px}
-article:hover,article:focus-within{border-color:#93bcb1}article.reviewed{background:#f8faf9}article img,.emblem{width:37px;height:37px;object-fit:contain;flex:none}
-.emblem{display:grid;place-items:center;border-radius:8px;background:#e9f4ef;color:var(--accent)}.info{flex:1;min-width:0;overflow-wrap:anywhere}
-.info>p:first-child{font-size:14px;color:var(--muted);margin:0 0 4px}
-.meta{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:8px;font-size:14px;align-items:center;color:var(--muted)}
-.badge{background:#e8f2ef;border-radius:5px;padding:2px 7px}.alertDate{background:#fff0dc;color:#7b3e0a}.inactive{background:#eef1f3}
-.origin{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;color:var(--muted);font-size:14px;margin-top:9px}
-.card-review{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.open-job{background:#e8f2ef;color:#075e4d;font-weight:650;padding:5px 10px}
-.review-toggle{padding:5px 10px;font-size:14px;color:var(--accent)}.review-toggle[aria-pressed=true],.save.active{background:#e1f2e8;border-color:var(--accent)}.save{align-self:start;padding:5px 6px}
-.review-toggle[aria-pressed=true]::before{content:'✓ '}
 #more{display:block;margin:16px auto}footer{font-size:14px;color:var(--muted);flex-wrap:wrap;margin-top:17px}
 #detail #refreshListings{display:inline-block;border:1px solid var(--line);background:white;border-radius:8px;padding:8px 12px}
 #detail #refreshListings:hover{border-color:var(--accent)}
@@ -100,24 +70,6 @@ dialog.job-detail[open]{display:flex;flex-direction:column;height:min(690px,calc
 #atlas{display:block;width:100%;height:auto}#atlas path{fill:#dee7ea;stroke:white;stroke-width:1;cursor:pointer}#atlas path.has{fill:#80bbae}#atlas path:hover,#atlas path:focus,#atlas path.chosen{fill:#087965}
 #mapHint{min-height:1lh;margin:4px 0}.map-controls select{max-width:100%}
 .visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-@media(max-width:580px){
- main{width:calc(100% - 24px);margin-top:16px}.top{flex-wrap:wrap;padding:9px 12px;gap:6px}.top nav{order:3;width:100%}.top button{padding:6px 8px;font-size:14px}
- .top nav button{min-height:40px}
- .search-panel{padding:8px;margin-bottom:14px}
- .quick{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.quick>*{width:100%;text-align:left}
- .filter-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;gap:5px}
- .filter-actions button{padding-inline:4px}
- .filter-actions svg,.resultbar button svg{width:14px;height:14px}
- #criteria,.source-filters{grid-template-columns:repeat(2,minmax(0,1fr))}#criteria>*,.source-filters>*{width:100%}
- article{gap:8px;padding:10px}article img,.emblem{width:28px;height:28px}.info h3{font-size:17px}
- .filter-actions button,.resultbar .tools button,.resultbar .tools select{min-height:44px;font-size:14px}
- .resultbar .tools button,.resultbar .tools select{padding:6px 8px}
- .resultbar .tools{width:100%;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:6px}
- .resultbar #sort{grid-row:1;grid-column:2;width:100%}
- .resultbar #urgent{grid-row:1;grid-column:1}
- .resultbar #applicationReminders,.resultbar #news{grid-column:1/-1}
- .open-job,.card-review .review-toggle,.save{min-height:44px}.save{min-width:44px}
-}
 .saved-searches{list-style:none;padding:0;margin:12px 0 0}
 .saved-searches li{display:flex;align-items:start;gap:8px;padding:8px 0;border-bottom:1px solid var(--line)}
 .saved-searches button:first-child{flex:1;min-width:0;text-align:left;overflow-wrap:anywhere}
@@ -135,6 +87,96 @@ dialog.job-detail[open]{display:flex;flex-direction:column;height:min(690px,calc
 .filter-note{font-size:14px;color:var(--muted)}
 #cityOptions .filter-note{margin:4px 0}#cityOptions label{display:inline-flex;align-items:center;gap:5px;font-size:14px}
 #scoreError{color:#9b3021;font-size:14px}#score[aria-invalid=true]{border-color:#9b3021}
+
+/* Search, type tabs and page layout */
+.search-panel{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;margin-bottom:12px}
+.quick button{display:inline-flex;align-items:center;justify-content:center;gap:6px;color:var(--accent);font-weight:600}
+.quick button,.quick select{min-height:44px}
+.count{background:var(--accent);color:white;border-radius:10px;min-width:20px;padding:0 6px;font-size:13px;line-height:20px;text-align:center}
+#typeTabs{display:flex;gap:4px;overflow-x:auto;border-bottom:1px solid var(--line);margin-bottom:18px;scrollbar-width:none}
+#typeTabs button{flex:none;border:0;border-bottom:3px solid transparent;border-radius:0;background:none;min-height:44px;padding:8px 12px}
+#typeTabs button:focus-visible{outline-offset:-3px}
+#typeTabs button[aria-pressed=true]{border-bottom-color:var(--accent);color:#075e4d;font-weight:650}
+#typeTabs small{color:var(--muted);font-size:13px;font-weight:500}
+.results{min-width:0}
+#advanced{background:white;border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:16px}
+#clear{border:0;padding:6px 8px;color:var(--accent)}
+.field{display:grid;gap:4px;margin-top:12px}
+.field label{font-size:14px;font-weight:650}
+.field select,.field input,.source-filters select{width:100%;min-height:44px}
+.check{display:flex;align-items:center;gap:8px;min-height:44px}
+.check input,#filters input,#cityStrict{width:18px;height:18px;margin:0;accent-color:var(--accent);flex:none}
+.source-filters{display:grid;gap:8px;margin-top:10px}
+.extra-filters{margin-top:14px;border-top:1px solid var(--line);padding-top:12px}
+.extra-filters summary{cursor:pointer;font-weight:600;color:var(--accent)}
+#filters label{min-height:32px}
+#showResults{width:100%;min-height:44px;margin-top:8px}
+.resultbar{min-height:44px;margin:0 0 10px;flex-wrap:wrap}
+.resultbar small{margin-left:6px;color:var(--muted);font-size:14px;font-weight:500;white-space:nowrap}
+.resultbar button,.resultbar select{min-height:44px}
+.resultbar button{display:inline-flex;align-items:center;justify-content:center;gap:5px}
+#unknownNotice{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 14px;background:#fff6e8;border:1px solid #f0d9b5;border-radius:10px;padding:10px 14px;margin-bottom:10px;font-size:15px}
+#unknownNotice span{flex:1 1 260px}
+#unknownNotice button{min-height:44px;font-weight:650;color:var(--accent)}
+
+/* Listing cards */
+#list{display:grid;gap:8px}
+article{display:grid;grid-template-columns:40px minmax(0,1fr) auto auto;grid-template-areas:"logo info due actions";gap:4px 14px;align-items:start;padding:14px 16px;border:1px solid var(--line);background:white;border-radius:11px;cursor:pointer}
+article:hover,article:focus-within{border-color:#93bcb1}
+article.reviewed{background:#f8faf9}
+.logo{grid-area:logo}.logo img,.emblem{width:40px;height:40px;object-fit:contain}
+.emblem{display:grid;place-items:center;border-radius:8px;background:#e9f4ef;color:var(--accent)}
+.info{grid-area:info;min-width:0;overflow-wrap:anywhere}
+.info h3{font-size:17px}
+.info>p{margin:1px 0 0;color:var(--ink);font-size:15px}
+.open-job{border:0;background:none;padding:0;text-align:left;font-weight:700;border-radius:4px}
+article:hover .open-job{color:var(--accent)}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 0;margin-top:5px;font-size:14px;color:var(--muted)}
+.meta .fact:has(+.fact)::after{content:'·';margin:0 7px}
+.meta .badge{margin-right:8px;font-size:13px}.meta .fact:has(+.badge){margin-right:8px}
+.badges{display:flex;flex-wrap:wrap;gap:6px;margin-top:7px;font-size:13px}
+.badge{background:#e8f2ef;border-radius:5px;padding:2px 8px}
+.alertDate{background:#fff0dc;color:#7b3e0a}.inactive{background:#eef1f3}.openDate{background:#e0f1eb;color:#075e4d}.infoDate{background:#e5eefb;color:#1f4a85}
+.due{grid-area:due;text-align:right;font-size:14px;color:var(--muted);white-space:nowrap;min-width:112px}
+.due b{display:block;font-size:16px;color:var(--ink)}
+.due.soon b{color:#a3430a}
+.actions{grid-area:actions;display:flex;gap:6px}
+.actions button{min-height:40px}
+.review-toggle{padding:5px 10px;font-size:14px;color:var(--accent)}
+.save{padding:5px 9px}
+.review-toggle[aria-pressed=true],.save.active{background:#e1f2e8;border-color:var(--accent)}
+.save.active svg{fill:currentColor;color:var(--accent)}
+.review-toggle[aria-pressed=true]::before{content:'✓ '}
+.job-title{font-size:18px;font-weight:700;line-height:1.35}
+.job-detail .badges{margin-bottom:12px}
+
+@media(min-width:900px){
+ .search-panel{grid-template-columns:minmax(0,1fr) auto}
+ .quick select{width:170px}
+ #cityOptions{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center}
+ #toggle,#showResults{display:none}
+ .layout{display:grid;grid-template-columns:264px minmax(0,1fr);gap:20px;align-items:start}
+ #advanced{margin:0}
+}
+@media(max-width:899px){
+ .quick{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .quick>*{width:100%;min-width:0;padding-inline:8px}
+}
+@media(max-width:640px){
+ main{width:calc(100% - 24px);margin-top:14px}
+ .top{flex-wrap:wrap;padding:8px 12px;gap:4px}.top nav{order:3;width:100%}
+ .top button{padding:6px 10px;font-size:15px;min-height:44px}
+ #typeTabs{margin-inline:-12px;padding-inline:6px;margin-bottom:12px}
+ .resultbar .tools{width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;font-size:14px}
+ .resultbar .tools>*{width:100%;padding:6px 8px}
+ .resultbar #applicationReminders,.resultbar #news{grid-column:1/-1}
+ article{grid-template-columns:34px minmax(0,1fr) auto;grid-template-areas:"logo info info" "due due actions";gap:10px 10px;padding:12px;align-items:center}
+ .logo{align-self:start}.logo img,.emblem{width:34px;height:34px}
+ .due{text-align:left;white-space:normal;min-width:0}
+ .meta .badge{margin:0 8px 0 0}.meta .fact:has(+.badge){margin-right:8px}.due b{font-size:15px}
+ .top nav button{padding-inline:8px}
+ .actions button{min-height:44px;min-width:44px}
+}
 </style>
 <header class="top">
  <a class="brand" href="./index.html"><i data-icon="building"></i>KamuFind</a>
@@ -149,26 +191,27 @@ dialog.job-detail[open]{display:flex;flex-direction:column;height:min(690px,calc
  </form>
  <div class="quick">
   <select id="city" aria-label="Şehir"><option value="">Tüm şehirler</option></select>
-  <select id="quickType" aria-label="Alım türü"><option value="">Tüm alım türleri</option></select>
- </div>
- <div id="cityOptions" hidden><p class="filter-note">Şehri belirtilmeyen ilanlar da gösterilir.</p><label id="cityStrictLabel"><input id="cityStrict" type="checkbox"> Yalnızca şehir bilgisi eşleşenler</label></div>
- <div class="tools filter-actions">
-  <button type="button" id="toggle" aria-expanded="false" aria-controls="advanced"><i data-icon="filter"></i> Filtreler</button>
   <button type="button" id="mapOpen" aria-label="Haritadan şehir seç" aria-haspopup="dialog">Harita</button>
+  <button type="button" id="toggle" aria-expanded="false" aria-controls="advanced">Filtreler</button>
   <button type="button" id="follow" aria-haspopup="dialog">Kayıtlı aramalar</button>
  </div>
+ <div id="cityOptions" hidden><p class="filter-note">Şehri belirtilmeyen ilanlar da gösterilir.</p><label id="cityStrictLabel"><input id="cityStrict" type="checkbox"> Yalnızca şehir bilgisi eşleşenler</label></div>
  </div>
- <aside id="advanced" hidden>
-  <div class="row"><h2>Diğer filtreler</h2><button id="clear">Tümünü temizle</button></div>
+ <select id="quickType" aria-label="Alım türü" hidden><option value="">Tüm alım türleri</option></select>
+ <div id="typeTabs" role="group" aria-label="Alım türü"></div>
+ <div class="layout">
+ <aside id="advanced" aria-label="Filtreler" hidden>
+  <div class="row"><h2>Filtreler</h2><button type="button" id="clear">Temizle</button></div>
+  <div class="field" id="deadlineFilter"><label for="deadline">Son başvuru</label><select id="deadline"><option value="">Tüm tarihler</option><option value="1">Bugün</option><option value="7">Önümüzdeki 7 gün</option><option value="30">Önümüzdeki 30 gün</option></select></div>
   <div id="criteria">
-   <select id="education" aria-label="Eğitim"><option value="">Eğitim düzeyi</option></select>
-   <input id="score" type="text" inputmode="decimal" placeholder="KPSS puanım" aria-label="KPSS puanım" aria-describedby="scoreHelp">
-   <label id="noScore"><input id="noKPSS" type="checkbox">KPSS’siz alımlar</label>
-   <select id="org" aria-label="Kurum türü"><option value="">Tüm kurum türleri</option></select>
+   <div class="field"><label for="education">Eğitim</label><select id="education"><option value="">Tüm düzeyler</option></select></div>
+   <div class="field"><label for="score">KPSS puanım</label><input id="score" type="text" inputmode="decimal" placeholder="Örnek: 82,5" aria-describedby="scoreHelp"></div>
+   <p id="scoreError" role="status" hidden></p>
+   <p id="scoreHelp" class="filter-note">Puan girersen KPSS muafiyeti belirtilen ilanlar da gösterilir.</p>
+   <label class="check" id="noScore"><input id="noKPSS" type="checkbox">KPSS’siz alımlar</label>
+   <label class="check" id="unknownOption" hidden><input id="showUnknown" type="checkbox">Bilgisi eksik ilanları da göster</label>
+   <div class="field"><label for="org">Kurum türü</label><select id="org"><option value="">Tüm kurum türleri</option></select></div>
   </div>
-  <p id="scoreHelp" class="filter-note">Puan girersen KPSS muafiyeti belirtilen ilanlar da gösterilir.</p>
-  <p id="scoreError" role="status" hidden></p>
-  <p class="filter-note">Birden fazla kadro içeren ilanlarda koşullar kadroya göre değişebilir.</p>
   <details class="extra-filters">
    <summary>Kaynak ve ilan durumu</summary>
    <div class="source-filters">
@@ -177,15 +220,20 @@ dialog.job-detail[open]{display:flex;flex-direction:column;height:min(690px,calc
    </div>
    <div id="filters"></div>
   </details>
+  <p class="filter-note">Birden fazla kadro içeren ilanlarda koşullar kadroya göre değişebilir.</p>
+  <button type="button" class="primary" id="showResults">İlanları göster</button>
  </aside>
+ <section class="results" aria-labelledby="heading">
  <div class="row resultbar">
   <h2 id="heading" tabindex="-1"></h2>
   <div class="tools"><button id="urgent" type="button" aria-pressed="false"></button><button id="applicationReminders" type="button" aria-haspopup="dialog" hidden></button><button id="news" hidden></button><select id="sort" aria-label="Sıralama"><option>Varsayılan sıra</option><option>Son tarih en yakın</option><option>En çok kontenjan</option><option>En yeni ilanlar</option></select></div>
  </div>
- <div class="deadline-filter" id="deadlineFilter"><label for="deadline">Son başvuru</label><select id="deadline"><option value="">Tüm tarihler</option><option value="1">Bugün</option><option value="7">Önümüzdeki 7 gün</option><option value="30">Önümüzdeki 30 gün</option></select></div>
  <div id="chips" aria-label="Seçili filtreler"></div>
+ <div id="unknownNotice" hidden><span id="unknownText"></span> <button type="button" id="unknownShow">Onları da göster</button></div>
  <p id="reviewMessage" role="status"></p><p class="visually-hidden" id="reviewState" aria-live="polite"></p>
  <div id="list"></div><section id="emptyResults" aria-label="Arama sonucu" hidden></section><button id="more">Daha fazla ilan göster</button><section id="unavailableApplications" hidden></section>
+ </section>
+ </div>
  <footer class="row"><span id="checkTime"></span><button id="sources">Kaynaklar</button></footer>
 </main>
 <dialog aria-labelledby="title">
