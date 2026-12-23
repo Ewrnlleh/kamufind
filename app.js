@@ -16,6 +16,8 @@ const paths={
  fresh:'M12 3l2 6.5 6.5 2-6.5 2-2 6.5-2-6.5-6.5-2 6.5-2z',
  bell:'M6 9a6 6 0 1 1 12 0c0 6 2.5 7 2.5 7h-17S6 15 6 9M10 20a2.2 2.2 0 0 0 4 0',
  again:'M3 12a9 9 0 1 0 3-6.7M3 4v5h5',
+ unticked:'M6.5 3.5h11q3 0 3 3v11q0 3-3 3h-11q-3 0-3-3v-11q0-3 3-3z',
+ ticked:'M6.5 3.5h11q3 0 3 3v11q0 3-3 3h-11q-3 0-3-3v-11q0-3 3-3zM8 12.3l2.8 2.8L16.2 9.4',
  share:'M12 15V3m0 0L8 7m4-4l4 4M5 12v7q0 2 2 2h10q2 0 2-2v-7'
 }
 const icon=k=>`<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="${paths[k]}"/></svg>`
@@ -62,6 +64,7 @@ function prepare(j,i){
  j={...j,i,roles:j.roles||[],cities:j.cities?.length?j.cities:impliedCities(j.name),scores:j.scores||[],education:j.education||[]}
  j.type=typeOf(j)
  j.org=(n+' '+norm(j.title)).includes('belediye')?'Belediye':n.includes('universite')?'Üniversite':n.includes('bakanli')?'Bakanlık':'Diğer kurumlar'
+ j.stated=statedTitle(j)
  j.role=headline(j)
  j.employer=employer(institutionOf(j))
  j.expired=!!j.cancellation||!!j.historical||!!j.end&&j.end<today
@@ -69,7 +72,9 @@ function prepare(j,i){
  j.publishedOn=publicationDate(j)
  j.key=identity(j)
  j.keys=[j.key,...(j.formerKeys||[])]
- j.vague=!j.roles.length&&!j.notice&&j.type!=='Akademik'&&vagueTitle.test(searchTokens(j.role).join(' '))
+ j.vague=isVague(j)
+ // What tells the listing apart stands first: its position, or the institution where the title names none.
+ ;[j.heading,j.byline]=employerFirst(j)?[j.employer,j.role]:[j.role,j.employer]
  j.words=searchWords(j)
  return j
 }
@@ -104,6 +109,11 @@ function listedOn(j){
  return j.end?Math.min(dayNumber(today)-1,dayNumber(j.end)-(j.sources['İŞKUR']?5:14)):0
 }
 for(const j of jobs)j.listed=listedOn(j)
+// Only some sources give logos, so an institution's other listings share it. "BEL2" is one picture for every municipality.
+const logoFile=j=>(j.logo||'').split('/').pop().replace(/^BEL2\.png$/,'')
+const logoOwner=j=>norm(j.employer).replace(/ \([^)]*\)$/,'')
+const logos=new Map(jobs.filter(logoFile).map(j=>[logoOwner(j),logoFile(j)]))
+for(const j of jobs)j.logo=logoFile(j)||logos.get(logoOwner(j))||''
 
 const groups={type:['Alım türü','Memur','Sözleşmeli Personel','İşçi','Akademik','Diğer','Duyuru'],status:['Başvuru durumu','Başvuruya açık','Yakında başlayacak','Başlangıç belirsiz','Tarih belirsiz','Duyuruyu kontrol et','Duyuru','Tarihler farklı','Kadroya göre tarih']}
 function options(id,values){
@@ -592,8 +602,8 @@ const askedFirst=(names,name=x=>x)=>{
  return words.length?[...names].sort((a,b)=>score(name(b))-score(name(a))):names
 }
 function roleSummary(j){
- const shown=norm(j.role)
- const names=askedFirst([...new Map(j.roles.map(role=>[norm(role).trim(),tidy(role)])).values()].filter(role=>!shown.includes(norm(role))))
+ const words=text=>' '+searchTokens(text).join(' ')+' ', shown=words(j.role)
+ const names=askedFirst(positionNames(j).filter(name=>!shown.includes(words(name))))
  return names.length?names.slice(0,3).join(', ')+(names.length>3?' ve '+(names.length-3)+' kadro daha':''):''
 }
 const cityNotStated=(j,criterion)=>criterion.city&&!j.cities.length
@@ -602,8 +612,15 @@ function cardCities(j,criterion){
  const cities=[...j.cities].sort((a,b)=>Number(wanted.includes(b))-Number(wanted.includes(a)))
  return cities.length>2?(wanted.includes(cities[0])?cities[0]+' ve '+(cities.length-1)+' şehir daha':cities.length+' şehir'):cities.join(', ')
 }
+// An institution without a logo shows its first letter, always in the same colour.
+function emblem(j){
+ const name=j.employer.replace(/^(?:T\.C\.|Türkiye Cumhuriyeti) /,'')
+ const tone=[...norm(name)].reduce((sum,letter)=>(sum*31+letter.codePointAt(0))%997,0)%8
+ return `<span class="emblem tone${tone}" aria-hidden="true" ${j.logo?'hidden':''}>${esc(name.match(/[\p{L}\d]/u)?.[0]||'')}</span>`
+}
 // The dates or the title already say these.
 const plainStatus=['Başlangıç belirsiz','Tarih belirsiz','Duyuru']
+const reviewLabel=checked=>icon(checked?'ticked':'unticked')+'İnceledim'
 function jobCard(j,criterion,source,sort){
  const checked=isReviewed(j), left=countdown(j), stored=favorite(j)
  const roles=roleSummary(j), tracking=jobTracking(j)
@@ -611,7 +628,7 @@ function jobCard(j,criterion,source,sort){
  const tone=j.warnings?'alertDate':j.start>today?'infoDate':'inactive'
  const badge=j.status==='Başvuruya açık'||plainStatus.includes(j.status)?'':j.status
  const facts=[
-  norm(j.role).includes(norm(type))?'':type,
+  criterion.type.length||norm(j.role).includes(norm(type))?'':type,
   j.count?j.count.toLocaleString('tr')+' kişi':'',
   cardCities(j,criterion),
   j.noKPSS?'KPSS muafiyeti':'',
@@ -625,12 +642,12 @@ function jobCard(j,criterion,source,sort){
   criterion.education&&!j.education.length?'Eğitim belirtilmemiş':criterion.education&&!j.education.includes(criterion.education)?'En az '+lower(lowestEducation(j)):''
  ].filter(Boolean)
  return `<article class="${checked?'reviewed':''}" data-id="${j.i}">
- <div class="logo">${j.logo?`<img src="logos/${esc(j.logo.split('/').pop())}" alt="" width="40" height="40" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false">`:''}<span class="emblem" ${j.logo?'hidden':''}>${icon('building')}</span></div>
- <div class="info"><h3><a class="open-job" href="#ilan=${jobId(j.key)}">${marked(j.role)}</a>${j.fresh&&mode!=='news'?' <span class="badge fresh">Yeni</span>':''}</h3><p>${marked(j.employer)}</p>${roles?'<p class="roles">'+marked(roles)+'</p>':''}
+ <div class="logo">${j.logo?`<img src="logos/${esc(j.logo)}" alt="" width="40" height="40" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false">`:''}${emblem(j)}</div>
+ <div class="info"><h3><a class="open-job" href="#ilan=${jobId(j.key)}">${marked(j.heading)}</a>${j.fresh&&mode!=='news'?'&nbsp;<span class="badge fresh">Yeni</span>':''}</h3><p>${marked(j.byline)}</p>${roles?'<p class="roles">'+marked(roles)+'</p>':''}
  <div class="meta">${facts.map(f=>'<span class="fact">'+esc(f)+'</span>').join('')}${badge?`<span class="badge ${tone}">${badge}</span>`:''}${unknown.map(u=>'<span class="badge inactive">'+u+'</span>').join('')}${tracking&&mode!=='saved'?'<span class="badge openDate">'+esc(applicationStatuses[tracking.status]||'Takipte')+'</span>':''}</div>
  ${mode==='saved'?applicationSummary(j,tracking):''}</div>
  <div class="due ${closing(j)?'soon':''}">${left?'<b>'+left+'</b>':''}${j.end?`<span>${left?'':j.positionDeadlines?.length?'En geç ':'Son '}<time datetime="${esc(j.end)}">${left?dayAndMonth(j.end):shortDate(j.end)}</time></span>`:j.notice?'':'<span>Son tarih belirtilmemiş</span>'}</div>
- <div class="actions"><button type="button" class="review-toggle" aria-pressed="${checked}" title="${checked?'İncelendi işaretini kaldır':'İncelediğin ilanı listeden ayır'}">İncelendi</button><button type="button" class="save ${stored?'active':''}" aria-label="İlanı kaydet" title="${stored?'Kaydedilenlerden çıkar':'İlanı kaydet'}" aria-pressed="${stored}">${icon('save')}</button></div></article>`
+ <div class="actions"><button type="button" class="review-toggle" aria-pressed="${checked}" title="${checked?'İşareti kaldır, ilan listeye dönsün':'İşaretle, ilan İncelenenler’e taşınsın'}">${reviewLabel(checked)}</button><button type="button" class="save ${stored?'active':''}" aria-label="İlanı kaydet" title="${stored?'Kaydedilenlerden çıkar':'İlanı kaydet'}" aria-pressed="${stored}">${icon('save')}</button></div></article>`
 }
 // Ways out of an empty result, each with the number of listings it leads to.
 function renderEmptyResults(criterion,count,partial){
@@ -658,7 +675,7 @@ function renderEmptyResults(criterion,count,partial){
   if(reviewUser&&!accountLoading)offer('Hesabımı aç',openReviewAccount)
  }else if(!jobs.some(inMode)&&!inListings()){
   title.textContent={saved:'Henüz kaydedilmiş ilan yok',reviewedList:'Henüz incelenmiş ilan yok',archive:'Arşivde ilan yok'}[mode]
-  message.textContent={saved:'Bir ilanı saklamak için yer imi düğmesine dokun. Başvurularını da ilanın içinden takip edebilirsin.',reviewedList:'Bakıp geçtiğin ilanlarda “İncelendi” düğmesine dokun. İlan listeden çıkar ve burada durur.'}[mode]||''
+  message.textContent={saved:'Bir ilanı saklamak için yer imi düğmesine dokun. Başvurularını da ilanın içinden takip edebilirsin.',reviewedList:'Bakıp geçtiğin ilanlarda “İnceledim” düğmesine dokun. İlan listeden çıkar ve burada durur.'}[mode]||''
   offer('İlanlara dön',()=>selectMode('all'))
  }else{
   title.textContent=criterion.query?'“'+criterion.query+'” için ilan yok':'Bu filtrelerle eşleşen ilan yok'
@@ -699,7 +716,7 @@ function show(title,body,{job=null,back=null,wide=false}={}){
  $('#windowBack').hidden=!back
  windowBack=back
  address=job?'#ilan='+jobId(job.key):''
- document.title=job?job.role+' · '+job.employer+' | KamuFind':siteTitle
+ document.title=job?job.heading+' · '+job.byline+' | KamuFind':siteTitle
  openWindow(dialog)
  dialog.scrollTop=0
  $('#detail').scrollTop=0
@@ -852,8 +869,8 @@ function nextArticle(card,direction){
 function positionList(j){
  const list=new Map()
  const entry=role=>{
-  const key=norm(role).trim()
-  if(!list.has(key))list.set(key,{name:tidy(role||'Diğer kadrolar'),count:0,places:new Set(),levels:new Set(),exams:new Set()})
+  const key=norm(position(role))
+  if(!list.has(key))list.set(key,{name:position(role||'Diğer kadrolar'),count:0,places:new Set(),levels:new Set(),exams:new Set()})
   return list.get(key)
  }
  for(const [role,place,count] of j.vacancies||[]){
@@ -903,7 +920,7 @@ function showJob(j,back=null){
   plainStatus.includes(j.status)?'':`<span class="badge ${j.status==='Başvuruya açık'?'openDate':j.warnings?'alertDate':'inactive'}">${esc(j.status)}</span>`,
   j.count?`<span class="badge">${j.count.toLocaleString('tr')} kişi</span>`:''
  ].join('')
- show(j.role,`<p class="job-employer">${esc(j.employer)}</p>
+ show(j.heading,`<p class="job-employer">${esc(j.byline)}</p>
  <div class="badges">${badges}</div>
  ${j.cancellation?'<p class="noticeText">Bu ilan iptal edildi.</p>'+link('Resmî iptal duyurusunu aç',j.cancellation):''}
  ${j.warnings?'<p class="noticeText">Bu kurum için iptal veya düzeltme duyurusu var. Hangi kadroyu kapsadığını kontrol et.</p>'+Object.entries(j.warnings).map(([name,url])=>link(name,url)).join(''):''}
@@ -912,7 +929,7 @@ function showJob(j,back=null){
  ${links.official}
  <div class="detail-actions">
   <button type="button" id="detailSave"></button>
-  <button type="button" class="review-toggle" id="detailReview">İncelendi</button>
+  <button type="button" class="review-toggle" id="detailReview"></button>
   ${applicationControls(j)}
   <button type="button" id="shareJob">${icon(canShare?'share':'link')}${canShare?'Paylaş':'Bağlantıyı kopyala'}</button>
  </div>
@@ -934,6 +951,7 @@ function showJob(j,back=null){
   saveButton.setAttribute('aria-pressed',String(stored))
   saveButton.innerHTML=icon('save')+(stored?'Kaydedildi':'Kaydet')
   reviewButton.setAttribute('aria-pressed',String(isReviewed(j)))
+  reviewButton.innerHTML=reviewLabel(isReviewed(j))
   $('#editApplication').outerHTML=applicationControls(j)
   $('#editApplication').onclick=()=>editApplication(j,back)
  }
@@ -952,7 +970,7 @@ async function shareJob(j,canShare){
  const url=new URL('./',location.href)
  url.hash='ilan='+jobId(j.key)
  if(canShare){
-  try{await navigator.share({title:j.role+' · '+j.employer,url:url.href})}catch{}
+  try{await navigator.share({title:j.heading+' · '+j.byline,url:url.href})}catch{}
   return
  }
  const field=$('#jobShareUrl')

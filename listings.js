@@ -57,7 +57,7 @@ function tidy(text){
  const shouted=letters.replace(/\p{Ll}/gu,'').length>letters.length*.7
  return text.replace(/\s+/g,' ').replace(/ (?=[),.])/g,'').trim().replace(/[\p{L}\d’']+/gu,(word,at,all)=>{
   const big=upper(word)
-  const short=word===big&&word.length<7&&all[at-1]==='('&&all[at+word.length]===')'
+  const short=word===big&&word.length<7&&all[at-1]==='('&&all[at+word.length]===')'&&!provinceNames.some(([name])=>name===norm(word))
   if(abbreviations.has(big)||short)return big
   if(!shouted&&word===big&&/\p{L}{2}/u.test(word))return word
   if(at&&smallWords.has(lower(word)))return lower(word)
@@ -76,7 +76,8 @@ function employer(name){
  let text=name.trim()
  if(!/^t\.?\s*c\.?\s*devlet demir/.test(lower(text)))text=after(text,/^t\.\s*c\.\s*(?=\S)/)
  text=before(text,/[\s(-]*\d{1,2}[./]\d{1,2}[./]\d{2,4}(?!\d).*$/)
- text=only(text,/^(.*?(?:a\.?ş\.?|şti\.?|şirketi|vakfı|başkanlığı|gözlemevleri|işletmesi)\s*)[(/](?!\d+\))/)
+ text=only(text,/^(.*?(?:[\s.]a\.?ş\.?|şti\.?|şirketi|vakfı|başkanlığı|gözlemevleri|işletmesi)\s*)[(/](?!\d+\))/)
+ text=only(text,/^(.*?(?:[\s.]a\.?ş\.?|şti\.?|şirketi|vakfı)\s*)-\s*\p{L}/u)
  text=only(text,/^(.*?sosyal (?:yardımlaşma ve dayanışma|dayanışma ve yardımlaşma) vakfı) (?!\()/)
  text=before(text,/ (?:ilanı|rektörlüğü)$/)
  if(/ belediye (?:başkanlığı|bşk\.?)$/.test(lower(text)))text=before(text,/ (?:başkanlığı|bşk\.?)$/)+'si'
@@ -99,22 +100,85 @@ function withoutEmployer(title,name){
  const rest=title.slice(cut).replace(/^[\s.,:;–-]+/,'')
  return /\p{L}{3}/u.test(rest)?rest:title
 }
-function headline(j){
+// Forms read from a scan leave marks on the names: "Meslek.: Beden İşçisi", "Eğitmen L", "Loder (Bir) Operatörü", "Veteriner Heklm".
+const tradeWords=['Hekim','Ustası','Görevlisi','Personeli','İşçisi','Elemanı','Operatörü','Mühendisi','Teknikeri','Teknisyeni','Uzmanı','Sorumlusu','Yardımcısı']
+// Only letters that look alike count as misread, so "Hakim" stays a judge.
+const thin=/^[ıiltIİ1]$/
+const misread=(word,known)=>word.length===known.length&&[...word].every((letter,i)=>letter===known[i]||thin.test(letter)&&thin.test(known[i]))
+const positions=new Map()
+function position(name){
+ if(positions.has(name))return positions.get(name)
+ const text=name.replace(/^\s*Meslek\s*[.:]+\s*/,'').replace(/\s+Açık İş(?!\p{L}).*$/u,'').replace(/\s*\(Bir\)/g,'').replace(/\s+\p{Lu}$/u,'')
+ positions.set(name,tidy(text).replace(/^(Destek|Büro) Personel$/,'$1 Personeli').replace(/\p{L}+/gu,word=>tradeWords.find(known=>misread(word,known))||word))
+ return positions.get(name)
+}
+// Every position of a listing once. Those with the most vacancies come first, then the one its title names.
+function positionNames(j){
+ const people=new Map(), names=new Map((j.roles||[]).map(role=>[norm(position(role)),position(role)])), title=norm(position(j.title))
+ for(const [role,,count] of j.vacancies||[]){
+  const key=norm(position(role))
+  people.set(key,(people.get(key)||0)+(Number(count)||0))
+ }
+ const weight=key=>(people.get(key)||0)+(title.startsWith(key)?.5:0)
+ return [...names.keys()].sort((a,b)=>weight(b)-weight(a)).map(key=>names.get(key))
+}
+// "Psikolog ve Destek Personeli", "Teknisyen, Destek Personeli ve 4 kadro daha"
+function nameList(names,total=names.length){
+ const shown=names.slice(0,1)
+ for(const name of names.slice(1,total>3?2:3)){
+  if([...shown,name].join(', ').length>60)break
+  shown.push(name)
+ }
+ if(total>shown.length)return shown.join(', ')+' ve '+(total-shown.length)+' kadro daha'
+ const pair=shown.length===2&&shown.some(name=>name.includes(' ve '))
+ return shown.length<2||pair?shown.join(', '):shown.slice(0,-1).join(', ')+' ve '+shown[shown.length-1]
+}
+function recruiting(names){
+ const list=nameList(names)||'Personel'
+ return / kadro daha$/.test(list)?list:list+' Alımı'
+}
+// What a source's title says, without the institution and the number of people.
+function statedTitle(j){
  let title=j.title.replace(/\s+/g,' ').trim()
  // The same official sentence every year; the exam's name says it all.
  const placement=title.match(/^(.*?):\s*Bazı Kamu Kurum/i)
  if(placement)return tidy(placement[1])+' tercihleri'
  if(norm(title)==='kurum disi kamu isci alimi')return 'İşçi Alımı'
  title=before(before(title,/\s*[-–]\s*ıln\d+$/),/\s*\(işçi alımı\)$/).replace(/^(.{8,}) \1$/,'$1')
+ title=only(title,/^(.*merkezi yerleştirme) duyurusu(?:\s*\(\D*\))?$/)
  // "İptal İlanı (… Üniversitesi Rektörlüğü)" and "… Üniversitesi (İptal İlanı)"
  const remark=lower(title).match(/(?:^|\(\s*)(iptal|düzeltme|süre uzatım) ilanı\s*(?:\(|\)|$)/)
  if(remark)return tidy(remark[1]+' ilanı')
- title=after(withoutEmployer(title,institutionOf(j)),/^\d[\d.]*(?![\d/])\s*(?:\([^)]*\)\s*)?(?:kişilik\s+|adet\s+)?/)
+ const own=withoutEmployer(title,institutionOf(j))
+ title=after(own,/^\d[\d.]*(?![\d/])\s*(?:\([^)]*\)\s*)?(?:kişilik\s+|adet\s+)?/)
  const more=title.match(/ ve \d+ kadro daha$/)?.[0]
- if(more)return tidy(title.slice(0,-more.length))+more
+ if(more)return position(title.slice(0,-more.length))+more
  const plain=before(title,/(?:^|\s+)(?:alacak|alıcak|alınacak)(?:tır)?\.?$|\s+alımı?\s+ilanı(?:\s*-\s*\d+)?$|\s+alımı$/)
- return plain===title?tidy(title):tidy(plain||'Personel')+' Alımı'
+ if(plain===title)return position(title)
+ // "2 mühendis, 1 mimar", "geçici 3 işçi"
+ const parts=title===own?[plain]:plain.split(/(?:,| ve)\s*\d+\s+/)
+ return recruiting(parts.filter(Boolean).map(part=>position(part.replace(/^(\p{L}+) \d[\d.]* (?=\p{L})/u,(all,word)=>namesPosition(word)?all:word+' '))))
 }
+// Titles that name no position. Most institutions use them.
+const plainTitle=/^(?:(?:surekli|gecici|daimi|sozlesmeli|4b|proje|bazli|lisans|onlisans|mezunu|engelli|akademik)\s?)*(?:personel|isci|memur)?(?: alimi)?$/
+const namesPosition=title=>!plainTitle.test(searchTokens(title).join(' '))
+// Where the title names no position, another part of the record may: its list of positions,
+// "… Belediyesi 1 şehir plancısı alacak" or an institution written as "… Ltd.Şti.-Beden İşçisi".
+function headline(j){
+ const title=j.stated, more=Number(title.match(/ ve (\d+) kadro daha$/)?.[1]||0)
+ if(!more&&namesPosition(title))return title
+ const names=positionNames(j)
+ if(more)return names.length?nameList(names,Math.max(names.length,more+1)):title
+ if(names.length)return recruiting(names)
+ const told=(lower(j.memTitle||'').match(/^\D+ \d[\d.]* (.+) alacak$/)
+  ||lower(j.name).trim().match(/(?:[\s.]a\.?ş|şti|şirketi|vakfı|gözlemevleri|işletmesi)\.?\s*[(/-]\s*([\p{L}, ]{4,})\)?$/u))?.[1]||''
+ return namesPosition(told)?recruiting(told.split(/(?:,| ve(?= \d))\s*(?:\d+\s+)?/).filter(Boolean).map(position)):title
+}
+const titleHas=(j,pattern)=>pattern.test(searchTokens(j.role).join(' '))
+// A bulk advert that lists no positions. A search for a position mentions it, because it may be among them.
+const isVague=j=>!j.roles.length&&!j.notice&&j.type!=='Akademik'&&(!namesPosition(j.role)||titleHas(j,/merkezi yerlestirme|tercihleri$/))
+// Many institutions share these titles, so the institution's name comes first on the listing.
+const employerFirst=j=>j.type==='Akademik'||!namesPosition(j.role)||titleHas(j,/merkezi yerlestirme|(?:iptal|duzeltme|uzatim) ilani$|duzeltme duyurusu$/)
 
 function typeOf(j){
  const title=norm(j.title), categories=(j.categories||[]).join(' ')
@@ -136,7 +200,7 @@ function typeOf(j){
 // "=" marks a source's name, which has to match as a whole, and "#" an institution's initials.
 const plainSources=new Set(['Memurlar.net','İlan.gov.tr','Yerel Yönetimler'])
 function searchWords(j){
- const roles=[j.role,j.memTitle||'',...j.roles,...(j.rules||[]).map(([role])=>role),...(j.vacancies||[]).map(([role])=>role)]
+ const roles=[j.role,j.stated,j.memTitle||'',...j.roles,...(j.rules||[]).map(([role])=>role),...(j.vacancies||[]).map(([role])=>role)]
  const foundation=/sydv|sosyal yardimlasma/.test(norm(j.name))?'SYDV sosyal yardımlaşma ve dayanışma vakfı':''
  const initials=searchTokens(j.employer).filter(word=>word!=='ve'&&word!=='ile').map(word=>word[0]).join('')
  return {
@@ -219,7 +283,6 @@ function compareText(j,words){
  }
  return {rank,stated}
 }
-const vagueTitle=/^(?:(?:surekli|gecici|daimi|sozlesmeli|4b|proje|bazli|lisans|onlisans|mezunu)\s)*(?:personel|isci|memur) alimi$|merkezi yerlestirme|tercihleri$/
 
 // Small spelling mistakes: "hemşre", "muhendsi".
 function distance(a,b){

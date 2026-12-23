@@ -95,7 +95,9 @@ article{display:grid;grid-template-columns:40px minmax(0,1fr) auto auto;grid-tem
 article:hover,article:focus-within{border-color:var(--edge)}
 article.reviewed{background:#f8faf9}
 .logo{grid-area:logo}.logo img,.emblem{width:40px;height:40px;object-fit:contain}
-.emblem{display:grid;place-items:center;border-radius:8px;background:#e9f4ef;color:var(--accent)}
+.emblem{display:grid;place-items:center;border-radius:8px;font-size:19px;font-weight:700;line-height:1}
+.tone0{background:#e8ebfb;color:#3c4a9e}.tone1{background:#fbe9ee;color:#a23a5c}.tone2{background:#e0f1eb;color:#0a705c}.tone3{background:#fdf0dc;color:#8a5208}
+.tone4{background:#e2eff8;color:#1f5f8b}.tone5{background:#f0e8f8;color:#6b3f94}.tone6{background:#e8f2dc;color:#48691a}.tone7{background:#fbe8e0;color:#9c4221}
 .info{grid-area:info;min-width:0;overflow-wrap:anywhere}
 .info h3{font-size:17px}
 .info>p{margin:1px 0 0;font-size:15px}
@@ -114,11 +116,11 @@ article:hover .open-job{color:var(--accent)}
 .soon b,.dates .soon span{color:#a3430a}
 .actions{grid-area:actions;display:flex;gap:6px}
 .actions button{min-height:44px;min-width:44px}
-.review-toggle{padding:5px 10px;font-size:14px;color:var(--accent)}
+.review-toggle{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:5px 10px;font-size:14px;color:var(--accent)}
+.review-toggle svg{width:17px;height:17px}
 .save{padding:5px 9px}
 .review-toggle[aria-pressed=true],.save.active,#editApplication.active{background:#e1f2e8;border-color:var(--accent)}
 .save.active svg{fill:currentColor;color:var(--accent)}
-.review-toggle[aria-pressed=true]::before{content:'✓ '}
 
 /* Windows */
 dialog{width:610px;max-width:calc(100% - 2*max(13px,env(safe-area-inset-left),env(safe-area-inset-right)));max-height:84dvh;padding:0 20px 20px;border-radius:14px;border:1px solid var(--line);color:var(--ink);overflow:auto;overscroll-behavior:contain}
@@ -265,9 +267,8 @@ dialog.job-detail[open]{display:flex;flex-direction:column;height:calc(100vh - 2
  #unknownNotice{font-size:14px;padding-left:12px}
  #sort{border:0;background:none;color:var(--accent);font-weight:600;text-align:right;padding:6px 0}
  article{grid-template-columns:34px minmax(0,1fr) auto;grid-template-areas:"logo info info" "due due actions";gap:8px 10px;padding:12px;align-items:center}
- .logo{align-self:start}.logo img,.emblem{width:34px;height:34px}
- .due{text-align:left;white-space:normal;min-width:0}.due b{font-size:15px}
- .due b,.due span{display:inline}.due b:not(:last-child)::after{content:' · ';font-weight:400;color:var(--muted)}
+ .logo{align-self:start}.logo img,.emblem{width:34px;height:34px}.emblem{font-size:17px}
+ .due{text-align:left;white-space:normal;min-width:0;line-height:1.4}.due b{font-size:15px}
  dialog[aria-labelledby]{width:100%;max-width:none;max-height:92dvh;margin:auto 0 0;border-width:1px 0 0;border-radius:16px 16px 0 0;padding:0 16px 16px}
  dialog .dialog-header{margin:0 -16px;padding:8px 8px 8px 16px}
  dialog.job-detail[open]{height:100vh;height:100dvh;max-height:none;margin:0;padding:0;border:0;border-radius:0}
@@ -352,4 +353,4 @@ dialog.job-detail[open]{display:flex;flex-direction:column;height:calc(100vh - 2
  </div>
 </dialog>
 <dialog id="filterSheet" aria-label="Filtreler"></dialog>
-<script src="data.js"></script><script src="listings.js?v=4"></script><script src="supabase-config.js"></script><script src="reviews.js?v=4"></script><script src="account.js?v=4"></script><script src="app.js?v=4"></script></html>
+<script src="data.js"></script><script src="listings.js?v=5"></script><script src="supabase-config.js"></script><script src="reviews.js?v=5"></script><script src="account.js?v=5"></script><script src="app.js?v=5"></script></html>

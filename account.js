@@ -175,12 +175,12 @@ function openApplicationReminders() {
   const reminders = upcomingApplications();
   if (!reminders.length) return;
   show('Son başvuru hatırlatmaları',`<ul class="reminders">${reminders.map(({job,tracking,deadline},i) => {
-    const title = tracking.position || job.role;
-    return `<li><div class="reminder-head"><div><h4>${esc(title)}</h4><p>${esc(job.employer)}</p></div>
+    const [title, line] = tracking.position ? [tracking.position, job.employer] : [job.heading, job.byline];
+    return `<li><div class="reminder-head"><div><h4>${esc(title)}</h4><p>${esc(line)}</p></div>
       <div class="due ${daysLeft(deadline) <= 1 ? 'soon' : ''}"><b>${daysText(deadline)}</b><span>Son başvuru <time datetime="${esc(deadline)}">${esc(date(deadline))}</time></span></div></div>
       <div class="reminder-actions">${officialLink(job.sources).official}
-      <button type="button" data-reminder="${i}" aria-label="${esc('İlan ayrıntıları · '+title+' · '+job.employer)}">İlan ayrıntıları</button>
-      <button type="button" data-applied="${i}" aria-label="${esc('Başvurdum · '+title+' · '+job.employer)}">Başvurdum</button></div></li>`;
+      <button type="button" data-reminder="${i}" aria-label="${esc('İlan ayrıntıları · '+title+' · '+line)}">İlan ayrıntıları</button>
+      <button type="button" data-applied="${i}" aria-label="${esc('Başvurdum · '+title+' · '+line)}">Başvurdum</button></div></li>`;
   }).join('')}</ul>`);
   const reopen = () => {
     if (!dialog.open) return;
@@ -281,7 +281,7 @@ function editApplication(job, back) {
   const rows = trackingRows(job), old = rows[0]?.payload || {};
   const positions = [...new Set([...(job.roles || []), ...(job.vacancies || []).map(([role])=>role)].filter(Boolean))];
   const deadlines = job.positionDeadlines || [];
-  show('Başvuru takibi', `<p>${esc(job.role)} · ${esc(job.employer)}</p>
+  show('Başvuru takibi', `<p>${esc(job.heading)} · ${esc(job.byline)}</p>
     <form class="review-login" id="taskForm">
       <label>Durum <select name="status"><option value="">Durum seç</option>
       ${Object.entries(applicationStatuses).map(([value,label])=>'<option value="'+value+'">'+label+'</option>').join('')}</select></label>
