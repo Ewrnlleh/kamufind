@@ -7,12 +7,19 @@ const paths={
  link:'M14 3h7v7m0-7L10 14m0-10H5q-2 0-2 2v13q0 2 2 2h13q2 0 2-2v-5',
  filter:'M3 6h4m4 0h10M3 17h10m4 0h4M7 6a2 2 0 1 0 4 0a2 2 0 1 0-4 0m6 11a2 2 0 1 0 4 0a2 2 0 1 0-4 0',
  star:'M12 3l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.4 6.3 20.5l1.2-6.4L2.8 9.7l6.4-.8z',
- search:'M17 17l5 5M18 10a8 8 0 1 1-16 0a8 8 0 1 1 16 0'
+ search:'M17 17l5 5M18 10a8 8 0 1 1-16 0a8 8 0 1 1 16 0',
+ pin:'M12 22s7-6.6 7-12a7 7 0 1 0-14 0c0 5.4 7 12 7 12zM12 12.5a2.5 2.5 0 1 0 0-5a2.5 2.5 0 1 0 0 5',
+ down:'M6 9l6 6 6-6',
+ list:'M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01',
+ check:'M22 11v1a10 10 0 1 1-6-9.2M22 4L12 14l-3-3',
+ box:'M3 4h18v5H3zM5 9v11h14V9M10 13h4',
+ fresh:'M12 3l2 6.5 6.5 2-6.5 2-2 6.5-2-6.5-6.5-2 6.5-2z',
+ bell:'M6 9a6 6 0 1 1 12 0c0 6 2.5 7 2.5 7h-17S6 15 6 9M10 20a2.2 2.2 0 0 0 4 0',
+ again:'M3 12a9 9 0 1 0 3-6.7M3 4v5h5',
+ share:'M12 15V3m0 0L8 7m4-4l4 4M5 12v7q0 2 2 2h10q2 0 2-2v-7'
 }
 const icon=k=>`<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="${paths[k]}"/></svg>`
 document.querySelectorAll('[data-icon]').forEach(i=>i.outerHTML=icon(i.dataset.icon))
-const norm=s=>String(s??'').toLocaleLowerCase('tr').normalize('NFD').replace(/\p{M}/gu,'').replaceAll('ı','i')
-const searchTokens=s=>norm(s).match(/[a-z0-9]+/g)||[]
 function readLocal(key,fallback){
  try {
   const value=JSON.parse(localStorage.getItem(key)||'null')
@@ -22,10 +29,24 @@ function readLocal(key,fallback){
 function writeLocal(key,value){
  try {localStorage.setItem(key,JSON.stringify(value))}catch{}
 }
-const pretty=s=>s.toLocaleLowerCase('tr').replace(/(^|[ (/.-])\p{L}/gu,x=>x.toLocaleUpperCase('tr')).replaceAll(' Ve ',' ve ')
+// Large files that only some visits need are fetched when they are needed.
+const scripts=new Map()
+function loadScript(src){
+ if(!scripts.has(src))scripts.set(src,new Promise((done,fail)=>{
+  const script=document.createElement('script')
+  script.src=src
+  script.onload=done
+  script.onerror=()=>{scripts.delete(src);script.remove();fail(new Error(src))}
+  document.head.append(script)
+ }))
+ return scripts.get(src)
+}
 const esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;')
 const date=s=>new Date(s+'T12:00').toLocaleDateString('tr',{day:'numeric',month:'long',year:'numeric'})
-const today=new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Istanbul'})
+const dayInIstanbul=()=>new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Istanbul'})
+const today=dayInIstanbul()
+const dayNumber=s=>Date.parse(s)/86400000
+const daysLeft=s=>dayNumber(s)-dayNumber(today)
 const identity=j=>j.sources.SBB?[j.name,j.title,j.end].join('|'):j.url.replace(/^https:\/\/www\.memurlar\.net\/ilan\/(?=\d+\/)/,'https://ilan.memurlar.net/ilan/')+(j.sources.MSB?j.title:'')
 function publicationDate(job){
  const gazette=(job.sources['Resmî Gazete']||'').match(/^https:\/\/(?:www\.)?resmigazete\.gov\.tr\/ilanlar\/eskiilanlar\/(\d{4})\/(\d{2})\/\1\2(\d{2})-\d+(?:-\d+)*\.(?:pdf|htm)(?:[?#]|$)/i)
@@ -36,25 +57,25 @@ function publicationDate(job){
  }
  return ''
 }
-// A university or municipality named after a province is in that province.
-const provinceNames=Object.keys(window.provinces).map(name=>[norm(name),name])
-function localCity(name){
- const n=norm(name)
- if(!/universite|belediye/.test(n))return []
- return provinceNames.filter(([p])=>n.startsWith(p+' ')).map(([,name])=>name)
-}
 function prepare(j,i){
- const t=norm(j.title),n=norm(j.name)
- j={...j,roles:j.roles||[],cities:j.cities?.length?j.cities:localCity(j.name),scores:j.scores||[],education:j.education||[]}
- const type=/ogretim|arastirma gorevlisi/.test(t)?'Akademik':t.includes('isci')?'İşçi':t.includes('sozlesmeli')?'Sözleşmeli Personel':/memur|itfaiye|uzman yardimci|mufettis/.test(t)?'Memur':j.kind||'Diğer'
- const org=(n+' '+t).includes('belediye')?'Belediye':n.includes('universite')?'Üniversite':n.includes('bakanli')?'Bakanlık':'Diğer kurumlar'
- const short=j.title.replace(j.name,'').trim().replace(/^\d+\s*(?:KİŞİLİK\s+)?/,'').replace(/\s*(?:ALACAK|ALICAK|ALINACAK)(?:TIR)?\.?$/i,'').trim()
- const role=j.sources.SBB?pretty(short||'Personel')+(/alimi|temini|ilani/.test(norm(short))?'':' Alımı'):j.title
- const expired=!!j.cancellation||!!j.historical||!!j.end&&j.end<today
- const status=j.cancellation?'İptal edildi':j.historical?'Eski duyuru':expired?'Süresi doldu':j.notice?'Duyuru':j.positionDeadlines?.length?'Kadroya göre tarih':j.dateSources&&!j.end?'Tarihler farklı':j.warnings?'Duyuruyu kontrol et':!j.end?'Tarih belirsiz':j.start>today?'Yakında başlayacak':!j.start?'Başlangıç belirsiz':'Başvuruya açık'
- return {...j,i,type,org,role,status,expired,publishedOn:publicationDate(j),key:identity(j),keys:[identity(j),...(j.formerKeys||[])],search:searchTokens([n,t,type,j.memTitle||'',...(j.categories||[]),...j.roles,...(j.exams||[]),...j.cities,...Object.keys(j.sources)].join(' ')).join(' ')}
+ const n=norm(j.name)
+ j={...j,i,roles:j.roles||[],cities:j.cities?.length?j.cities:impliedCities(j.name),scores:j.scores||[],education:j.education||[]}
+ j.type=typeOf(j)
+ j.org=(n+' '+norm(j.title)).includes('belediye')?'Belediye':n.includes('universite')?'Üniversite':n.includes('bakanli')?'Bakanlık':'Diğer kurumlar'
+ j.role=headline(j)
+ j.employer=employer(institutionOf(j))
+ j.expired=!!j.cancellation||!!j.historical||!!j.end&&j.end<today
+ j.status=j.cancellation?'İptal edildi':j.historical?'Eski duyuru':j.expired?'Süresi doldu':j.notice?'Duyuru':j.positionDeadlines?.length?'Kadroya göre tarih':j.dateSources&&!j.end?'Tarihler farklı':j.warnings?'Duyuruyu kontrol et':!j.end?'Tarih belirsiz':j.start>today?'Yakında başlayacak':!j.start?'Başlangıç belirsiz':'Başvuruya açık'
+ j.publishedOn=publicationDate(j)
+ j.key=identity(j)
+ j.keys=[j.key,...(j.formerKeys||[])]
+ j.vague=!j.roles.length&&!j.notice&&j.type!=='Akademik'&&vagueTitle.test(searchTokens(j.role).join(' '))
+ j.words=searchWords(j)
+ return j
 }
+const feed=window.feed||{jobs:[],status:{}}
 const jobs=feed.jobs.map(prepare)
+indexListings(jobs)
 const jobKeys=new Set(jobs.map(j=>j.key))
 // A joined card also answers to the keys of the cards it replaced: its source addresses.
 // An address used by several cards is ambiguous and never resolves, unless only one is still open.
@@ -66,7 +87,25 @@ for(const [key,cards] of addressOwners){
  const open=cards.filter(j=>!j.expired),owner=cards.length===1?cards[0]:open.length===1?open[0]:null
  if(owner&&!jobKeys.has(key))owner.keys.push(key)
 }
-const groups={type:['Alım türü','Memur','Sözleşmeli Personel','İşçi','Akademik','Diğer'],status:['Başvuru durumu','Başvuruya açık','Yakında başlayacak','Başlangıç belirsiz','Tarih belirsiz','Duyuruyu kontrol et','Duyuru','Tarihler farklı','Kadroya göre tarih']}
+// The day each open listing was first seen in this browser. Listings found on the first visit have no day.
+const seenDays=new Map(readLocal('kamufindSeen',null)||readLocal('seenJobs',[]).map(key=>[key,'']))
+for(const j of jobs){
+ if(j.expired)continue
+ const known=j.keys.find(key=>seenDays.has(key))
+ j.seen=known===undefined?(seenDays.size?today:''):seenDays.get(known)
+ j.fresh=!j.notice&&[j.seen,j.publishedOn].some(day=>day&&daysLeft(day)>-2)
+}
+if(jobs.length)writeLocal('kamufindSeen',jobs.filter(j=>!j.expired).map(j=>[j.key,j.seen]))
+// Most sources give no publication date. The start date stands in for it, or the usual length of an application period.
+function listedOn(j){
+ if(j.fresh)return dayNumber(today)
+ const day=j.publishedOn||(j.start&&j.start<=today?j.start:'')
+ if(day)return dayNumber(day)
+ return j.end?Math.min(dayNumber(today)-1,dayNumber(j.end)-(j.sources['İŞKUR']?5:14)):0
+}
+for(const j of jobs)j.listed=listedOn(j)
+
+const groups={type:['Alım türü','Memur','Sözleşmeli Personel','İşçi','Akademik','Diğer','Duyuru'],status:['Başvuru durumu','Başvuruya açık','Yakında başlayacak','Başlangıç belirsiz','Tarih belirsiz','Duyuruyu kontrol et','Duyuru','Tarihler farklı','Kadroya göre tarih']}
 function options(id,values){
  for(const o of [...new Set(values)].sort((a,b)=>a.localeCompare(b,'tr')))$(id).add(new Option(o,o))
 }
@@ -77,7 +116,6 @@ const memcat=$('#memcat')
 for(const [name,count] of Object.entries(feed.status['Memurlar.net']?.categories||{})){
  memcat.add(new Option(name+' ('+count+')',name))
 }
-options('#city',Object.keys(window.provinces))
 const educationLevels=['İlköğretim','Lise','Ön lisans','Lisans']
 const usedLevels=new Set(jobs.flatMap(j=>j.education))
 for(const level of [...educationLevels,...[...usedLevels].filter(x=>!educationLevels.includes(x))])if(usedLevels.has(level))$('#education').add(new Option(level,level))
@@ -88,43 +126,49 @@ const educationFits=(j,wanted)=>{
  const lowest=lowestEducation(j)
  return Boolean(lowest)&&educationLevels.indexOf(lowest)<educationLevels.indexOf(wanted)
 }
-const closing=j=>!j.expired&&!j.notice&&!j.warnings&&!j.positionDeadlines?.length&&j.end&&Date.parse(j.end)-Date.parse(today)<=3*86400000
-$('#checkTime').textContent='Liste güncellemesi '+new Date(feed.updated).toLocaleString('tr',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Istanbul'})
-$('#mapOpen').innerHTML=icon('map')+'<span>Harita</span>'
-$('#urgent').onclick=()=>{
- const filters=selection(),sort=$('#sort').selectedIndex
- filters.deadline=''
- if(mode==='urgent')selectMode(urgentReturnMode,{filters,sort})
- else{
-   urgentReturnMode=mode
-   selectMode('urgent',{filters,sort})
- }
-}
-$('#applicationReminders').onclick=openApplicationReminders
-const saved=new Set(readLocal('kamufind',[]).filter(x=>typeof x==='string'))
+// One reliable deadline covers the whole listing.
+const hasDeadline=j=>Boolean(j.end)&&!j.expired&&!j.notice&&!j.warnings&&!j.positionDeadlines?.length
+const closing=j=>hasDeadline(j)&&daysLeft(j.end)<=3
+if(feed.updated)$('#checkTime').textContent='Liste güncellemesi '+new Date(feed.updated).toLocaleString('tr',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Istanbul'})
+
+// Marks of visitors without an account stay in this browser.
+const isText=x=>typeof x==='string'
+const saved=new Set(readLocal('kamufind',[]).filter(isText))
+const localReviews=new Set(readLocal('kamufindReviewed',[]).filter(isText))
+const localTracking=new Map(readLocal('kamufindTracking',[]).filter(item=>isText(item?.item_key)&&item.payload).map(item=>[item.item_key,item]))
+const followRules=readLocal('searchAlerts',[]).filter(rule=>rule&&typeof rule==='object'&&!Array.isArray(rule))
+let lastSearch=readLocal('kamufindLastSearch',[])[0]
 const pageSize=20
 let mode='all',limit=pageSize
-let urgentReturnMode='all'
 let legacyProfession=''
+let words=[]
 const viewSettings=new Map()
 const searchParamsByField={
  query:'q',org:'kurum',city:'sehir',education:'egitim',score:'kpss',
  src:'kaynak',memcat:'kategori',deadline:'sonbasvuru'
 }
 const filterFields=Object.keys(searchParamsByField)
-const sortParams=['','son-tarih','kontenjan','en-yeni']
-const listingModes={'arsiv':'archive','yakinda-kapananlar':'urgent'}
+const sortParams=['en-yeni','son-tarih','kontenjan']
+const defaultSort={urgent:1,saved:1}
+const listingModes={'arsiv':'archive','yakinda-kapananlar':'urgent','yeni':'news','kaydettiklerim':'saved','incelenenler':'reviewedList'}
+const inListings=()=>['all','news','urgent'].includes(mode)
 let resultRows=[], jobBrowse=null
-const dialog=$('dialog')
+const dialog=$('dialog'), filterSheet=$('#filterSheet')
 const previousJob=$('#previousJob'), nextJob=$('#nextJob')
+const smooth=()=>matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'
+const cityNames=value=>String(value||'').split(',').filter(Boolean)
+
 function selectMode(next,settings={}){
  viewSettings.set(mode,{filters:selection(),sort:$('#sort').selectedIndex})
  const previous=viewSettings.get(next)
  const filters=settings.filters??previous?.filters??{}
- const sort=settings.sort??previous?.sort??0
+ const sort=settings.sort??previous?.sort??defaultSort[next]??0
+ if(settings.push&&next!==mode){
+  syncUrl()
+  if(!openBox()&&!leaving)enter({},location.href)
+ }
  mode=next
- $('#urgent').setAttribute('aria-pressed',String(mode==='urgent'))
- const activeTab=['urgent','news'].includes(mode)?'all':mode
+ const activeTab=inListings()?'all':mode
  for(const b of document.querySelectorAll('nav button')){
   b.classList.toggle('active',b.id===activeTab)
   if(b.id===activeTab)b.setAttribute('aria-current','true')
@@ -150,6 +194,7 @@ function setFilters(values={}){
  for(const input of document.querySelectorAll('aside input[name=status]'))input.checked=Boolean(values.status?.includes(input.value))
 }
 function clearFilters(){
+ rememberSearch()
  setFilters()
  render()
 }
@@ -157,6 +202,7 @@ function readSearchUrl(){
  const params=new URLSearchParams(location.search)
  const filters={}
  for(const id of filterFields)filters[id]=params.get(searchParamsByField[id])||''
+ filters.city=cityNames(filters.city).filter(name=>provinceList.includes(name)).join(',')
  filters.profession=params.get('meslek')||''
  filters.cityStrict=params.get('sehirkesin')==='1'
  filters.noKPSS=params.get('kpsssiz')==='1'
@@ -165,16 +211,15 @@ function readSearchUrl(){
  filters.type=[params.get('tur')].filter(Boolean)
  filters.status=params.getAll('durum')
  const view=params.get('gorunum')
- return {
-   mode:Object.hasOwn(listingModes,view)?listingModes[view]:'all',
-   filters,
-   sort:Math.max(0,sortParams.indexOf(params.get('sira')))
- }
+ const next=Object.hasOwn(listingModes,view)?listingModes[view]:'all'
+ const sort=sortParams.indexOf(params.get('sira'))
+ return {mode:next,filters,sort:sort<0?defaultSort[next]||0:sort}
 }
-function updateSearchUrl(filters,sort){
- if(!/^https?:$/.test(location.protocol))return
+function searchUrl(){
+ const filters=selection(),sort=$('#sort').selectedIndex
  const url=new URL(location.href)
  const params=url.searchParams
+ url.hash=''
  for(const id of filterFields){
    const key=searchParamsByField[id]
    if(filters[id])params.set(key,filters[id])
@@ -187,213 +232,479 @@ function updateSearchUrl(filters,sort){
  if(filters.unknown)params.set('eksik','1')
  if(filters.type.length)params.set('tur',filters.type[0])
  for(const value of filters.status)params.append('durum',value)
- if(sortParams[sort])params.set('sira',sortParams[sort])
+ if(sort!==(defaultSort[mode]||0))params.set('sira',sortParams[sort])
  const view=Object.keys(listingModes).find(key=>listingModes[key]===mode)
  if(view)params.set('gorunum',view)
- if(url.href!==location.href)history.replaceState(history.state,'',url)
+ return url.href
 }
+let urlTimer
+function syncUrl(){
+ clearTimeout(urlTimer)
+ if(openBox()||leaving||!/^https?:$/.test(location.protocol))return
+ const url=searchUrl()
+ if(url!==location.href||history.state?.limit!==limit)enter({limit},url,true)
+}
+
+// Every open window is one step in the history, so a phone's Back button closes it instead of leaving the site.
+const boxes=[...document.querySelectorAll('dialog')]
+const openBox=()=>boxes.find(box=>box.open)
+const siteTitle=document.title
+let leaving=false, leaveTimer   // the step back that belongs to a window closed on the page is under way
+let address=''                  // what the open window adds to the page's address
+let windowBack=null             // where Back leads from a window that was opened from another one
+function enter(state,url,replace){
+ // A page opened from disk may not change its address, and browsers limit how often it changes.
+ for(const target of [url,undefined])try{history[replace?'replaceState':'pushState'](state,'',target);return}catch{}
+}
+const windowUrl=()=>location.pathname+location.search+address
+function openWindow(box){
+ if(box.open){
+  if(!leaving&&history.state?.window)enter({window:true},windowUrl(),true)
+  return
+ }
+ syncUrl()
+ box.showModal()
+ toast.classList.remove('shown')
+ if(leaving)return
+ if(history.state?.window)enter({window:true},windowUrl(),true)
+ else enterWindow()
+}
+function enterWindow(){
+ try{history.scrollRestoration='manual'}catch{}
+ enter({window:true},windowUrl())
+}
+for(const box of boxes){
+ box.addEventListener('close',()=>{
+  if(openBox())return
+  document.body.append(toast)
+  if(box===dialog)returnToCard()
+  if(!history.state?.window||leaving)return
+  leaving=true
+  clearTimeout(leaveTimer)
+  leaveTimer=setTimeout(()=>{leaving=false},1500)
+  history.back()
+ })
+ box.addEventListener('cancel',e=>{
+  if(!windowBack)return
+  e.preventDefault()
+  windowBack()
+ })
+ // A click beside a window closes it, unless something is being filled in.
+ const outside=e=>{
+  const area=box.getBoundingClientRect()
+  return e.target===box&&(e.clientX<area.left||e.clientX>area.right||e.clientY<area.top||e.clientY>area.bottom)
+ }
+ let pressed=false
+ box.addEventListener('pointerdown',e=>{pressed=outside(e)})
+ box.addEventListener('click',e=>{if(pressed&&outside(e)&&!box.querySelector('form'))box.close()})
+}
+addEventListener('popstate',()=>{
+ const expected=leaving
+ leaving=false
+ if(sharedKey()&&!history.state?.window){openSharedJob();return}
+ if(history.state?.window){
+  if(sharedKey())openSharedJob()
+  return
+ }
+ if(openBox()&&(expected||windowBack)){
+  // Another window took the closed one's place, or Back returns to the window before.
+  enterWindow()
+  if(!expected)windowBack()
+  return
+ }
+ try{history.scrollRestoration='auto'}catch{}
+ const box=openBox()
+ if(box)box.close()
+ if(box||expected){syncUrl();return}
+ const view=readSearchUrl(), rows=history.state?.limit||pageSize
+ selectMode(view.mode,view)
+ limit=rows
+ render(false)
+})
+
+const toast=$('#toast')
+let toastTimer
+// A short message at the bottom of the screen, with a way to undo what was done.
+function notify(text,action='',run=null){
+ clearTimeout(toastTimer)
+ const host=openBox()||document.body
+ if(toast.parentElement!==host)host.append(toast)
+ $('#toastText').textContent=text
+ const button=$('#toastAction')
+ button.hidden=!run
+ button.textContent=action
+ button.onclick=()=>{toast.classList.remove('shown');run()}
+ toast.classList.add('shown')
+ toastTimer=setTimeout(hideToast,run?8000:4000)
+}
+function hideToast(){
+ if(toast.matches(':hover,:focus-within')){toastTimer=setTimeout(hideToast,2000);return}
+ toast.classList.remove('shown')
+}
+
+function selection(){
+ const values={}
+ for(const id of filterFields)values[id]=$('#'+id).value.trim()
+ values.noKPSS=$('#noKPSS').checked
+ values.profession=legacyProfession
+ values.cityStrict=Boolean(values.city&&$('#cityStrict').checked)
+ values.score=validScore(values.score)?values.score.replace(',','.'):''
+ // Added only when set, so searches saved earlier keep the same key.
+ if($('#showUnknown').checked&&(values.score||values.education||values.query))values.unknown=true
+ for(const k of Object.keys(groups))values[k]=Array.from(document.querySelectorAll('input[name='+k+']:checked'),x=>x.value)
+ values.type=$('#quickType').value?[$('#quickType').value]:[]
+ return values
+}
+function validScore(value){
+ const text=String(value??'').trim()
+ return /^\d+(?:[.,]\d+)?$/.test(text)&&Number(text.replace(',','.'))<=100
+}
+function matchesDeadline(job,days){
+ if(!days)return true
+ if(job.expired||job.notice||job.warnings)return false
+ const dates=job.positionDeadlines?.length?job.positionDeadlines:[job.end]
+ return dates.some(value=>{
+  if(!value)return false
+  const remaining=daysLeft(value)
+  return remaining>=0&&remaining<Number(days)
+ })
+}
+// What a search asks for, read once for all listings.
+const readSearch=v=>({...v,words:readQuery(v.query),cities:cityNames(v.city),profession:normalizeRole(v.profession||''),score:validScore(v.score)?Number(String(v.score).replace(',','.')):null,badScore:Boolean(v.score)&&!validScore(v.score)})
+const citiesIn=text=>{const known=searchTokens(text);return provinceNames.filter(([name])=>known.includes(name)).map(([,name])=>name)}
+// null: the listing doesn't fit. Otherwise "missing" names what was asked but the listing doesn't state.
+function fit(j,s){
+ if(s.badScore||s.org&&s.org!==j.org||s.src&&!Object.hasOwn(j.sources,s.src)||s.memcat&&!j.categories?.includes(s.memcat)||s.noKPSS&&!j.noKPSS)return null
+ if(Object.keys(groups).some(k=>s[k]?.length&&!s[k].includes(j[k]))||!matchesDeadline(j,s.deadline))return null
+ if(s.profession&&![j.title,...j.roles].some(title=>normalizeRole(title).includes(s.profession)))return null
+ const text=compareText(j,s.words)
+ if(!text)return null
+ const missing=text.stated?[]:['query']
+ // When the search names a position, its own cities and conditions count where the source gives them.
+ const positions=s.words.filter(word=>word.position)
+ const asked=role=>(positions.length||s.profession)&&(!s.profession||normalizeRole(role).includes(s.profession))&&positions.every(word=>hasWord(searchTokens(role),word.hits))
+ if(s.cities.length){
+  if(!j.cities.some(city=>s.cities.includes(city))){
+   if(j.cities.length)return null
+   missing.push('city')
+  }
+  const places=(j.vacancies||[]).filter(([role])=>asked(role)).map(([,place])=>citiesIn(place))
+  if(places.length&&places.every(list=>list.length&&!list.some(city=>s.cities.includes(city))))return null
+ }
+ if(s.education){
+  if(!educationFits(j,s.education)){
+   // Academic posts ask for a degree even where the notice doesn't repeat it.
+   if(j.education.length||j.type==='Akademik'&&s.education!=='Lisans')return null
+   missing.push('education')
+  }
+  const rules=(j.rules||[]).filter(([role])=>asked(role))
+  if(rules.length&&rules.every(([,levels])=>levels.length&&!levels.includes(s.education)))return null
+ }
+ if(s.score!==null&&!j.noKPSS&&!j.scores.some(score=>score<=s.score)){
+  if(j.scores.length)return null
+  missing.push('score')
+ }
+ // Only the city is left out by many notices, so those listings follow the matching ones.
+ return {job:j,missing,rank:text.rank,gap:!missing.length?'':missing.length===1&&missing[0]==='city'?'city':'more'}
+}
+const find=v=>{const search=readSearch(v);return jobs.map(j=>fit(j,search)).filter(Boolean)}
+
 function inMode(j){
  if(mode==='reviewedList')return isReviewed(j)
  if(mode==='saved')return favorite(j)||Boolean(jobTracking(j))
  if(isReviewed(j))return false
- return mode==='urgent'?closing(j):mode==='archive'?j.expired:mode==='news'?fresh.includes(j.key):!j.expired
+ return mode==='urgent'?closing(j):mode==='archive'?j.expired:mode==='news'?j.fresh&&!j.expired:!j.expired
+}
+function sortRows(rows,sort,ranked){
+ const end=j=>j.end||'9999'
+ const by={
+  0:mode==='archive'?(a,b)=>(b.job.end||b.job.publishedOn).localeCompare(a.job.end||a.job.publishedOn)
+   :(a,b)=>(ranked?b.rank-a.rank:0)||b.job.listed-a.job.listed||end(a.job).localeCompare(end(b.job)),
+  1:(a,b)=>end(a.job).localeCompare(end(b.job)),
+  2:(a,b)=>(b.job.count||0)-(a.job.count||0)
+ }[sort]
+ return rows.sort((a,b)=>Number(a.job.expired)-Number(b.job.expired)||by(a,b))
 }
 function render(reset=true){
  if(reset)limit=pageSize
  const source=$('#src').value
  memcat.hidden=source!=='Memurlar.net'
  if(memcat.hidden)memcat.value=''
- const criterion=selection()
+ const criterion=selection(), sort=$('#sort').selectedIndex
  $('#deadlineFilter').hidden=mode==='archive'
- $('#cityOptions').hidden=!criterion.city
  const scoreError=$('#scoreError')
  const invalidScore=!$('#score').disabled&&$('#score').value.trim()!==''&&!validScore($('#score').value)
  scoreError.hidden=!invalidScore
  scoreError.textContent=invalidScore?'0 ile 100 arasında bir puan gir. Örnek: 82,5. Puan filtresi şu anda uygulanmıyor.':''
  $('#score').setAttribute('aria-invalid',String(invalidScore))
- $('#urgent').hidden=!['all','urgent'].includes(mode)
- const matching=jobs.filter(j=>matches(j,criterion))
- const rows=matching.filter(inMode)
- renderTypeTabs(criterion)
- renderFilterState(criterion,rows.length)
- const sort=$('#sort').selectedIndex
- updateSearchUrl(criterion,sort)
- if(sort===1||(sort===0&&mode==='urgent'))rows.sort((a,b)=>(a.end||'9999').localeCompare(b.end||'9999'))
- if(sort===2)rows.sort((a,b)=>b.count-a.count)
- if(sort===3)rows.sort((a,b)=>b.publishedOn.localeCompare(a.publishedOn))
- if(sort===0&&mode==='archive')rows.sort((a,b)=>(b.end||b.publishedOn).localeCompare(a.end||a.publishedOn))
- if(sort===0&&mode==='saved')rows.sort((a,b)=>Number(a.expired)-Number(b.expired)||(a.end||'9999').localeCompare(b.end||'9999'))
- const cityUnknown=criterion.city?rows.filter(j=>!j.cities.length).length:0
- if(cityUnknown)rows.sort((a,b)=>Number(!a.cities.length)-Number(!b.cities.length))
- $('#cityNote').textContent=cityUnknown?(rows.length-cityUnknown?'Önce '+criterion.city+' için '+(rows.length-cityUnknown)+' ilan, ardından':criterion.city+' için eşleşen ilan yok,')+' şehri belirtilmeyen '+cityUnknown+' ilan gösteriliyor.':''
- $('#urgent').innerHTML=icon('clock')+'<span>Son 3 gün · '+matching.filter(j=>!isReviewed(j)&&closing(j)).length+'</span>'
- resultRows=rows
- const reminderCount=upcomingApplications().length
- const reminderButton=$('#applicationReminders')
- reminderButton.hidden=!reminderCount
- reminderButton.textContent='Son başvuru hatırlatmaları · '+reminderCount
+ words=readQuery(criterion.query)
+ // The recruitment kind is applied afterwards, so the tabs can count the other kinds too.
+ const everything=find({...criterion,type:[]}), found=everything.filter(({job})=>inMode(job))
+ const ofType=({job})=>!criterion.type.length||criterion.type.includes(job.type)
+ const chosen=found.filter(ofType)
+ const apart=inListings()&&!criterion.type.length
+ const part=(gap,notice)=>sortRows(chosen.filter(row=>row.gap===gap&&(!apart||gap||Boolean(row.job.notice)===notice)),sort,Boolean(criterion.query))
+ const exact=part('',false), notices=apart?part('',true):[], cityless=part('city'), partial=part('more')
+ const shownCityless=criterion.cityStrict?[]:cityless, shownPartial=criterion.unknown?partial:[]
+ const rows=[...exact,...notices,...shownCityless,...shownPartial]
+ resultRows=rows.map(row=>row.job)
+ // Headings between the parts, by the position of the card they stand above.
+ const headings=new Map()
+ const heading=(at,list,text,button='')=>{if(list.length)headings.set(at,`<h3 class="group"><span>${text} <small>${list.length}</small></span>${button}</h3>`)}
+ heading(exact.length,notices,'İptal ve düzeltme duyuruları')
+ heading(exact.length+notices.length,shownCityless,'Şehri belirtilmeyen ilanlar','<button type="button" data-strict="1">Gizle</button>')
+ heading(rows.length-shownPartial.length,shownPartial,'Bilgisi eksik ilanlar','<button type="button" data-unknown="">Gizle</button>')
+ renderTypeTabs(criterion,found)
+ renderQuick(criterion,everything.filter(row=>!row.gap&&ofType(row)&&!isReviewed(row.job)&&!row.job.expired).map(row=>row.job))
  const unavailable=renderUnavailableApplications()
- $('#heading').innerHTML=({all:'Güncel ilanlar',archive:'Arşiv',urgent:'3 gün içinde kapanan ilanlar',saved:'Kaydettiklerim',news:'Yeni ilanlar',reviewedList:'İncelenenler'})[mode]+' <small>'+(rows.length+unavailable)+' ilan</small>'
- $('#chips').replaceChildren()
- for(const [id,value] of Object.entries(criterion)){
-  for(const term of [value].flat().filter(Boolean)){
-   const chip=document.createElement('button')
-   chip.className='filter-chip'
-   chip.type='button'
-   const label=id==='noKPSS'?'KPSS’siz':id==='unknown'?'Bilgisi eksik olanlar dahil':id==='cityStrict'?'Şehir bilgisi olanlar':id==='deadline'?$('#deadline').selectedOptions[0].textContent:id==='score'?'KPSS '+term:term
-   chip.textContent=label+' ×'
-   chip.setAttribute('aria-label',label+' filtresini kaldır')
-   chip.onclick=()=>{
-    const index=[...$('#chips').children].indexOf(chip)
-    const restoreFocus=document.activeElement===chip
-    if(id==='type')$('#quickType').value=''
-    else if(groups[id])document.querySelectorAll('aside input[name='+id+']').forEach(x=>{if(x.value===term)x.checked=false})
-    else if(id==='noKPSS'){$('#noKPSS').checked=false;$('#score').disabled=false}
-    else if(id==='unknown')$('#showUnknown').checked=false
-    else if(id==='cityStrict')$('#cityStrict').checked=false
-    else if(id==='profession')legacyProfession=''
-    else $('#'+id).value=''
-    render()
-    if(restoreFocus){
-      const next=$('#chips').children
-      const target=next[Math.min(index,next.length-1)]
-      if(target)target.focus({preventScroll:true})
-      else $('#query').focus()
-    }
-   }
-   $('#chips').append(chip)
-  }
- }
- if(rows.length+unavailable>0&&$('#chips').childElementCount){
-   const clear=document.createElement('button')
-   clear.className='clear-filters'
-   clear.textContent='Filtreleri temizle'
-   clear.onclick=()=>{clearFilters();$('#query').focus()}
-   $('#chips').append(clear)
- }
- $('#more').hidden=limit>=rows.length
- const firstUnknown=cityUnknown?rows.length-cityUnknown:-1
- $('#list').innerHTML=rows.slice(0,limit).map((j,n)=>(n===firstUnknown?'<h3 class="group">Şehri belirtilmeyen ilanlar <small>'+cityUnknown+'</small></h3>':'')+jobCard(j,criterion,source,sort)).join('')
- renderFollow(criterion)
- renderEmptyResults(rows.length+unavailable)
+ const count=exact.length+unavailable
+ renderFilterState(criterion,count||notices.length,criterion.unknown?[]:partial)
+ const title=({all:'Güncel ilanlar',archive:'Arşiv',urgent:'3 gün içinde kapananlar',saved:'Kaydettiklerim',news:'Yeni ilanlar',reviewedList:'İncelenenler'})[mode]+' <small>'+(count||!notices.length?count+' ilan':notices.length+' duyuru')+'</small>'
+ // Screen readers announce the heading when it changes.
+ if($('#heading').innerHTML!==title)$('#heading').innerHTML=title
+ renderReminders()
+ renderChips(criterion,rows.length+unavailable)
+ $('#list').innerHTML=resultRows.slice(0,limit).map((j,n)=>(headings.get(n)||'')+jobCard(j,criterion,source,sort)).join('')
+  +(limit>=rows.length&&criterion.cityStrict&&cityless.length?`<h3 class="group"><span>Şehri belirtilmeyen ${cityless.length} ilan gizli</span><button type="button" data-strict="">Göster</button></h3>`:'')
+ const left=rows.length-limit
+ $('#more').hidden=left<=0
+ $('#more').textContent='Daha fazla göster ('+left+')'
+ renderEmptyResults(criterion,rows.length+unavailable,partial.length)
+ clearTimeout(urlTimer)
+ urlTimer=setTimeout(syncUrl,300)
 }
-function renderTypeTabs(criterion){
- const pool=jobs.filter(j=>inMode(j)&&matches(j,{...criterion,type:[]}))
+const tabLabels={'Sözleşmeli Personel':'Sözleşmeli',Duyuru:'Duyurular'}
+function renderTypeTabs(criterion,found){
+ const pool=found.filter(row=>!row.gap).map(row=>row.job)
  const selected=criterion.type[0]||''
  $('#typeTabs').innerHTML=['',...groups.type.slice(1)].map(type=>{
-  const count=type?pool.filter(j=>j.type===type).length:pool.length
-  return `<button type="button" data-type="${type}" aria-pressed="${type===selected}">${type?typeLabels[type]||type:'Tümü'} <small>${count}</small></button>`
+  const count=pool.filter(j=>type?j.type===type:!j.notice||!inListings()).length
+  if(type&&!count&&type!==selected)return ''
+  return `<button type="button" data-type="${type}" aria-pressed="${type===selected}">${type?tabLabels[type]||type:'Tümü'} <small>${count}</small></button>`
  }).join('')
 }
-const typeLabels={'Sözleşmeli Personel':'Sözleşmeli'}
-function renderFilterState(criterion,count){
+const cityLabel=cities=>!cities.length?'Tüm şehirler':cities.length>2?cities.length+' şehir':cities.join(', ')
+function renderQuick(criterion,open){
+ const cities=cityNames(criterion.city)
+ $('#cityOpen').innerHTML=icon('pin')+'<span>'+esc(cityLabel(cities))+'</span>'+icon('down')
+ $('#cityOpen').classList.toggle('chosen',cities.length>0)
+ for(const [id,label,sign,count] of [['news','Yeni','fresh',open.filter(j=>j.fresh).length],['urgent','Son 3 gün','clock',open.filter(closing).length]]){
+  const button=$('#'+id)
+  button.hidden=!inListings()||!count&&mode!==id
+  button.innerHTML=icon(sign)+'<span>'+label+' · '+count+'</span>'
+  button.setAttribute('aria-pressed',String(mode===id))
+ }
+ $('#savedCount').textContent=savedCount()||''
+ renderFollow(criterion)
+}
+const missingNames={score:'KPSS puanı',education:'eğitim',query:'kadro'}
+function renderFilterState(criterion,count,partial){
  const active=[criterion.education,criterion.score,criterion.noKPSS,criterion.org,criterion.deadline,criterion.src,criterion.memcat,...criterion.status].filter(Boolean).length
- $('#toggle').innerHTML=icon('filter')+'Filtreler'+(active?' <span class="count">'+active+'</span>':'')
+ $('#toggle').innerHTML=icon('filter')+'<span>Filtreler</span>'+(active?' <span class="count">'+active+'</span>':'')
  $('#showResults').textContent=count?count+' ilanı göster':'Sonuçlara dön'
- const fields=[criterion.score&&'KPSS puanı',criterion.education&&'eğitim'].filter(Boolean)
- $('#unknownOption').hidden=!fields.length
- const missing=fields.length&&!criterion.unknown?jobs.filter(j=>inMode(j)&&matches(j,{...criterion,unknown:true})).length-count:0
- $('#unknownNotice').hidden=!missing
- if(missing)$('#unknownText').textContent=missing+' ilanda '+fields.join(' veya ')+' bilgisi yok, bu yüzden gizlendi. Bu ilanlar sana uygun olabilir.'
+ $('#unknownOption').hidden=!(criterion.score||criterion.education)
+ const notice=$('#unknownNotice')
+ notice.hidden=!partial.length
+ if(!partial.length)return
+ const fields=['score','education','query'].filter(name=>partial.some(row=>row.missing.includes(name)))
+ const onlyText=fields.join()==='query'
+ $('#unknownText').textContent=onlyText
+  ?partial.length+' ilanda kadro adları yazmıyor. Aradığın kadro bunlarda da olabilir.'
+  :partial.length+' ilan '+fields.map(name=>missingNames[name]).join(' veya ')+' bilgisi yazmadığı için gizlendi. Sana uygun olabilir.'
+ // Next to a text search this is an extra hint, so it follows the results.
+ if(onlyText)$('#more').after(notice)
+ else $('#list').before(notice)
+}
+const criterionLabel=(id,value)=>({noKPSS:'KPSS’siz',unknown:'Bilgisi eksik olanlar dahil',cityStrict:'Şehri belirtilmeyenler hariç',deadline:{1:'Son başvuru bugün',7:'Son başvuru 7 gün içinde',30:'Son başvuru 30 gün içinde'}[value],score:'KPSS '+String(value).replace('.',','),type:tabLabels[value]||value,query:'“'+value+'”'})[id]||value
+// A criterion without one of its values, to remove a filter or to try the search without it.
+function without(criterion,id,term){
+ const next={...criterion}
+ if(id==='city'){next.city=cityNames(next.city).filter(city=>city!==term).join(',');if(!next.city)next.cityStrict=false}
+ else next[id]=Array.isArray(next[id])?next[id].filter(value=>value!==term):typeof next[id]==='boolean'?false:''
+ return next
+}
+const criterionTerms=criterion=>Object.entries(criterion).flatMap(([id,value])=>(id==='city'?cityNames(value):[value].flat().filter(Boolean)).map(term=>[id,term]))
+function renderChips(criterion,count){
+ const chips=$('#chips')
+ chips.replaceChildren()
+ const terms=criterionTerms(criterion)
+ // The search field and the tabs already show the text and the kind.
+ for(const [id,term] of terms.filter(([id])=>id!=='query'&&id!=='type')){
+  const label=criterionLabel(id,term)
+  const chip=document.createElement('button')
+  chip.className='filter-chip'
+  chip.type='button'
+  chip.textContent=label+' ×'
+  chip.setAttribute('aria-label',label+' filtresini kaldır')
+  chip.onclick=()=>{
+   const index=[...chips.children].indexOf(chip)
+   const restoreFocus=document.activeElement===chip
+   setFilters(without(criterion,id,term))
+   render()
+   if(!restoreFocus)return
+   const target=chips.children[Math.min(index,chips.children.length-1)]
+   if(target)target.focus({preventScroll:true})
+   else $('#query').focus()
+  }
+  chips.append(chip)
+ }
+ if(terms.length>1&&count){
+  const clear=document.createElement('button')
+  clear.type='button'
+  clear.className='clear-filters'
+  clear.textContent='Filtreleri temizle'
+  clear.onclick=()=>{clearFilters();$('#heading').focus({preventScroll:true})}
+  chips.append(clear)
+ }
+ if(!terms.length&&mode==='all'&&lastSearch&&ruleName(lastSearch)){
+  const again=document.createElement('button')
+  again.type='button'
+  again.className='last-search'
+  again.innerHTML=icon('again')+'<span>'+esc('Son araman · '+ruleName(lastSearch))+'</span>'
+  again.onclick=()=>{setFilters(lastSearch);render();$('#heading').focus({preventScroll:true})}
+  chips.append(again)
+ }
+}
+// Kept when a search was really used, so it is one tap away on the next visit or after clearing the filters.
+function rememberSearch(){
+ const criterion=selection()
+ if(!inListings()||!ruleName(criterion))return
+ lastSearch=criterion
+ writeLocal('kamufindLastSearch',[criterion])
 }
 // A countdown is shown only when one reliable deadline covers the whole listing.
-const countdown=j=>{
- if(!j.end||j.expired||j.notice||j.warnings||j.positionDeadlines?.length)return ''
- return daysText(j.end)
-}
-function renderFollow(criterion){
- const rules=currentSearches()
- const unsaved=ruleName(criterion)&&!rules.some(rule=>searchKey(rule)===searchKey(criterion))
- $('#follow').innerHTML=icon('star')+'<span>'+(unsaved?'Aramayı kaydet':'Kayıtlı aramalar'+(rules.length?' <span class="follow-count">· '+rules.length+'</span>':''))+'</span>'
-}
+const countdown=j=>hasDeadline(j)?daysText(j.end):''
 const daysText=end=>{
- const days=(Date.parse(end)-Date.parse(today))/86400000
+ const days=daysLeft(end)
  return days===0?'Bugün son gün':days===1?'Yarın son gün':days+' gün kaldı'
 }
 const shortDate=s=>new Date(s+'T12:00').toLocaleDateString('tr',{day:'numeric',month:'short',...(s.slice(0,4)===today.slice(0,4)?{}:{year:'numeric'})})
-function cardTitle(j,source){
- // İŞKUR gives every listing the same title, so the employer is what tells them apart.
- if(norm(j.title)==='kurum disi kamu isci alimi')return [pretty(j.name.replace(/\s*\(İşçi\)\s*$/i,'')),'İşçi alımı']
- return [(source==='Memurlar.net'&&j.memTitle?j.memTitle:j.role).replace(/\s*\(İşçi Alımı\)$/,''),institution(j)]
+// Stands beside a countdown, which already tells the year.
+const dayAndMonth=s=>new Date(s+'T12:00').toLocaleDateString('tr',{day:'numeric',month:'long'})
+// Marks the searched words inside a text.
+const marked=text=>words.length?text.replace(/[\p{L}\d]+|[^\p{L}\d]+/gu,part=>{
+ const found=/[\p{L}\d]/u.test(part)&&words.some(({hits})=>hasWord(searchTokens(part),hits))
+ return found?'<mark>'+esc(part)+'</mark>':esc(part)
+}):esc(text)
+const askedFirst=(names,name=x=>x)=>{
+ const score=text=>words.filter(({hits})=>hasWord(searchTokens(text),hits)).length
+ return words.length?[...names].sort((a,b)=>score(name(b))-score(name(a))):names
 }
-// Some names carry the advert's date at the end.
-const institution=j=>pretty(j.name.replace(/[\s.-]*\d{1,2}\.\d{1,2}\.\d{2,4}\s*$/,''))
-function roleSummary(j,title){
- const shown=norm(title)
- const names=[...new Map(j.roles.map(role=>[norm(role).trim(),pretty(role.trim())])).values()].filter(role=>!shown.includes(norm(role)))
+function roleSummary(j){
+ const shown=norm(j.role)
+ const names=askedFirst([...new Map(j.roles.map(role=>[norm(role).trim(),tidy(role)])).values()].filter(role=>!shown.includes(norm(role))))
  return names.length?names.slice(0,3).join(', ')+(names.length>3?' ve '+(names.length-3)+' kadro daha':''):''
 }
+const cityNotStated=(j,criterion)=>criterion.city&&!j.cities.length
+function cardCities(j,criterion){
+ const wanted=cityNames(criterion.city)
+ const cities=[...j.cities].sort((a,b)=>Number(wanted.includes(b))-Number(wanted.includes(a)))
+ return cities.length>2?(wanted.includes(cities[0])?cities[0]+' ve '+(cities.length-1)+' şehir daha':cities.length+' şehir'):cities.join(', ')
+}
+// The dates or the title already say these.
+const plainStatus=['Başlangıç belirsiz','Tarih belirsiz','Duyuru']
 function jobCard(j,criterion,source,sort){
- const checked=isReviewed(j), left=countdown(j)
- const [title,subtitle]=cardTitle(j,source)
- const roles=roleSummary(j,title)
- const tone=j.warnings?'alertDate':j.start>today?'infoDate':j.status==='Başvuruya açık'?'openDate':'inactive'
- const badge=['Başlangıç belirsiz','Tarih belirsiz'].includes(j.status)?'':j.status
+ const checked=isReviewed(j), left=countdown(j), stored=favorite(j)
+ const roles=roleSummary(j), tracking=jobTracking(j)
+ const type=j.type==='Sözleşmeli Personel'?'Sözleşmeli':['Diğer','Duyuru'].includes(j.type)?'':j.type
+ const tone=j.warnings?'alertDate':j.start>today?'infoDate':'inactive'
+ const badge=j.status==='Başvuruya açık'||plainStatus.includes(j.status)?'':j.status
  const facts=[
-  typeLabels[j.type]||j.type,
+  norm(j.role).includes(norm(type))?'':type,
   j.count?j.count.toLocaleString('tr')+' kişi':'',
-  j.cities.length?(j.cities.length>2?j.cities.length+' şehir':j.cities.join(', ')):'',
+  cardCities(j,criterion),
   j.noKPSS?'KPSS muafiyeti':'',
   j.start>today?'Başlangıç '+shortDate(j.start):'',
-  sort===3&&j.publishedOn?'Yayın '+shortDate(j.publishedOn):''
+  sort===0&&mode==='all'&&j.publishedOn?'Yayın '+shortDate(j.publishedOn):'',
+  source
  ].filter(Boolean)
  const unknown=[
-  criterion.city&&!j.cities.length?'Şehir belirtilmemiş':'',
+  cityNotStated(j,criterion)?'Şehir belirtilmemiş':'',
   criterion.score&&!j.noKPSS&&!j.scores.length?'KPSS puanı belirtilmemiş':'',
-  criterion.education&&!j.education.length?'Eğitim belirtilmemiş':criterion.education&&!j.education.includes(criterion.education)?'En az '+lowestEducation(j).toLocaleLowerCase('tr'):''
+  criterion.education&&!j.education.length?'Eğitim belirtilmemiş':criterion.education&&!j.education.includes(criterion.education)?'En az '+lower(lowestEducation(j)):''
  ].filter(Boolean)
  return `<article class="${checked?'reviewed':''}" data-id="${j.i}">
- <div class="logo">${j.logo?`<img src="logos/${esc(j.logo.split('/').pop())}" alt="" onerror="this.hidden=true;this.nextElementSibling.hidden=false">`:''}<span class="emblem" ${j.logo?'hidden':''}>${icon('building')}</span></div>
- <div class="info"><h3><button type="button" class="open-job" aria-haspopup="dialog">${esc(title)}</button></h3><p>${esc(subtitle)}</p>${roles?'<p class="roles">'+esc(roles)+'</p>':''}
- <div class="meta">${facts.map(f=>'<span class="fact">'+esc(f)+'</span>').join('')}${source?`<span class="fact">${esc(source)}</span>`:''}${badge?`<span class="badge ${tone}">${badge}</span>`:''}${unknown.map(u=>'<span class="badge inactive">'+u+'</span>').join('')}</div>
- ${mode==='saved'?applicationSummary(j,jobTracking(j)):''}</div>
- <div class="due ${closing(j)?'soon':''}">${left?'<b>'+left+'</b>':''}${j.end?`<span>${j.positionDeadlines?.length?'En geç':'Son'} <time datetime="${esc(j.end)}">${shortDate(j.end)}</time></span>`:'<span>Son tarih belirtilmemiş</span>'}</div>
- <div class="actions"><button type="button" class="review-toggle" aria-pressed="${checked}" title="İncelediğin ilanı listeden ayır">İncelendi</button><button type="button" class="save ${favorite(j)?'active':''}" aria-label="İlanı kaydet" title="İlanı kaydet" aria-pressed="${favorite(j)}">${icon('save')}</button></div></article>`
+ <div class="logo">${j.logo?`<img src="logos/${esc(j.logo.split('/').pop())}" alt="" width="40" height="40" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false">`:''}<span class="emblem" ${j.logo?'hidden':''}>${icon('building')}</span></div>
+ <div class="info"><h3><a class="open-job" href="#ilan=${jobId(j.key)}">${marked(j.role)}</a>${j.fresh&&mode!=='news'?' <span class="badge fresh">Yeni</span>':''}</h3><p>${marked(j.employer)}</p>${roles?'<p class="roles">'+marked(roles)+'</p>':''}
+ <div class="meta">${facts.map(f=>'<span class="fact">'+esc(f)+'</span>').join('')}${badge?`<span class="badge ${tone}">${badge}</span>`:''}${unknown.map(u=>'<span class="badge inactive">'+u+'</span>').join('')}${tracking&&mode!=='saved'?'<span class="badge openDate">'+esc(applicationStatuses[tracking.status]||'Takipte')+'</span>':''}</div>
+ ${mode==='saved'?applicationSummary(j,tracking):''}</div>
+ <div class="due ${closing(j)?'soon':''}">${left?'<b>'+left+'</b>':''}${j.end?`<span>${left?'':j.positionDeadlines?.length?'En geç ':'Son '}<time datetime="${esc(j.end)}">${left?dayAndMonth(j.end):shortDate(j.end)}</time></span>`:j.notice?'':'<span>Son tarih belirtilmemiş</span>'}</div>
+ <div class="actions"><button type="button" class="review-toggle" aria-pressed="${checked}" title="${checked?'İncelendi işaretini kaldır':'İncelediğin ilanı listeden ayır'}">İncelendi</button><button type="button" class="save ${stored?'active':''}" aria-label="İlanı kaydet" title="${stored?'Kaydedilenlerden çıkar':'İlanı kaydet'}" aria-pressed="${stored}">${icon('save')}</button></div></article>`
 }
-function renderEmptyResults(count){
+// Ways out of an empty result, each with the number of listings it leads to.
+function renderEmptyResults(criterion,count,partial){
  const empty=$('#emptyResults')
  empty.hidden=count>0
  empty.replaceChildren()
  if(count)return
- const title=document.createElement('h3')
- const message=document.createElement('p')
- const action=document.createElement('button')
- action.type='button'
- if(mode==='saved'&&reviewUser&&!accountReady){
-   title.textContent=accountLoading?'Kaydedilenler yükleniyor…':'Kaydedilenler yüklenemedi'
-   action.textContent='Hesabımı aç'
-   action.hidden=accountLoading
-   action.onclick=openReviewAccount
- }else if(mode==='saved'&&!jobs.some(inMode)){
-   title.textContent='Henüz kaydedilmiş ilan yok'
-   message.textContent='İlanları yer imi düğmesiyle kaydedebilirsin.'
-   action.textContent='İlanlara dön'
-   action.onclick=()=>{selectMode('all');$('#heading').focus()}
- }else if($('#chips').childElementCount){
-   title.textContent='Bu aramayla eşleşen ilan yok'
-   message.textContent='Daha kısa bir kelime dene, bir filtreyi kaldır veya hepsini temizle.'
-   action.textContent='Filtreleri temizle'
-   action.onclick=()=>{clearFilters();$('#heading').focus()}
+ const title=document.createElement('h3'), message=document.createElement('p'), actions=document.createElement('div')
+ actions.className='tools'
+ const offer=(text,run,main)=>{
+  const button=document.createElement('button')
+  button.type='button'
+  button.textContent=text
+  if(main)button.className='primary'
+  button.onclick=()=>{run();$('#heading').focus({preventScroll:true})}
+  actions.append(button)
+ }
+ const terms=criterionTerms(criterion)
+ if(!jobs.length){
+  title.textContent='İlan listesi yüklenemedi'
+  message.textContent='Bağlantını kontrol edip sayfayı yenile.'
+  offer('Sayfayı yenile',()=>location.reload(),true)
+ }else if(mode==='saved'&&signedIn()&&!accountReady&&!accountRows.size){
+  title.textContent=accountLoading||!reviewUser?'Kaydedilenler yükleniyor…':'Kaydedilenler yüklenemedi'
+  if(reviewUser&&!accountLoading)offer('Hesabımı aç',openReviewAccount)
+ }else if(!jobs.some(inMode)&&!inListings()){
+  title.textContent={saved:'Henüz kaydedilmiş ilan yok',reviewedList:'Henüz incelenmiş ilan yok',archive:'Arşivde ilan yok'}[mode]
+  message.textContent={saved:'Bir ilanı saklamak için yer imi düğmesine dokun. Başvurularını da ilanın içinden takip edebilirsin.',reviewedList:'Bakıp geçtiğin ilanlarda “İncelendi” düğmesine dokun. İlan listeden çıkar ve burada durur.'}[mode]||''
+  offer('İlanlara dön',()=>selectMode('all'))
  }else{
-   title.textContent='Gösterilecek ilan yok'
-   action.textContent='İlanlara dön'
-   action.onclick=()=>{selectMode('all');$('#heading').focus()}
-   if(mode==='all')action.hidden=true
+  title.textContent=criterion.query?'“'+criterion.query+'” için ilan yok':'Bu filtrelerle eşleşen ilan yok'
+  if(!terms.length)title.textContent='Gösterilecek ilan yok'
+  const wrong=words.filter(({word,hits,position})=>!hits.size&&!position).map(({word})=>[word,correction(word)]).filter(([,right])=>right)
+  if(wrong.length){
+   const query=criterion.query.split(/\s+/).map(part=>wrong.find(([word])=>searchTokens(part).includes(word))?.[1]||part).join(' ')
+   offer('Bunu mu arıyordun: '+query,()=>{$('#query').value=query;render()},true)
+  }
+  const ruled=v=>find(v).filter(({job,gap})=>!gap&&inMode(job)).length
+  const parts=criterion.query.split(/\s+/).filter(Boolean)
+  const easier=[
+   ...terms.filter(([id])=>id!=='query'&&id!=='unknown').map(([id,term])=>[criterionLabel(id,term),without(criterion,id,term)]),
+   ...(parts.length>1?parts.map(part=>['“'+part+'”',{...criterion,query:parts.filter(other=>other!==part).join(' ')}]):[])
+  ].map(([label,next])=>[label,next,ruled(next)]).filter(([,,number])=>number).sort((a,b)=>b[2]-a[2]).slice(0,3)
+  for(const [label,next,number] of easier)offer(label+' olmadan '+number+' ilan',()=>{setFilters(next);render()})
+  if(inListings()&&terms.length){
+   const others=find(criterion).filter(({gap})=>!gap).map(({job})=>job)
+   const looked=others.filter(j=>isReviewed(j)&&!j.expired).length, old=others.filter(j=>j.expired&&!isReviewed(j)).length
+   if(looked)offer('İncelenenler’de '+looked+' ilan',()=>selectMode('reviewedList',{filters:criterion,push:true}))
+   if(old)offer('Arşivde '+old+' ilan',()=>selectMode('archive',{filters:criterion,push:true}))
+  }
+  if(inListings()&&mode!=='all')offer('Tüm ilanlara dön',()=>selectMode('all',{filters:criterion}))
+  if(terms.length>1||terms.length&&!actions.childElementCount)offer(terms.some(([id])=>id!=='query')?'Filtreleri temizle':'Aramayı temizle',clearFilters)
+  if(!easier.length&&!wrong.length&&!partial&&criterion.query)message.textContent='Daha kısa bir kelime ya da kurumun adını deneyebilirsin.'
  }
  empty.append(title)
  if(message.textContent)empty.append(message)
- if(!action.hidden)empty.append(action)
+ if(actions.childElementCount)empty.append(actions)
 }
-function show(title,body,jobDetail=false){
+
+function show(title,body,{job=null,back=null,wide=false}={}){
  $('#title').textContent=title
  $('#detail').innerHTML=body
- dialog.classList.toggle('job-detail',jobDetail)
- $('#jobNavigation').hidden=!jobDetail||!jobBrowse
- if(!dialog.open)dialog.showModal()
+ dialog.classList.toggle('job-detail',Boolean(job))
+ dialog.classList.toggle('wide',wide)
+ $('#jobNavigation').hidden=!job||!jobBrowse
+ $('#windowBack').hidden=!back
+ windowBack=back
+ address=job?'#ilan='+jobId(job.key):''
+ document.title=job?job.role+' · '+job.employer+' | KamuFind':siteTitle
+ openWindow(dialog)
  dialog.scrollTop=0
  $('#detail').scrollTop=0
 }
 $('#closeDialog').onclick=()=>dialog.close()
+$('#windowBack').onclick=()=>windowBack?.()
 function moveJob(step){
  const index=jobBrowse.index+step
  const job=jobBrowse.rows[index]
@@ -414,22 +725,23 @@ dialog.addEventListener('keydown',e=>{
    moveJob(e.key==='ArrowLeft'?-1:1)
  }
 })
-dialog.addEventListener('close',()=>{
- if(dialog.open||!jobBrowse)return
+// After reading listings one by one, the list continues from the last one that was open.
+function returnToCard(){
+ document.title=siteTitle
+ windowBack=null
+ if(!jobBrowse)return
  const {rows,index}=jobBrowse
  jobBrowse=null
- if(!dialog.classList.contains('job-detail'))return
  const currentIndex=resultRows.indexOf(rows[index])
  const returnIndex=currentIndex<0?Math.min(index,resultRows.length-1):currentIndex
  if(returnIndex>=limit){
    limit=Math.ceil((returnIndex+1)/pageSize)*pageSize
    render(false)
  }
- const cardButton=$(`article[data-id="${resultRows[returnIndex]?.i}"] .open-job`)
- const target=cardButton||$('#query')
+ const target=$(`article[data-id="${resultRows[returnIndex]?.i}"] .open-job`)||$('#heading')
  target.focus({preventScroll:true})
- target.scrollIntoView({block:'nearest'})
-})
+ ;(target.closest('article')||target).scrollIntoView({block:'nearest'})
+}
 const link=(name,url)=>{
  let target
  try { target=new URL(url) }catch{return ''}
@@ -442,7 +754,8 @@ const link=(name,url)=>{
  url=target.href
  return `<a target="_blank" rel="noopener noreferrer" href="${esc(url)}">${esc(name)} ${icon('link')}</a>`
 }
-const officialSources=['Resmî Gazete','Kariyer Kapısı','SBB','İŞKUR','İlan.gov.tr','Yerel Yönetimler','MSB','ÖSYM']
+// Kariyer Kapısı comes first because the application itself is made there.
+const officialSources=['Kariyer Kapısı','Resmî Gazete','SBB','İŞKUR','İlan.gov.tr','Yerel Yönetimler','MSB','ÖSYM']
 function officialLink(sources){
  let official=''
  let officialName=''
@@ -455,6 +768,11 @@ function officialLink(sources){
    official=link('SBB ilan listesini aç','https://kamuilan.sbb.gov.tr/')
    officialName='SBB'
  }
+ // Listings known only from other sites still get one clear way to the full text.
+ if(!official){
+   [officialName]=Object.keys(sources)
+   official=link('İlanı aç · '+officialName,sources[officialName])
+ }
  return {official,officialName}
 }
 function jobSourceLinks(sources){
@@ -465,136 +783,188 @@ function jobSourceLinks(sources){
  return {official:official?'<div class="job-sources"><div class="official-source">'+official+'</div></div>':'',
   others:others?'<div class="job-sources" aria-label="Diğer kaynaklar">'+others+'</div>':''}
 }
+// A short, fixed name for a listing's address. Links shared earlier carry the whole key and still work.
+function jobId(key){
+ let a=0xdeadbeef,b=0x41c6ce57
+ for(let i=0;i<key.length;i++){
+  const code=key.charCodeAt(i)
+  a=Math.imul(a^code,2654435761)
+  b=Math.imul(b^code,1597334677)
+ }
+ a=Math.imul(a^a>>>16,2246822507)^Math.imul(b^b>>>13,3266489909)
+ b=Math.imul(b^b>>>16,2246822507)^Math.imul(a^a>>>13,3266489909)
+ return (4294967296*(2097151&b)+(a>>>0)).toString(36)
+}
+const sharedKey=()=>new URLSearchParams(location.hash.slice(1)).get('ilan')
 function openSharedJob(){
- const key=new URLSearchParams(location.hash.slice(1)).get('ilan')
+ const key=sharedKey()
  if(!key)return
- const job=jobs.find(j=>j.keys.includes(key))
+ const job=jobs.find(j=>j.keys.includes(key))||jobs.find(j=>j.keys.some(old=>jobId(old)===key))
+ // The list itself becomes the step before the listing, so closing it leads to the list.
+ if(!history.state?.window)enter({limit},location.pathname+location.search,true)
  jobBrowse=null
  if(job)showJob(job)
  else show('İlan bulunamadı','<p>Bu bağlantıdaki ilan mevcut listede bulunmuyor. İlanları aramaya devam edebilirsin.</p>')
 }
 $('#unavailableApplications').onclick=removeUnavailableApplication
 $('#list').onclick=async e=>{
+ const group=e.target.closest('.group button')
+ if(group){
+  if('strict' in group.dataset)$('#cityStrict').checked=Boolean(group.dataset.strict)
+  else $('#showUnknown').checked=false
+  render(false)
+  return
+ }
  const card=e.target.closest('article')
  if(!card)return
  const j=jobs[card.dataset.id]
- const reviewButton=e.target.closest('.review-toggle')
- if(reviewButton){
-   const restoreFocus=document.activeElement===reviewButton
+ const button=e.target.closest('.review-toggle,.save')
+ if(button){
+   const kind=button.classList.contains('save')?'.save':'.review-toggle'
+   const restoreFocus=document.activeElement===button
    const view=mode
-   const nextCard=card.nextElementSibling||card.previousElementSibling
-   reviewButton.disabled=true
-   await toggleReview(j)
-   reviewButton.disabled=false
-   const focusButton=document.querySelector(`article[data-id="${j.i}"] .review-toggle`)
-    ||document.querySelector(`article[data-id="${nextCard?.dataset.id}"] .review-toggle`)
-   if(restoreFocus&&mode===view&&!dialog.open&&(document.activeElement===document.body||document.activeElement===reviewButton)){
-     (focusButton||$('#heading')).focus({preventScroll:true})
-   }
-   return
- }
- const saveButton=e.target.closest('.save')
- if(saveButton){
-   const restoreFocus=document.activeElement===saveButton
-   const view=mode
-   const nextCard=card.nextElementSibling||card.previousElementSibling
-   saveButton.disabled=true
-   try { await toggleFavorite(j) }
-   catch { $('#reviewMessage').textContent='Kayıt güncellenemedi. Tekrar dene.' }
-   finally { saveButton.disabled=false }
-   if(restoreFocus&&mode===view&&!dialog.open&&(document.activeElement===document.body||document.activeElement===saveButton)){
-     const fallback=$('#emptyResults').hidden?$('#heading'):$('#emptyResults button:not([hidden])')||$('#heading')
-     const target=$(`article[data-id="${j.i}"] .save`)||$(`article[data-id="${nextCard?.dataset.id}"] .save`)||fallback
+   const nextCard=nextArticle(card,'nextElementSibling')||nextArticle(card,'previousElementSibling')
+   button.disabled=true
+   await (kind==='.save'?toggleFavorite(j):toggleReview(j))
+   button.disabled=false
+   if(restoreFocus&&mode===view&&!dialog.open&&(document.activeElement===document.body||document.activeElement===button)){
+     const target=$(`article[data-id="${j.i}"] ${kind}`)||$(`article[data-id="${nextCard?.dataset.id}"] ${kind}`)||$('#heading')
      target.focus({preventScroll:true})
    }
    return
  }
+ // The title is a real link, so it can also be opened in a new tab.
+ if(e.target.closest('.open-job')){
+  if(e.ctrlKey||e.metaKey||e.shiftKey)return
+  e.preventDefault()
+ }else if(String(getSelection()))return
+ rememberSearch()
  jobBrowse={rows:resultRows,index:resultRows.indexOf(j)}
  showJob(j)
 }
-function jobDetailList(title,className,items,renderItem){
- if(!items?.length)return ''
- const list=`<ul class="${className}">${items.map(renderItem).join('')}</ul>`
- if(items.length<=6)return `<h4>${title}</h4>${list}`
- return `<details class="job-detail-list"><summary>${title} <small>${items.length} kayıt</small></summary>${list}</details>`
+function nextArticle(card,direction){
+ let next=card[direction]
+ while(next&&next.tagName!=='ARTICLE')next=next[direction]
+ return next
 }
-function showJob(j){
+// One entry per position, from the sources that list places and numbers and those that list conditions.
+function positionList(j){
+ const list=new Map()
+ const entry=role=>{
+  const key=norm(role).trim()
+  if(!list.has(key))list.set(key,{name:tidy(role||'Diğer kadrolar'),count:0,places:new Set(),levels:new Set(),exams:new Set()})
+  return list.get(key)
+ }
+ for(const [role,place,count] of j.vacancies||[]){
+  const item=entry(role)
+  item.count+=Number(count)||0
+  if(place.trim())item.places.add([...new Set(place.split('/').map(tidy))].join(' / '))
+ }
+ for(const [role,education,tests] of j.rules||[]){
+  const item=entry(role)
+  for(const level of education)item.levels.add(level)
+  for(const test of tests)item.exams.add(test)
+ }
+ for(const role of j.roles)entry(role)
+ return askedFirst([...list.values()],item=>item.name)
+}
+function positionsHtml(j){
+ const list=positionList(j)
+ // A single position that the title already names adds nothing.
+ if(!list.length||list.length===1&&norm(j.role).includes(norm(list[0].name))&&!list[0].places.size&&!list[0].levels.size&&!list[0].exams.size)return ''
+ const order=level=>educationLevels.indexOf(level)
+ const item=({name,count,places,levels,exams})=>{
+  const facts=[places.size>4?places.size+' farklı yer':[...places].join(', '),[...levels].sort((a,b)=>order(a)-order(b)).join(', '),[...exams].join(', ')].filter(Boolean)
+  return `<li><b>${marked(name)}</b>${count?` <span>${count.toLocaleString('tr')} kişi</span>`:''}${facts.length?'<small>'+esc(facts.join(' · '))+'</small>':''}</li>`
+ }
+ const rest=list.slice(8)
+ return '<h4>Kadrolar'+(list.length>1?' <small>'+list.length+'</small>':'')+'</h4><ul class="positions">'+list.slice(0,8).map(item).join('')+'</ul>'
+  +(rest.length?'<details class="more-positions"><summary>'+rest.length+' kadro daha</summary><ul class="positions">'+rest.map(item).join('')+'</ul></details>':'')
+}
+const portalAddresses={'Kariyer Kapısı':'https://kariyerkapisi.gov.tr/isealim','e-Devlet':'https://www.turkiye.gov.tr/','ÖSYM AİS':'https://ais.osym.gov.tr/'}
+const touch=matchMedia('(pointer:coarse)')
+function showJob(j,back=null){
  if(jobBrowse?.rows[jobBrowse.index]!==j)jobBrowse=null
  if(jobBrowse){
    previousJob.disabled=jobBrowse.index===0
    nextJob.disabled=jobBrowse.index===jobBrowse.rows.length-1
    $('#jobPosition').textContent=(jobBrowse.index+1)+' / '+jobBrowse.rows.length
  }
- const fields=[['Şehir',j.cities],['Eğitim',educationLevels.filter(level=>j.education.includes(level))],['KPSS puan türü',j.exams||[]],['En düşük KPSS puanı',j.scores],['Başvuru yeri',j.portals||[]],['Kadrolar',j.vacancies?.length||j.rules?.length?[]:j.roles.map(pretty)]]
+ const portals=(j.portals||[]).map(name=>portalAddresses[name]?link(name,portalAddresses[name]):esc(name)).join(', ')
+ const fields=[['Şehir',j.cities],['Eğitim',educationLevels.filter(level=>j.education.includes(level))],['KPSS puan türü',j.exams||[]],['En düşük KPSS puanı',j.scores]]
+  .filter(([,v])=>v.length).map(([k,v])=>[k,esc(v.join(', '))])
+ if(portals)fields.push(['Başvuru yeri',portals])
  const links=jobSourceLinks(j.sources)
- const left=countdown(j)
- show(pretty(j.name),`<p class="job-title">${esc(j.title)}</p>
- <div class="badges"><span class="badge">${esc(j.type)}</span><span class="badge ${j.status==='Başvuruya açık'?'openDate':'inactive'}">${esc(j.status)}</span>${j.count?`<span class="badge">${j.count.toLocaleString('tr')} kişi</span>`:''}${left?`<span class="badge ${closing(j)?'alertDate':''}">${left}</span>`:''}</div>
- <div class="dates"><div>Başvuru başlangıcı<b>${j.start?date(j.start):'Belirtilmemiş'}</b></div><div>Son başvuru<b>${j.end?date(j.end):'Belirtilmemiş'}</b></div></div>
- ${links.official}
- <div class="tools detail-actions">
-  <button type="button" id="detailSave"></button>
-  <button type="button" class="review-toggle" id="detailReview" aria-pressed="${isReviewed(j)}">İncelendi</button>
-  ${applicationControls(j)}
-  <button type="button" id="copyJobLink">Bağlantıyı kopyala</button>
- </div>
- <p id="jobLinkStatus" role="status"></p>
- <input type="text" id="jobShareUrl" aria-label="İlan bağlantısı" readonly hidden>
- <p id="detailReviewMessage" role="status"></p>
- ${j.cancellation?link('Resmî iptal duyurusunu aç',j.cancellation):''}
- ${j.historical?'<p>Bu duyuru '+date(j.published)+' tarihinde yayımlandı. Son tarih doğrulanamadığı ve yayın üzerinden bir yıldan fazla geçtiği için arşivde.</p>':''}
- ${fields.some(([,v])=>v.length)?'<dl class="job-facts">'+fields.filter(([,v])=>v.length).map(([k,v])=>'<div><dt>'+k+'</dt><dd>'+esc(v.join(', '))+'</dd></div>').join('')+'</dl>':''}
- ${jobDetailList('Kadro koşulları','rules',j.rules,([role,education,tests])=>'<li><b>'+esc(pretty(role))+'</b><span>'+esc([...education,...tests].join(' · '))+'</span></li>')}
+ const left=countdown(j), canShare=touch.matches&&Boolean(navigator.share)
+ const badges=[
+  j.fresh?'<span class="badge fresh">Yeni</span>':'',
+  j.type==='Diğer'||j.type==='Duyuru'?'':`<span class="badge">${esc(j.type)}</span>`,
+  plainStatus.includes(j.status)?'':`<span class="badge ${j.status==='Başvuruya açık'?'openDate':j.warnings?'alertDate':'inactive'}">${esc(j.status)}</span>`,
+  j.count?`<span class="badge">${j.count.toLocaleString('tr')} kişi</span>`:''
+ ].join('')
+ show(j.role,`<p class="job-employer">${esc(j.employer)}</p>
+ <div class="badges">${badges}</div>
+ ${j.cancellation?'<p class="noticeText">Bu ilan iptal edildi.</p>'+link('Resmî iptal duyurusunu aç',j.cancellation):''}
+ ${j.warnings?'<p class="noticeText">Bu kurum için iptal veya düzeltme duyurusu var. Hangi kadroyu kapsadığını kontrol et.</p>'+Object.entries(j.warnings).map(([name,url])=>link(name,url)).join(''):''}
+ <div class="dates"><div>Başvuru başlangıcı<b>${j.start?date(j.start):'Belirtilmemiş'}</b></div><div class="${closing(j)?'soon':''}">Son başvuru<b>${j.end?date(j.end):'Belirtilmemiş'}</b>${left?'<span>'+left+'</span>':''}</div></div>
  ${j.positionDeadlines?.length?'<p><b>Kadroya göre son başvuru tarihleri</b><br>'+j.positionDeadlines.map(date).join(' · ')+'</p>':''}
+ ${links.official}
+ <div class="detail-actions">
+  <button type="button" id="detailSave"></button>
+  <button type="button" class="review-toggle" id="detailReview">İncelendi</button>
+  ${applicationControls(j)}
+  <button type="button" id="shareJob">${icon(canShare?'share':'link')}${canShare?'Paylaş':'Bağlantıyı kopyala'}</button>
+ </div>
+ <input type="text" id="jobShareUrl" aria-label="İlan bağlantısı" readonly hidden>
+ ${j.historical?'<p>Bu duyuru '+date(j.published)+' tarihinde yayımlandı. Son tarih doğrulanamadığı ve yayın üzerinden bir yıldan fazla geçtiği için arşivde.</p>':''}
+ ${fields.length?'<dl class="job-facts">'+fields.map(([k,v])=>'<div><dt>'+k+'</dt><dd>'+v+'</dd></div>').join('')+'</dl>':''}
+ ${j.noKPSS?'<div class="facts">İlanda en az bir kadro veya aday grubu için KPSS muafiyeti belirtiliyor.</div>':''}
+ ${positionsHtml(j)}
  ${j.applicationNote?'<p>'+esc(j.applicationNote)+'</p>':''}
  ${j.deadlineEvidence?link('Tarih kaynağı',j.deadlineEvidence):''}
  ${j.dateSources?'<p><b>'+(j.end?'Tarih kaynağı':'Tarihler farklı. Kurumdan doğrula.')+'</b><br>'+Object.entries(j.dateSources).map(([k,v])=>esc(k)+' · '+v.map(date).join(', ')).join('<br>')+'</p>':''}
- ${j.noKPSS?'<div class="facts">İlanda en az bir kadro veya aday grubu için KPSS muafiyeti belirtiliyor.</div>':''}
- ${jobDetailList('Kadro ve kontenjanlar','vacancies',j.vacancies,([role,city,count])=>'<li>'+esc([role&&pretty(role),city].filter(Boolean).join(' · '))+' <b>'+esc(String(count))+' kişi</b></li>')}
- ${j.warnings?'<p>Bu kurum için iptal veya düzeltme duyurusu var. Hangi kadroyu kapsadığını kontrol et.</p>'+Object.entries(j.warnings).map(([name,url])=>link(name,url)).join(''):''}
  ${links.others?'<h4>'+(links.official?'Diğer kaynaklar':'Kaynaklar')+'</h4>'+links.others:''}
- ${j.sources.SBB?'<p class="filter-note">SBB detayları kendi sayfasından açılıyor. SBB listesinde kurum adıyla ilanı bulabilirsin.</p>':''}
- <p class="filter-note">Başvuru tarihini ve koşullarını kurumun duyurusundan doğrula.</p>`,true)
- const saveButton=$('#detailSave')
- const showSaved=()=>{
-  saveButton.className=favorite(j)?'save active':'save'
-  saveButton.setAttribute('aria-pressed',String(favorite(j)))
-  saveButton.innerHTML=icon('save')+(favorite(j)?'Kaydedildi':'Kaydet')
+ ${j.sources.SBB?'<p class="filter-note">SBB ayrıntıları kendi sayfasından açılıyor. SBB listesinde şu adla bulabilirsin: '+esc(j.name.trim())+' · '+esc(j.title.trim())+'</p>':''}
+ <p class="filter-note">Başvuru tarihini ve koşullarını kurumun duyurusundan doğrula.</p>`,{job:j,back})
+ const saveButton=$('#detailSave'), reviewButton=$('#detailReview')
+ const showMarks=()=>{
+  const stored=favorite(j)
+  saveButton.className=stored?'save active':'save'
+  saveButton.setAttribute('aria-pressed',String(stored))
+  saveButton.innerHTML=icon('save')+(stored?'Kaydedildi':'Kaydet')
+  reviewButton.setAttribute('aria-pressed',String(isReviewed(j)))
+  $('#editApplication').outerHTML=applicationControls(j)
+  $('#editApplication').onclick=()=>editApplication(j,back)
  }
- showSaved()
- saveButton.onclick=async()=>{
-  saveButton.disabled=true
-  try{await toggleFavorite(j)}
-  catch{if(saveButton.isConnected)$('#detailReviewMessage').textContent='Kayıt güncellenemedi. Tekrar dene.'}
-  finally{saveButton.disabled=false;showSaved()}
+ showMarks()
+ // Undo works from the message too, so the buttons follow every change.
+ marksChanged=()=>{if(saveButton.isConnected)showMarks()}
+ for(const [button,toggle] of [[saveButton,toggleFavorite],[reviewButton,toggleReview]])button.onclick=async()=>{
+  button.disabled=true
+  await toggle(j)
+  button.disabled=false
  }
- $('#editApplication').onclick=()=>editApplication(j)
- const share=$('#copyJobLink'), shareStatus=$('#jobLinkStatus'), shareField=$('#jobShareUrl')
- share.onclick=async()=>{
-   const url=new URL('./',location.href)
-   url.hash=new URLSearchParams({ilan:j.key}).toString()
-   try{
-     await navigator.clipboard.writeText(url.href)
-     if(!share.isConnected)return
-     shareField.hidden=true
-     shareStatus.textContent='Bağlantı kopyalandı.'
-   }catch{
-     if(!share.isConnected)return
-     shareStatus.textContent='Bağlantıyı aşağıdaki alandan kopyalayabilirsin.'
-     shareField.value=url.href
-     shareField.hidden=false
-     shareField.focus()
-     shareField.select()
-   }
+ $('#shareJob').onclick=()=>shareJob(j,canShare)
+}
+let marksChanged=()=>{}
+async function shareJob(j,canShare){
+ const url=new URL('./',location.href)
+ url.hash='ilan='+jobId(j.key)
+ if(canShare){
+  try{await navigator.share({title:j.role+' · '+j.employer,url:url.href})}catch{}
+  return
  }
- const button=$('#detailReview')
- button.onclick=async()=>{
-   button.disabled=true
-   const changed=await toggleReview(j)
-   const checked=isReviewed(j)
-   button.setAttribute('aria-pressed',String(checked))
-   if(button.isConnected)$('#detailReviewMessage').textContent=changed?'İşaret güncellendi.':$('#reviewMessage').textContent
-   button.disabled=false
+ const field=$('#jobShareUrl')
+ try{
+  await navigator.clipboard.writeText(url.href)
+  notify('Bağlantı kopyalandı.')
+ }catch{
+  if(!field.isConnected)return
+  notify('Bağlantıyı alandan kopyalayabilirsin.')
+  field.value=url.href
+  field.hidden=false
+  field.focus()
+  field.select()
  }
 }
 const scope={
@@ -628,56 +998,76 @@ $('#sources').onclick=()=>show('İlan kaynakları',
  (v.lastAttempt?'<br>Son deneme · '+esc(sourceTime(v.lastAttempt)):'')+
  (alternatives?'<br>'+alternatives+' kayıtta başka resmî kaynak bağlantısı da var.':'')+'</p>':'')+'</section>'
  }).join(''))
+const failures=Object.keys(feed.status).filter(k=>feed.status[k].failed||feed.status[k].partial||feed.status[k].unreadDocuments)
+if(failures.length)$('#sources').textContent='Kaynaklar ('+failures.length+' uyarı)'
+
+// On wide screens the filters are a permanent column, on others a window of their own.
 const wide=matchMedia('(min-width:900px)')
-function showAdvanced(open){
- // On wide screens the filters are a permanent column.
- open=open||wide.matches
- $('#advanced').hidden=!open
- $('#toggle').setAttribute('aria-expanded',String(open))
+function placeFilters(){
+ if(filterSheet.open)filterSheet.close()
+ if(wide.matches)$('.layout').prepend($('#advanced'))
+ else filterSheet.append($('#advanced'))
 }
-const toSearch=$('#toSearch')
-toSearch.innerHTML=icon('search')+'Ara ve filtrele'
-new IntersectionObserver(([entry])=>{toSearch.hidden=entry.isIntersecting||entry.boundingClientRect.top>0}).observe($('.search-panel'))
-toSearch.onclick=()=>{
- $('#query').focus({preventScroll:true})
- scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})
+wide.onchange=placeFilters
+placeFilters()
+$('#toggle').onclick=()=>{address='';openWindow(filterSheet);$('#advanced').scrollTop=0}
+$('#closeFilters').onclick=()=>filterSheet.close()
+function goToResults(){
+ const heading=$('#heading')
+ heading.focus({preventScroll:true})
+ heading.scrollIntoView({block:'start',behavior:smooth()})
 }
-$('#toggle').onclick=()=>showAdvanced($('#advanced').hidden)
-wide.onchange=()=>showAdvanced(false)
-showAdvanced(false)
-$('#showResults').onclick=()=>{
- showAdvanced(false)
- $('#heading').focus({preventScroll:true})
- $('#heading').scrollIntoView({block:'start'})
-}
+$('#showResults').onclick=()=>{filterSheet.close();goToResults()}
 $('#typeTabs').onclick=e=>{
  const tab=e.target.closest('button')
  if(!tab)return
  $('#quickType').value=tab.dataset.type
  render()
- $(`#typeTabs [data-type="${tab.dataset.type}"]`).focus({preventScroll:true})
+ const chosen=$(`#typeTabs [data-type="${tab.dataset.type}"]`)
+ chosen.focus({preventScroll:true})
+ chosen.scrollIntoView({block:'nearest',inline:'nearest'})
 }
 $('#unknownShow').onclick=()=>{
  $('#showUnknown').checked=true
  render()
- $('#heading').focus({preventScroll:true})
+ const first=resultRows.findIndex(j=>fit(j,readSearch(selection()))?.gap==='more')
+ if(first>=limit){limit=Math.ceil((first+1)/pageSize)*pageSize;render(false)}
+ const card=$(`article[data-id="${resultRows[first]?.i}"]`)
+ card?.querySelector('.open-job').focus({preventScroll:true})
+ ;(card?.previousElementSibling||card)?.scrollIntoView({block:'start',behavior:smooth()})
 }
 $('#more').onclick=()=>{
  const firstNewRow=limit
- limit+=pageSize
+ limit+=pageSize*2
  render(false)
- document.querySelectorAll('#list article')[firstNewRow]?.querySelector('.open-job').focus()
+ document.querySelectorAll('#list article')[firstNewRow]?.querySelector('.open-job').focus({preventScroll:true})
 }
 $('#clear').onclick=clearFilters
-for(const b of document.querySelectorAll('nav button'))b.onclick=()=>selectMode(b.id)
-$('#query').oninput=render
-$('#city').onchange=()=>{if(!$('#city').value)$('#cityStrict').checked=false;render()}
-$('#cityStrict').onchange=$('#quickType').onchange=$('#sort').onchange=render
+for(const b of document.querySelectorAll('nav button'))b.onclick=()=>{
+ // The tab that is already open leads back to its start.
+ if(b.id===mode)scrollTo({top:0,behavior:smooth()})
+ else{selectMode(b.id,{push:true});scrollTo(0,0)}
+}
+for(const id of ['news','urgent'])$('#'+id).onclick=()=>{
+ const filters=selection()
+ filters.deadline=''
+ const next=mode===id?'all':id
+ selectMode(next,{filters,sort:defaultSort[next]||0})
+ $('#'+id).focus({preventScroll:true})
+}
+$('#query').oninput=()=>{
+ render()
+ // Results change under a list that was scrolled down, so show them from the start.
+ const top=$('.results').getBoundingClientRect().top
+ if(top<0)scrollBy(0,top-$('.search-bar').offsetHeight)
+}
+$('#quickType').onchange=$('#sort').onchange=()=>render()
 $('#deadline').onchange=()=>{
- if(mode==='urgent')selectMode('all',{filters:selection(),sort:$('#sort').selectedIndex})
+ if(mode==='urgent')selectMode('all',{filters:selection(),sort:0})
  else render()
 }
 $('#advanced').oninput=e=>{
+ if(e.target.id==='deadline')return
  if(e.target.id==='noKPSS'){
   const score=$('#score')
   score.disabled=e.target.checked
@@ -688,164 +1078,181 @@ $('#advanced').oninput=e=>{
 $('#searchForm').onsubmit=e=>{
  e.preventDefault()
  render()
- const heading=$('#heading')
- heading.focus({preventScroll:true})
- heading.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})
+ // Puts a phone's keyboard away.
+ $('#query').blur()
+ goToResults()
 }
-function selection(){
- const values={}
- for(const id of filterFields)values[id]=$('#'+id).value.trim()
- values.noKPSS=$('#noKPSS').checked
- values.profession=legacyProfession
- values.cityStrict=Boolean(values.city&&$('#cityStrict').checked)
- values.score=validScore(values.score)?values.score.replace(',','.'):''
- // Added only when set, so searches saved earlier keep the same key.
- if($('#showUnknown').checked&&(values.score||values.education))values.unknown=true
- for(const k of Object.keys(groups))values[k]=Array.from(document.querySelectorAll('input[name='+k+']:checked'),x=>x.value)
- values.type=$('#quickType').value?[$('#quickType').value]:[]
- return values
+$('.brand').onclick=e=>{
+ if(e.ctrlKey||e.metaKey||e.shiftKey)return
+ e.preventDefault()
+ rememberSearch()
+ selectMode('all',{filters:{},sort:0,push:true})
+ scrollTo(0,0)
 }
-function validScore(value){
- const text=String(value??'').trim()
- return /^\d+(?:[.,]\d+)?$/.test(text)&&Number(text.replace(',','.'))<=100
+
+$('#cityOpen').onclick=()=>{
+ const pool=find({...selection(),city:'',cityStrict:false}).filter(({job,gap})=>!gap&&inMode(job)&&!job.notice).map(({job})=>job)
+ const counts=new Map(provinceList.map(city=>[city,0]))
+ for(const job of pool)for(const city of job.cities)if(counts.has(city))counts.set(city,counts.get(city)+1)
+ const chosen=new Set(cityNames($('#city').value))
+ const order=[...provinceList].sort((a,b)=>Number(chosen.has(b))-Number(chosen.has(a))||a.localeCompare(b,'tr'))
+ show('Şehir seç',`<div class="city-window"><div class="city-pick">
+  <input type="search" id="citySearch" aria-label="Şehir ara" placeholder="Şehir ara" autocomplete="off">
+  <ul id="cityList">${order.map(city=>`<li><label class="${counts.get(city)?'':'none'}"><input type="checkbox" value="${city}" ${chosen.has(city)?'checked':''}><span>${city}</span><small>${counts.get(city)||''}</small></label></li>`).join('')}</ul>
+  <p id="cityNone" class="filter-note" hidden>Bu adla şehir bulunamadı.</p></div>
+  <div class="city-map"><button type="button" id="mapOpen">${icon('map')}Haritadan seç</button><div id="atlasPlace"></div></div></div>
+  <div class="window-foot"><button type="button" id="cityClear">Temizle</button><button type="button" class="primary" id="cityDone"></button></div>`,{wide:wide.matches})
+ const checks=[...document.querySelectorAll('#cityList input')]
+ function apply(){
+  const cities=checks.filter(box=>box.checked).map(box=>box.value).sort((a,b)=>a.localeCompare(b,'tr'))
+  if(cities.join()!==$('#city').value){
+   $('#city').value=cities.join()
+   if(!cities.length)$('#cityStrict').checked=false
+   render()
+  }
+  const count=find(selection()).filter(({job,gap})=>!gap&&inMode(job)&&(!inListings()||!job.notice)).length
+  $('#cityDone').textContent=count+' ilanı göster'
+  $('#cityClear').hidden=!cities.length
+  for(const path of document.querySelectorAll('#atlas path'))path.classList.toggle('chosen',cities.includes(path.dataset.city))
+ }
+ $('#cityList').onchange=apply
+ $('#citySearch').oninput=()=>{
+  const text=norm($('#citySearch').value.trim())
+  for(const box of checks){
+   const name=norm(box.value)
+   box.closest('li').hidden=!(name.startsWith(text)||text.length>2&&name.includes(text))
+  }
+  $('#cityNone').hidden=checks.some(box=>!box.closest('li').hidden)
+ }
+ $('#citySearch').onkeydown=e=>{
+  if(e.key!=='Enter')return
+  e.preventDefault()
+  const first=$('#citySearch').value.trim()&&checks.find(box=>!box.closest('li').hidden)
+  if(!first){dialog.close();goToResults();return}
+  first.checked=!first.checked
+  $('#citySearch').value=''
+  $('#citySearch').oninput()
+  first.scrollIntoView({block:'nearest'})
+  apply()
+ }
+ $('#cityClear').onclick=()=>{for(const box of checks)box.checked=false;apply();$('#citySearch').focus({preventScroll:true})}
+ $('#cityDone').onclick=()=>{dialog.close();goToResults()}
+ $('#mapOpen').onclick=async()=>{
+  const place=$('#atlasPlace')
+  $('#mapOpen').disabled=true
+  try{await loadScript('map.js')}catch{
+   if(!place.isConnected)return
+   $('#mapOpen').disabled=false
+   notify('Harita yüklenemedi. Tekrar dene.')
+   return
+  }
+  if(!place.isConnected)return
+  $('#mapOpen').hidden=true
+  // The list beside it has the same choices for keyboards and screen readers.
+  place.innerHTML='<svg id="atlas" viewBox="0 0 1008 480" aria-hidden="true">'+provinceList.map(city=>`<path data-city="${city}" class="${counts.get(city)?'has':''}" d="${provinces[city].join(' ')}"><title>${city} · ${counts.get(city)} ilan</title></path>`).join('')+'</svg><p class="filter-note" id="mapHint">Yeşil illerde aramana uyan ilan var.</p>'
+  $('#atlas').onclick=e=>{
+   const box=checks.find(box=>box.value===e.target.dataset?.city)
+   if(!box)return
+   box.checked=!box.checked
+   $('#mapHint').textContent=box.value+' · '+counts.get(box.value)+' ilan'
+   apply()
+  }
+  $('#atlas').onpointerover=e=>{const city=e.target.dataset?.city;if(city)$('#mapHint').textContent=city+' · '+counts.get(city)+' ilan'}
+  apply()
+ }
+ apply()
+ if(!wide.matches)return
+ $('#mapOpen').click()
+ $('#citySearch').focus()
 }
-function matchesDeadline(job,days){
- if(!days)return true
- if(job.expired||job.notice||job.warnings)return false
- const dates=job.positionDeadlines?.length?job.positionDeadlines:[job.end]
- return dates.some(value=>{
-  if(!value)return false
-  const remaining=(Date.parse(value)-Date.parse(today))/86400000
-  return remaining>=0&&remaining<Number(days)
- })
-}
-function matches(j,v,skipCity=false){
- const query=searchTokens(v.query)
- const role=normalizeRole(v.profession||'')
- const score=Number(String(v.score||'').replace(',','.'))
- if(v.score && !validScore(v.score))return false
- if(role&&![j.title,...j.roles].some(title=>normalizeRole(title).includes(role)))return false
- // Use role-specific data where the source supplies it.
- const roles=(j.rules||[]).filter(([title])=>role&&normalizeRole(title).includes(role))
- if(v.education&&roles.length&&roles.every(([,education])=>education.length)&&
-    !roles.some(([,education])=>education.includes(v.education)))return false
- const slots=(j.vacancies||[]).filter(([title])=>role&&normalizeRole(title).includes(role))
- if(!skipCity&&v.city&&slots.length&&slots.every(([,city])=>city)&&
-    !slots.some(([,city])=>searchTokens(city).includes(norm(v.city))))return false
- return matchesDeadline(j,v.deadline)&&(!v.org||v.org===j.org)&&query.every(w=>j.search.includes(w))
- &&Object.keys(groups).every(k=>!v[k]?.length||v[k].includes(j[k]))
- &&(!v.src||Object.hasOwn(j.sources,v.src))&&(!v.memcat||j.categories?.includes(v.memcat))
- &&(skipCity||!v.city||j.cities.includes(v.city)||(!v.cityStrict&&!j.cities.length))&&(!v.education||educationFits(j,v.education)||(v.unknown&&!j.education.length))
- &&(!v.noKPSS||j.noKPSS)&&(!v.score||j.noKPSS||j.scores.some(s=>s<=score)||(v.unknown&&!j.scores.length))
-}
-const followRules=readLocal('searchAlerts',[]).filter(rule=>rule&&typeof rule==='object'&&!Array.isArray(rule))
-const interested=j=>{const rules=currentSearches();return !rules.length||rules.some(v=>matches(j,v))}
+
 function ruleName(v){
- const deadlines={'1':'Son başvuru bugün','7':'Son başvuru 7 gün içinde','30':'Son başvuru 30 gün içinde'}
- return [v.query,v.org,v.city,v.cityStrict&&'Şehir bilgisi olanlar',v.src,v.memcat,v.profession,v.education,v.score&&'KPSS '+v.score,v.noKPSS&&'KPSS’siz',v.unknown&&'Bilgisi eksik olanlar dahil',deadlines[v.deadline],...(v.type||[]),...(v.status||[])].filter(Boolean).join(' · ')
+ return criterionTerms({query:'',org:'',city:'',cityStrict:false,src:'',memcat:'',profession:'',education:'',score:'',noKPSS:false,unknown:false,deadline:'',type:[],status:[],...v})
+  .map(([id,term])=>id==='query'?term:criterionLabel(id,term)).join(' · ')
 }
-function openSavedSearches(){
- const v=selection(),name=ruleName(v)
- const rules=currentSearches()
- const exists=rules.some(x=>searchKey(x)===searchKey(v))
- show('Kayıtlı aramalar',
- (!reviewUser?'<p class="filter-note">Aramalar bu tarayıcıda saklanır.</p>':'')+
- (name&&!exists?'<p>'+esc(name)+'</p><button class="primary" id="addRule">Bu aramayı kaydet</button>':'')+
- (!name&&!rules.length?'<p>Kaydetmek için bir arama yap veya filtre seç.</p>':'')+
- (rules.length?'<ul class="saved-searches">'+rules.map((rule,i)=>{
-  const label=esc(ruleName(rule)||'Kayıtlı arama')
-  return `<li><button type="button" data-open-rule="${i}">${label}</button> <button type="button" data-remove="${i}" aria-label="Kaldır · ${label}">Kaldır</button></li>`
- }).join('')+'</ul>':'')+
- '<p id="ruleMessage" role="status"></p>')
- async function update(button, rule, remove){
+async function changeSearch(rule,remove){
+ try{
+  await accountSettled
+  const key=searchKey(rule)
+  if(signedIn()){
+   const stored=accountEntries('search').find(item=>searchKey(item.payload)===key)
+   await writeAccountItem('search',stored?.item_key||key,remove?null:rule)
+  }else{
+   const at=followRules.findIndex(other=>searchKey(other)===key)
+   if(remove&&at>=0)followRules.splice(at,1)
+   if(!remove&&at<0)followRules.push(rule)
+   writeLocal('searchAlerts',followRules)
+   render(false)
+  }
+  return true
+ }catch{
+  notify('Arama güncellenemedi. Tekrar dene.')
+  return false
+ }
+}
+function renderFollow(criterion){
+ const rules=currentSearches(), button=$('#follow')
+ const unsaved=inListings()&&ruleName(criterion)&&!rules.some(rule=>searchKey(rule)===searchKey(criterion))
+ button.hidden=!unsaved&&!rules.length
+ button.innerHTML=icon('star')+'<span>'+(unsaved?'Aramayı kaydet':'Kayıtlı aramalar · '+rules.length)+'</span>'
+ button.onclick=!unsaved?()=>openSavedSearches():async()=>{
   button.disabled=true
-  try {
-   if(reviewUser) {
-    const stored=accountEntries('search').find(item=>item.payload===rule)
-    await writeAccountItem('search',stored?.item_key||searchKey(rule),remove?null:rule)
-   }
-   else {
-    if(remove)followRules.splice(followRules.indexOf(rule),1)
-    else followRules.push(rule)
-    writeLocal('searchAlerts',followRules)
-   }
-   renderFollow(selection())
-   if(dialog.open&&button.isConnected){
-    openSavedSearches()
-    $('#ruleMessage').textContent=remove?'Arama kaldırıldı.':'Arama kaydedildi.'
-    const nextRule=$(`[data-open-rule="${button.dataset.remove}"]`)||$('[data-open-rule]')
-    const target=$('#addRule')||nextRule||$('#closeDialog')
-    target.focus()
-   }
-  }catch {
-   if(button.isConnected)$('#ruleMessage').textContent='Arama güncellenemedi. Tekrar dene.'
-  }finally {button.disabled=false}
+  if(await changeSearch(criterion,false))notify('Arama kaydedildi. Yeni ilanlarını buradan görebilirsin.','Aramalarım',openSavedSearches)
+  button.disabled=false
  }
- if($('#addRule'))$('#addRule').onclick=()=>update($('#addRule'),v,false)
- document.querySelectorAll('[data-open-rule]').forEach(b=>b.onclick=()=>applySavedSearch(rules[+b.dataset.openRule]))
- document.querySelectorAll('[data-remove]').forEach(b=>b.onclick=()=>update(b,rules[+b.dataset.remove],true))
 }
-$('#follow').onclick=openSavedSearches
-$('#mapOpen').onclick=()=>{
- const v=selection()
- const filtered=jobs.filter(j=>inMode(j)&&matches(j,v,true))
- const cities=Object.keys(provinces).sort((a,b)=>a.localeCompare(b,'tr'))
- const label=c=>c+' · '+filtered.filter(j=>j.cities.includes(c)).length+' ilan'
- const paths=cities.map(c=>{
-  const has=filtered.some(j=>j.cities.includes(c))
-  return '<path tabindex="0" role="button" data-city="'+c+'" aria-label="'+label(c)+'" class="'+(has?'has ':'')+(c===v.city?'chosen':'')+'" d="'+provinces[c].join(' ')+'"><title>'+label(c)+'</title></path>'
- }).join('')
- show('Haritadan şehir seç','<p>Yeşil illerde şehir bilgisi eşleşen ilan var.</p><svg id="atlas" viewBox="0 0 1008 480">'+paths+'</svg><p id="mapHint" class="filter-note"></p><div class="tools map-controls"><select id="mapChoice" aria-label="Haritadan il seç"><option value="">Tüm şehirler</option>'+cities.map(c=>'<option value="'+c+'">'+label(c)+'</option>').join('')+'</select><button id="applyCity" class="primary">Şehri uygula</button></div>')
- function pick(c){
-  $('#city').value=c
-  $('dialog').close()
-  showAdvanced(false)
-  render()
-  $('#heading').focus({preventScroll:true})
-  $('#heading').scrollIntoView({block:'nearest'})
- }
- $('#mapChoice').value=v.city
- $('#applyCity').onclick=()=>pick($('#mapChoice').value)
- document.querySelectorAll('#atlas path').forEach(p=>{
-  const c=p.dataset.city
-  p.onmouseenter=p.onfocus=()=>$('#mapHint').textContent=label(c)
-  p.onclick=()=>pick(c)
-  p.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(c)}}
+function openSavedSearches(back=null){
+ const rules=currentSearches()
+ show('Kayıtlı aramalar',(rules.length?'<ul class="saved-searches">'+rules.map((rule,i)=>{
+  const found=find(rule).filter(({job,gap})=>!gap&&!job.expired&&!job.notice&&!isReviewed(job))
+  const fresh=found.filter(({job})=>job.fresh).length
+  const label=esc(ruleName(rule)||'Kayıtlı arama')
+  return `<li><button type="button" data-open-rule="${i}"><b>${label}</b><small>${found.length} ilan${fresh?' · <span class="new-count">'+fresh+' yeni</span>':''}</small></button><button type="button" data-remove="${i}" aria-label="Kaldır · ${label}">Kaldır</button></li>`
+ }).join('')+'</ul>':'<p>Bir arama yap veya filtre seç, sonra “Aramayı kaydet” düğmesine dokun. O aramaya uyan yeni ilanları burada görürsün.</p>')+
+ (!signedIn()?'<p class="filter-note">Aramalar bu tarayıcıda saklanır. Giriş yaparsan her cihazında görünür.</p>':''),{back})
+ document.querySelectorAll('[data-open-rule]').forEach(b=>b.onclick=()=>applySavedSearch(rules[+b.dataset.openRule]))
+ document.querySelectorAll('[data-remove]').forEach(b=>b.onclick=async()=>{
+  const rule=rules[+b.dataset.remove]
+  b.disabled=true
+  if(!await changeSearch(rule,true)){b.disabled=false;return}
+  const reopen=()=>{if(dialog.open&&$('#title').textContent==='Kayıtlı aramalar')openSavedSearches(back)}
+  reopen()
+  ;($('[data-open-rule]')||$('#closeDialog')).focus()
+  notify('Arama kaldırıldı.','Geri al',async()=>{if(await changeSearch(rule,false))reopen()})
  })
 }
-
-const current=jobs.filter(j=>!j.expired).map(j=>j.key)
-const failures=Object.keys(feed.status).filter(k=>feed.status[k].failed||feed.status[k].partial||feed.status[k].unreadDocuments)
-if(failures.length)$('#sources').textContent='Kaynaklar ('+failures.length+' uyarı)'
-const seen=readLocal('seenJobs',null)
-const fresh=seen?jobs.filter(j=>!j.expired&&!j.keys.some(key=>seen.includes(key))&&interested(j)).map(j=>j.key):[]
-writeLocal('seenJobs',current)
-if(fresh.length){
- $('#news').hidden=false
- $('#news').textContent=fresh.length+' yeni ilan'
- $('#news').onclick=()=>selectMode('news')
+function renderReminders(){
+ const button=$('#applicationReminders'), reminders=upcomingApplications()
+ button.hidden=!reminders.length||!['all','saved'].includes(mode)
+ if(button.hidden)return
+ button.innerHTML=icon('bell')+'<span>'+(reminders.length>1
+  ?'Takip ettiğin '+reminders.length+' ilanın son başvuru günü yaklaşıyor'
+  :'Takip ettiğin bir ilan için '+lower(daysText(reminders[0].deadline)))+'</span>'
 }
+$('#applicationReminders').onclick=()=>openApplicationReminders()
+
+// The first step of the history is the list, then the listing a shared link names.
+restoreAccount()
 const initialSearch=readSearchUrl()
+const initialRows=history.state?.limit||pageSize
 selectMode(initialSearch.mode,initialSearch)
-let last=feed.updated
-const announced=new Set(jobs.filter(j=>!j.expired).flatMap(j=>j.keys))
-if(location.protocol!=='file:')setInterval(async()=>{
- try{
- const response=await fetch('./data.js',{cache:'no-store'})
- if(!response.ok)return
- const data=JSON.parse((await response.text()).replace(/^window.feed=/,''))
- if(data.updated===last)return
- last=data.updated
- const added=data.jobs.filter(j=>!j.cancellation&&!j.historical&&(!j.end||j.end>=today)&&![identity(j),...addressKeys(j)].some(key=>announced.has(key))&&interested(prepare(j,0)))
- for(const job of added)announced.add(identity(job))
- $('#news').hidden=false
- $('#news').textContent=added.length?added.length+' yeni ilan · Yenile':'Liste güncellendi · Yenile'
- $('#news').onclick=()=>location.reload()
- }catch(err){console.warn(err)}
-},300000)
-
-
+if(initialRows>limit){limit=initialRows;render(false)}
+if(history.state?.window&&!sharedKey())enter({limit},location.href,true)
 setupReviews()
 openSharedJob()
-window.addEventListener('hashchange',openSharedJob)
 
+// A tab that was left open asks for a newer list when the visitor returns to it.
+let lastCheck=Date.now()
+document.addEventListener('visibilitychange',async()=>{
+ if(document.hidden){rememberSearch();return}
+ if(!/^https?:$/.test(location.protocol)||Date.now()-lastCheck<30*60000)return
+ lastCheck=Date.now()
+ try{
+  const response=await fetch('./data.js',{cache:'no-cache'})
+  if(!response.ok)return
+  const data=JSON.parse((await response.text()).replace(/^window.feed=/,''))
+  $('#refreshList').hidden=data.updated===feed.updated&&dayInIstanbul()===today
+ }catch(err){console.warn(err)}
+})
+$('#refreshList').innerHTML=icon('again')+'<span>İlan listesi güncellendi. Yenile</span>'
+$('#refreshList').onclick=()=>location.reload()

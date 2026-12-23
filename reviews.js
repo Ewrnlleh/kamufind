@@ -5,7 +5,12 @@ let reviewClient = null;
 let reviewLoading = false;
 let reviewSynced = false;
 let syncGeneration = 0;
+let accountExpected = false;              // this browser holds a sign-in that isn't confirmed yet
+let accountSettled = Promise.resolve();   // done when it is known who is signed in and what they marked
+let settleAccount = () => {};
+let offerAfterLogin = false;
 const pendingReviews = new Set();
+const signedIn = () => Boolean(reviewUser) || accountExpected;
 const scannerOwnerEmailDigest = 'ec6d32822516e8767a402b55648e4ce5ecccef0f89c445bd619afc2a6e78e892';
 
 async function updateScannerLink(user, generation) {
@@ -32,33 +37,55 @@ function updateAccountRetry() {
 }
 
 function reviewElementsChanged() {
-  const account = document.querySelector('#reviewAccount');
-  account.textContent = reviewUser ? 'Hesabım' : 'Giriş yap';
-  document.querySelector('#reviewState').textContent = reviewLoading
-    ? 'İşaretler yükleniyor…'
-    : reviewUser
-      ? (reviewSynced ? 'Hesabındaki işaretler' : 'İşaretler yüklenemedi')
-      : 'İşaretlemek için giriş yap';
-  document.querySelector('#reviewedList').hidden = !reviewUser;
+  document.querySelector('#reviewAccount').textContent = signedIn() ? 'Hesabım' : 'Giriş yap';
   updateAccountRetry();
-  if (!reviewUser && mode === 'reviewedList') selectMode('all');
-  else render(false);
+  render(false);
 }
 
 function isReviewed(job) {
-  return job.keys.some(key => reviewed.has(key));
+  const marks = signedIn() ? reviewed : localReviews;
+  return job.keys.some(key => marks.has(key));
+}
+
+// The account's marks are also kept in this browser until sign-out, so the list doesn't change after it is drawn.
+function keepAccountCopy() {
+  if (reviewUser && accountReady && reviewSynced)
+    writeLocal('kamufindAccount', [reviewUser.id, [...reviewed], [...accountRows.values()]]);
+}
+
+function storedSession() {
+  try {
+    const project = new URL(window.kamuFindSupabase.url).hostname.split('.')[0];
+    return Boolean(localStorage.getItem('sb-' + project + '-auth-token'));
+  } catch { return false; }
+}
+
+function restoreAccount() {
+  if (!storedSession()) return;
+  accountExpected = true;
+  accountSettled = new Promise(resolve => { settleAccount = resolve; });
+  const [owner, keys = [], rows = []] = readLocal('kamufindAccount', []);
+  if (!owner) return;
+  accountOwner = owner;
+  reviewed = new Set(keys);
+  accountRows = new Map(rows.map(item => [accountKey(item.kind, item.item_key), item]));
 }
 
 async function loadReviews(user) {
   const generation = ++syncGeneration;
+  if (user?.id !== accountOwner) reviewed = new Set();
   reviewUser = user;
+  accountExpected = false;
   void updateScannerLink(user, generation);
   const accountLoad = loadAccountItems(user);
   reviewSynced = false;
-  reviewed = new Set();
   reviewLoading = Boolean(user);
   reviewElementsChanged();
-  if (!user) return;
+  if (!user) {
+    writeLocal('kamufindAccount', []);
+    settleAccount();
+    return;
+  }
 
   const received = new Set();
   try {
@@ -73,62 +100,70 @@ async function loadReviews(user) {
     reviewed = received;
     reviewSynced = true;
   } catch {
-    document.querySelector('#reviewMessage').textContent = 'İşaretler alınamadı. Hesabım menüsünden tekrar dene.';
+    if (generation === syncGeneration) notify('İşaretler alınamadı. Hesabım menüsünden tekrar dene.');
   } finally {
     if (generation === syncGeneration) {
       reviewLoading = false;
       reviewElementsChanged();
     }
     await accountLoad;
+    if (generation === syncGeneration) {
+      keepAccountCopy();
+      settleAccount();
+      if (offerAfterLogin) offerMarks();
+      offerAfterLogin = false;
+    }
   }
 }
 
-async function toggleReview(job) {
-  const message = document.querySelector('#reviewMessage');
-  if (reviewLoading || pendingReviews.has(job.key)) return false;
-  if (!reviewUser) {
-    const dialog = document.querySelector('dialog');
-    if (dialog.open) dialog.close();
-    openReviewAccount();
-    return false;
-  }
-  if (!reviewSynced) {
-    message.textContent = 'Önce Hesabım menüsünden işaretlerini yeniden yükle.';
-    return false;
-  }
-  const mark = !isReviewed(job);
-  const target = reviewed;
-  const user = reviewUser;
-  const generation = syncGeneration;
+async function toggleReview(job, undone = false) {
+  if (pendingReviews.has(job.key)) return;
   pendingReviews.add(job.key);
   try {
-    // Unmarking also clears marks stored under the keys of joined cards.
-    for (const key of mark ? [job.key] : job.keys.filter(key => target.has(key))) {
-      const table = reviewClient.from('reviewed_jobs');
-      const result = mark
-        ? await table.upsert({ user_id: user.id, job_key: key }, { onConflict: 'user_id,job_key', ignoreDuplicates: true })
-        : await table.delete().eq('user_id', user.id).eq('job_key', key);
-      if (result.error) throw result.error;
-      if (mark) target.add(key);
-      else target.delete(key);
+    await accountSettled;
+    const mark = !isReviewed(job);
+    if (!signedIn()) {
+      if (mark) localReviews.add(job.key);
+      else for (const key of job.keys) localReviews.delete(key);
+      writeLocal('kamufindReviewed', [...localReviews]);
+    } else {
+      if (!reviewUser || !reviewSynced) throw new Error('İşaretler yüklenmedi.');
+      const target = reviewed, user = reviewUser;
+      // Unmarking also clears marks stored under the keys of joined cards.
+      for (const key of mark ? [job.key] : job.keys.filter(key => target.has(key))) {
+        const table = reviewClient.from('reviewed_jobs');
+        const result = mark
+          ? await table.upsert({ user_id: user.id, job_key: key }, { onConflict: 'user_id,job_key', ignoreDuplicates: true })
+          : await table.delete().eq('user_id', user.id).eq('job_key', key);
+        if (result.error) throw result.error;
+        if (mark) target.add(key);
+        else target.delete(key);
+      }
+      if (reviewUser?.id !== user.id) return;
+      keepAccountCopy();
     }
-    if (generation === syncGeneration) {
-      message.textContent = mark ? 'İlan İncelenenler listesine eklendi.' : 'İncelendi işareti kaldırıldı.';
-      render(false);
-    }
-    return true;
+    render(false);
+    marksChanged();
+    if (undone) notify('Geri alındı.');
+    else notify(mark ? 'İncelenenler’e taşındı.' : 'Listeye geri alındı.', 'Geri al', () => toggleReview(job, true));
   } catch {
-    message.textContent = 'İşaret kaydedilemedi. Tekrar dene.';
-    return false;
+    notify(signedIn() && !reviewSynced ? 'Hesabına ulaşılamadı. Biraz sonra tekrar dene.' : 'İşaret kaydedilemedi. Tekrar dene.');
   } finally {
     pendingReviews.delete(job.key);
   }
 }
 
-function openReviewAccount() {
-  if (!reviewClient) {
-    show('Hesap', '<p>Hesap bağlantısı şu anda kullanılamıyor.</p>');
-    return;
+async function openReviewAccount() {
+  if (!reviewClient || accountExpected) {
+    show('Hesap', '<p id="accountWait" role="status">Bağlanıyor…</p>');
+    const waiting = document.querySelector('#accountWait');
+    const connected = await connectAccount();
+    if (connected) await accountSettled;
+    if (!waiting.isConnected || !dialog.open) return;
+    if (!connected || accountExpected) {
+      waiting.textContent = 'Hesap bağlantısı kurulamadı. İnternetini kontrol edip tekrar dene.';
+      return;
+    }
   }
   if (reviewUser) {
     show('Hesabım', `<p id="reviewEmail"></p>
@@ -143,7 +178,7 @@ function openReviewAccount() {
     const retry = document.querySelector('#reviewReload');
     retry.onclick = async () => {
       await loadReviews(reviewUser);
-      if (!retry.isConnected || !document.querySelector('dialog').open || !reviewUser) return;
+      if (!retry.isConnected || !dialog.open || !reviewUser) return;
       openReviewAccount();
     };
     const logout = document.querySelector('#reviewLogout');
@@ -151,18 +186,21 @@ function openReviewAccount() {
       logout.disabled = true;
       const { error } = await reviewClient.auth.signOut({ scope: 'local' });
       logout.disabled = false;
-      if (!logout.isConnected || !document.querySelector('dialog').open) return;
+      if (!logout.isConnected || !dialog.open) return;
       if (error) {
         document.querySelector('#accountMessage').textContent = 'Çıkış tamamlanamadı. Tekrar dene.';
         return;
       }
-      document.querySelector('dialog').close();
+      dialog.close();
+      notify('Çıkış yapıldı.');
     };
     return;
   }
-  show('Giriş yap', `<p>Giriş yapınca kaydettiğin ilanlar, başvuru takibin ve aramaların her cihazında görünür.</p><form class="review-login" id="reviewLogin">
+  show('Giriş yap', `<p>Giriş yapınca kaydettiğin ve incelediğin ilanlar, başvuru takibin ve aramaların her cihazında görünür.</p><form class="review-login" id="reviewLogin">
     <label>E-posta <input type="email" name="email" autocomplete="email" required></label>
-    <label>Şifre <input type="password" name="password" autocomplete="current-password" minlength="8" required></label>
+    <label>Şifre <input type="password" name="password" autocomplete="current-password" minlength="8" aria-describedby="passwordHelp" required></label>
+    <label class="check"><input type="checkbox" data-show-password>Şifreyi göster</label>
+    <p class="filter-note" id="passwordHelp">Yeni hesap için en az 8 karakterlik bir şifre seç.</p>
     <div class="row"><button class="primary" value="login">Giriş yap</button><button value="signup">Hesap oluştur</button></div>
     <button type="button" id="forgotPassword">Şifremi unuttum</button>
     <p id="accountMessage" role="status"></p>
@@ -184,6 +222,7 @@ function openReviewAccount() {
     }
   };
   const form = document.querySelector('#reviewLogin');
+  setupPasswordToggle(form);
   form.querySelector('#forgotPassword').onclick = () => {
     if (!form.dataset.busy) openPasswordRequest(form.email.value.trim());
   };
@@ -204,12 +243,14 @@ function openReviewAccount() {
           })
         : await reviewClient.auth.signInWithPassword(credentials);
       if (result.error) {
-        status.textContent = signup ? 'Hesap oluşturulamadı. E-postanı ve şifreni kontrol et. Şifre en az 8 karakter olmalı.' : 'Giriş başarısız. Bilgilerini ve e-posta onayını kontrol et.';
+        status.textContent = signup ? 'Hesap oluşturulamadı. E-postanı ve şifreni kontrol et. Şifre en az 8 karakter olmalı.' : 'Giriş başarısız. E-postanı ve şifreni kontrol et. Hesabı yeni açtıysan önce gelen kutundaki doğrulama bağlantısını aç.';
       } else if (signup && !result.data.session) {
-        status.textContent = 'Gelen kutunu kontrol et. Doğrulama bağlantısını açtıktan sonra giriş yap.';
+        status.textContent = 'Gelen kutunu kontrol et. Doğrulama bağlantısını açtıktan sonra giriş yap. E-posta gelmezse bu adresle zaten bir hesabın olabilir, giriş yapmayı veya şifreni yenilemeyi dene.';
         form.password.value = '';
-      } else if (form.isConnected && document.querySelector('dialog').open) {
-        document.querySelector('dialog').close();
+      } else {
+        offerAfterLogin = true;
+        if (form.isConnected && dialog.open) dialog.close();
+        notify('Giriş yapıldı.');
       }
     } catch {
       status.textContent = 'Bağlantı kurulamadı. Tekrar dene.';
@@ -217,6 +258,12 @@ function openReviewAccount() {
       delete form.dataset.busy;
       form.querySelectorAll('button').forEach(button => button.disabled = false);
     }
+  };
+}
+
+function setupPasswordToggle(form) {
+  form.querySelector('[data-show-password]').onchange = event => {
+    for (const field of form.querySelectorAll('[autocomplete$=password]')) field.type = event.target.checked ? 'text' : 'password';
   };
 }
 
@@ -234,7 +281,7 @@ function openPasswordRequest(email = '', notice = '') {
       <label>E-posta <input type="email" name="email" autocomplete="email" required></label>
       <div class="row"><button class="primary" type="submit">Bağlantı gönder</button><button type="button" id="backToLogin">Girişe dön</button></div>
       <p id="accountMessage" role="status"></p>
-    </form>`);
+    </form>`, {back: openReviewAccount});
   const form = document.querySelector('#passwordRequest');
   const status = form.querySelector('#accountMessage');
   const submit = form.querySelector('[type=submit]');
@@ -247,6 +294,7 @@ function openPasswordRequest(email = '', notice = '') {
     submit.disabled = true;
     status.textContent = 'Gönderiliyor…';
     try {
+      if (!await connectAccount()) throw new Error('Bağlantı kurulamadı.');
       const { error } = await recoveryClient().auth.resetPasswordForEmail(form.email.value.trim(), {
         redirectTo: location.origin + location.pathname
       });
@@ -266,13 +314,16 @@ function openNewPassword(tokens) {
   show('Yeni şifre belirle', `<form class="review-login" id="newPassword">
       <label>Yeni şifre <input type="password" name="password" autocomplete="new-password" minlength="8" required></label>
       <label>Yeni şifre (tekrar) <input type="password" name="repeat" autocomplete="new-password" minlength="8" required></label>
+      <label class="check"><input type="checkbox" data-show-password>Şifreyi göster</label>
+      <p class="filter-note">En az 8 karakter.</p>
       <button class="primary" type="submit">Şifreyi kaydet</button>
       <p id="accountMessage" role="status"></p>
     </form>`);
   const form = document.querySelector('#newPassword');
   const status = form.querySelector('#accountMessage');
   const submit = form.querySelector('[type=submit]');
-  const client = recoveryClient();
+  setupPasswordToggle(form);
+  let client = null;
   let verified = false;
   form.onsubmit = async event => {
     event.preventDefault();
@@ -285,6 +336,8 @@ function openNewPassword(tokens) {
     status.textContent = 'Kaydediliyor…';
     try {
       if (!verified) {
+        if (!await connectAccount()) throw new Error('Bağlantı kurulamadı.');
+        client ||= recoveryClient();
         const { error } = await client.auth.setSession(tokens);
         if (error) throw error;
         verified = true;
@@ -295,7 +348,7 @@ function openNewPassword(tokens) {
       submit.disabled = false;
       if (error?.code === 'same_password') status.textContent = 'Yeni şifren eskisinden farklı olmalı.';
       else if (error?.code === 'weak_password') status.textContent = 'Bu şifre yeterince güçlü değil. Daha uzun bir şifre dene.';
-      else if (error?.status >= 400 && error.status < 500 && error.status !== 429 && form.isConnected && document.querySelector('dialog').open)
+      else if (error?.status >= 400 && error.status < 500 && error.status !== 429 && form.isConnected && dialog.open)
         openPasswordRequest('', 'Bağlantının süresi dolmuş. Yeni bir bağlantı iste.');
       else status.textContent = 'Şifre kaydedilemedi. Tekrar dene.';
       return;
@@ -307,7 +360,7 @@ function openNewPassword(tokens) {
       const { access_token, refresh_token } = data.session;
       signedIn = !(await reviewClient.auth.setSession({ access_token, refresh_token })).error;
     } catch {}
-    if (!form.isConnected || !document.querySelector('dialog').open) return;
+    if (!form.isConnected || !dialog.open) return;
     show('Şifren yenilendi', signedIn ? '<p>Yeni şifren kaydedildi ve giriş yapıldı.</p>' : '<p>Yeni şifren kaydedildi. Yeni şifrenle giriş yapabilirsin.</p>');
   };
 }
@@ -325,11 +378,13 @@ function takeRecoveryLink() {
   return recovery ? { access_token: params.get('access_token'), refresh_token: params.get('refresh_token') } : 'expired';
 }
 
-function setupReviews() {
-  document.querySelector('#reviewAccount').onclick = openReviewAccount;
-  const { url, publishableKey, allowGoogle = false } = window.kamuFindSupabase || {};
-  if (url && publishableKey && window.supabase) {
-    const link = takeRecoveryLink();
+// The account library is large, so it is fetched only for visitors who are signed in or about to be.
+let connecting = null;
+function connectAccount() {
+  connecting ||= (async () => {
+    const { url, publishableKey, allowGoogle = false } = window.kamuFindSupabase || {};
+    if (!url || !publishableKey) return false;
+    try { await loadScript('supabase-client.js'); } catch { connecting = null; return false; }
     reviewClient = window.supabase.createClient(url, publishableKey, {
       auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true, flowType: 'pkce' }
     });
@@ -342,12 +397,23 @@ function setupReviews() {
       }).catch(() => {});
     reviewClient.auth.onAuthStateChange((event, session) => {
       const user = session?.user || null;
+      // Without a connection the stored sign-in can't be confirmed. Its marks stay visible until it can.
+      if (event === 'INITIAL_SESSION' && !user && accountExpected && storedSession()) { settleAccount(); return; }
       if (event === 'INITIAL_SESSION' || user?.id !== reviewUser?.id || user?.email !== reviewUser?.email) {
         setTimeout(() => loadReviews(user), 0);
       }
     });
-    if (link === 'expired') openPasswordRequest('', 'Bağlantının süresi dolmuş veya bağlantı daha önce kullanılmış. Şifreni yenilemek istiyorsan yeni bir bağlantı iste.');
-    else if (link) openNewPassword(link);
-  }
+    return true;
+  })();
+  return connecting;
+}
+
+function setupReviews() {
+  document.querySelector('#reviewAccount').onclick = openReviewAccount;
+  const link = takeRecoveryLink();
+  if (link || accountExpected || new URLSearchParams(location.search).has('code'))
+    connectAccount().then(connected => { if (!connected) settleAccount(); });
+  if (link === 'expired') openPasswordRequest('', 'Bağlantının süresi dolmuş veya bağlantı daha önce kullanılmış. Şifreni yenilemek istiyorsan yeni bir bağlantı iste.');
+  else if (link) openNewPassword(link);
   reviewElementsChanged();
 }
