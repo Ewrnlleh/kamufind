@@ -67,8 +67,9 @@ function prepare(j,i){
  j.stated=statedTitle(j)
  j.role=headline(j)
  j.employer=employer(institutionOf(j))
- j.expired=!!j.cancellation||!!j.historical||!!j.end&&j.end<today
- j.status=j.cancellation?'İptal edildi':j.historical?'Eski duyuru':j.expired?'Süresi doldu':j.notice?'Duyuru':j.positionDeadlines?.length?'Kadroya göre tarih':j.dateSources&&!j.end?'Tarihler farklı':j.warnings?'Duyuruyu kontrol et':!j.end?'Tarih belirsiz':j.start>today?'Yakında başlayacak':!j.start?'Başlangıç belirsiz':'Başvuruya açık'
+ const closed=!!j.end&&j.end<today
+ j.expired=!!j.cancellation||!!j.historical||!!j.removed||closed
+ j.status=j.cancellation?'İptal edildi':j.historical?'Eski duyuru':j.removed&&!closed?'Kaynaktan kaldırıldı':j.expired?'Süresi doldu':j.notice?'Duyuru':j.positionDeadlines?.length?'Kadroya göre tarih':j.dateSources&&!j.end?'Tarihler farklı':j.warnings?'Duyuruyu kontrol et':!j.end?'Tarih belirsiz':j.start>today?'Yakında başlayacak':!j.start?'Başlangıç belirsiz':'Başvuruya açık'
  j.publishedOn=publicationDate(j)
  j.key=identity(j)
  j.keys=[j.key,...(j.formerKeys||[])]
@@ -934,6 +935,7 @@ function showJob(j,back=null){
   <button type="button" id="shareJob">${icon(canShare?'share':'link')}${canShare?'Paylaş':'Bağlantıyı kopyala'}</button>
  </div>
  <input type="text" id="jobShareUrl" aria-label="İlan bağlantısı" readonly hidden>
+ ${j.status==='Kaynaktan kaldırıldı'?'<p class="noticeText">Kaynak bu ilanı listesinden kaldırdı. Nedeni belirtilmemiş. Başvurmadan önce kuruma sor.</p>':''}
  ${j.historical?'<p>Bu duyuru '+date(j.published)+' tarihinde yayımlandı. Son tarih doğrulanamadığı ve yayın üzerinden bir yıldan fazla geçtiği için arşivde.</p>':''}
  ${fields.length?'<dl class="job-facts">'+fields.map(([k,v])=>'<div><dt>'+k+'</dt><dd>'+v+'</dd></div>').join('')+'</dl>':''}
  ${j.noKPSS?'<div class="facts">İlanda en az bir kadro veya aday grubu için KPSS muafiyeti belirtiliyor.</div>':''}
