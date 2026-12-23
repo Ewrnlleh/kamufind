@@ -76,7 +76,7 @@ function prepare(j,i){
 const feed=window.feed||{jobs:[],status:{}}
 const jobs=feed.jobs.map(prepare)
 indexListings(jobs)
-const jobKeys=new Set(jobs.map(j=>j.key))
+const jobKeys=new Set(jobs.flatMap(j=>j.keys))
 // A joined card also answers to the keys of the cards it replaced: its source addresses.
 // An address used by several cards is ambiguous and never resolves, unless only one is still open.
 const addressKey=url=>identity({url,sources:{}})
@@ -407,7 +407,8 @@ function fit(j,s){
  // Only the city is left out by many notices, so those listings follow the matching ones.
  return {job:j,missing,rank:text.rank,gap:!missing.length?'':missing.length===1&&missing[0]==='city'?'city':'more'}
 }
-const find=v=>{const search=readSearch(v);return jobs.map(j=>fit(j,search)).filter(Boolean)}
+// A card that only sums up other listings gives way to them, except where the visitor's own marks are shown.
+const find=v=>{const search=readSearch(v);return jobs.filter(j=>!j.parts||mode==='saved'||mode==='reviewedList').map(j=>fit(j,search)).filter(Boolean)}
 
 function inMode(j){
  if(mode==='reviewedList')return isReviewed(j)
@@ -983,7 +984,7 @@ const sourceErrors={access_denied:'Erişim reddedildi',timeout:'Bağlantı zaman
 $('#sources').onclick=()=>show('İlan kaynakları',
  '<p>KamuFind bağımsız bir takip sitesidir.</p>'+
  Object.entries(feed.status).map(([k,v])=>{
- const entries=jobs.filter(j=>j.sources[k])
+ const entries=jobs.filter(j=>j.sources[k]&&!j.parts)
  const archived=entries.filter(j=>j.expired).length
  const time=v.lastSuccess||(!v.partial&&!v.unreadDocuments?v.updated:null)
  const warning=v.failed||v.partial||v.unreadDocuments
@@ -1204,7 +1205,7 @@ function renderFollow(criterion){
 function openSavedSearches(back=null){
  const rules=currentSearches()
  show('Kayıtlı aramalar',(rules.length?'<ul class="saved-searches">'+rules.map((rule,i)=>{
-  const found=find(rule).filter(({job,gap})=>!gap&&!job.expired&&!job.notice&&!isReviewed(job))
+  const found=find(rule).filter(({job,gap})=>!gap&&!job.parts&&!job.expired&&!job.notice&&!isReviewed(job))
   const fresh=found.filter(({job})=>job.fresh).length
   const label=esc(ruleName(rule)||'Kayıtlı arama')
   return `<li><button type="button" data-open-rule="${i}"><b>${label}</b><small>${found.length} ilan${fresh?' · <span class="new-count">'+fresh+' yeni</span>':''}</small></button><button type="button" data-remove="${i}" aria-label="Kaldır · ${label}">Kaldır</button></li>`
