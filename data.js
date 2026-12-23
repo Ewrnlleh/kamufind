@@ -1,5 +1,5 @@
 window.feed={
- "updated": "2026-12-23T21:08:19.716573+03:00",
+ "updated": "2026-12-23T21:18:41.820772+03:00",
  "jobs": [
   {
    "name": "BALIKESİR ÜNİVERSİTESİ",
@@ -17672,13 +17672,12 @@ window.feed={
   },
   "Kariyer Kapısı": {
    "url": "https://kariyerkapisi.gov.tr/isealim",
-   "updated": "2026-12-23T19:21:39.564320+03:00",
+   "updated": "2026-12-23T21:18:39.451325+03:00",
    "count": 55,
-   "failed": true,
+   "failed": false,
    "partial": 0,
-   "lastSuccess": "2026-12-23T19:21:39.564320+03:00",
-   "lastAttempt": "2026-12-23T21:07:19.291353+03:00",
-   "errorKind": "timeout"
+   "lastSuccess": "2026-12-23T21:18:39.451325+03:00",
+   "lastAttempt": "2026-12-23T21:18:39.197582+03:00"
   },
   "İŞKUR": {
    "url": "https://iskur.gov.tr/ilanlar/",
