@@ -6174,7 +6174,7 @@ window.feed={
    "title": "Hasta ve Yaşlı Bakım Elemanı (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/j3elwopf/afyonkarahisar-sinanpaşa-sosyal-yardımlaşma-ve-dayanışma-vakfı-25122026.pdf",
    "start": "",
-   "end": "2026-12-26",
+   "end": "2026-12-25",
    "logo": "",
    "cities": [
     "Afyonkarahisar"
@@ -6193,14 +6193,6 @@ window.feed={
     "Hasta ve Yaşlı Bakım Elemanı"
    ],
    "scores": [],
-   "dateSources": {
-    "Memurlar.net": [
-     "2026-12-25"
-    ],
-    "İŞKUR": [
-     "2026-12-26"
-    ]
-   },
    "published": "2026-12-23",
    "categories": [
     "SYDV İlanları"
@@ -6219,7 +6211,7 @@ window.feed={
    "title": "Temizlik Görevlisi (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/p3lprtaj/afyonkarahisar-iscehisar-sosyal-yardımlaşma-ve-dayanışma-vakfı-25122026.pdf",
    "start": "",
-   "end": "2026-12-26",
+   "end": "2026-12-25",
    "logo": "",
    "cities": [
     "Afyonkarahisar"
@@ -6250,7 +6242,7 @@ window.feed={
    "title": "Beden İşçisi (Genel) (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/abvowwtz/afyonkarahisar-bolgiysan-yatırım-aş-28122026.pdf",
    "start": "",
-   "end": "2026-12-29",
+   "end": "2026-12-28",
    "logo": "",
    "cities": [
     "Afyonkarahisar"
@@ -6279,7 +6271,7 @@ window.feed={
    "title": "Büro İşçisi (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/ibmd05mk/afyonkarahisar-evciler-taş-pet-ve-pet-uern-tem-inş-turz-san-tic-ltd-şti-28122026.pdf",
    "start": "",
-   "end": "2026-12-29",
+   "end": "2026-12-28",
    "logo": "",
    "cities": [
     "Afyonkarahisar"
@@ -6310,7 +6302,7 @@ window.feed={
    "title": "Büro İşçisi (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/g5tfhefu/afyonkarahisar-susuz-bel-tur-taş-ltd-şti-28122026.pdf",
    "start": "",
-   "end": "2026-12-29",
+   "end": "2026-12-28",
    "logo": "",
    "cities": [
     "Afyonkarahisar"
@@ -6339,7 +6331,7 @@ window.feed={
    "title": "Kurum Dışı Kamu İşçi Alımı",
    "url": "https://iskur.gov.tr/medya/psjltawq/afyonkarahisar-sultandağı-sosyal-yardımlaşma-ve-dayanışma-vakfı-31122026.pdf",
    "start": "",
-   "end": "2027-01-01",
+   "end": "2026-12-31",
    "logo": "",
    "cities": [
     "Afyonkarahisar"
@@ -7921,7 +7913,7 @@ window.feed={
    "title": "Kepçe Operatörü (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/5rcnwsqj/denizli-beyağaç-esbey-inşaat-maden-temzhizmetleri-limited-şirketi.pdf",
    "start": "",
-   "end": "2026-12-26",
+   "end": "2026-12-25",
    "logo": "",
    "cities": [
     "Denizli"
@@ -7952,7 +7944,7 @@ window.feed={
    "title": "Biyolog (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/gpkj0s10/denizli-peraş-denizli-bueyuekşehir-belediyesi-personel-tem-ulaşım-san-ve-ticaş.pdf",
    "start": "",
-   "end": "2026-12-26",
+   "end": "2026-12-25",
    "logo": "",
    "cities": [
     "Denizli"
@@ -7981,7 +7973,7 @@ window.feed={
    "title": "Büro ve 1 kadro daha (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/m5kejanz/denizli-merkezefendi-temizlik-ulaşım-inşaat-taahhuet-sanayi-ve-ticaret-aş.pdf",
    "start": "",
-   "end": "2026-12-26",
+   "end": "2026-12-25",
    "logo": "",
    "cities": [
     "Denizli"
@@ -8016,7 +8008,7 @@ window.feed={
    "title": "Şoför (Yolcu Taşıma) (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/l0hjxwld/denizli-pamukkale-personel-aş.pdf",
    "start": "",
-   "end": "2026-12-26",
+   "end": "2026-12-25",
    "logo": "",
    "cities": [
     "Denizli"
@@ -8047,7 +8039,7 @@ window.feed={
    "title": "Temizlik Görevlisi (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/21ijge2c/denizli-serinhisar-sydv.pdf",
    "start": "",
-   "end": "2026-12-29",
+   "end": "2026-12-28",
    "logo": "",
    "cities": [
     "Denizli"
@@ -8078,7 +8070,7 @@ window.feed={
    "title": "Temizlik Görevlisi (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/jhscyxqn/denizli-pamukkale-sydv.pdf",
    "start": "",
-   "end": "2026-12-30",
+   "end": "2026-12-29",
    "logo": "",
    "cities": [
     "Denizli"
@@ -8109,7 +8101,7 @@ window.feed={
    "title": "Temizlik Görevlisi (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/1u2nafww/denizli-pamukkale-sydv.pdf",
    "start": "",
-   "end": "2026-12-30",
+   "end": "2026-12-29",
    "logo": "",
    "cities": [
     "Denizli"
@@ -8160,7 +8152,7 @@ window.feed={
    "title": "Garson (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/rrfbwnbv/denizli-yeşil-çal-turizm-tekstil-petrol-inşaat-taahhuet-inakliyat-gıda-ve-tarım-ueruenleri-san-ve-ticaş.pdf",
    "start": "",
-   "end": "2027-02-01",
+   "end": "2027-01-31",
    "logo": "",
    "cities": [
     "Denizli"
@@ -8189,7 +8181,7 @@ window.feed={
    "title": "Kurum Dışı Kamu İşçi Alımı",
    "url": "https://iskur.gov.tr/medya/wxof5jdz/denizli-bueyuekşehir-belediyesi-ulsşım-santicaş.pdf",
    "start": "",
-   "end": "2027-02-01",
+   "end": "2027-01-31",
    "logo": "",
    "cities": [
     "Denizli"
@@ -8430,7 +8422,7 @@ window.feed={
    "title": "Eğitici (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/awancbfd/scan.pdf",
    "start": "",
-   "end": "2026-12-26",
+   "end": "2026-12-25",
    "logo": "",
    "cities": [
     "Eskişehir"
@@ -8461,7 +8453,7 @@ window.feed={
    "title": "Gıda Mühendisi (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/ns5a5ajy/kurum-dişi-kamu-işçi-alimi-ilan-formu.pdf",
    "start": "",
-   "end": "2026-12-26",
+   "end": "2026-12-25",
    "logo": "",
    "cities": [
     "Eskişehir"
@@ -8492,7 +8484,7 @@ window.feed={
    "title": "Bilgisayar Programcısı (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/iwljbx13/bilgisayar-programcısı.pdf",
    "start": "",
-   "end": "2026-12-27",
+   "end": "2026-12-26",
    "logo": "",
    "cities": [
     "Eskişehir"
@@ -8523,7 +8515,7 @@ window.feed={
    "title": "Beden İşçisi (Genel) (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/zowd11n1/12104831.pdf",
    "start": "",
-   "end": "2026-12-29",
+   "end": "2026-12-28",
    "logo": "",
    "cities": [
     "Eskişehir"
@@ -8554,7 +8546,7 @@ window.feed={
    "title": "Beden İşçisi (Genel) Sgk (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/bhejidvd/img_0005.pdf",
    "start": "",
-   "end": "2026-12-31",
+   "end": "2026-12-30",
    "logo": "",
    "cities": [
     "Eskişehir"
@@ -8585,7 +8577,7 @@ window.feed={
    "title": "Kurum Dışı Kamu İşçi Alımı",
    "url": "https://iskur.gov.tr/medya/rkxo2gow/scan.pdf",
    "start": "",
-   "end": "2026-12-31",
+   "end": "2026-12-30",
    "logo": "",
    "cities": [
     "Eskişehir"
@@ -9736,7 +9728,7 @@ window.feed={
    "title": "Servis Komisi (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/0ndnykiv/işkur-ilan-23122026-servis-komisi-2.pdf",
    "start": "",
-   "end": "2026-12-26",
+   "end": "2026-12-25",
    "logo": "",
    "cities": [
     "Kocaeli"
@@ -9767,7 +9759,7 @@ window.feed={
    "title": "Temizlik Personeli (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/5u5d1g0c/25122026-ilan.pdf",
    "start": "",
-   "end": "2026-12-29",
+   "end": "2026-12-28",
    "logo": "",
    "cities": [
     "Kocaeli"
