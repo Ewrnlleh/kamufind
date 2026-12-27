@@ -18,7 +18,9 @@ const paths={
  again:'M3 12a9 9 0 1 0 3-6.7M3 4v5h5',
  unticked:'M6.5 3.5h11q3 0 3 3v11q0 3-3 3h-11q-3 0-3-3v-11q0-3 3-3z',
  ticked:'M6.5 3.5h11q3 0 3 3v11q0 3-3 3h-11q-3 0-3-3v-11q0-3 3-3zM8 12.3l2.8 2.8L16.2 9.4',
- share:'M12 15V3m0 0L8 7m4-4l4 4M5 12v7q0 2 2 2h10q2 0 2-2v-7'
+ share:'M12 15V3m0 0L8 7m4-4l4 4M5 12v7q0 2 2 2h10q2 0 2-2v-7',
+ copy:'M10 8h9q2 0 2 2v9q0 2-2 2h-9q-2 0-2-2v-9q0-2 2-2zM16 8V5q0-2-2-2H5Q3 3 3 5v9q0 2 2 2h3',
+ next:'M9 6l6 6-6 6'
 }
 const icon=k=>`<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="${paths[k]}"/></svg>`
 document.querySelectorAll('[data-icon]').forEach(i=>i.outerHTML=icon(i.dataset.icon))
@@ -70,6 +72,8 @@ function prepare(j,i){
  const closed=!!j.end&&j.end<today
  j.expired=!!j.cancellation||!!j.historical||!!j.removed||closed
  j.status=j.cancellation?'İptal edildi':j.historical?'Eski duyuru':j.removed&&!closed?'Kaynaktan kaldırıldı':j.expired?'Süresi doldu':j.notice?'Duyuru':j.positionDeadlines?.length?'Kadroya göre tarih':j.dateSources&&!j.end?'Tarihler farklı':j.warnings?'Duyuruyu kontrol et':!j.end?'Tarih belirsiz':j.start>today?'Yakında başlayacak':!j.start?'Başlangıç belirsiz':'Başvuruya açık'
+ // The status filter asks what can be done now. A listing that only leaves out its start date counts as open.
+ j.phase=j.notice?'Duyuru':!j.end?'Tarihi belirsiz':j.start>today?'Yakında başlayacak':'Başvuruya açık'
  j.publishedOn=publicationDate(j)
  j.key=identity(j)
  j.keys=[j.key,...(j.formerKeys||[])]
@@ -116,11 +120,14 @@ const logoOwner=j=>norm(j.employer).replace(/ \([^)]*\)$/,'')
 const logos=new Map(jobs.filter(logoFile).map(j=>[logoOwner(j),logoFile(j)]))
 for(const j of jobs)j.logo=logoFile(j)||logos.get(logoOwner(j))||''
 
-const groups={type:['Alım türü','Memur','Sözleşmeli Personel','İşçi','Akademik','Diğer','Duyuru'],status:['Başvuru durumu','Başvuruya açık','Yakında başlayacak','Başlangıç belirsiz','Tarih belirsiz','Duyuruyu kontrol et','Duyuru','Tarihler farklı','Kadroya göre tarih']}
+const groups={type:['Alım türü','Memur','Sözleşmeli Personel','İşçi','Akademik','Diğer','Duyuru'],status:['Başvuru durumu','Başvuruya açık','Yakında başlayacak','Tarihi belirsiz']}
+// Searches saved or shared earlier carry finer names.
+const formerStatus={'Başlangıç belirsiz':'Başvuruya açık','Kadroya göre tarih':'Başvuruya açık','Duyuruyu kontrol et':'Başvuruya açık','Tarih belirsiz':'Tarihi belirsiz','Tarihler farklı':'Tarihi belirsiz'}
+const statusNow=values=>[...new Set((values||[]).map(value=>formerStatus[value]||value))]
 function options(id,values){
  for(const o of [...new Set(values)].sort((a,b)=>a.localeCompare(b,'tr')))$(id).add(new Option(o,o))
 }
-options('#org',jobs.map(j=>j.org))
+for(const name of ['Bakanlık','Belediye','Üniversite','Diğer kurumlar'])$('#org').add(new Option(name.split(' ')[0],name))
 options('#quickType',groups.type.slice(1))
 options('#src',Object.keys(feed.status))
 const memcat=$('#memcat')
@@ -140,12 +147,19 @@ const educationFits=(j,wanted)=>{
 // One reliable deadline covers the whole listing.
 const hasDeadline=j=>Boolean(j.end)&&!j.expired&&!j.notice&&!j.warnings&&!j.positionDeadlines?.length
 const closing=j=>hasDeadline(j)&&daysLeft(j.end)<=3
-if(feed.updated)$('#checkTime').textContent='Liste güncellemesi '+new Date(feed.updated).toLocaleString('tr',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Istanbul'})
+// The list says how old it is, so a scan that stopped doesn't go unnoticed.
+if(feed.updated){
+ const at=new Date(feed.updated), timeZone='Europe/Istanbul', age=-daysLeft(at.toLocaleDateString('sv-SE',{timeZone}))
+ const day=['bugün','dün'][age]||at.toLocaleDateString('tr',{day:'numeric',month:'long',timeZone})
+ $('#updated').textContent='Güncelleme '+day+' '+at.toLocaleTimeString('tr',{hour:'2-digit',minute:'2-digit',timeZone})
+ $('#updated').classList.toggle('stale',age>2)
+}
 
 // Marks of visitors without an account stay in this browser.
 const isText=x=>typeof x==='string'
 const saved=new Set(readLocal('kamufind',[]).filter(isText))
 const localReviews=new Set(readLocal('kamufindReviewed',[]).filter(isText))
+const opened=new Set(readLocal('kamufindOpened',[]).filter(isText))
 const localTracking=new Map(readLocal('kamufindTracking',[]).filter(item=>isText(item?.item_key)&&item.payload).map(item=>[item.item_key,item]))
 const followRules=readLocal('searchAlerts',[]).filter(rule=>rule&&typeof rule==='object'&&!Array.isArray(rule))
 let lastSearch=readLocal('kamufindLastSearch',[])[0]
@@ -163,7 +177,7 @@ const sortParams=['en-yeni','son-tarih','kontenjan']
 const defaultSort={urgent:1,saved:1}
 const listingModes={'arsiv':'archive','yakinda-kapananlar':'urgent','yeni':'news','kaydettiklerim':'saved','incelenenler':'reviewedList'}
 const inListings=()=>['all','news','urgent'].includes(mode)
-let resultRows=[], jobBrowse=null
+let resultRows=[], resultParts=[], jobBrowse=null
 const dialog=$('dialog'), filterSheet=$('#filterSheet')
 const previousJob=$('#previousJob'), nextJob=$('#nextJob')
 const smooth=()=>matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'
@@ -198,11 +212,12 @@ function setFilters(values={}){
  if(mode==='archive')$('#deadline').value=''
  legacyProfession=values.profession||''
  $('#cityStrict').checked=Boolean(values.city&&values.cityStrict)
- $('#quickType').value=values.type?.[0]||''
+ const status=statusNow(values.status)
+ $('#quickType').value=values.type?.[0]||(status.includes('Duyuru')?'Duyuru':'')
  $('#noKPSS').checked=Boolean(values.noKPSS)
  $('#showUnknown').checked=Boolean(values.unknown)
  $('#score').disabled=$('#noKPSS').checked
- for(const input of document.querySelectorAll('aside input[name=status]'))input.checked=Boolean(values.status?.includes(input.value))
+ for(const input of document.querySelectorAll('aside input[name=status]'))input.checked=status.includes(input.value)
 }
 function clearFilters(){
  rememberSearch()
@@ -361,7 +376,7 @@ function selection(){
  values.cityStrict=Boolean(values.city&&$('#cityStrict').checked)
  values.score=validScore(values.score)?values.score.replace(',','.'):''
  // Added only when set, so searches saved earlier keep the same key.
- if($('#showUnknown').checked&&(values.score||values.education||values.query))values.unknown=true
+ if($('#showUnknown').checked&&(values.score||values.education||values.query||values.noKPSS))values.unknown=true
  for(const k of Object.keys(groups))values[k]=Array.from(document.querySelectorAll('input[name='+k+']:checked'),x=>x.value)
  values.type=$('#quickType').value?[$('#quickType').value]:[]
  return values
@@ -380,17 +395,21 @@ function matchesDeadline(job,days){
   return remaining>=0&&remaining<Number(days)
  })
 }
+// KPSS can be ruled out with the checkbox or in the search text.
+const wantsNoKpss=v=>Boolean(v.noKPSS)||asksKpssFree(v.query)
+const asksKpss=j=>Boolean(j.scores.length||j.exams?.length||/kpss/.test(norm([j.title,...(j.categories||[])].join(' '))))
 // What a search asks for, read once for all listings.
-const readSearch=v=>({...v,words:readQuery(v.query),cities:cityNames(v.city),profession:normalizeRole(v.profession||''),score:validScore(v.score)?Number(String(v.score).replace(',','.')):null,badScore:Boolean(v.score)&&!validScore(v.score)})
+const readSearch=v=>({...v,words:readQuery(v.query),status:statusNow(v.status),noKPSS:wantsNoKpss(v),cities:cityNames(v.city),profession:normalizeRole(v.profession||''),score:validScore(v.score)?Number(String(v.score).replace(',','.')):null,badScore:Boolean(v.score)&&!validScore(v.score)})
 const citiesIn=text=>{const known=searchTokens(text);return provinceNames.filter(([name])=>known.includes(name)).map(([,name])=>name)}
 // null: the listing doesn't fit. Otherwise "missing" names what was asked but the listing doesn't state.
 function fit(j,s){
- if(s.badScore||s.org&&s.org!==j.org||s.src&&!Object.hasOwn(j.sources,s.src)||s.memcat&&!j.categories?.includes(s.memcat)||s.noKPSS&&!j.noKPSS)return null
- if(Object.keys(groups).some(k=>s[k]?.length&&!s[k].includes(j[k]))||!matchesDeadline(j,s.deadline))return null
+ if(s.badScore||s.org&&s.org!==j.org||s.src&&!Object.hasOwn(j.sources,s.src)||s.memcat&&!j.categories?.includes(s.memcat)||s.noKPSS&&!j.noKPSS&&asksKpss(j))return null
+ if(s.type?.length&&!s.type.includes(j.type)||s.status.length&&!s.status.includes(j.phase)||!matchesDeadline(j,s.deadline))return null
  if(s.profession&&![j.title,...j.roles].some(title=>normalizeRole(title).includes(s.profession)))return null
  const text=compareText(j,s.words)
  if(!text)return null
  const missing=text.stated?[]:['query']
+ if(s.noKPSS&&!j.noKPSS)missing.push('kpss')
  // When the search names a position, its own cities and conditions count where the source gives them.
  const positions=s.words.filter(word=>word.position)
  const asked=role=>(positions.length||s.profession)&&(!s.profession||normalizeRole(role).includes(s.profession))&&positions.every(word=>hasWord(searchTokens(role),word.hits))
@@ -453,38 +472,54 @@ function render(reset=true){
  // The recruitment kind is applied afterwards, so the tabs can count the other kinds too.
  const everything=find({...criterion,type:[]}), found=everything.filter(({job})=>inMode(job))
  const ofType=({job})=>!criterion.type.length||criterion.type.includes(job.type)
- const chosen=found.filter(ofType)
  const apart=inListings()&&!criterion.type.length
+ // Notices have a tab of their own. Among the listings they only answer a search.
+ const chosen=found.filter(row=>ofType(row)&&(!row.job.notice||!apart||criterion.query))
  const part=(gap,notice)=>sortRows(chosen.filter(row=>row.gap===gap&&(!apart||gap||Boolean(row.job.notice)===notice)),sort,Boolean(criterion.query))
  const exact=part('',false), notices=apart?part('',true):[], cityless=part('city'), partial=part('more')
  const shownCityless=criterion.cityStrict?[]:cityless, shownPartial=criterion.unknown?partial:[]
  const rows=[...exact,...notices,...shownCityless,...shownPartial]
  resultRows=rows.map(row=>row.job)
+ resultParts=[exact,notices,shownCityless,shownPartial].map(list=>list.length)
  // Headings between the parts, by the position of the card they stand above.
  const headings=new Map()
- const heading=(at,list,text,button='')=>{if(list.length)headings.set(at,`<h3 class="group"><span>${text} <small>${list.length}</small></span>${button}</h3>`)}
+ const heading=(at,list,text,button='',tone='')=>{if(list.length)headings.set(at,`<h3 class="group ${tone}"><span>${text} <small>${list.length}</small></span>${button}</h3>`)}
+ // Sorted by deadline, the list reads like a calendar.
+ const calendar=sort===1&&mode!=='archive', days=new Map()
+ if(calendar)for(const row of exact){const day=deadlineGroup(row.job);days.set(day,[...(days.get(day)||[]),row])}
+ let place=0
+ for(const [day,list] of days){heading(place,list,day,'',onDay(list[0].job)&&daysLeft(list[0].job.end)<2?'late':'');place+=list.length}
+ const cityFrom=exact.length+notices.length, cityTo=cityFrom+shownCityless.length
  heading(exact.length,notices,'İptal ve düzeltme duyuruları')
- heading(exact.length+notices.length,shownCityless,'Şehri belirtilmeyen ilanlar','<button type="button" data-strict="1">Gizle</button>')
+ heading(cityFrom,shownCityless,'Şehri belirtilmeyen ilanlar','<button type="button" data-strict="1">Gizle</button>')
  heading(rows.length-shownPartial.length,shownPartial,'Bilgisi eksik ilanlar','<button type="button" data-unknown="">Gizle</button>')
  renderTypeTabs(criterion,found)
  renderQuick(criterion,everything.filter(row=>!row.gap&&ofType(row)&&!isReviewed(row.job)&&!row.job.expired).map(row=>row.job))
  const unavailable=renderUnavailableApplications()
  const count=exact.length+unavailable
  renderFilterState(criterion,count||notices.length,criterion.unknown?[]:partial)
- const title=({all:'Güncel ilanlar',archive:'Arşiv',urgent:'3 gün içinde kapananlar',saved:'Kaydettiklerim',news:'Yeni ilanlar',reviewedList:'İncelenenler'})[mode]+' <small>'+(count||!notices.length?count+' ilan':notices.length+' duyuru')+'</small>'
+ renderChoices(criterion)
+ const title=({all:'Güncel ilanlar',archive:'Arşiv',urgent:'Yakında kapananlar',saved:'Kaydettiklerim',news:'Yeni ilanlar',reviewedList:'İncelenenler'})[mode]+' <small>'+(count||!notices.length?count+(criterion.type[0]==='Duyuru'?' duyuru':' ilan'):notices.length+' duyuru')+'</small>'
  // Screen readers announce the heading when it changes.
  if($('#heading').innerHTML!==title)$('#heading').innerHTML=title
  renderReminders()
  renderChips(criterion,rows.length+unavailable)
- $('#list').innerHTML=resultRows.slice(0,limit).map((j,n)=>(headings.get(n)||'')+jobCard(j,criterion,source,sort)).join('')
+ // What the heading above says already isn't repeated on every card.
+ const told=(j,n)=>calendar&&n<exact.length&&onDay(j)?'day':n>=cityFrom&&n<cityTo?'city':''
+ $('#list').innerHTML=resultRows.slice(0,limit).map((j,n)=>(headings.get(n)||'')+jobCard(j,criterion,source,sort,told(j,n))).join('')
   +(limit>=rows.length&&criterion.cityStrict&&cityless.length?`<h3 class="group"><span>Şehri belirtilmeyen ${cityless.length} ilan gizli</span><button type="button" data-strict="">Göster</button></h3>`:'')
  const left=rows.length-limit
- $('#more').hidden=left<=0
- $('#more').textContent='Daha fazla göster ('+left+')'
+ $('.rest').hidden=left<=0
+ $('#more').textContent='Sonraki '+Math.min(left,pageSize*2)+' ilanı göster'
+ $('#shown').textContent=rows.length+' ilanın '+limit+' tanesi gösteriliyor'
  renderEmptyResults(criterion,rows.length+unavailable,partial.length)
  clearTimeout(urlTimer)
  urlTimer=setTimeout(syncUrl,300)
 }
+// The next two weeks are told day by day. Later deadlines are few and far between.
+const onDay=j=>Boolean(j.end)&&!j.expired&&daysLeft(j.end)<=14
+const dayName=s=>new Date(s+'T12:00').toLocaleDateString('tr',{day:'numeric',month:'long',weekday:'long'})
+const deadlineGroup=j=>j.expired?'Başvurusu kapananlar':!j.end?'Son tarihi belirtilmeyenler':onDay(j)?(['Bugün, ','Yarın, '][daysLeft(j.end)]||'')+dayName(j.end):'Daha sonra'
 const tabLabels={'Sözleşmeli Personel':'Sözleşmeli',Duyuru:'Duyurular'}
 function renderTypeTabs(criterion,found){
  const pool=found.filter(row=>!row.gap).map(row=>row.job)
@@ -500,31 +535,65 @@ function renderQuick(criterion,open){
  const cities=cityNames(criterion.city)
  $('#cityOpen').innerHTML=icon('pin')+'<span>'+esc(cityLabel(cities))+'</span>'+icon('down')
  $('#cityOpen').classList.toggle('chosen',cities.length>0)
- for(const [id,label,sign,count] of [['news','Yeni','fresh',open.filter(j=>j.fresh).length],['urgent','Son 3 gün','clock',open.filter(closing).length]]){
+ for(const [id,label,sign,count] of [['news','Yeni','fresh',open.filter(j=>j.fresh).length],['urgent','Yakında kapananlar','clock',open.filter(closing).length]]){
   const button=$('#'+id)
   button.hidden=!inListings()||!count&&mode!==id
-  button.innerHTML=icon(sign)+'<span>'+label+' · '+count+'</span>'
+  button.innerHTML=icon(sign)+'<span>'+label+' <small>'+count+'</small></span>'
   button.setAttribute('aria-pressed',String(mode===id))
  }
  $('#savedCount').textContent=savedCount()||''
  renderFollow(criterion)
 }
-const missingNames={score:'KPSS puanı',education:'eğitim',query:'kadro'}
+// The filters used most show all their choices, each with the number of listings it leads to. The hidden fields keep the value.
+const choices=['education','deadline','org'].map(id=>{
+ const field=$('#'+id)
+ return [id,[...field.options].slice(1).map(option=>{
+  const button=document.createElement('button')
+  button.type='button'
+  button.innerHTML=esc(option.text)+' <small></small>'
+  button.onclick=()=>{
+   field.value=field.value===option.value?'':option.value
+   field.dispatchEvent(new Event(id==='deadline'?'change':'input',{bubbles:true}))
+  }
+  $('#'+id+'Choices').append(button)
+  return [option.value,button]
+ })]
+})
+function renderChoices(criterion){
+ // Counting is worth its time only while the filters are in sight.
+ if(!wide.matches&&!filterSheet.open)return
+ for(const [id,buttons] of choices){
+  // Choosing a deadline leaves the view of the last days.
+  const shown=j=>id==='deadline'&&mode==='urgent'?!j.expired&&!isReviewed(j):inMode(j)
+  const pool=find({...criterion,[id]:''}).map(({job})=>job).filter(j=>shown(j)&&(!j.notice||criterion.type.length||!inListings()))
+  for(const [value,button] of buttons){
+   const search=readSearch({...criterion,[id]:value}), pressed=criterion[id]===value
+   const count=pool.filter(j=>fit(j,search)?.gap==='').length
+   button.setAttribute('aria-pressed',String(pressed))
+   button.disabled=!count&&!pressed
+   button.lastElementChild.textContent=count
+  }
+ }
+}
+const missingNames={score:'KPSS puanı',kpss:'KPSS',education:'eğitim',query:'kadro'}
 function renderFilterState(criterion,count,partial){
  const active=[criterion.education,criterion.score,criterion.noKPSS,criterion.org,criterion.deadline,criterion.src,criterion.memcat,...criterion.status].filter(Boolean).length
  $('#toggle').innerHTML=icon('filter')+'<span>Filtreler</span>'+(active?' <span class="count">'+active+'</span>':'')
  $('#showResults').textContent=count?count+' ilanı göster':'Sonuçlara dön'
- $('#unknownOption').hidden=!(criterion.score||criterion.education)
+ $('#clear').hidden=!criterionTerms(criterion).length
+ $('#scoreHelp').hidden=!criterion.score
+ $('#positionsHelp').hidden=!(criterion.score||criterion.education)
+ $('#unknownOption').hidden=!(criterion.score||criterion.education||wantsNoKpss(criterion))
  const notice=$('#unknownNotice')
  notice.hidden=!partial.length
  if(!partial.length)return
- const fields=['score','education','query'].filter(name=>partial.some(row=>row.missing.includes(name)))
+ const fields=['score','kpss','education','query'].filter(name=>partial.some(row=>row.missing.includes(name)))
  const onlyText=fields.join()==='query'
  $('#unknownText').textContent=onlyText
   ?partial.length+' ilanda kadro adları yazmıyor. Aradığın kadro bunlarda da olabilir.'
   :partial.length+' ilan '+fields.map(name=>missingNames[name]).join(' veya ')+' bilgisi yazmadığı için gizlendi. Sana uygun olabilir.'
  // Next to a text search this is an extra hint, so it follows the results.
- if(onlyText)$('#more').after(notice)
+ if(onlyText)$('.rest').after(notice)
  else $('#list').before(notice)
 }
 const criterionLabel=(id,value)=>({noKPSS:'KPSS’siz',unknown:'Bilgisi eksik olanlar dahil',cityStrict:'Şehri belirtilmeyenler hariç',deadline:{1:'Son başvuru bugün',7:'Son başvuru 7 gün içinde',30:'Son başvuru 30 gün içinde'}[value],score:'KPSS '+String(value).replace('.',','),type:tabLabels[value]||value,query:'“'+value+'”'})[id]||value
@@ -580,7 +649,7 @@ function renderChips(criterion,count){
 // Kept when a search was really used, so it is one tap away on the next visit or after clearing the filters.
 function rememberSearch(){
  const criterion=selection()
- if(!inListings()||!ruleName(criterion))return
+ if(!inListings()||!ruleName(criterion)||!resultRows.length)return
  lastSearch=criterion
  writeLocal('kamufindLastSearch',[criterion])
 }
@@ -622,32 +691,32 @@ function emblem(j){
 // The dates or the title already say these.
 const plainStatus=['Başlangıç belirsiz','Tarih belirsiz','Duyuru']
 const reviewLabel=checked=>icon(checked?'ticked':'unticked')+'İnceledim'
-function jobCard(j,criterion,source,sort){
+function jobCard(j,criterion,source,sort,told){
  const checked=isReviewed(j), left=countdown(j), stored=favorite(j)
  const roles=roleSummary(j), tracking=jobTracking(j)
  const type=j.type==='Sözleşmeli Personel'?'Sözleşmeli':['Diğer','Duyuru'].includes(j.type)?'':j.type
  const tone=j.warnings?'alertDate':j.start>today?'infoDate':'inactive'
  const badge=j.status==='Başvuruya açık'||plainStatus.includes(j.status)?'':j.status
+ const place=cardCities(j,criterion)
  const facts=[
-  criterion.type.length||norm(j.role).includes(norm(type))?'':type,
   j.count?j.count.toLocaleString('tr')+' kişi':'',
-  cardCities(j,criterion),
+  criterion.type.length||norm(j.role).includes(norm(type))?'':type,
   j.noKPSS?'KPSS muafiyeti':'',
   j.start>today?'Başlangıç '+shortDate(j.start):'',
   sort===0&&mode==='all'&&j.publishedOn?'Yayın '+shortDate(j.publishedOn):'',
   source
  ].filter(Boolean)
  const unknown=[
-  cityNotStated(j,criterion)?'Şehir belirtilmemiş':'',
-  criterion.score&&!j.noKPSS&&!j.scores.length?'KPSS puanı belirtilmemiş':'',
+  told!=='city'&&cityNotStated(j,criterion)?'Şehir belirtilmemiş':'',
+  criterion.score&&!j.noKPSS&&!j.scores.length?'KPSS puanı belirtilmemiş':wantsNoKpss(criterion)&&!j.noKPSS?'KPSS koşulu belirtilmemiş':'',
   criterion.education&&!j.education.length?'Eğitim belirtilmemiş':criterion.education&&!j.education.includes(criterion.education)?'En az '+lower(lowestEducation(j)):''
  ].filter(Boolean)
- return `<article class="${checked?'reviewed':''}" data-id="${j.i}">
+ return `<article class="${checked?'reviewed ':''}${j.keys.some(key=>opened.has(key))?'opened':''}" data-id="${j.i}">
  <div class="logo">${j.logo?`<img src="logos/${esc(j.logo)}" alt="" width="40" height="40" loading="lazy" decoding="async" onerror="this.hidden=true;this.nextElementSibling.hidden=false">`:''}${emblem(j)}</div>
  <div class="info"><h3><a class="open-job" href="#ilan=${jobId(j.key)}">${marked(j.heading)}</a>${j.fresh&&mode!=='news'?'&nbsp;<span class="badge fresh">Yeni</span>':''}</h3><p>${marked(j.byline)}</p>${roles?'<p class="roles">'+marked(roles)+'</p>':''}
- <div class="meta">${facts.map(f=>'<span class="fact">'+esc(f)+'</span>').join('')}${badge?`<span class="badge ${tone}">${badge}</span>`:''}${unknown.map(u=>'<span class="badge inactive">'+u+'</span>').join('')}${tracking&&mode!=='saved'?'<span class="badge openDate">'+esc(applicationStatuses[tracking.status]||'Takipte')+'</span>':''}</div>
+ <div class="meta">${place?'<span class="place">'+icon('pin')+esc(place)+'</span>':''}${facts.map(f=>'<span>'+esc(f)+'</span>').join('')}${badge?`<span class="badge ${tone}">${badge}</span>`:''}${unknown.map(u=>'<span class="badge inactive">'+u+'</span>').join('')}${tracking&&mode!=='saved'?'<span class="badge openDate">'+esc(applicationStatuses[tracking.status]||'Takipte')+'</span>':''}</div>
  ${mode==='saved'?applicationSummary(j,tracking):''}</div>
- <div class="due ${closing(j)?'soon':''}">${left?'<b>'+left+'</b>':''}${j.end?`<span>${left?'':j.positionDeadlines?.length?'En geç ':'Son '}<time datetime="${esc(j.end)}">${left?dayAndMonth(j.end):shortDate(j.end)}</time></span>`:j.notice?'':'<span>Son tarih belirtilmemiş</span>'}</div>
+ <div class="due ${closing(j)?'soon':''}">${left?'<b>'+left+'</b>':''}${told==='day'&&left?'':j.end?`<span>${left?'':j.positionDeadlines?.length?'En geç ':'Son '}<time datetime="${esc(j.end)}">${left?dayAndMonth(j.end):shortDate(j.end)}</time></span>`:j.notice?'':'<span>Son tarih belirtilmemiş</span>'}</div>
  <div class="actions"><button type="button" class="review-toggle" aria-pressed="${checked}" title="${checked?'İşareti kaldır, ilan listeye dönsün':'İşaretle, ilan İncelenenler’e taşınsın'}">${reviewLabel(checked)}</button><button type="button" class="save ${stored?'active':''}" aria-label="İlanı kaydet" title="${stored?'Kaydedilenlerden çıkar':'İlanı kaydet'}" aria-pressed="${stored}">${icon('save')}</button></div></article>`
 }
 // Ways out of an empty result, each with the number of listings it leads to.
@@ -681,6 +750,8 @@ function renderEmptyResults(criterion,count,partial){
  }else{
   title.textContent=criterion.query?'“'+criterion.query+'” için ilan yok':'Bu filtrelerle eşleşen ilan yok'
   if(!terms.length)title.textContent='Gösterilecek ilan yok'
+  // Hardly any notice says that KPSS isn't needed. The hidden listings are offered right above.
+  if(partial&&wantsNoKpss(criterion))title.textContent='KPSS istemediğini açıkça yazan ilan yok'
   const wrong=words.filter(({word,hits,position})=>!hits.size&&!position).map(({word})=>[word,correction(word)]).filter(([,right])=>right)
   if(wrong.length){
    const query=criterion.query.split(/\s+/).map(part=>wrong.find(([word])=>searchTokens(part).includes(word))?.[1]||part).join(' ')
@@ -717,10 +788,12 @@ function show(title,body,{job=null,back=null,wide=false}={}){
  $('#windowBack').hidden=!back
  windowBack=back
  address=job?'#ilan='+jobId(job.key):''
- document.title=job?job.heading+' · '+job.byline+' | KamuFind':siteTitle
  openWindow(dialog)
- dialog.scrollTop=0
+ // Set after the window's own step in the history, or the list would keep the listing's name in the browser tab.
+ document.title=job?job.heading+' · '+job.byline+' | KamuFind':siteTitle
  $('#detail').scrollTop=0
+ // A screen reader starts from what was opened, not from the close button.
+ $('#title').focus({preventScroll:true})
 }
 $('#closeDialog').onclick=()=>dialog.close()
 $('#windowBack').onclick=()=>windowBack?.()
@@ -794,11 +867,12 @@ function officialLink(sources){
  }
  return {official,officialName}
 }
-function jobSourceLinks(sources){
+function jobSourceLinks(sources,evidence){
  const {official,officialName}=officialLink(sources)
  const others=Object.entries(sources)
    .filter(([name])=>name!==officialName)
    .map(([name,url])=>name==='SBB'?link('SBB ilan listesi','https://kamuilan.sbb.gov.tr/'):link(name,url)).join('')
+   +(evidence&&!Object.values(sources).includes(evidence)?link('Son tarihin kaynağı',evidence):'')
  return {official:official?'<div class="job-sources"><div class="official-source">'+official+'</div></div>':'',
   others:others?'<div class="job-sources" aria-label="Diğer kaynaklar">'+others+'</div>':''}
 }
@@ -858,7 +932,7 @@ $('#list').onclick=async e=>{
   e.preventDefault()
  }else if(String(getSelection()))return
  rememberSearch()
- jobBrowse={rows:resultRows,index:resultRows.indexOf(j)}
+ jobBrowse={rows:resultRows,parts:resultParts,index:resultRows.indexOf(j)}
  showJob(j)
 }
 function nextArticle(card,direction){
@@ -890,7 +964,7 @@ function positionList(j){
 function positionsHtml(j){
  const list=positionList(j)
  // A single position that the title already names adds nothing.
- if(!list.length||list.length===1&&norm(j.role).includes(norm(list[0].name))&&!list[0].places.size&&!list[0].levels.size&&!list[0].exams.size)return ''
+ if(!list.length||list.length===1&&norm(j.role).includes(norm(list[0].name))&&[...list[0].places].every(place=>j.cities.includes(place))&&!list[0].levels.size&&!list[0].exams.size)return ''
  const order=level=>educationLevels.indexOf(level)
  const item=({name,count,places,levels,exams})=>{
   const facts=[places.size>4?places.size+' farklı yer':[...places].join(', '),[...levels].sort((a,b)=>order(a)-order(b)).join(', '),[...exams].join(', ')].filter(Boolean)
@@ -903,17 +977,33 @@ function positionsHtml(j){
 const portalAddresses={'Kariyer Kapısı':'https://kariyerkapisi.gov.tr/isealim','e-Devlet':'https://www.turkiye.gov.tr/','ÖSYM AİS':'https://ais.osym.gov.tr/'}
 const touch=matchMedia('(pointer:coarse)')
 function showJob(j,back=null){
+ // Listings that were opened before look lighter in the list. Those that left it are forgotten.
+ if(!opened.has(j.key)){
+  opened.add(j.key)
+  writeLocal('kamufindOpened',[...opened].filter(key=>jobKeys.has(key)))
+  $(`article[data-id="${j.i}"]`)?.classList.add('opened')
+ }
  if(jobBrowse?.rows[jobBrowse.index]!==j)jobBrowse=null
  if(jobBrowse){
    previousJob.disabled=jobBrowse.index===0
    nextJob.disabled=jobBrowse.index===jobBrowse.rows.length-1
-   $('#jobPosition').textContent=(jobBrowse.index+1)+' / '+jobBrowse.rows.length
+   // Counted within its part of the list, as the headings count it.
+   let place=jobBrowse.index, part=0
+   while(place>=jobBrowse.parts[part])place-=jobBrowse.parts[part++]
+   $('#jobPosition').textContent=(place+1)+' / '+jobBrowse.parts[part]
  }
  const portals=(j.portals||[]).map(name=>portalAddresses[name]?link(name,portalAddresses[name]):esc(name)).join(', ')
- const fields=[['Şehir',j.cities],['Eğitim',educationLevels.filter(level=>j.education.includes(level))],['KPSS puan türü',j.exams||[]],['En düşük KPSS puanı',j.scores]]
-  .filter(([,v])=>v.length).map(([k,v])=>[k,esc(v.join(', '))])
+ // What an open listing leaves out is said as well. Academic posts have conditions of their own.
+ const open=!j.expired&&!j.notice, usual=open&&j.type!=='Akademik'
+ const fields=[
+  ['Şehir',j.cities,open],
+  ['Eğitim',educationLevels.filter(level=>j.education.includes(level)),usual],
+  ['KPSS puan türü',j.exams||[]],
+  ['En düşük KPSS puanı',j.scores],
+  ['KPSS',[],usual&&!j.noKPSS&&!j.scores.length&&!j.exams?.length]
+ ].filter(([,values,always])=>values.length||always).map(([name,values])=>[name,values.length?esc(values.join(', ')):'<span class="unstated">Belirtilmemiş</span>'])
  if(portals)fields.push(['Başvuru yeri',portals])
- const links=jobSourceLinks(j.sources)
+ const links=jobSourceLinks(j.sources,j.deadlineEvidence)
  const left=countdown(j), canShare=touch.matches&&Boolean(navigator.share)
  const badges=[
   j.fresh?'<span class="badge fresh">Yeni</span>':'',
@@ -925,23 +1015,22 @@ function showJob(j,back=null){
  <div class="badges">${badges}</div>
  ${j.cancellation?'<p class="noticeText">Bu ilan iptal edildi.</p>'+link('Resmî iptal duyurusunu aç',j.cancellation):''}
  ${j.warnings?'<p class="noticeText">Bu kurum için iptal veya düzeltme duyurusu var. Hangi kadroyu kapsadığını kontrol et.</p>'+Object.entries(j.warnings).map(([name,url])=>link(name,url)).join(''):''}
- <div class="dates"><div>Başvuru başlangıcı<b>${j.start?date(j.start):'Belirtilmemiş'}</b></div><div class="${closing(j)?'soon':''}">Son başvuru<b>${j.end?date(j.end):'Belirtilmemiş'}</b>${left?'<span>'+left+'</span>':''}</div></div>
+ ${j.status==='Kaynaktan kaldırıldı'?'<p class="noticeText">Kaynak bu ilanı listesinden kaldırdı. Nedeni belirtilmemiş. Başvurmadan önce kuruma sor.</p>':''}
+ <div class="dates"><div class="${j.expired?'':'deadline'} ${closing(j)?'soon':''}">Son başvuru<b class="${j.end?'':'unstated'}">${j.end?date(j.end):'Belirtilmemiş'}</b>${left?'<span>'+left+'</span>':''}</div><div>Başvuru başlangıcı<b class="${j.start?'':'unstated'}">${j.start?date(j.start):'Belirtilmemiş'}</b></div></div>
  ${j.positionDeadlines?.length?'<p><b>Kadroya göre son başvuru tarihleri</b><br>'+j.positionDeadlines.map(date).join(' · ')+'</p>':''}
+ ${fields.length?'<dl class="job-facts">'+fields.map(([k,v])=>'<div><dt>'+k+'</dt><dd>'+v+'</dd></div>').join('')+'</dl>':''}
+ ${j.noKPSS?'<div class="facts">İlanda en az bir kadro veya aday grubu için KPSS muafiyeti belirtiliyor.</div>':''}
  ${links.official}
  <div class="detail-actions">
   <button type="button" id="detailSave"></button>
   <button type="button" class="review-toggle" id="detailReview"></button>
   ${applicationControls(j)}
-  <button type="button" id="shareJob">${icon(canShare?'share':'link')}${canShare?'Paylaş':'Bağlantıyı kopyala'}</button>
+  <button type="button" id="shareJob">${icon(canShare?'share':'copy')}${canShare?'Paylaş':'Bağlantıyı kopyala'}</button>
  </div>
  <input type="text" id="jobShareUrl" aria-label="İlan bağlantısı" readonly hidden>
- ${j.status==='Kaynaktan kaldırıldı'?'<p class="noticeText">Kaynak bu ilanı listesinden kaldırdı. Nedeni belirtilmemiş. Başvurmadan önce kuruma sor.</p>':''}
  ${j.historical?'<p>Bu duyuru '+date(j.published)+' tarihinde yayımlandı. Son tarih doğrulanamadığı ve yayın üzerinden bir yıldan fazla geçtiği için arşivde.</p>':''}
- ${fields.length?'<dl class="job-facts">'+fields.map(([k,v])=>'<div><dt>'+k+'</dt><dd>'+v+'</dd></div>').join('')+'</dl>':''}
- ${j.noKPSS?'<div class="facts">İlanda en az bir kadro veya aday grubu için KPSS muafiyeti belirtiliyor.</div>':''}
  ${positionsHtml(j)}
  ${j.applicationNote?'<p>'+esc(j.applicationNote)+'</p>':''}
- ${j.deadlineEvidence?link('Tarih kaynağı',j.deadlineEvidence):''}
  ${j.dateSources?'<p><b>'+(j.end?'Tarih kaynağı':'Tarihler farklı. Kurumdan doğrula.')+'</b><br>'+Object.entries(j.dateSources).map(([k,v])=>esc(k)+' · '+v.map(date).join(', ')).join('<br>')+'</p>':''}
  ${links.others?'<h4>'+(links.official?'Diğer kaynaklar':'Kaynaklar')+'</h4>'+links.others:''}
  ${j.sources.SBB?'<p class="filter-note">SBB ayrıntıları kendi sayfasından açılıyor. SBB listesinde şu adla bulabilirsin: '+esc(j.name.trim())+' · '+esc(j.title.trim())+'</p>':''}
@@ -1023,22 +1112,39 @@ const failures=Object.keys(feed.status).filter(k=>feed.status[k].failed||feed.st
 if(failures.length)$('#sources').textContent='Kaynaklar ('+failures.length+' uyarı)'
 
 // On wide screens the filters are a permanent column, on others a window of their own.
-const wide=matchMedia('(min-width:900px)')
+const wide=matchMedia('(min-width:900px)'), roomy=matchMedia('(min-width:1180px)'), phone=matchMedia('(max-width:760px)')
 function placeFilters(){
  if(filterSheet.open)filterSheet.close()
  if(wide.matches)$('.layout').prepend($('#advanced'))
  else filterSheet.append($('#advanced'))
 }
-wide.onchange=placeFilters
+// The city stands in the search field where it has room, otherwise among the quick filters.
+function placeQuick(){
+ if(phone.matches)$('.quick').prepend($('#cityOpen'))
+ else $('#searchForm .primary').before($('#cityOpen'))
+ if(roomy.matches)$('.views').append($('.quick'))
+ else $('.views').prepend($('.quick'))
+}
+wide.onchange=()=>{placeFilters();renderChoices(selection())}
+roomy.onchange=phone.onchange=placeQuick
 placeFilters()
-$('#toggle').onclick=()=>{address='';openWindow(filterSheet);$('#advanced').scrollTop=0}
+placeQuick()
+$('#toggle').onclick=()=>{
+ address=''
+ openWindow(filterSheet)
+ renderChoices(selection())
+ $('#advanced').scrollTop=0
+ $('#advanced h2').focus({preventScroll:true})
+}
 $('#closeFilters').onclick=()=>filterSheet.close()
 function goToResults(){
- const heading=$('#heading')
+ const heading=$('#heading'), top=heading.getBoundingClientRect().top
  heading.focus({preventScroll:true})
- heading.scrollIntoView({block:'start',behavior:smooth()})
+ // Nothing moves when the start of the list is in sight already.
+ if(top<$('.top').getBoundingClientRect().bottom||top>innerHeight/3)heading.scrollIntoView({block:'start',behavior:smooth()})
 }
 $('#showResults').onclick=()=>{filterSheet.close();goToResults()}
+$('#skip').onclick=goToResults
 $('#typeTabs').onclick=e=>{
  const tab=e.target.closest('button')
  if(!tab)return
@@ -1063,7 +1169,7 @@ $('#more').onclick=()=>{
  render(false)
  document.querySelectorAll('#list article')[firstNewRow]?.querySelector('.open-job').focus({preventScroll:true})
 }
-$('#clear').onclick=clearFilters
+$('#clear').onclick=()=>{clearFilters();showStart();$('#advanced h2').focus({preventScroll:true})}
 for(const b of document.querySelectorAll('nav button'))b.onclick=()=>{
  // The tab that is already open leads back to its start.
  if(b.id===mode)scrollTo({top:0,behavior:smooth()})
@@ -1076,16 +1182,22 @@ for(const id of ['news','urgent'])$('#'+id).onclick=()=>{
  selectMode(next,{filters,sort:defaultSort[next]||0})
  $('#'+id).focus({preventScroll:true})
 }
-$('#query').oninput=()=>{
- render()
- // Results change under a list that was scrolled down, so show them from the start.
- const top=$('.results').getBoundingClientRect().top
- if(top<0)scrollBy(0,top-$('.search-bar').offsetHeight)
+// Results that change under a list that was scrolled down are shown from the start.
+function showStart(){
+ const top=$('.results').getBoundingClientRect().top, under=$('.top').getBoundingClientRect().bottom+12
+ if(top<under)scrollBy(0,top-under)
+}
+$('#query').oninput=()=>{render();showStart()}
+$('#queryClear').onclick=()=>{
+ $('#query').value=''
+ $('#query').focus()
+ $('#query').oninput()
 }
 $('#quickType').onchange=$('#sort').onchange=()=>render()
 $('#deadline').onchange=()=>{
  if(mode==='urgent')selectMode('all',{filters:selection(),sort:0})
  else render()
+ showStart()
 }
 $('#advanced').oninput=e=>{
  if(e.target.id==='deadline')return
@@ -1095,6 +1207,7 @@ $('#advanced').oninput=e=>{
   if(score.disabled)score.value=''
  }
  render()
+ showStart()
 }
 $('#searchForm').onsubmit=e=>{
  e.preventDefault()
@@ -1130,6 +1243,7 @@ $('#cityOpen').onclick=()=>{
    $('#city').value=cities.join()
    if(!cities.length)$('#cityStrict').checked=false
    render()
+   showStart()
   }
   const count=find(selection()).filter(({job,gap})=>!gap&&inMode(job)&&(!inListings()||!job.notice)).length
   $('#cityDone').textContent=count+' ilanı göster'
@@ -1215,12 +1329,18 @@ function renderFollow(criterion){
  const rules=currentSearches(), button=$('#follow')
  const unsaved=inListings()&&ruleName(criterion)&&!rules.some(rule=>searchKey(rule)===searchKey(criterion))
  button.hidden=!unsaved&&!rules.length
- button.innerHTML=icon('star')+'<span>'+(unsaved?'Aramayı kaydet':'Kayıtlı aramalar · '+rules.length)+'</span>'
+ button.classList.toggle('unsaved',Boolean(unsaved))
+ const fresh=unsaved?0:newInSearches(rules)
+ button.innerHTML=icon('star')+'<span>'+(unsaved?'Aramayı kaydet':'Kayıtlı aramalar'+(fresh?'':' <small>'+rules.length+'</small>'))+'</span>'+(fresh?'<span class="count">'+fresh+' yeni</span>':'')
  button.onclick=!unsaved?()=>openSavedSearches():async()=>{
   button.disabled=true
   if(await changeSearch(criterion,false))notify('Arama kaydedildi. Yeni ilanlarını buradan görebilirsin.','Aramalarım',openSavedSearches)
   button.disabled=false
  }
+}
+function newInSearches(rules){
+ const searches=rules.map(readSearch)
+ return jobs.filter(j=>j.fresh&&!j.parts&&!j.expired&&!isReviewed(j)&&searches.some(search=>fit(j,search)?.gap==='')).length
 }
 function openSavedSearches(back=null){
  const rules=currentSearches()
@@ -1248,7 +1368,7 @@ function renderReminders(){
  if(button.hidden)return
  button.innerHTML=icon('bell')+'<span>'+(reminders.length>1
   ?'Takip ettiğin '+reminders.length+' ilanın son başvuru günü yaklaşıyor'
-  :'Takip ettiğin bir ilan için '+lower(daysText(reminders[0].deadline)))+'</span>'
+  :'Takip ettiğin bir ilan için '+lower(daysText(reminders[0].deadline)))+'</span>'+icon('next')
 }
 $('#applicationReminders').onclick=()=>openApplicationReminders()
 

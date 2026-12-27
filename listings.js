@@ -216,12 +216,15 @@ function searchWords(j){
 const noise=/^(?:ilan\w*|alim\w*|alinacak|alacak|is|kamu|guncel|son|yeni|ve|ile|icin|mezun\w*|20\d\d)$/
 const synonyms={
  doktor:['tabip','hekim'],tabip:['doktor','hekim'],hekim:['doktor','tabip'],sofor:['surucu'],surucu:['sofor'],
- bakici:['bakim'],asker:['er','erbas','subay','astsubay'],akademisyen:['akademik'],
+ bakici:['bakim'],asker:['er','erbas','subay','astsubay'],cavus:['erbas'],polis:['komiser','emniyet'],
+ akademisyen:['akademik'],docent:['uyesi'],profesor:['uyesi'],ilkokul:['ilkogretim'],ortaokul:['ilkogretim'],
  urfa:['sanliurfa'],antep:['gaziantep'],maras:['kahramanmaras'],izmit:['kocaeli'],adapazari:['sakarya'],antakya:['hatay'],icel:['mersin']
 }
 const professions='anestezi arşivci aşçı astsubay avukat bahçıvan bakıcı bekçi bilgisayar biyolog boyacı büro diyetisyen doktor ebe eczacı elektrikçi fizyoterapist garson gardiyan güvenlik harita hemşire hizmetli imam inşaat itfaiye kaloriferci kasiyer kaynakçı kimyager kütüphaneci laborant makinist marangoz mimar muhasebeci mühendis müezzin operatör öğretmen paramedik polis programcı psikolog röntgen sekreter sosyolog subay şoför teknisyen tekniker temizlik tercüman tesisatçı uzman vaiz veteriner zabıta ziraat'.split(' ')
+// Correct words that a list may lack. They help a misspelled search and are never "corrected" themselves.
+const everyday='adliye atölye bakanlık bankası başkanlık belediye depo ehliyet emniyet gassal grafik hastane hukuk jandarma katip kreş kurye laboratuvar lojistik mağaza merkez müdürlük müze okul özel park sağlık tarım tasarım üniversite yurt'.split(' ')
 // Kinds of recruitment, which every listing states.
-const kinds=/^(?:memur|isci|sozlesmeli|akadem|ogretim|arastirma|kpss|osym|tercih|personel|belediye|universite|bakanlik|sydv|asker|subay|astsubay|mufettis|lise|lisans|onlisans|ilkogretim|ilkokul)/
+const kinds=/^(?:memur|isci|sozlesmeli|akadem|ogretim|arastirma|kpss|osym|tercih|personel|belediye|universite|bakanlik|sydv|asker|subay|astsubay|mufettis|lise|lisans|onlisans|ilkogretim|ilkokul|ortaokul|docent|profesor)/
 const endings=/(?:lari|leri|lar|ler|ligi|lugu|lik|luk|si|su|i|u)$/
 // The same word as a listing may write it: hemşireler, mühendisliği, sağlığı, Ankara’da.
 function wordForms(word){
@@ -237,7 +240,7 @@ function wordForms(word){
  return [...forms]
 }
 let searched=[]
-const vocabulary=new Map(), spelling=new Map(professions.map(word=>[norm(word),word])), queryWords=new Map()
+const vocabulary=new Map(), spelling=new Map([...professions,...everyday,...[...abbreviations].map(lower)].map(word=>[norm(word),word])), queryWords=new Map()
 function indexListings(list){
  searched=list
  for(const j of list){
@@ -269,7 +272,10 @@ function queryWord(word){
  queryWords.set(word,result)
  return result
 }
-const readQuery=text=>searchTokens(String(text||'').replace(/(\p{L})[’']\p{L}+/gu,'$1')).filter(word=>!noise.test(word)).map(queryWord)
+// Everyday wording, turned into the words the adverts use. "KPSS'siz" is a condition of its own, not a word to look for.
+const wordings=[[/\bkpss\W*siz\w*/g,' '],[/\bozel guvenlik/g,'guvenlik'],[/\buniversite mezun\w*/g,'lisans'],[/\b(?:dr|doktor)\W+ogretim/g,'ogretim']]
+const asksKpssFree=text=>/\bkpss\W*siz/.test(norm(text))
+const readQuery=text=>searchTokens(wordings.reduce((plain,[said,meant])=>plain.replace(said,meant),norm(text)).replace(/(\p{L})[’']\p{L}+/gu,'$1')).filter(word=>!noise.test(word)).map(queryWord)
 const hasWord=(words,hits)=>words.some(word=>hits.has(word))
 // stated: the listing has every word. Otherwise it is a bulk advert that doesn't list its positions. null: no match.
 function compareText(j,words){
@@ -298,11 +304,11 @@ function distance(a,b){
 }
 function correction(word){
  if(word.length<4||/\d/.test(word))return ''
- let best='',closest=word.length<6?1.5:2.5
+ let best='',closest=word.length<8?1.5:2.5
  for(const known of spelling.keys()){
   if(known.length<4||Math.abs(known.length-word.length)>2)continue
   const far=distance(word,known)+(known[0]===word[0]?0:.6)-Math.min(vocabulary.get(known)||0,400)/1000
   if(far<closest){closest=far;best=known}
  }
- return best&&spelling.get(best)
+ return best&&best!==word?spelling.get(best):''
 }

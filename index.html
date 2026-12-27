@@ -1,101 +1,135 @@
 <!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="robots" content="noindex"><meta name="description" content="Memur, kamu işçisi, sözleşmeli personel ve akademik kadro ilanlarını şehir, eğitim ve KPSS puanına göre arayın. Başvuru tarihlerini kaynaklarıyla inceleyin."><meta name="theme-color" content="#ffffff"><meta property="og:type" content="website"><meta property="og:locale" content="tr_TR"><meta property="og:site_name" content="KamuFind"><meta property="og:title" content="KamuFind | Kamu personel alım ilanları"><meta property="og:description" content="Memur, kamu işçisi, sözleşmeli personel ve akademik kadro ilanlarını tek yerde ara."><meta property="og:url" content="https://ewrnlleh.github.io/kamufind/"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23008673'/%3E%3Cpath d='M4 12L16 5L28 12ZM8 15V24M16 15V24M24 15V24M5 26H27' stroke='white' fill='white' stroke-width='2'/%3E%3C/svg%3E"><title>KamuFind | Kamu personel alım ilanları</title>
 <style>
 *,*::before,*::after{box-sizing:border-box}
-:root{color-scheme:light;--ink:#172c30;--muted:#415b60;--accent:#0a705c;--deep:#075e4d;--line:#dce6e4;--wash:#f4f8f7;--tint:#e0f1eb;--edge:#93bcb1}
+:root{color-scheme:light;--ink:#172c30;--muted:#415b60;--accent:#0a705c;--deep:#075e4d;--line:#dce6e4;--field:#7f9a94;--wash:#f4f8f7;--tint:#e0f1eb;--edge:#93bcb1;--late:#a3430a}
+/* The part of the header that stays on the screen, for everything that has to stop below it. */
+:root{--bar:65px}
 [hidden]{display:none!important}
-html{scroll-padding-top:76px}
-body{margin:0;padding-inline:env(safe-area-inset-left) env(safe-area-inset-right);background:var(--wash);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+html{scroll-padding-top:calc(var(--bar) + 12px);scrollbar-gutter:stable}
+/* The page keeps its place behind an open window. The colour fills the strip the scrollbar leaves. */
+html:has(dialog[open]){overflow:hidden;background:#6d7e81}
+body{margin:0;min-height:100vh;padding-inline:env(safe-area-inset-left) env(safe-area-inset-right);background:var(--wash);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
 button,input,select,textarea{font:inherit;color:inherit}button,select{cursor:pointer}button:disabled,select:disabled{cursor:default}
 button{border:1px solid var(--line);background:white;border-radius:8px;padding:8px 12px;touch-action:manipulation}
 button:hover:enabled,a:hover{color:var(--accent);border-color:var(--accent)}
 a{color:var(--accent);text-decoration:none}
 :is(button,input,select,textarea,a,summary):focus-visible{outline:2px solid #00876d;outline-offset:3px}
 svg{display:inline-block;vertical-align:middle;width:18px;height:18px;flex:none}
-h1{font-size:clamp(24px,3vw,30px);line-height:1.2;margin:0 0 6px;letter-spacing:-.02em}
-h2{font-size:21px;margin:0;line-height:1.3}h3{margin:0;font-size:18px;line-height:1.35}p{margin:8px 0}
+h1{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+h2{font-size:22px;margin:0;line-height:1.3;letter-spacing:-.01em}h3{margin:0;font-size:18px;line-height:1.35}p{margin:8px 0}
+/* Headings take the focus after a jump, only to tell screen readers where they are. */
+:is(h2,h3):focus{outline:0}
 .row{display:flex;gap:10px;align-items:center;justify-content:space-between}
 .tools{display:flex;align-items:center;flex-wrap:wrap;gap:7px}
 .primary,.primary:hover:enabled{background:var(--accent);color:white;border-color:var(--accent);font-weight:650}
 .primary:hover:enabled{background:var(--deep)}
 .filter-note{font-size:14px;color:var(--muted)}
-main{width:min(1120px,calc(100% - 36px));margin:20px auto 30px}
+main{width:min(1200px,calc(100% - 36px));margin:0 auto 30px}
 mark{background:#ffe9a8;color:inherit;border-radius:3px;padding:0 1px}
+.count{background:var(--accent);color:white;border-radius:10px;min-width:20px;padding:0 6px;font-size:13px;line-height:20px;text-align:center}
+#skip{position:fixed;top:8px;left:8px;z-index:6;min-height:44px;font-weight:650;color:var(--accent)}
+#skip:not(:focus){transform:translateY(-80px)}
 
-/* Header and views */
-.top{display:flex;gap:16px;align-items:center;justify-content:space-between;background:white;border-bottom:1px solid var(--line);padding:10px max(16px,calc((100% - 1120px)/2))}
-.brand{display:flex;align-items:center;gap:8px;min-height:44px;font-size:20px;font-weight:800;color:var(--accent)}
-nav{display:flex;gap:5px}
-nav button{display:inline-flex;align-items:center;gap:7px;border:0;min-height:44px}
+/* Header */
+.top{position:sticky;top:0;z-index:3;display:grid;grid-template-columns:auto minmax(0,1fr) auto auto;grid-template-rows:minmax(64px,auto);grid-template-areas:"brand search nav account";gap:0 16px;align-items:center;background:white;border-bottom:1px solid var(--line);padding-inline:max(18px,calc((100% - 1200px)/2))}
+.brand{grid-area:brand;display:inline-flex;align-items:center;gap:9px;min-height:44px;font-size:20px;font-weight:800;letter-spacing:-.02em;color:var(--accent)}
+.brand svg{width:28px;height:28px}
+nav{grid-area:nav;display:flex;gap:2px}
+nav button{display:inline-flex;align-items:center;gap:7px;border:0;min-height:44px;padding:8px 11px}
+nav button svg{display:none}
 nav button.active{background:var(--tint);color:var(--deep);font-weight:650}
 nav small{font-size:13px;font-weight:650;color:var(--accent)}nav small:empty{display:none}
-#reviewAccount{min-height:44px;font-weight:600;white-space:nowrap;color:var(--accent)}
-
-/* Search */
-.search-bar{position:sticky;top:0;z-index:2;display:flex;gap:8px;padding:8px 0;background:var(--wash)}
-#searchForm{flex:1;min-width:0;display:flex;align-items:center;gap:9px;border:1px solid #9abbb2;padding:4px 5px 4px 12px;background:#fff;border-radius:10px}
+#reviewAccount{grid-area:account;min-height:44px;font-weight:600;white-space:nowrap;color:var(--accent)}
+#searchForm{grid-area:search;display:flex;align-items:center;min-width:0;min-height:46px;border:1px solid #6f9a8e;border-radius:12px;background:white;padding-left:13px}
+#searchForm>svg{color:var(--accent)}
 #searchForm:focus-within{border-color:var(--accent)}
-#searchForm:has(input:focus-visible){outline:2px solid #00876d;outline-offset:2px}
-#searchForm input{border:0;outline:0;flex:1;min-width:0;min-height:40px;padding:6px 4px;background:none}
-#searchForm .primary{min-height:40px}
-.quick{display:flex;gap:8px;padding:2px 0 8px}
-.quick button,#toggle{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;color:var(--accent);font-weight:600;white-space:nowrap}
-.quick button{border-radius:22px;padding:8px 14px}
+#searchForm:has(input:focus-visible){outline:2px solid #00876d;outline-offset:1px}
+#query{flex:1;min-width:0;min-height:44px;border:0;outline:0;background:none;padding:6px 4px 6px 10px}
+#query::-webkit-search-cancel-button{display:none}
+#query:placeholder-shown+#queryClear{display:none}
+#queryClear{flex:none;min-width:44px;min-height:44px;padding:0;border:0;background:none;color:var(--muted)}
+#searchForm .primary{min-height:38px;margin-right:4px;padding:6px 18px}
+#searchForm #cityOpen{max-width:210px;min-height:28px;padding:0 12px;border:0;border-left:1px solid var(--line);border-radius:0;background:none}
+#cityOpen span{overflow:hidden;text-overflow:ellipsis}
+#cityOpen,.quick button,#toggle{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;color:var(--accent);font-weight:600;white-space:nowrap}
+#toggle{grid-area:toggle}
+
+/* Kinds of recruitment and quick filters. Where both don't fit in one row, the quick filters move above the tabs. */
+.views{display:flex;flex-wrap:wrap-reverse;align-items:center;justify-content:space-between;gap:6px 12px;padding-top:12px;margin-bottom:18px;border-bottom:1px solid var(--line)}
+.quick{flex:none;display:flex;gap:8px}
+.quick button{min-height:40px;border-radius:20px;padding:6px 13px;font-size:15px}
 .quick button[aria-pressed=true],.quick .chosen{background:var(--tint);border-color:var(--edge);color:var(--deep)}
-#follow{margin-left:auto}
-.count{background:var(--accent);color:white;border-radius:10px;min-width:20px;padding:0 6px;font-size:13px;line-height:20px;text-align:center}
-#typeTabs{display:flex;min-height:45px;gap:4px;overflow-x:auto;border-bottom:1px solid var(--line);margin-bottom:16px;scrollbar-width:none}
-#typeTabs button{flex:none;border:0;border-bottom:3px solid transparent;border-radius:0;background:none;min-height:44px;padding:8px 12px}
+.quick small{font-size:14px;font-weight:500;color:var(--muted)}
+#typeTabs{display:flex;min-width:0;min-height:49px;gap:2px;overflow-x:auto;margin-bottom:-1px;scrollbar-width:none}
+#typeTabs button{flex:none;border:0;border-bottom:3px solid transparent;border-radius:0;background:none;min-height:48px;padding:8px 10px}
 #typeTabs button:focus-visible{outline-offset:-3px}
 #typeTabs button[aria-pressed=true]{border-bottom-color:var(--accent);color:var(--deep);font-weight:650}
 #typeTabs small{color:var(--muted);font-size:13px;font-weight:500}
 
 /* Filters */
-#advanced{background:white;border:1px solid var(--line);border-radius:12px;padding:16px}
-#advanced select,#advanced input:not([type=checkbox]){width:100%;min-height:44px;border:1px solid var(--line);background:white;border-radius:8px;padding:8px 10px}
-#clear{border:0;padding:6px 8px;color:var(--accent)}
-.field{display:grid;gap:4px;margin-top:12px}
-.field label{font-size:14px;font-weight:650}
-.check{display:flex;align-items:center;gap:8px;min-height:44px}
+#advanced{background:white;border:1px solid var(--line);border-radius:12px;padding:12px 16px}
+#advanced h2{font-size:18px}
+#advanced select,#advanced input:not([type=checkbox]){width:100%;min-height:44px;border:1px solid var(--field);background:white;border-radius:8px;padding:8px 10px}
+#advanced input:disabled{border-color:var(--line);background:var(--wash)}
+.sheet-head{min-height:36px}
+#clear{border:0;padding:6px 8px;margin-right:-8px;color:var(--accent);font-weight:600}
+.field{display:grid;gap:6px;margin-top:12px}
+.field>:is(label,span){font-size:14px;font-weight:650}
+.choices{display:flex;flex-wrap:wrap;gap:6px}
+.choices button{min-height:38px;padding:5px 11px;border-radius:19px;font-size:15px;line-height:1.3}
+.choices button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:white;font-weight:600}
+.choices button:disabled{background:var(--wash);color:#7a8c8f}
+.choices small{font-size:13px;color:var(--muted)}.choices [aria-pressed=true] small,.choices :disabled small{color:inherit}
+.check{display:flex;align-items:center;gap:8px;min-height:44px;cursor:pointer}
 input[type=checkbox]{width:18px;height:18px;margin:0;accent-color:var(--accent);flex:none}
-.source-filters{display:grid;gap:8px;margin-top:10px}
-.extra-filters{margin-top:14px;border-top:1px solid var(--line);padding-top:12px}
-.extra-filters summary{cursor:pointer;font-weight:600;color:var(--accent);min-height:32px}
+.source-filters{display:grid;gap:8px;margin-top:8px}
+.extra-filters{margin-top:14px;border-top:1px solid var(--line);padding-top:4px}
+.extra-filters summary{cursor:pointer;font-weight:600;color:var(--accent);min-height:44px;padding:10px 0}
 #filters fieldset{min-width:0;border:0;margin:12px 0 0;padding:0}
-#filters legend{font-weight:650;padding:0;margin-bottom:4px}
-#filters label{display:flex;align-items:center;gap:8px;min-height:36px}
+#filters legend{font-size:14px;font-weight:650;padding:0;margin-bottom:4px}
+#filters label{display:flex;align-items:center;gap:8px;min-height:40px;cursor:pointer}
 #scoreError{color:#9b3021;font-size:14px}#score[aria-invalid=true]{border-color:#9b3021!important}
 
 /* Results */
 .results{min-width:0}
-.resultbar{min-height:44px;margin:0 0 10px}
-.resultbar small{margin-left:4px;color:var(--muted);font-size:14px;font-weight:500;white-space:nowrap}
+.resultbar{min-height:44px;margin:0 0 12px}
+.resultbar small{color:var(--muted);font-size:15px;font-weight:500;letter-spacing:0;white-space:nowrap}
+#updated{display:block;font-size:14px;color:var(--muted)}
+#updated.stale{font-weight:600;color:var(--late)}
 #sort{border:1px solid var(--line);background:white;border-radius:8px;padding:8px 10px;min-height:44px;min-width:0;max-width:100%}
-#heading:focus-visible{outline:0}
-#chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}#chips:empty{display:none}
+#chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}#chips:empty{display:none}
 #chips button{max-width:100%;min-height:36px;overflow-wrap:anywhere;text-align:left;background:#e3f1ed;color:var(--deep);border:0;border-radius:18px;font-size:14px;padding:6px 12px}
 #chips .clear-filters,#chips .last-search{background:white;border:1px solid var(--line)}
 #chips .last-search{display:inline-flex;align-items:center;gap:6px}
-.banner{display:flex;align-items:center;gap:8px;width:100%;min-height:44px;margin-bottom:10px;text-align:left;font-weight:600;background:#fff0dc;border-color:#f0d9b5;color:#7b3e0a}
+.banner{display:flex;align-items:center;gap:8px;width:100%;min-height:46px;margin-bottom:12px;padding-inline:14px;border-radius:10px;text-align:left;font-weight:600;background:#fff0dc;border-color:#f0d9b5;color:#7b3e0a}
+.banner span{flex:1}
 #refreshList{background:var(--tint);border-color:var(--edge);color:var(--deep)}
-#unknownNotice{display:flex;align-items:center;justify-content:space-between;gap:8px 14px;background:#fff6e8;border:1px solid #f0d9b5;border-radius:10px;padding:8px 8px 8px 14px;margin:10px 0;font-size:15px;line-height:1.4}
+#unknownNotice{display:flex;align-items:center;justify-content:space-between;gap:8px 14px;background:#fff6e8;border:1px solid #f0d9b5;border-radius:10px;padding:8px 8px 8px 14px;margin:0 0 12px;font-size:15px;line-height:1.4}
 #unknownNotice button{min-height:44px;font-weight:650;color:var(--accent)}
-.group{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:16px;margin:12px 0 2px;color:var(--muted)}
-.group small{font-size:14px;font-weight:500}
-.group button{min-height:44px;padding:6px 14px;font-size:14px;font-weight:600;color:var(--accent)}
-#emptyResults{background:white;border:1px solid var(--line);border-radius:11px;padding:20px}
+.rest+#unknownNotice{margin-top:12px}
+#emptyResults{background:white;border:1px solid var(--line);border-radius:12px;padding:20px}
 #emptyResults p{color:var(--muted)}
 #emptyResults .tools{margin-top:12px}
 #emptyResults button{min-height:44px;font-weight:650}#emptyResults button:not(.primary){color:var(--accent)}
-#more{display:block;min-height:48px;padding:10px 22px;margin:16px auto;font-weight:650;color:var(--accent)}
-footer{font-size:14px;color:var(--muted);flex-wrap:wrap;margin-top:17px}footer button{min-height:44px}
+.rest{display:grid;justify-items:center;gap:6px;margin:16px 0}
+#more{min-height:48px;padding:10px 24px;font-weight:650;color:var(--accent)}
+footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 28px;margin-top:22px;font-size:14px;color:var(--muted)}
+footer p{flex:1 1 300px;max-width:72ch;margin:0}footer button{min-height:44px}
 
-/* Listing cards */
-#list{display:grid;gap:8px}
-article{display:grid;grid-template-columns:40px minmax(0,1fr) auto auto;grid-template-areas:"logo info due actions";gap:4px 14px;align-items:start;padding:14px 16px;border:1px solid var(--line);background:white;border-radius:11px;cursor:pointer;scroll-margin:76px 0 80px}
-article:hover,article:focus-within{border-color:var(--edge)}
+/* The list is one sheet. Sorted by deadline, its headings are the days of a calendar and stay in sight. */
+#list{border:1px solid var(--line);border-radius:12px;background:white}
+#list:empty{display:none}
+.group{position:sticky;top:var(--bar);z-index:1;display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:42px;padding:4px 16px;border-block:1px solid var(--line);background:#eaf3f0;font-size:16px;letter-spacing:-.005em}
+.group:first-child{border-top:0;border-radius:11px 11px 0 0}
+.group small{margin-left:2px;font-size:14px;font-weight:500;color:var(--muted)}
+.group.late{background:#fff0dc;color:#7b3e0a}.group.late small{color:inherit}
+.group button{min-height:36px;padding:4px 14px;font-size:14px;font-weight:600;color:var(--accent)}
+article{display:grid;grid-template-columns:40px minmax(0,1fr) auto;grid-template-areas:"logo info info" ". due actions";gap:4px 14px;align-items:center;padding:16px 16px 10px;cursor:pointer;scroll-margin:46px 0 16px}
+article+article{border-top:1px solid var(--line)}
+article:first-child{border-radius:11px 11px 0 0}article:last-child{border-radius:0 0 11px 11px}
 article.reviewed{background:#f8faf9}
-.logo{grid-area:logo}.logo img,.emblem{width:40px;height:40px;object-fit:contain}
-.emblem{display:grid;place-items:center;border-radius:8px;font-size:19px;font-weight:700;line-height:1}
+.logo{grid-area:logo;align-self:start;padding-top:2px}.logo img,.emblem{width:40px;height:40px;object-fit:contain}
+.emblem{display:grid;place-items:center;border-radius:10px;font-size:19px;font-weight:700;line-height:1}
 .tone0{background:#e8ebfb;color:#3c4a9e}.tone1{background:#fbe9ee;color:#a23a5c}.tone2{background:#e0f1eb;color:#0a705c}.tone3{background:#fdf0dc;color:#8a5208}
 .tone4{background:#e2eff8;color:#1f5f8b}.tone5{background:#f0e8f8;color:#6b3f94}.tone6{background:#e8f2dc;color:#48691a}.tone7{background:#fbe8e0;color:#9c4221}
 .info{grid-area:info;min-width:0;overflow-wrap:anywhere}
@@ -103,57 +137,67 @@ article.reviewed{background:#f8faf9}
 .info>p{margin:1px 0 0;font-size:15px}
 .info>.roles{color:var(--muted);font-size:14px;margin-top:3px}
 .open-job{color:var(--ink);font-weight:700;border-radius:4px}
-article:hover .open-job{color:var(--accent)}
-.meta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin-top:5px;font-size:14px;color:var(--muted)}
-.meta .fact:has(+.fact)::after{content:'·';margin-left:8px}
+.opened .open-job{color:#54696d;font-weight:600}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;margin-top:6px;font-size:14px;color:var(--muted)}
+.meta .place{display:inline-flex;align-items:center;gap:4px;color:var(--ink)}
+.meta .place svg{width:15px;height:15px;color:var(--accent)}
 .meta .badge{font-size:13px}
 .badges{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 12px;font-size:14px}
 .badge{background:#e8f2ef;border-radius:5px;padding:2px 8px}
 .badge.fresh{background:var(--accent);color:white;font-size:12px;font-weight:650;vertical-align:2px}
 .alertDate{background:#fff0dc;color:#7b3e0a}.inactive{background:#eef1f3}.openDate{background:var(--tint);color:var(--deep)}.infoDate{background:#e5eefb;color:#1f4a85}
-.due{grid-area:due;text-align:right;font-size:14px;color:var(--muted);white-space:nowrap;min-width:112px}
-.due b{display:block;font-size:16px;color:var(--ink)}
-.soon b,.dates .soon span{color:#a3430a}
-.actions{grid-area:actions;display:flex;gap:6px}
-.actions button{min-height:44px;min-width:44px}
+.due{grid-area:due;font-size:14px;color:var(--muted)}
+.due b{margin-right:8px;font-size:15px;white-space:nowrap;color:var(--ink)}.due span{display:inline-block}
+.soon b,.dates .soon span{color:var(--late)}
+.actions{grid-area:actions;display:flex;margin-right:-10px}
+.actions button{min-height:44px;min-width:44px;border-color:transparent;background:none}
 .review-toggle{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:5px 10px;font-size:14px;color:var(--accent)}
-.review-toggle svg{width:17px;height:17px}
-.save{padding:5px 9px}
+.save{padding:5px 9px;color:var(--accent)}
 .review-toggle[aria-pressed=true],.save.active,#editApplication.active{background:#e1f2e8;border-color:var(--accent)}
-.save.active svg{fill:currentColor;color:var(--accent)}
+.actions :is(.review-toggle[aria-pressed=true],.save.active){border-color:transparent;background:none;font-weight:650}
+.save.active svg{fill:currentColor}
+@media(hover:hover){
+ article:hover{background:#f7fbfa}
+ article:hover .open-job{color:var(--accent)}
+ .actions button:hover:enabled{background:var(--tint)}
+}
+/* Stands in for the list while it is on its way. */
+.loading{margin:0;padding:14px 16px;color:var(--muted)}.loading button{min-height:44px;margin:8px 0 0;display:block;font-weight:650;color:var(--accent)}
+.ghost{height:112px;border-top:1px solid var(--line);background:linear-gradient(#e6eeec 0 0) 16px 18px/40px 40px,linear-gradient(#e6eeec 0 0) 70px 20px/min(44%,300px) 16px,linear-gradient(#eff4f3 0 0) 70px 46px/min(32%,220px) 12px,linear-gradient(#eff4f3 0 0) 70px 74px/min(56%,360px) 12px;background-repeat:no-repeat}
 
 /* Windows */
-dialog{width:610px;max-width:calc(100% - 2*max(13px,env(safe-area-inset-left),env(safe-area-inset-right)));max-height:84dvh;padding:0 20px 20px;border-radius:14px;border:1px solid var(--line);color:var(--ink);overflow:auto;overscroll-behavior:contain}
+dialog{width:640px;max-width:calc(100% - 2*max(13px,env(safe-area-inset-left),env(safe-area-inset-right)));max-height:84dvh;padding:0;border:0;border-radius:16px;color:var(--ink);overflow:hidden}
+dialog[open]{display:flex;flex-direction:column;animation:open .16s ease-out}
+@keyframes open{from{transform:translateY(18px)}}
 dialog.wide{width:980px}
 dialog::backdrop{background:#132c3299}
-#detail{overflow-wrap:anywhere}
-.dialog-header{position:sticky;top:0;z-index:1;align-items:flex-start;background:white;margin:0 -20px;padding:12px 12px 8px 20px}
+.dialog-header{flex:none;align-items:flex-start;padding:12px 12px 10px 20px;border-bottom:1px solid var(--line)}
 .dialog-header h3{flex:1;min-width:0;padding-top:9px;overflow-wrap:anywhere}
-.dialog-header button{flex:none;min-width:44px;min-height:44px}
-#windowBack{border:0;padding:8px;margin-left:-10px;font-size:20px;line-height:1;color:var(--accent)}
-dialog.job-detail[open]{display:flex;flex-direction:column;height:calc(100vh - 24px);height:min(720px,calc(100dvh - 24px));max-height:none;padding:0;overflow:hidden}
-.job-detail .dialog-header{margin:0;padding:10px 10px 8px 16px;border-bottom:1px solid var(--line)}
-.job-detail #detail{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;padding:4px 16px 16px}
-#jobNavigation{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:center;padding:10px 12px calc(10px + env(safe-area-inset-bottom));border-top:1px solid var(--line);font-size:14px}
+.dialog-header button{flex:none;min-width:44px;min-height:44px;border:0}
+#windowBack{padding:8px;margin-left:-14px;font-size:24px;line-height:1;color:var(--accent)}
+#detail{flex:1 1 auto;min-height:0;overflow:auto;overscroll-behavior:contain;padding:8px 20px 20px;overflow-wrap:anywhere}
+dialog.job-detail[open]{height:calc(100vh - 24px);height:min(760px,calc(100dvh - 24px));max-height:none}
+#jobNavigation{flex:none;display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:center;padding:10px 12px calc(10px + env(safe-area-inset-bottom));border-top:1px solid var(--line);font-size:14px}
 #jobNavigation button{min-height:44px;padding:6px}
 #jobNavigation button:disabled{background:var(--wash);color:var(--muted)}
 #jobPosition{white-space:nowrap;color:var(--muted);font-variant-numeric:tabular-nums}
 #detail a{display:block;padding:8px 0;border-bottom:1px solid var(--line)}
-.job-employer{font-size:16px;font-weight:600;margin:8px 0}
-.dates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:8px 0}
-.dates div,.facts,.noticeText{background:#f2f6f5;border-radius:8px;padding:10px 12px}
-.noticeText{background:#fff0dc;color:#7b3e0a}
-.dates div{font-size:14px}.dates b{display:block;font-size:16px}.dates span{font-weight:650}
-#detail h4{margin:18px 0 6px;font-size:16px}#detail h4 small{margin-left:4px;color:var(--muted);font-weight:500}
-.job-sources{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 12px}
+.job-employer{font-size:16px;font-weight:600;margin:6px 0 8px}
+.dates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:10px 0}
+.dates div,.facts,.noticeText{background:#f2f6f5;border-radius:10px;padding:10px 12px}
+.dates div{font-size:14px}.dates b{display:block;font-size:17px;line-height:1.4}.dates span{font-weight:650}
+.dates .deadline{background:var(--tint)}.dates .deadline.soon,.noticeText{background:#fff0dc;color:#7b3e0a}
+#detail .unstated{font-size:15px;font-weight:400;color:var(--muted)}
+#detail h4{margin:20px 0 6px;font-size:16px}#detail h4 small{margin-left:4px;color:var(--muted);font-weight:500}
+.job-sources{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0 8px}
 .official-source{width:100%}
 #detail .job-sources a{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:6px 12px;border:1px solid var(--line);border-radius:8px}
 #detail .official-source a{display:flex;justify-content:center;min-height:48px;background:var(--accent);border-color:var(--accent);color:white;font-weight:650}
 #detail .official-source a:hover{background:var(--deep)}
-.detail-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0}
+.detail-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:8px 0 12px}
 .detail-actions button{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:6px 10px;font-size:15px;font-weight:600;color:var(--accent)}
-#jobShareUrl{width:100%;padding:8px;border:1px solid var(--line);border-radius:8px}
-.job-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px 20px;margin:14px 0}
+#jobShareUrl{width:100%;padding:8px;border:1px solid var(--field);border-radius:8px}
+.job-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px 20px;margin:16px 0}
 .job-facts dt{font-size:14px;color:var(--muted)}.job-facts dd{margin:0;font-weight:600}
 #detail .job-facts a{display:inline-flex;align-items:center;gap:4px;border:0;padding:4px 0}
 .positions{list-style:none;margin:0;padding:0}
@@ -163,7 +207,7 @@ dialog.job-detail[open]{display:flex;flex-direction:column;height:calc(100vh - 2
 .more-positions summary{min-height:44px;padding:10px 0;color:var(--accent);font-weight:650;cursor:pointer}
 .window-foot{position:sticky;bottom:-20px;display:flex;gap:8px;justify-content:flex-end;margin:12px -20px -20px;padding:12px 20px calc(12px + env(safe-area-inset-bottom));background:white;border-top:1px solid var(--line)}
 .window-foot button{min-height:48px}.window-foot .primary{flex:1}
-.city-pick input[type=search]{width:100%;min-height:44px;padding:8px 12px;border:1px solid #9abbb2;border-radius:10px}
+.city-pick input[type=search]{width:100%;min-height:44px;padding:8px 12px;border:1px solid #6f9a8e;border-radius:10px}
 #cityList{list-style:none;margin:8px 0 0;padding:0}
 #cityList label{display:flex;align-items:center;gap:10px;min-height:44px;padding:4px 6px;border-bottom:1px solid var(--line);cursor:pointer}
 #cityList label:hover{background:var(--wash)}
@@ -181,19 +225,19 @@ dialog.job-detail[open]{display:flex;flex-direction:column;height:calc(100vh - 2
 .source-card{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-top:10px}
 #detail .source-card h4{margin:0;font-size:17px}#detail .source-card h4 a{display:inline-flex;align-items:center;gap:6px;border:0;padding:0}
 .source-card p{margin:6px 0 0;font-size:15px}
-.reminders{list-style:none;margin:4px 0 0;padding:0;display:grid;gap:10px}
+.reminders{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:10px}
 .reminders li{border:1px solid var(--line);border-radius:10px;padding:14px}
 .reminder-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px}
 .reminder-head>div:first-child{flex:1 1 200px;min-width:0;overflow-wrap:anywhere}
 #detail .reminders h4{margin:0;font-size:17px;line-height:1.35}.reminders p{margin:2px 0 0;font-size:15px}
-.reminders .due{white-space:normal}
+.reminders .due b{display:block}
 .reminder-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 #detail .reminder-actions a,.reminder-actions button{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:8px 14px;border-radius:8px;font-weight:650}
 #detail .reminder-actions a{background:var(--accent);border:1px solid var(--accent);color:white}
 
 /* Account and tracking */
 .review-login>label:not(.check){display:grid;gap:4px;margin:10px 0}
-.review-login input:not([type=checkbox]),.review-login select,.review-login textarea{width:100%;min-height:44px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:white}
+.review-login input:not([type=checkbox]),.review-login select,.review-login textarea{width:100%;min-height:44px;padding:8px 10px;border:1px solid var(--field);border-radius:8px;background:white}
 .review-login textarea{resize:vertical;min-height:90px}
 .review-login button{min-height:44px}
 #forgotPassword{margin-top:10px;padding:8px 0;border:0;background:none;color:var(--accent);text-decoration:underline}#googleLogin{margin-top:12px;min-height:44px}
@@ -221,130 +265,152 @@ dialog.job-detail[open]{display:flex;flex-direction:column;height:calc(100vh - 2
 #toastAction{border:0;min-height:44px;background:none;color:#8fe3cd;font-weight:700;white-space:nowrap}
 #toastAction:hover:enabled{color:white}
 
+/* Rows wide enough to hold the deadline and the buttons beside the text */
+@media(min-width:1180px),(min-width:761px) and (max-width:899px){
+ article{grid-template-columns:40px minmax(0,1fr) 116px auto;grid-template-areas:"logo info due actions";padding-block:15px;align-items:start}
+ .due{text-align:right;line-height:1.45}.due b{display:block;margin:0;font-size:16px}
+ .actions{margin-top:-8px}
+}
+/* The header takes two rows. The upper one scrolls away. */
+@media(max-width:1179px){
+ :root{--bar:61px}
+ .top{top:-56px;grid-template-columns:auto minmax(0,1fr) auto;grid-template-rows:minmax(56px,auto) minmax(60px,auto);grid-template-areas:"brand nav account" "search search search"}
+ nav{justify-self:end}
+ .views{display:block}
+ .quick{margin-bottom:6px}
+}
 @media(min-width:900px){
- .layout{display:grid;grid-template-columns:264px minmax(0,1fr);gap:20px;align-items:start}
- #advanced{position:sticky;top:72px;max-height:calc(100dvh - 88px);overflow:auto}
+ .layout{display:grid;grid-template-columns:264px minmax(0,1fr);gap:24px;align-items:start}
+ #advanced{position:sticky;top:calc(var(--bar) + 16px);max-height:calc(100dvh - var(--bar) - 32px);overflow:auto;overscroll-behavior:contain;scrollbar-width:thin}
  #toggle,.sheet-only{display:none!important}
- .city-window{display:grid;grid-template-columns:270px minmax(0,1fr);gap:20px;padding-top:4px}
+ .city-window{display:grid;grid-template-columns:270px minmax(0,1fr);gap:20px;padding-top:6px}
  #cityList{height:min(420px,52dvh);overflow:auto}
  .city-map{align-self:center}
 }
 @media(max-width:899px){
+ .top{grid-template-areas:"brand nav account" "search search toggle"}
+ #toggle{min-height:46px;border-radius:12px}
  .layout>#advanced{display:none}
- #filterSheet{width:100%;max-width:none;max-height:92dvh;margin:auto 0 0;padding:0 env(safe-area-inset-right) 0 env(safe-area-inset-left);border-width:1px 0 0;border-radius:16px 16px 0 0}
- #filterSheet #advanced{border:0;border-radius:0;padding:12px 16px 0}
+ #filterSheet{width:100%;max-width:none;max-height:92dvh;margin:auto 0 0;padding:0 env(safe-area-inset-right) 0 env(safe-area-inset-left);border-radius:16px 16px 0 0}
+ #filterSheet #advanced{border:0;border-radius:0;padding:0 16px;overflow:auto;overscroll-behavior:contain}
+ #advanced h2{font-size:20px}
+ .choices button{min-height:44px;padding:6px 14px;border-radius:22px}
  .sheet-foot{position:sticky;bottom:0;margin:12px -16px 0;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:white;border-top:1px solid var(--line)}
  #showResults{width:100%;min-height:48px}
- .sheet-head{position:sticky;top:0;z-index:1;background:white;margin:-12px -16px 0;padding:12px 12px 4px 16px}
+ .sheet-head{position:sticky;top:0;z-index:1;background:white;margin:0 -16px;padding:10px 10px 6px 16px}
  .sheet-head h2{flex:1}
- #clear,#closeFilters{min-height:44px;min-width:44px}
+ #clear,#closeFilters{min-height:44px;min-width:44px;margin:0;border:0}
 }
-@media(min-width:761px) and (max-width:899px){nav svg{display:none}}
 @media(max-width:760px){
+ :root{--bar:57px}
  body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
- main{width:calc(100% - 24px);margin-top:0}
- h1{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
- .top{padding:2px 12px;gap:4px}
+ main{width:calc(100% - 24px)}
+ .top{top:-48px;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:minmax(48px,auto) minmax(56px,auto);grid-template-areas:"brand account" "search toggle";gap:0 8px;padding-inline:12px}
+ .brand svg{width:26px;height:26px}
  #reviewAccount{border:0;padding-right:0;font-size:15px}
- nav{position:fixed;inset:auto 0 0;z-index:3;gap:0;padding:0 4px env(safe-area-inset-bottom);background:white;border-top:1px solid var(--line)}
+ #searchForm .primary{display:none}
+ nav{position:fixed;inset:auto 0 0;z-index:3;justify-self:stretch;gap:0;padding:0 4px env(safe-area-inset-bottom);background:white;border-top:1px solid var(--line)}
  nav button{position:relative;flex:1 1 0;min-width:0;flex-direction:column;justify-content:center;gap:2px;min-height:60px;padding:6px 2px;border-radius:0;font-size:12px;line-height:1.3;color:var(--muted)}
- nav button svg{width:22px;height:22px}
+ nav button svg{display:block;width:22px;height:22px}
  nav button.active{background:none;color:var(--accent)}
  nav button.active::before{content:'';position:absolute;top:-1px;left:22%;right:22%;height:3px;border-radius:0 0 3px 3px;background:var(--accent)}
  nav small{position:absolute;top:5px;left:calc(50% + 9px);min-width:18px;padding:0 5px;border-radius:9px;background:var(--accent);color:white;font-size:11px;line-height:18px;text-align:center}
- .search-bar{margin-inline:-12px;padding:6px 12px}
- #searchForm .primary{display:none}
- #searchForm{padding:3px 6px 3px 12px}
- .quick,#typeTabs{margin-inline:-12px;padding-inline:12px;overflow-x:auto;scrollbar-width:none}
- .quick{padding-block:2px 6px}
- .quick button{flex:none;min-height:40px;padding:6px 12px;font-size:15px}
+ .views{margin-inline:-12px;margin-bottom:12px;padding-top:8px}
+ .quick,#typeTabs{padding-inline:12px;overflow-x:auto;scrollbar-width:none}
+ .quick{margin-bottom:2px;padding-block:2px}
+ .quick button{flex:none;padding:6px 12px}
  .quick svg{width:16px;height:16px}
- #follow{margin-left:0}
- #typeTabs{padding-inline:4px;margin-bottom:6px}
- #typeTabs button{padding:8px 10px}
- .resultbar{margin-bottom:6px}
- #heading{font-size:18px}
+ /* An unsaved search can be saved without scrolling this row. */
+ #cityOpen{order:-2}#follow.unsaved{order:-1}
+ #typeTabs{padding-inline:4px}
+ .resultbar{margin-bottom:10px}
+ #heading{font-size:19px}
  #unknownNotice{font-size:14px;padding-left:12px}
  #sort{border:0;background:none;color:var(--accent);font-weight:600;text-align:right;padding:6px 0}
- article{grid-template-columns:34px minmax(0,1fr) auto;grid-template-areas:"logo info info" "due due actions";gap:8px 10px;padding:12px;align-items:center}
- .logo{align-self:start}.logo img,.emblem{width:34px;height:34px}.emblem{font-size:17px}
- .due{text-align:left;white-space:normal;min-width:0;line-height:1.4}.due b{font-size:15px}
- dialog[aria-labelledby]{width:100%;max-width:none;max-height:92dvh;margin:auto 0 0;border-width:1px 0 0;border-radius:16px 16px 0 0;padding:0 16px 16px}
- dialog .dialog-header{margin:0 -16px;padding:8px 8px 8px 16px}
- dialog.job-detail[open]{height:100vh;height:100dvh;max-height:none;margin:0;padding:0;border:0;border-radius:0}
- dialog.job-detail .dialog-header{margin:0}
+ #list{margin-inline:-12px;border-inline:0;border-radius:0}
+ .group{padding-inline:12px}
+ article{grid-template-columns:36px minmax(0,1fr) auto;gap:4px 12px;padding:14px 12px 6px;scroll-margin-bottom:80px}
+ #list>*{border-radius:0!important}
+ .logo img,.emblem{width:36px;height:36px}.emblem{font-size:17px}
+ .ghost{background-position:12px 16px,60px 18px,60px 44px,60px 72px}
+ .loading{padding-inline:12px}
+ dialog[aria-labelledby]{width:100%;max-width:none;max-height:92dvh;margin:auto 0 0;border-radius:16px 16px 0 0}
+ .dialog-header{padding:8px 8px 8px 16px}
+ #detail{padding:8px 16px 16px}
+ dialog.job-detail[open]{height:100vh;height:100dvh;max-height:none;margin:0;border-radius:0}
  .city-window{display:flex;flex-direction:column;gap:8px}.city-map{order:-1}#mapOpen{margin-top:0}
  .window-foot{bottom:-16px;margin:12px -16px -16px;padding-inline:16px}
  .detail-actions button{font-size:14px;padding:6px}
  body>#toast{bottom:calc(72px + env(safe-area-inset-bottom))}
  #chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-12px;padding-inline:12px}#chips button{flex:none;max-width:78vw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 }
-@media(prefers-reduced-motion:reduce){#toast{transition:none}}
+@media(prefers-reduced-motion:reduce){#toast{transition:none}dialog[open]{animation:none}}
 </style>
+<button type="button" id="skip">İlanlara geç</button>
 <header class="top">
- <a class="brand" href="./index.html"><i data-icon="building"></i>KamuFind</a>
+ <a class="brand" href="./index.html"><svg aria-hidden="true" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="currentColor"/><path d="M4 12L16 5L28 12ZM8 15V24M16 15V24M24 15V24M5 26H27" fill="#fff" stroke="#fff" stroke-width="2"/></svg>KamuFind</a>
+ <form id="searchForm" role="search">
+  <i data-icon="search"></i><input type="search" aria-label="İlan ara" placeholder="Kadro, kurum, şehir" id="query" autocomplete="off" enterkeyhint="search"><button type="button" id="queryClear" aria-label="Aramayı temizle">✕</button><button class="primary">Ara</button>
+ </form>
+ <button type="button" id="toggle" aria-haspopup="dialog">Filtreler</button>
  <nav aria-label="İlan listeleri"><button id="all" class="active" aria-current="true"><i data-icon="list"></i>İlanlar</button><button id="saved"><i data-icon="save"></i>Kaydettiklerim<small id="savedCount"></small></button><button id="reviewedList"><i data-icon="check"></i>İncelenenler</button><button id="archive"><i data-icon="box"></i>Arşiv</button></nav>
  <button type="button" id="reviewAccount">Giriş yap</button>
 </header>
 <main>
- <h1>Kamu ilanları</h1>
- <div class="search-bar">
-  <form id="searchForm" role="search">
-   <i data-icon="search"></i><input type="search" aria-label="İlan ara" placeholder="Kadro, kurum, şehir" id="query" autocomplete="off" enterkeyhint="search"><button class="primary">Ara</button>
-  </form>
-  <button type="button" id="toggle" aria-haspopup="dialog">Filtreler</button>
- </div>
- <div class="quick" role="group" aria-label="Hızlı filtreler">
-  <button type="button" id="cityOpen" aria-haspopup="dialog">Tüm şehirler</button>
-  <button type="button" id="news" aria-pressed="false" hidden></button>
-  <button type="button" id="urgent" aria-pressed="false" hidden></button>
-  <button type="button" id="follow" hidden></button>
+ <h1>Kamu personel alım ilanları</h1>
+ <div class="views">
+  <div class="quick" role="group" aria-label="Hızlı filtreler">
+   <button type="button" id="cityOpen" aria-haspopup="dialog">Tüm şehirler</button>
+   <button type="button" id="news" aria-pressed="false" title="Son iki günde eklenen ilanlar" hidden></button>
+   <button type="button" id="urgent" aria-pressed="false" title="Son başvurusuna en çok 3 gün kalan ilanlar" hidden></button>
+   <button type="button" id="follow" hidden></button>
+  </div>
+  <div id="typeTabs" role="group" aria-label="Alım türü"></div>
  </div>
  <input type="hidden" id="city"><input type="checkbox" id="cityStrict" aria-label="Şehri belirtilmeyenler hariç" hidden>
  <select id="quickType" aria-label="Alım türü" hidden><option value="">Tüm alım türleri</option></select>
- <div id="typeTabs" role="group" aria-label="Alım türü"></div>
  <div class="layout">
  <aside id="advanced" aria-label="Filtreler">
-  <div class="row sheet-head"><h2>Filtreler</h2><button type="button" id="clear">Temizle</button><button type="button" id="closeFilters" class="sheet-only" aria-label="Kapat">✕</button></div>
-  <div class="field" id="deadlineFilter"><label for="deadline">Son başvuru</label><select id="deadline"><option value="">Tüm tarihler</option><option value="1">Bugün</option><option value="7">Önümüzdeki 7 gün</option><option value="30">Önümüzdeki 30 gün</option></select></div>
-  <div id="criteria">
-   <div class="field"><label for="education">Eğitim</label><select id="education"><option value="">Tüm düzeyler</option></select></div>
-   <div class="field"><label for="score">KPSS puanım</label><input id="score" type="text" inputmode="decimal" placeholder="Örnek: 82,5" autocomplete="off" aria-describedby="scoreHelp"></div>
-   <p id="scoreError" role="status" hidden></p>
-   <p id="scoreHelp" class="filter-note">Puan girersen KPSS muafiyeti belirtilen ilanlar da gösterilir.</p>
-   <label class="check" id="noScore"><input id="noKPSS" type="checkbox">KPSS’siz alımlar</label>
-   <label class="check" id="unknownOption" hidden><input id="showUnknown" type="checkbox">Bilgisi eksik ilanları da göster</label>
-   <div class="field"><label for="org">Kurum türü</label><select id="org"><option value="">Tüm kurum türleri</option></select></div>
-  </div>
+  <div class="row sheet-head"><h2 tabindex="-1">Filtreler</h2><button type="button" id="clear" hidden>Temizle</button><button type="button" id="closeFilters" class="sheet-only" aria-label="Kapat">✕</button></div>
+  <div class="field" role="group" aria-labelledby="educationName"><span id="educationName">Eğitim</span><select id="education" aria-label="Eğitim" hidden><option value="">Tüm düzeyler</option></select><div class="choices" id="educationChoices"></div></div>
+  <div class="field"><label for="score">KPSS puanım</label><input id="score" type="text" inputmode="decimal" placeholder="Örnek: 82,5" autocomplete="off" aria-describedby="scoreHelp"></div>
+  <p id="scoreError" role="status" hidden></p>
+  <p id="scoreHelp" class="filter-note" hidden>KPSS muafiyeti belirtilen ilanlar da gösterilir.</p>
+  <label class="check"><input id="noKPSS" type="checkbox">KPSS’siz alımlar</label>
+  <label class="check" id="unknownOption" hidden><input id="showUnknown" type="checkbox">Bilgisi eksik ilanları da göster</label>
+  <div class="field" id="deadlineFilter" role="group" aria-labelledby="deadlineName"><span id="deadlineName">Son başvuru</span><select id="deadline" aria-label="Son başvuru" hidden><option value="">Tüm tarihler</option><option value="1">Bugün</option><option value="7">7 gün içinde</option><option value="30">30 gün içinde</option></select><div class="choices" id="deadlineChoices"></div></div>
+  <div class="field" role="group" aria-labelledby="orgName"><span id="orgName">Kurum türü</span><select id="org" aria-label="Kurum türü" hidden><option value="">Tüm kurum türleri</option></select><div class="choices" id="orgChoices"></div></div>
   <details class="extra-filters">
-   <summary>Kaynak ve ilan durumu</summary>
+   <summary>Kaynak ve başvuru durumu</summary>
    <div class="source-filters">
     <select id="src" aria-label="Kaynak"><option value="">Tüm kaynaklar</option></select>
     <select id="memcat" aria-label="Memurlar.net kategorisi" hidden><option value="">Tüm kategoriler</option></select>
    </div>
    <div id="filters"></div>
   </details>
-  <p class="filter-note">Birden fazla kadro içeren ilanlarda koşullar kadroya göre değişebilir.</p>
+  <p class="filter-note" id="positionsHelp" hidden>Birden fazla kadro içeren ilanlarda koşullar kadroya göre değişebilir.</p>
   <div class="sheet-foot sheet-only"><button type="button" class="primary" id="showResults">İlanları göster</button></div>
  </aside>
  <section class="results" aria-labelledby="heading">
  <button type="button" id="refreshList" class="banner" hidden></button>
  <button type="button" id="applicationReminders" class="banner" aria-haspopup="dialog" hidden></button>
  <div class="row resultbar">
-  <h2 id="heading" tabindex="-1" aria-live="polite" aria-atomic="true">Güncel ilanlar</h2>
+  <div><h2 id="heading" tabindex="-1" aria-live="polite" aria-atomic="true">Güncel ilanlar</h2><span id="updated"></span></div>
   <select id="sort" aria-label="Sıralama"><option>En yeni</option><option>Son tarihi yakın</option><option>Kontenjanı çok</option></select>
  </div>
  <div id="chips" role="group" aria-label="Seçili filtreler"></div>
  <div id="unknownNotice" hidden><span id="unknownText"></span> <button type="button" id="unknownShow">Göster</button></div>
- <div id="list"><p>İlanlar yükleniyor…</p></div><section id="emptyResults" aria-label="Arama sonucu" hidden></section><button type="button" id="more" hidden></button><section id="unavailableApplications" hidden></section>
+ <div id="list"><p class="loading">İlanlar yükleniyor…</p><div class="ghost"></div><div class="ghost"></div><div class="ghost"></div><div class="ghost"></div></div><section id="emptyResults" aria-label="Arama sonucu" hidden></section>
+ <div class="rest" hidden><button type="button" id="more"></button><span class="filter-note" id="shown"></span></div>
+ <section id="unavailableApplications" hidden></section>
  </section>
  </div>
- <noscript><p>İlanları listelemek için tarayıcında JavaScript açık olmalı.</p></noscript>
- <footer class="row"><span id="checkTime"></span><button type="button" id="sources">Kaynaklar</button></footer>
+ <noscript><style>#list{display:none}</style><p>İlanları listelemek için tarayıcında JavaScript açık olmalı.</p></noscript>
+ <footer><p>KamuFind bağımsız bir takip sitesidir, bir kamu kurumuna ait değildir. Başvurmadan önce tarihleri ve koşulları kurumun kendi duyurusundan doğrula.</p><button type="button" id="sources">Kaynaklar</button></footer>
 </main>
 <div id="toast" role="status"><span id="toastText"></span><button type="button" id="toastAction" hidden></button></div>
 <dialog aria-labelledby="title">
- <div class="row dialog-header"><button type="button" id="windowBack" aria-label="Geri" hidden>‹</button><h3 id="title"></h3><button type="button" id="closeDialog" aria-label="Kapat">✕</button></div>
+ <div class="row dialog-header"><button type="button" id="windowBack" aria-label="Geri" hidden>‹</button><h3 id="title" tabindex="-1"></h3><button type="button" id="closeDialog" aria-label="Kapat">✕</button></div>
  <div id="detail"></div>
  <div id="jobNavigation" role="group" aria-label="İlanlar arasında gezin" hidden>
   <button type="button" id="previousJob">← Önceki ilan</button>
@@ -353,4 +419,6 @@ dialog.job-detail[open]{display:flex;flex-direction:column;height:calc(100vh - 2
  </div>
 </dialog>
 <dialog id="filterSheet" aria-label="Filtreler"></dialog>
-<script src="data.js"></script><script src="listings.js?v=6"></script><script src="supabase-config.js"></script><script src="reviews.js?v=6"></script><script src="account.js?v=6"></script><script src="app.js?v=6"></script></html>
+<script src="data.js"></script><script src="listings.js?v=7"></script><script src="supabase-config.js"></script><script src="reviews.js?v=7"></script><script src="account.js?v=7"></script><script src="app.js?v=7"></script>
+<!-- Still loading at this point means that one of the files above didn't arrive. -->
+<script>if(document.querySelector('.loading'))document.querySelector('#list').innerHTML='<p class="loading"><b>Sayfa tam yüklenemedi.</b> Bağlantını kontrol edip yeniden dene. <button type="button" onclick="location.reload()">Sayfayı yenile</button></p>'</script></html>
