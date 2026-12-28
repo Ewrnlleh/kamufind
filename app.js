@@ -810,8 +810,9 @@ function moveJob(step){
 }
 previousJob.onclick=()=>moveJob(-1)
 nextJob.onclick=()=>moveJob(1)
-dialog.addEventListener('keydown',e=>{
- if($('#jobNavigation').hidden||e.altKey||e.ctrlKey||e.metaKey||e.shiftKey||e.target.closest('input,select,textarea,[contenteditable]'))return
+// Heard on the whole page: a button that is locked while it saves, or that disappears, takes the focus out of the window.
+document.addEventListener('keydown',e=>{
+ if(!dialog.open||$('#jobNavigation').hidden||e.altKey||e.ctrlKey||e.metaKey||e.shiftKey||e.target.closest('input,select,textarea,[contenteditable]'))return
  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
    e.preventDefault()
    moveJob(e.key==='ArrowLeft'?-1:1)

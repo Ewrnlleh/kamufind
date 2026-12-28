@@ -180,6 +180,9 @@ dialog.job-detail[open]{height:calc(100vh - 24px);height:min(760px,calc(100dvh -
 #jobNavigation{flex:none;display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:center;padding:10px 12px calc(10px + env(safe-area-inset-bottom));border-top:1px solid var(--line);font-size:14px}
 #jobNavigation button{min-height:44px;padding:6px}
 #jobNavigation button:disabled{background:var(--wash);color:var(--muted)}
+#jobNavigation kbd{font:inherit}
+/* Where there is a keyboard, the arrows look like the keys that do the same. */
+@media(hover:hover) and (pointer:fine){#jobNavigation kbd{display:inline-block;min-width:26px;margin-inline:3px;border:1px solid var(--edge);border-bottom-width:3px;border-radius:6px;background:var(--wash);line-height:20px}}
 #jobPosition{white-space:nowrap;color:var(--muted);font-variant-numeric:tabular-nums}
 #detail a{display:block;padding:8px 0;border-bottom:1px solid var(--line)}
 .job-employer{font-size:16px;font-weight:600;margin:6px 0 8px}
@@ -413,12 +416,12 @@ dialog.job-detail[open]{height:calc(100vh - 24px);height:min(760px,calc(100dvh -
  <div class="row dialog-header"><button type="button" id="windowBack" aria-label="Geri" hidden>‹</button><h3 id="title" tabindex="-1"></h3><button type="button" id="closeDialog" aria-label="Kapat">✕</button></div>
  <div id="detail"></div>
  <div id="jobNavigation" role="group" aria-label="İlanlar arasında gezin" hidden>
-  <button type="button" id="previousJob">← Önceki ilan</button>
+  <button type="button" id="previousJob" title="Kısayol: sol ok tuşu"><kbd aria-hidden="true">←</kbd> Önceki ilan</button>
   <span id="jobPosition" role="status" aria-atomic="true"></span>
-  <button type="button" id="nextJob">Sonraki ilan →</button>
+  <button type="button" id="nextJob" title="Kısayol: sağ ok tuşu">Sonraki ilan <kbd aria-hidden="true">→</kbd></button>
  </div>
 </dialog>
 <dialog id="filterSheet" aria-label="Filtreler"></dialog>
-<script src="data.js"></script><script src="listings.js?v=7"></script><script src="supabase-config.js"></script><script src="reviews.js?v=7"></script><script src="account.js?v=7"></script><script src="app.js?v=7"></script>
+<script src="data.js"></script><script src="listings.js?v=8"></script><script src="supabase-config.js"></script><script src="reviews.js?v=8"></script><script src="account.js?v=8"></script><script src="app.js?v=8"></script>
 <!-- Still loading at this point means that one of the files above didn't arrive. -->
 <script>if(document.querySelector('.loading'))document.querySelector('#list').innerHTML='<p class="loading"><b>Sayfa tam yüklenemedi.</b> Bağlantını kontrol edip yeniden dene. <button type="button" onclick="location.reload()">Sayfayı yenile</button></p>'</script></html>
