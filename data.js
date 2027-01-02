@@ -1,5 +1,5 @@
 window.feed={
- "updated": "2027-01-02T14:14:41.527018+03:00",
+ "updated": "2027-01-02T14:46:43.749170+03:00",
  "jobs": [
   {
    "name": "DEVLET DEMİRYOLLARI TAŞIMACILIK A.Ş GENEL MÜDÜRLÜĞÜ",
@@ -2940,14 +2940,20 @@ window.feed={
    "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=rAYfMygVgHq2wlKNl5%2baTIdIBkZUfmS9hC37f%2f309I5Db6uqaacPne0txwt6p3SyDnONfw90aH0XK21WtjwAx5vovXRGWNYveqto5djnUAiVanGT5hZJ4aCclCA8YllQ",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/576.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=rAYfMygVgHq2wlKNl5%2baTIdIBkZUfmS9hC37f%2f309I5Db6uqaacPne0txwt6p3SyDnONfw90aH0XK21WtjwAx5vovXRGWNYveqto5djnUAiVanGT5hZJ4aCclCA8YllQ"
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=rAYfMygVgHq2wlKNl5%2baTIdIBkZUfmS9hC37f%2f309I5Db6uqaacPne0txwt6p3SyDnONfw90aH0XK21WtjwAx5vovXRGWNYveqto5djnUAiVanGT5hZJ4aCclCA8YllQ",
+    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2345424/kamu-akademik-personel-akademik-personel-alimlari-kirklareli-universitesi-ogretim-uyesi-alim-ilani",
+    "Memurlar.net": "https://www.memurlar.net/ilan/87518/kirklareli-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html"
    },
    "noKPSS": false,
    "count": 14,
    "cities": [],
    "education": [],
    "roles": [],
-   "scores": []
+   "scores": [],
+   "categories": [
+    "Akademik İlanlar (Devlet)"
+   ],
+   "memTitle": "Kırklareli Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı"
   },
   {
    "name": "KOCAELİ ÜNİVERSİTESİ",
@@ -3334,8 +3340,9 @@ window.feed={
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/598.png",
    "sources": {
     "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261231-4-97.pdf",
-    "Memurlar.net": "https://www.memurlar.net/ilan/87525/tekirdag-namik-kemal-universitesi-ogretim-uyesi-alim-ilani.html",
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=%2fpCNJ8rccXTwJbLICqGTDxoI%2f7XY%2fed%2fP4gcdgFolW4QBs7jUYfPzxygH76oF0TwrrtpqvH15mv3ay47w8hqHNyEHJsEJgDCoGuxM5mr7WOQML5zMjT%2b8oqrv7c3Q2Sw"
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=%2fpCNJ8rccXTwJbLICqGTDxoI%2f7XY%2fed%2fP4gcdgFolW4QBs7jUYfPzxygH76oF0TwrrtpqvH15mv3ay47w8hqHNyEHJsEJgDCoGuxM5mr7WOQML5zMjT%2b8oqrv7c3Q2Sw",
+    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2345962/kamu-akademik-personel-akademik-personel-alimlari-tekirdag-namik-kemal-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
+    "Memurlar.net": "https://www.memurlar.net/ilan/87525/tekirdag-namik-kemal-universitesi-ogretim-uyesi-alim-ilani.html"
    },
    "noKPSS": false,
    "count": 32,
@@ -3343,7 +3350,6 @@ window.feed={
    "education": [],
    "roles": [],
    "scores": [],
-   "published": "2026-12-31",
    "categories": [
     "Akademik İlanlar (Devlet)"
    ],
@@ -8129,8 +8135,9 @@ window.feed={
    "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=%2b4v9aX70nuP34MlxtK1XlMEoOeFBebcSDURZzsGtzawFHzNdS0%2f0DFd%2b1gWIwTiNx4vQ28xTuSea%2fBfQd2jBXBKqWHBB6T4%2b9iAS22IOgxmmEsIB%2bTwFMINKRGdYkk14",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/598.png",
    "sources": {
-    "Memurlar.net": "https://www.memurlar.net/ilan/87376/tekirdag-namik-kemal-universitesi-ogretim-uyesi-alim-i-lani.html",
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=%2b4v9aX70nuP34MlxtK1XlMEoOeFBebcSDURZzsGtzawFHzNdS0%2f0DFd%2b1gWIwTiNx4vQ28xTuSea%2fBfQd2jBXBKqWHBB6T4%2b9iAS22IOgxmmEsIB%2bTwFMINKRGdYkk14"
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=%2b4v9aX70nuP34MlxtK1XlMEoOeFBebcSDURZzsGtzawFHzNdS0%2f0DFd%2b1gWIwTiNx4vQ28xTuSea%2fBfQd2jBXBKqWHBB6T4%2b9iAS22IOgxmmEsIB%2bTwFMINKRGdYkk14",
+    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2338481/kamu-akademik-personel-akademik-personel-alimlari-tekirdag namik kemal universitesi rektorlugu-ogretim-uyesi-alim-ilani",
+    "Memurlar.net": "https://www.memurlar.net/ilan/87376/tekirdag-namik-kemal-universitesi-ogretim-uyesi-alim-i-lani.html"
    },
    "noKPSS": false,
    "count": 28,
@@ -8138,7 +8145,6 @@ window.feed={
    "education": [],
    "roles": [],
    "scores": [],
-   "published": "2026-12-25",
    "categories": [
     "Akademik İlanlar (Devlet)"
    ],
@@ -8155,8 +8161,9 @@ window.feed={
    "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Zw8nyl%2fJBOkFbcAw5tEewhCiUiV0KlSmJG5dQknG8qmWIrY98122O1Hrpl45bXavdRKXl7btf83ASkgmPcIctg8AmplazCWWi37kJ7iRspxGidEfcF41ca1cj2Pd0U53",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/576.png",
    "sources": {
-    "Memurlar.net": "https://www.memurlar.net/ilan/87377/kirklareli-universitesi-ogretim-uyesi-alim-i-lani.html",
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Zw8nyl%2fJBOkFbcAw5tEewhCiUiV0KlSmJG5dQknG8qmWIrY98122O1Hrpl45bXavdRKXl7btf83ASkgmPcIctg8AmplazCWWi37kJ7iRspxGidEfcF41ca1cj2Pd0U53"
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=Zw8nyl%2fJBOkFbcAw5tEewhCiUiV0KlSmJG5dQknG8qmWIrY98122O1Hrpl45bXavdRKXl7btf83ASkgmPcIctg8AmplazCWWi37kJ7iRspxGidEfcF41ca1cj2Pd0U53",
+    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2338477/kamu-akademik-personel-akademik-personel-alimlari-kirklareli universitesi rektorlugu-ogretim-uyesi-alim-ilani",
+    "Memurlar.net": "https://www.memurlar.net/ilan/87377/kirklareli-universitesi-ogretim-uyesi-alim-i-lani.html"
    },
    "noKPSS": false,
    "count": 17,
@@ -8164,7 +8171,6 @@ window.feed={
    "education": [],
    "roles": [],
    "scores": [],
-   "published": "2026-12-25",
    "categories": [
     "Akademik İlanlar (Devlet)"
    ],
@@ -8587,7 +8593,8 @@ window.feed={
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/588.png",
    "sources": {
     "Memurlar.net": "https://www.memurlar.net/ilan/87320/saglik-bilimleri-universitesi-ogretim-uyesi-alim-i-lani.html",
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=NfH3yV%2bCIMBmP3bYUSS9rlb6U8vG4CwJDG3V3%2fnqlabPM9bosXpcU4Bg6Y8zWc6G5lIQJ%2bGPIS1indnpD11kei4srhyQGtBuLYxk5AdPQlvRR4i9CtowdOg3F%2fk8F4tx"
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=NfH3yV%2bCIMBmP3bYUSS9rlb6U8vG4CwJDG3V3%2fnqlabPM9bosXpcU4Bg6Y8zWc6G5lIQJ%2bGPIS1indnpD11kei4srhyQGtBuLYxk5AdPQlvRR4i9CtowdOg3F%2fk8F4tx",
+    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2335310/kamu-akademik-personel-akademik-personel-alimlari-saglik-bilimleri-universitesi-rektorlugu-ogretim-uyesi-alim-ilani"
    },
    "noKPSS": false,
    "count": 0,
@@ -9105,7 +9112,8 @@ window.feed={
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/410.png",
    "sources": {
     "Memurlar.net": "https://www.memurlar.net/ilan/87309/anadolu-universitesi-ogretim-uyesi-alim-i-lani.html",
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=%2be%2f3cnZ1ZO25tRU0N%2flIqJrOJVALrIm2unwTNkZ1cbDjw824ZctgBBcUy%2b0WOj3DtHnPUOPkytdePVIaKr36yDxxImzEJ5TXl6HRVdMgRVJX8kvK1y8qYAfu7Yu4%2bCEl"
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=%2be%2f3cnZ1ZO25tRU0N%2flIqJrOJVALrIm2unwTNkZ1cbDjw824ZctgBBcUy%2b0WOj3DtHnPUOPkytdePVIaKr36yDxxImzEJ5TXl6HRVdMgRVJX8kvK1y8qYAfu7Yu4%2bCEl",
+    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2333782/kamu-akademik-personel-akademik-personel-alimlari-anadolu-universitesi-rektorlugu-ogretim-uyesi-alim-ilani"
    },
    "noKPSS": false,
    "count": 30,
@@ -9165,7 +9173,8 @@ window.feed={
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/403.png",
    "sources": {
     "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=GFJSC73qqaZAXOrQ6ZC2olvqhR96M60aGuTeHmFjYplINrVbEpV0e0qJ3t9TTqFNlvPnB%2fFqdR%2f1r1nBmK4lN4%2br7Fiv8otmtyfC05rcZTU2F5NFwypu7TgSh35zXE%2bb",
-    "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=8b68c185-3965-4745-8d95-c855af9ef0ca"
+    "Kariyer Kapısı": "https://kariyerkapisi.gov.tr/IlanDetay?i=8b68c185-3965-4745-8d95-c855af9ef0ca",
+    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2332192/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-trabzon-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani"
    },
    "noKPSS": false,
    "count": 4,
@@ -9241,14 +9250,19 @@ window.feed={
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/391.png",
    "sources": {
     "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-8.pdf",
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=AjXu32euA20lsnkmhsK%2bm8gRu%2bYrPTeiAci9NHkb7JOdPtlkNIO2WVAJrGtx4Ej0Bgl0%2fBJYwAzwRjxkB2zptpysWvitG5bvSNYkVWLpCZfF4ZLGxockoG%2b7q8IGoJkf"
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=AjXu32euA20lsnkmhsK%2bm8gRu%2bYrPTeiAci9NHkb7JOdPtlkNIO2WVAJrGtx4Ej0Bgl0%2fBJYwAzwRjxkB2zptpysWvitG5bvSNYkVWLpCZfF4ZLGxockoG%2b7q8IGoJkf",
+    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2332282/kamu-akademik-personel-akademik-personel-alimlari-izmir demokrasi universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
+    "Memurlar.net": "https://www.memurlar.net/ilan/87318/i-zmir-demokrasi-universitesi-ogretim-uyesi-ve-elemani-alim-i-lani.html"
    },
    "noKPSS": false,
    "count": 6,
    "cities": [],
    "education": [],
    "roles": [],
-   "scores": []
+   "scores": [],
+   "categories": [
+    "Akademik İlanlar (Devlet)"
+   ]
   },
   {
    "name": "İZMİR DEMOKRASİ ÜNİVERSİTESİ",
@@ -9281,7 +9295,8 @@ window.feed={
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/590_1.png",
    "sources": {
     "Resmî Gazete": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-7.pdf",
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=sRrRixxTF49z4TY0JCGtCOsb4%2b0ljBmGsKWqMuqH1WUxt9cveL1qbhl1%2fpqY%2btNjDttc9f335JaiTZ1dUTZwwnqg0oQvS1u1whqGC5IE%2beIrw2nWwb2oQlw7bib6zo57"
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=sRrRixxTF49z4TY0JCGtCOsb4%2b0ljBmGsKWqMuqH1WUxt9cveL1qbhl1%2fpqY%2btNjDttc9f335JaiTZ1dUTZwwnqg0oQvS1u1whqGC5IE%2beIrw2nWwb2oQlw7bib6zo57",
+    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2332274/kamu-akademik-personel-akademik-personel-alimlari-gebze teknik universitesi rektorlugunden-ogretim-uyesi-alim-ilani"
    },
    "noKPSS": false,
    "count": 5,
@@ -9688,7 +9703,8 @@ window.feed={
    "url": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=5TcOWTuVYFfpO%2bHm0T%2b0zpPhcOx7diad2FBiZhqQaBFAkhgkupklEOQTimHAyTjeh43LOLyUDUOtsOhrra%2bFlFi22uS9tKZ%2ffwFpbdYxT1mVBpLotLHEOu9dbe5t27At",
    "logo": "https://kamuilan.sbb.gov.tr/ilan_dosyalar/logolar/547.png",
    "sources": {
-    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=5TcOWTuVYFfpO%2bHm0T%2b0zpPhcOx7diad2FBiZhqQaBFAkhgkupklEOQTimHAyTjeh43LOLyUDUOtsOhrra%2bFlFi22uS9tKZ%2ffwFpbdYxT1mVBpLotLHEOu9dbe5t27At"
+    "SBB": "https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=5TcOWTuVYFfpO%2bHm0T%2b0zpPhcOx7diad2FBiZhqQaBFAkhgkupklEOQTimHAyTjeh43LOLyUDUOtsOhrra%2bFlFi22uS9tKZ%2ffwFpbdYxT1mVBpLotLHEOu9dbe5t27At",
+    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2332338/kamu-akademik-personel-akademik-personel-alimlari-zonguldak-bulent-ecevit-universitesi-ogretim-uyesi-alim-ilani"
    },
    "noKPSS": false,
    "count": 95,
@@ -11119,7 +11135,7 @@ window.feed={
   },
   {
    "name": "ADANA POZANTI YAŞAM RESTORAN LİMİTED ŞİRKETİ",
-   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "title": "Temizlik Görevlisi (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/1fdc1hjs/pozanti-yaşam-restoran-limited-şirketi.pdf",
    "start": "",
    "end": "2027-01-02",
@@ -11132,10 +11148,19 @@ window.feed={
     "İŞKUR": "https://iskur.gov.tr/medya/1fdc1hjs/pozanti-yaşam-restoran-limited-şirketi.pdf"
    },
    "noKPSS": false,
-   "count": 0,
+   "count": 2,
    "education": [],
-   "roles": [],
-   "scores": []
+   "roles": [
+    "Temizlik Görevlisi"
+   ],
+   "scores": [],
+   "vacancies": [
+    [
+     "Temizlik Görevlisi",
+     "Adana",
+     2
+    ]
+   ]
   },
   {
    "name": "Kahta Sosyal Yardımlaşma ve Danışma Vakfı",
@@ -11703,7 +11728,7 @@ window.feed={
   },
   {
    "name": "Aydın Didim Didper Per. Hiz. Turz. İnş. Tem. Gıda San.Ve Tic. A.Ş. 06.01.2027 (Engelli)",
-   "title": "Temizlik İşçisi (Enselli) ve 4 kadro daha (İşçi Alımı)",
+   "title": "Temizlik İşçisi (Engelli) ve 4 kadro daha (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/xmxaaekc/aydın-didim-didper-per-hiz-turz-inş-tem-gıda-sanve-tic-aş-06012027.pdf",
    "start": "",
    "end": "2027-01-06",
@@ -11722,13 +11747,13 @@ window.feed={
     "İlköğretim"
    ],
    "roles": [
-    "Temizlik İşçisi (Enselli)"
+    "Temizlik İşçisi (Engelli)"
    ],
    "scores": []
   },
   {
    "name": "Aydın Didim Didper Tur.İnş.Tem.Gıda San.Tic.A.Ş. 06.01.2027",
-   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "title": "Harita Mühendisi ve 29 kadro daha (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/kvyktcfq/aydın-didim-didper-turinştemgıda-santicaş-06012027.pdf",
    "start": "",
    "end": "2027-01-06",
@@ -11742,8 +11767,41 @@ window.feed={
    },
    "noKPSS": false,
    "count": 0,
-   "education": [],
-   "roles": [],
+   "education": [
+    "Lise",
+    "Ön lisans",
+    "İlköğretim"
+   ],
+   "roles": [
+    "Bahçe Bakım Elemanı",
+    "Beko Loder Operatörü",
+    "Büro İşçisi",
+    "Dikiş Eğitmeni",
+    "Elektrik Elektronik Teknisyeni",
+    "Elektrik Mühendisi",
+    "Elektrik Teknikeri",
+    "Forklift Operatörü",
+    "Genel Alan Sorumlusu",
+    "Grafik Tasarımcı",
+    "Gıda Teknikeri",
+    "Halkla İlişkiler Görevlisi",
+    "Harita Mühendisi",
+    "Kamyonet Şoförü",
+    "Kaynakçı",
+    "Makine Bakımcı",
+    "Operatör",
+    "Oto Yıkamacı",
+    "Peyzaj Mimarı",
+    "Psikolog",
+    "Sosyolog",
+    "Temizlik İşçisi",
+    "Tesisatçı",
+    "Ziraat Mühendisi",
+    "Çevre Mühendisi",
+    "Çöp Kamyonu Sürücüsü",
+    "İnşaat,Elektrik,Oto Mekanik,Oto Boya",
+    "Şoför"
+   ],
    "scores": []
   },
   {
@@ -11814,7 +11872,7 @@ window.feed={
   },
   {
    "name": "Aydın Didim Didper Per. Hiz. Turz. İnş. Tem. Gıda San.Ve Tic. A.Ş. 08.01.2027",
-   "title": "Gıda Teknikeri Açık İş Sapsı ve 33 kadro daha (İşçi Alımı)",
+   "title": "Gıda Teknikeri ve 33 kadro daha (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/pzqovsbn/aydın-didim-didper-per-hiz-turz-inş-tem-gıda-sanve-tic-aş-08012027.pdf",
    "start": "",
    "end": "2027-01-08",
@@ -11836,8 +11894,8 @@ window.feed={
    ],
    "roles": [
     "Gıda Mühendisi",
-    "Gıda Teknikeri Açık İş Sapsı",
-    "Kütüphane Personeli N İteliği",
+    "Gıda Teknikeri",
+    "Kütüphane Personeli",
     "Mimar",
     "Müzik Eğitmeni Yarı Zamanlı",
     "Müzik Öğretmeni",
@@ -11983,7 +12041,7 @@ window.feed={
   },
   {
    "name": "Solhan Sosyal Yardımlaşma ve Dayanışma Vakfı Müdürlüğü",
-   "title": "Yaşlı Evde Bakım   Personeli Personel Sayı İstihdam (İşçi Alımı)",
+   "title": "Yaşlı Evde Bakım Personeli (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/tujchywu/kurum-dişi-kamu-işçi-alimi-ilan-formu.pdf",
    "start": "",
    "end": "2027-01-04",
@@ -12001,7 +12059,7 @@ window.feed={
     "İlköğretim"
    ],
    "roles": [
-    "Yaşlı Evde Bakım   Personeli Personel Sayı İstihdam"
+    "Yaşlı Evde Bakım Personeli"
    ],
    "scores": []
   },
@@ -12275,7 +12333,7 @@ window.feed={
   },
   {
    "name": "Bolu Boluyu Seviyorum Personel A.Ş. 04.01.2027",
-   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "title": "Büro Personeli (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/sdbfjlqn/bolu-boluyu-seviyorum-personel-aş-04012027.pdf",
    "start": "",
    "end": "2027-01-04",
@@ -12288,14 +12346,25 @@ window.feed={
     "İŞKUR": "https://iskur.gov.tr/medya/sdbfjlqn/bolu-boluyu-seviyorum-personel-aş-04012027.pdf"
    },
    "noKPSS": false,
-   "count": 0,
-   "education": [],
-   "roles": [],
-   "scores": []
+   "count": 4,
+   "education": [
+    "İlköğretim"
+   ],
+   "roles": [
+    "Büro Personeli"
+   ],
+   "scores": [],
+   "vacancies": [
+    [
+     "Büro Personeli",
+     "Bolu",
+     4
+    ]
+   ]
   },
   {
    "name": "Bolu Boluyu Seviyorum Personel A.Ş. 04.01.2027",
-   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "title": "Büro Personeli (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/0cmiduzw/bolu-boluyu-seviyorum-personel-aş-04012027.pdf",
    "start": "",
    "end": "2027-01-04",
@@ -12308,14 +12377,25 @@ window.feed={
     "İŞKUR": "https://iskur.gov.tr/medya/0cmiduzw/bolu-boluyu-seviyorum-personel-aş-04012027.pdf"
    },
    "noKPSS": false,
-   "count": 0,
-   "education": [],
-   "roles": [],
-   "scores": []
+   "count": 1,
+   "education": [
+    "İlköğretim"
+   ],
+   "roles": [
+    "Büro Personeli"
+   ],
+   "scores": [],
+   "vacancies": [
+    [
+     "Büro Personeli",
+     "Bolu",
+     1
+    ]
+   ]
   },
   {
    "name": "Bolu Boluyu Seviyorum Personel A.Ş. 04.01.2027",
-   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "title": "Büro Personeli (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/nvwhxe2j/bolu-boluyu-seviyorum-personel-aş-04012027.pdf",
    "start": "",
    "end": "2027-01-04",
@@ -12328,14 +12408,25 @@ window.feed={
     "İŞKUR": "https://iskur.gov.tr/medya/nvwhxe2j/bolu-boluyu-seviyorum-personel-aş-04012027.pdf"
    },
    "noKPSS": false,
-   "count": 0,
-   "education": [],
-   "roles": [],
-   "scores": []
+   "count": 1,
+   "education": [
+    "İlköğretim"
+   ],
+   "roles": [
+    "Büro Personeli"
+   ],
+   "scores": [],
+   "vacancies": [
+    [
+     "Büro Personeli",
+     "Bolu",
+     1
+    ]
+   ]
   },
   {
    "name": "Bolu Boluyu Seviyorum Personel A.Ş. 04.01.2027",
-   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "title": "I Büro Personeli (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/51lj5o15/bolu-boluyu-seviyorum-personel-aş-04012027.pdf",
    "start": "",
    "end": "2027-01-04",
@@ -12348,14 +12439,25 @@ window.feed={
     "İŞKUR": "https://iskur.gov.tr/medya/51lj5o15/bolu-boluyu-seviyorum-personel-aş-04012027.pdf"
    },
    "noKPSS": false,
-   "count": 0,
-   "education": [],
-   "roles": [],
-   "scores": []
+   "count": 1,
+   "education": [
+    "İlköğretim"
+   ],
+   "roles": [
+    "I Büro Personeli"
+   ],
+   "scores": [],
+   "vacancies": [
+    [
+     "I Büro Personeli",
+     "Bolu",
+     1
+    ]
+   ]
   },
   {
    "name": "Bolu Boluyu Seviyorum Personel A.Ş. 04.01.2027",
-   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "title": "Büro Personeli (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/ro5awfl3/bolu-boluyu-seviyorum-personel-aş-04012027.pdf",
    "start": "",
    "end": "2027-01-04",
@@ -12368,14 +12470,25 @@ window.feed={
     "İŞKUR": "https://iskur.gov.tr/medya/ro5awfl3/bolu-boluyu-seviyorum-personel-aş-04012027.pdf"
    },
    "noKPSS": false,
-   "count": 0,
-   "education": [],
-   "roles": [],
-   "scores": []
+   "count": 1,
+   "education": [
+    "İlköğretim"
+   ],
+   "roles": [
+    "Büro Personeli"
+   ],
+   "scores": [],
+   "vacancies": [
+    [
+     "Büro Personeli",
+     "Bolu",
+     1
+    ]
+   ]
   },
   {
    "name": "Bolu Boluyu Seviyorum Personel A.Ş. 04.01.2027",
-   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "title": "Büro Personeli (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/jfhlkvkb/bolu-boluyu-seviyorum-personel-aş-04012027.pdf",
    "start": "",
    "end": "2027-01-04",
@@ -12388,14 +12501,25 @@ window.feed={
     "İŞKUR": "https://iskur.gov.tr/medya/jfhlkvkb/bolu-boluyu-seviyorum-personel-aş-04012027.pdf"
    },
    "noKPSS": false,
-   "count": 0,
-   "education": [],
-   "roles": [],
-   "scores": []
+   "count": 5,
+   "education": [
+    "İlköğretim"
+   ],
+   "roles": [
+    "Büro Personeli"
+   ],
+   "scores": [],
+   "vacancies": [
+    [
+     "Büro Personeli",
+     "Bolu",
+     5
+    ]
+   ]
   },
   {
    "name": "Bolu Boluyu Seviyorum Personel A.Ş. 04.01.2027",
-   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "title": "Büro Personeli (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/gvmlamj3/bolu-boluyu-seviyorum-personel-aş-04012027.pdf",
    "start": "",
    "end": "2027-01-04",
@@ -12408,14 +12532,25 @@ window.feed={
     "İŞKUR": "https://iskur.gov.tr/medya/gvmlamj3/bolu-boluyu-seviyorum-personel-aş-04012027.pdf"
    },
    "noKPSS": false,
-   "count": 0,
-   "education": [],
-   "roles": [],
-   "scores": []
+   "count": 3,
+   "education": [
+    "İlköğretim"
+   ],
+   "roles": [
+    "Büro Personeli"
+   ],
+   "scores": [],
+   "vacancies": [
+    [
+     "Büro Personeli",
+     "Bolu",
+     3
+    ]
+   ]
   },
   {
    "name": "Bolu Boluyu Seviyorum Personel A.Ş. 04.01.2027",
-   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "title": "Mühendis (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/sa0avjob/bolu-boluyu-seviyorum-personel-aş-04012027.pdf",
    "start": "",
    "end": "2027-01-04",
@@ -12428,14 +12563,25 @@ window.feed={
     "İŞKUR": "https://iskur.gov.tr/medya/sa0avjob/bolu-boluyu-seviyorum-personel-aş-04012027.pdf"
    },
    "noKPSS": false,
-   "count": 0,
-   "education": [],
-   "roles": [],
-   "scores": []
+   "count": 2,
+   "education": [
+    "İlköğretim"
+   ],
+   "roles": [
+    "Mühendis"
+   ],
+   "scores": [],
+   "vacancies": [
+    [
+     "Mühendis",
+     "Bolu",
+     2
+    ]
+   ]
   },
   {
    "name": "Bolu Boluyu Seviyorum Personel A.Ş. 04.01.2027",
-   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "title": "Şoför (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/oouny01s/bolu-boluyu-seviyorum-personel-aş-04012027.pdf",
    "start": "",
    "end": "2027-01-04",
@@ -12448,14 +12594,25 @@ window.feed={
     "İŞKUR": "https://iskur.gov.tr/medya/oouny01s/bolu-boluyu-seviyorum-personel-aş-04012027.pdf"
    },
    "noKPSS": false,
-   "count": 0,
-   "education": [],
-   "roles": [],
-   "scores": []
+   "count": 5,
+   "education": [
+    "İlköğretim"
+   ],
+   "roles": [
+    "Şoför"
+   ],
+   "scores": [],
+   "vacancies": [
+    [
+     "Şoför",
+     "Bolu",
+     5
+    ]
+   ]
   },
   {
    "name": "Bolu Boluyu Seviyorum Personel A.Ş. 04.01.2027",
-   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "title": "Operatör (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/eo3jo1z1/bolu-boluyu-seviyorum-personel-aş-04012027.pdf",
    "start": "",
    "end": "2027-01-04",
@@ -12468,14 +12625,25 @@ window.feed={
     "İŞKUR": "https://iskur.gov.tr/medya/eo3jo1z1/bolu-boluyu-seviyorum-personel-aş-04012027.pdf"
    },
    "noKPSS": false,
-   "count": 0,
-   "education": [],
-   "roles": [],
-   "scores": []
+   "count": 1,
+   "education": [
+    "İlköğretim"
+   ],
+   "roles": [
+    "Operatör"
+   ],
+   "scores": [],
+   "vacancies": [
+    [
+     "Operatör",
+     "Bolu",
+     1
+    ]
+   ]
   },
   {
    "name": "Bolu Boluyu Seviyorum Personel A.Ş. 04.01.2027",
-   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "title": "Büro Personeli (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/wcbpmndq/bolu-boluyu-seviyorum-personel-aş-04012027.pdf",
    "start": "",
    "end": "2027-01-04",
@@ -12488,14 +12656,25 @@ window.feed={
     "İŞKUR": "https://iskur.gov.tr/medya/wcbpmndq/bolu-boluyu-seviyorum-personel-aş-04012027.pdf"
    },
    "noKPSS": false,
-   "count": 0,
-   "education": [],
-   "roles": [],
-   "scores": []
+   "count": 1,
+   "education": [
+    "İlköğretim"
+   ],
+   "roles": [
+    "Büro Personeli"
+   ],
+   "scores": [],
+   "vacancies": [
+    [
+     "Büro Personeli",
+     "Bolu",
+     1
+    ]
+   ]
   },
   {
    "name": "Bolu Boluyu Seviyorum Personel A.Ş. 04.01.2027",
-   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "title": "Beden İşçisi (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/3wchaatj/bolu-boluyu-seviyorum-personel-aş-04012027.pdf",
    "start": "",
    "end": "2027-01-04",
@@ -12508,10 +12687,21 @@ window.feed={
     "İŞKUR": "https://iskur.gov.tr/medya/3wchaatj/bolu-boluyu-seviyorum-personel-aş-04012027.pdf"
    },
    "noKPSS": false,
-   "count": 0,
-   "education": [],
-   "roles": [],
-   "scores": []
+   "count": 10,
+   "education": [
+    "İlköğretim"
+   ],
+   "roles": [
+    "Beden İşçisi"
+   ],
+   "scores": [],
+   "vacancies": [
+    [
+     "Beden İşçisi",
+     "Bolu",
+     10
+    ]
+   ]
   },
   {
    "name": "Bolu Seben Sosyal Yardımlaşma ve Dayanışma Vakfı 08.01.2027",
@@ -12577,7 +12767,7 @@ window.feed={
   },
   {
    "name": "Çanakkale Karabiga Kent Hizmetleri Tur. San. ve Tic. Ltd.Şti.",
-   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "title": "Sağhk Personeli (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/bdblryxw/karabiga.pdf",
    "start": "",
    "end": "2027-01-03",
@@ -12590,10 +12780,19 @@ window.feed={
     "İŞKUR": "https://iskur.gov.tr/medya/bdblryxw/karabiga.pdf"
    },
    "noKPSS": false,
-   "count": 0,
+   "count": 1,
    "education": [],
-   "roles": [],
-   "scores": []
+   "roles": [
+    "Sağhk Personeli"
+   ],
+   "scores": [],
+   "vacancies": [
+    [
+     "Sağhk Personeli",
+     "Çanakkale",
+     1
+    ]
+   ]
   },
   {
    "name": "Çankırı Orta Sosyal Dayanışma Yardımlaşa Vakfı",
@@ -12728,7 +12927,7 @@ window.feed={
   },
   {
    "name": "Erzincan Odak İliç Temizlik İnş. Tur. Elektr.Hiz. San. ve Tic. Ltd. Şti.-Çocuk Gelişimi",
-   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "title": "Çocuk Gelişimi (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/ii0hsrrr/odak-iliç.pdf",
    "start": "",
    "end": "2027-01-04",
@@ -12741,10 +12940,21 @@ window.feed={
     "İŞKUR": "https://iskur.gov.tr/medya/ii0hsrrr/odak-iliç.pdf"
    },
    "noKPSS": false,
-   "count": 0,
-   "education": [],
-   "roles": [],
-   "scores": []
+   "count": 1,
+   "education": [
+    "Lise"
+   ],
+   "roles": [
+    "Çocuk Gelişimi"
+   ],
+   "scores": [],
+   "vacancies": [
+    [
+     "Çocuk Gelişimi",
+     "Erzincan",
+     1
+    ]
+   ]
   },
   {
    "name": "PALANDÖKEN YATIRIM İNŞAAT TAAHHÜT TURİZM MOBİLYA PETROL ÜRÜNLERİ SANAYİ TİCARET ANONİM ŞİRKETİ (İDARİ DESTEK PERSONELİ-ENGELLİ)",
@@ -12870,7 +13080,7 @@ window.feed={
   },
   {
    "name": "Espark Eskişehir Park Bahçe Peyzaj Temizlik A.Ş. 03.01.2027",
-   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "title": "Makine Teknikeri (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/fm0dbuta/espark-31-aralık-3-ocak.pdf",
    "start": "",
    "end": "2027-01-03",
@@ -12883,14 +13093,23 @@ window.feed={
     "İŞKUR": "https://iskur.gov.tr/medya/fm0dbuta/espark-31-aralık-3-ocak.pdf"
    },
    "noKPSS": false,
-   "count": 0,
+   "count": 1,
    "education": [],
-   "roles": [],
-   "scores": []
+   "roles": [
+    "Makine Teknikeri"
+   ],
+   "scores": [],
+   "vacancies": [
+    [
+     "Makine Teknikeri",
+     "Eskişehir",
+     1
+    ]
+   ]
   },
   {
    "name": "Espark Eskişehir Park Bahçe Peyzaj Temizlik A.Ş. 03.01.2027",
-   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "title": "Veteriner Hekim (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/33gp1db5/espark-1-3-ocak-2027.pdf",
    "start": "",
    "end": "2027-01-03",
@@ -12903,10 +13122,19 @@ window.feed={
     "İŞKUR": "https://iskur.gov.tr/medya/33gp1db5/espark-1-3-ocak-2027.pdf"
    },
    "noKPSS": false,
-   "count": 0,
+   "count": 1,
    "education": [],
-   "roles": [],
-   "scores": []
+   "roles": [
+    "Veteriner Hekim"
+   ],
+   "scores": [],
+   "vacancies": [
+    [
+     "Veteriner Hekim",
+     "Eskişehir",
+     1
+    ]
+   ]
   },
   {
    "name": "Han Belediyesi Personel Limited Şirketi 04/01/2027",
@@ -12928,7 +13156,7 @@ window.feed={
     "Ön lisans"
    ],
    "roles": [
-    "Beden İşçisi (Temiziik)",
+    "Beden İşçisi (Temizlik)",
     "Büro Personeli"
    ],
    "scores": [],
@@ -12939,7 +13167,7 @@ window.feed={
      1
     ],
     [
-     "Beden İşçisi (Temiziik)",
+     "Beden İşçisi (Temizlik)",
      "Eskişehir",
      1
     ]
@@ -12947,7 +13175,7 @@ window.feed={
   },
   {
    "name": "ŞEKABEL",
-   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "title": "Beden İşçisi (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/slqp2xnd/1111111.pdf",
    "start": "",
    "end": "2027-01-03",
@@ -12960,14 +13188,25 @@ window.feed={
     "İŞKUR": "https://iskur.gov.tr/medya/slqp2xnd/1111111.pdf"
    },
    "noKPSS": false,
-   "count": 0,
-   "education": [],
-   "roles": [],
-   "scores": []
+   "count": 4,
+   "education": [
+    "İlköğretim"
+   ],
+   "roles": [
+    "Beden İşçisi"
+   ],
+   "scores": [],
+   "vacancies": [
+    [
+     "Beden İşçisi",
+     "Gaziantep",
+     4
+    ]
+   ]
   },
   {
    "name": "Isparta Atabey Belediyesi Ertokuş Hazır Beton San Tic.Ltd.Şti 02.01.2027",
-   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "title": "Beden İşçisi-Genel (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/4rudz4mp/isparta-atabey-belediyesi-ertokuş-hazır-beton-san-ticltdşti-02012027.pdf",
    "start": "",
    "end": "2027-01-02",
@@ -12980,10 +13219,21 @@ window.feed={
     "İŞKUR": "https://iskur.gov.tr/medya/4rudz4mp/isparta-atabey-belediyesi-ertokuş-hazır-beton-san-ticltdşti-02012027.pdf"
    },
    "noKPSS": false,
-   "count": 0,
-   "education": [],
-   "roles": [],
-   "scores": []
+   "count": 4,
+   "education": [
+    "İlköğretim"
+   ],
+   "roles": [
+    "Beden İşçisi-Genel"
+   ],
+   "scores": [],
+   "vacancies": [
+    [
+     "Beden İşçisi-Genel",
+     "Isparta",
+     4
+    ]
+   ]
   },
   {
    "name": "Isparta Davraz Turizm San.ve Tic.A.Ş.06.01.2027",
@@ -13202,7 +13452,7 @@ window.feed={
   },
   {
    "name": "KADIKÖY SAĞ.TUR.EĞİTİM ÇEVRE TEM. OTOPARK HİZMETLERİ İNŞ.YAY.SAN. VE TİC. A.Ş.",
-   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "title": "Mimar (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/xorblqwn/kasdaş-31-122026.pdf",
    "start": "",
    "end": "2027-01-03",
@@ -13215,10 +13465,19 @@ window.feed={
     "İŞKUR": "https://iskur.gov.tr/medya/xorblqwn/kasdaş-31-122026.pdf"
    },
    "noKPSS": false,
-   "count": 0,
+   "count": 1,
    "education": [],
-   "roles": [],
-   "scores": []
+   "roles": [
+    "Mimar"
+   ],
+   "scores": [],
+   "vacancies": [
+    [
+     "Mimar",
+     "İstanbul",
+     1
+    ]
+   ]
   },
   {
    "name": "Kentyol Kent Hizmetleri A.Ş.",
@@ -13384,7 +13643,7 @@ window.feed={
   },
   {
    "name": "İzmir Foça Bağ-Kent Sağ. Eğt. Kültür San. Sos. Hiz. Tur.İnş.Gıda Tarım Pet.San.ve Tic. Ltd. Şti.",
-   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "title": "İnşaat Mühendisi (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/vcebmnvb/izmir-foça-bağ-kent-sağ-eğt-kueltuer-san-sos-hiz-turinşgıda-tarım-petsanve-tic-ltd-şti.pdf",
    "start": "",
    "end": "2027-01-04",
@@ -13397,10 +13656,21 @@ window.feed={
     "İŞKUR": "https://iskur.gov.tr/medya/vcebmnvb/izmir-foça-bağ-kent-sağ-eğt-kueltuer-san-sos-hiz-turinşgıda-tarım-petsanve-tic-ltd-şti.pdf"
    },
    "noKPSS": false,
-   "count": 0,
-   "education": [],
-   "roles": [],
-   "scores": []
+   "count": 1,
+   "education": [
+    "Lisans"
+   ],
+   "roles": [
+    "İnşaat Mühendisi"
+   ],
+   "scores": [],
+   "vacancies": [
+    [
+     "İnşaat Mühendisi",
+     "İzmir",
+     1
+    ]
+   ]
   },
   {
    "name": "Torbalı Pers. Özel Güv. Gı. İnş. Peyz. Turz. San ve Tic. A.Ş",
@@ -13482,7 +13752,7 @@ window.feed={
   },
   {
    "name": "Kayseri Sarız SYDV İlanı",
-   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "title": "Büro Görevlisi ve 1 kadro daha (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/cdkdx3ri/sarız-sydv-ilanı.pdf",
    "start": "",
    "end": "2027-01-05",
@@ -13495,14 +13765,31 @@ window.feed={
     "İŞKUR": "https://iskur.gov.tr/medya/cdkdx3ri/sarız-sydv-ilanı.pdf"
    },
    "noKPSS": false,
-   "count": 0,
-   "education": [],
-   "roles": [],
-   "scores": []
+   "count": 2,
+   "education": [
+    "Lisans"
+   ],
+   "roles": [
+    "Büro Görevlisi",
+    "Sosyal Yardım ve İnceleme Görevlisi"
+   ],
+   "scores": [],
+   "vacancies": [
+    [
+     "Büro Görevlisi",
+     "Kayseri",
+     1
+    ],
+    [
+     "Sosyal Yardım ve İnceleme Görevlisi",
+     "Kayseri",
+     1
+    ]
+   ]
   },
   {
    "name": "Kütahya Altıntaş Sosyal Yardımlaşma ve Dayanışma Vakfı",
-   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "title": "Temizlik Personeli ve 1 kadro daha (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/dn0bga5l/tarama20261229_14585317_0028.pdf",
    "start": "",
    "end": "2027-01-04",
@@ -13515,14 +13802,32 @@ window.feed={
     "İŞKUR": "https://iskur.gov.tr/medya/dn0bga5l/tarama20261229_14585317_0028.pdf"
    },
    "noKPSS": false,
-   "count": 0,
-   "education": [],
-   "roles": [],
-   "scores": []
+   "count": 2,
+   "education": [
+    "Lisans",
+    "Lise"
+   ],
+   "roles": [
+    "Proje Koordinatörü",
+    "Temizlik Personeli"
+   ],
+   "scores": [],
+   "vacancies": [
+    [
+     "Temizlik Personeli",
+     "Kütahya",
+     1
+    ],
+    [
+     "Proje Koordinatörü",
+     "Kütahya",
+     1
+    ]
+   ]
   },
   {
    "name": "Gölmar Madencilik İnş. İml. San ve Tic. Ltd. Şti 04.01.2027",
-   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "title": "Basınla İlişkiler Görevlisi ve 1 kadro daha (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/nfripauk/goelmar-04012027-2.pdf",
    "start": "",
    "end": "2027-01-04",
@@ -13535,14 +13840,29 @@ window.feed={
     "İŞKUR": "https://iskur.gov.tr/medya/nfripauk/goelmar-04012027-2.pdf"
    },
    "noKPSS": false,
-   "count": 0,
+   "count": 2,
    "education": [],
-   "roles": [],
-   "scores": []
+   "roles": [
+    "Basınla İlişkiler Görevlisi",
+    "Harita Teknikeri"
+   ],
+   "scores": [],
+   "vacancies": [
+    [
+     "Basınla İlişkiler Görevlisi",
+     "Manisa",
+     1
+    ],
+    [
+     "Harita Teknikeri",
+     "Manisa",
+     1
+    ]
+   ]
   },
   {
    "name": "Muğla Köyceğiz Belediye Personel Ltd.Şti-05.01.2026",
-   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "title": "Beden Eğitimi ve Spor Eğitmeni ve 29 kadro daha (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/3onebfl5/muğla-koeyceğiz-belediye-personel-ltdşti-05012026.pdf",
    "start": "",
    "end": "2027-01-05",
@@ -13556,8 +13876,38 @@ window.feed={
    },
    "noKPSS": false,
    "count": 0,
-   "education": [],
-   "roles": [],
+   "education": [
+    "Lisans",
+    "Lise",
+    "Ön lisans",
+    "İlköğretim"
+   ],
+   "roles": [
+    "Aşçı",
+    "Beden Eğitimi ve Spor Eğitmeni",
+    "Beden İşçisi (Genel)",
+    "Beko Loder (Kazıcı-Yükleyici)",
+    "Bulaşıkçı",
+    "Cankurtaran",
+    "Demir Doğramaci",
+    "Elektrikçi",
+    "Garson (Servis Elemanı)",
+    "Hayvan Bakıcısı",
+    "Kamyon Şoförü",
+    "Kamyonet Şoförü",
+    "Kaportaci- Boyacı",
+    "Laborant ve Veteriner Sağlık Teknikeri",
+    "Makine Mühendisi",
+    "Makine Teknikeri",
+    "Marangoz",
+    "Okul Öncesi Öğretmen",
+    "Oto Elektrikçi",
+    "Sağlık Memuru",
+    "Tıbbi Aromatik Bitkiler Teknikeri",
+    "Yaşh Bakım",
+    "İnşaat Ustası",
+    "Şoför -Yolcu Taşıma"
+   ],
    "scores": []
   },
   {
@@ -13693,7 +14043,7 @@ window.feed={
   },
   {
    "name": "Sivas Suşehri Belediyesi Bel-Su A.Ş. 04.01.2027",
-   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "title": "Aşçı (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/dfhbnk5k/sivas-suşehri-belediyesi-bel-su-aş-04012027.pdf",
    "start": "",
    "end": "2027-01-04",
@@ -13706,10 +14056,21 @@ window.feed={
     "İŞKUR": "https://iskur.gov.tr/medya/dfhbnk5k/sivas-suşehri-belediyesi-bel-su-aş-04012027.pdf"
    },
    "noKPSS": false,
-   "count": 0,
-   "education": [],
-   "roles": [],
-   "scores": []
+   "count": 1,
+   "education": [
+    "İlköğretim"
+   ],
+   "roles": [
+    "Aşçı"
+   ],
+   "scores": [],
+   "vacancies": [
+    [
+     "Aşçı",
+     "Sivas",
+     1
+    ]
+   ]
   },
   {
    "name": "Sivas Zara Belediyesi Zarabelsan A.Ş. 06.01.2027",
@@ -13856,7 +14217,7 @@ window.feed={
   },
   {
    "name": "Zonguldak Kilimli Belediyesi Personel Ltd. Şti.",
-   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "title": "Temizlik İşçisi (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/xipjc0ap/kilimli-belediye-şirketi-aralık-2026-ocak-2027.pdf",
    "start": "",
    "end": "2027-01-04",
@@ -13869,14 +14230,23 @@ window.feed={
     "İŞKUR": "https://iskur.gov.tr/medya/xipjc0ap/kilimli-belediye-şirketi-aralık-2026-ocak-2027.pdf"
    },
    "noKPSS": false,
-   "count": 0,
+   "count": 1,
    "education": [],
-   "roles": [],
-   "scores": []
+   "roles": [
+    "Temizlik İşçisi"
+   ],
+   "scores": [],
+   "vacancies": [
+    [
+     "Temizlik İşçisi",
+     "Zonguldak",
+     1
+    ]
+   ]
   },
   {
    "name": "HELVADERE BELEDİYESİ PERSONEL LİMİTED ŞİRKETİ",
-   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "title": "Ekskavatör Kepçe Operatörü (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/vexjtvoh/helvadere-belediyesi-personel-limited-şirketi.pdf",
    "start": "",
    "end": "2027-01-02",
@@ -13889,14 +14259,25 @@ window.feed={
     "İŞKUR": "https://iskur.gov.tr/medya/vexjtvoh/helvadere-belediyesi-personel-limited-şirketi.pdf"
    },
    "noKPSS": false,
-   "count": 0,
-   "education": [],
-   "roles": [],
-   "scores": []
+   "count": 1,
+   "education": [
+    "İlköğretim"
+   ],
+   "roles": [
+    "Ekskavatör Kepçe Operatörü"
+   ],
+   "scores": [],
+   "vacancies": [
+    [
+     "Ekskavatör Kepçe Operatörü",
+     "Aksaray",
+     1
+    ]
+   ]
   },
   {
    "name": "HELVADERE BELEDİYESİ PERSONEL LİMİTED ŞİRKETİ",
-   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "title": "Beden İşçisi (Genel) (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/kofijbh2/helvadere-belediyesi-personel-limited-şirketi.pdf",
    "start": "",
    "end": "2027-01-02",
@@ -13909,14 +14290,25 @@ window.feed={
     "İŞKUR": "https://iskur.gov.tr/medya/kofijbh2/helvadere-belediyesi-personel-limited-şirketi.pdf"
    },
    "noKPSS": false,
-   "count": 0,
-   "education": [],
-   "roles": [],
-   "scores": []
+   "count": 3,
+   "education": [
+    "İlköğretim"
+   ],
+   "roles": [
+    "Beden İşçisi (Genel)"
+   ],
+   "scores": [],
+   "vacancies": [
+    [
+     "Beden İşçisi (Genel)",
+     "Aksaray",
+     3
+    ]
+   ]
   },
   {
    "name": "HELVADERE BELEDİYESİ PERSONEL LİMİTED ŞİRKETİ",
-   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "title": "Beden İşçisi (Genel) (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/uelp5f4d/helvadere-belediyesi-personel-limited-şirketi.pdf",
    "start": "",
    "end": "2027-01-02",
@@ -13929,10 +14321,21 @@ window.feed={
     "İŞKUR": "https://iskur.gov.tr/medya/uelp5f4d/helvadere-belediyesi-personel-limited-şirketi.pdf"
    },
    "noKPSS": false,
-   "count": 0,
-   "education": [],
-   "roles": [],
-   "scores": []
+   "count": 1,
+   "education": [
+    "İlköğretim"
+   ],
+   "roles": [
+    "Beden İşçisi (Genel)"
+   ],
+   "scores": [],
+   "vacancies": [
+    [
+     "Beden İşçisi (Genel)",
+     "Aksaray",
+     1
+    ]
+   ]
   },
   {
    "name": "Sariyahşi Sosyal Yardımlaşma ve Dayanışma Vakfı Başkanlığı",
@@ -13967,7 +14370,7 @@ window.feed={
   },
   {
    "name": "ERMENEK SOSYAL YARDIMLAŞMA VE DAYANIŞMA VAKFI",
-   "title": "Temizlik İşçist ve 1 kadro daha (İşçi Alımı)",
+   "title": "Temizlik İşçisi ve 1 kadro daha (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/u20h3tlq/25122026-ermenek-sosyal-yardimlaşma.pdf",
    "start": "",
    "end": "2027-01-05",
@@ -13986,13 +14389,13 @@ window.feed={
     "İlköğretim"
    ],
    "roles": [
-    "Temizlik İşçist",
+    "Temizlik İşçisi",
     "Şoför"
    ],
    "scores": [],
    "vacancies": [
     [
-     "Temizlik İşçist",
+     "Temizlik İşçisi",
      "Karaman",
      6
     ],
@@ -14005,7 +14408,7 @@ window.feed={
   },
   {
    "name": "Kırıkkale Çerikli Belediyesi Personel Ltd. Şti.",
-   "title": "Kurum Dışı Kamu İşçi Alımı",
+   "title": "Beden İşçisi (İşçi Alımı)",
    "url": "https://iskur.gov.tr/medya/3y3p5pgc/c-erikli-bld_.pdf",
    "start": "",
    "end": "2027-01-03",
@@ -14018,10 +14421,19 @@ window.feed={
     "İŞKUR": "https://iskur.gov.tr/medya/3y3p5pgc/c-erikli-bld_.pdf"
    },
    "noKPSS": false,
-   "count": 0,
+   "count": 1,
    "education": [],
-   "roles": [],
-   "scores": []
+   "roles": [
+    "Beden İşçisi"
+   ],
+   "scores": [],
+   "vacancies": [
+    [
+     "Beden İşçisi",
+     "Kırıkkale",
+     1
+    ]
+   ]
   },
   {
    "name": "Kırıkkale Bahşılı Sosyal Yardımlaşma ve Dayanışma Vakfı Başkanlığı",
@@ -14263,23 +14675,6 @@ window.feed={
    "portals": [
     "e-Devlet"
    ]
-  },
-  {
-   "name": "TEKİRDAĞ NAMIK KEMAL ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "title": "Tekirdağ Namık Kemal Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
-   "url": "https://www.ilan.gov.tr/ilan/2345962/kamu-akademik-personel-akademik-personel-alimlari-tekirdag-namik-kemal-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-   "start": "2026-12-31",
-   "end": "2027-01-14",
-   "logo": "",
-   "sources": {
-    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2345962/kamu-akademik-personel-akademik-personel-alimlari-tekirdag-namik-kemal-universitesi-rektorlugu-ogretim-uyesi-alim-ilani"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": []
   },
   {
    "name": "MUNZUR ÜNİVERSİTESİ REKTÖRLÜĞÜ",
@@ -15151,26 +15546,6 @@ window.feed={
     "Akademik İlanlar (Devlet)"
    ],
    "memTitle": "Çukurova Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı"
-  },
-  {
-   "name": "KIRKLARELİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "title": "Kırklareli Üniversitesi Öğretim Üyesi Alım İlanı",
-   "url": "https://www.ilan.gov.tr/ilan/2345424/kamu-akademik-personel-akademik-personel-alimlari-kirklareli-universitesi-ogretim-uyesi-alim-ilani",
-   "start": "2026-12-31",
-   "end": "2027-01-14",
-   "logo": "",
-   "sources": {
-    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2345424/kamu-akademik-personel-akademik-personel-alimlari-kirklareli-universitesi-ogretim-uyesi-alim-ilani"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": [],
-   "portals": [
-    "e-Devlet"
-   ]
   },
   {
    "name": "AYDIN ADNAN MENDERES ÜNİVERSİTESİ REKTÖRLÜĞÜ",
@@ -16206,7 +16581,8 @@ window.feed={
    "end": "2027-01-08",
    "logo": "",
    "sources": {
-    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2340532/kamu-akademik-personel-akademik-personel-alimlari-ihsan-dogramaci-bilkent-universitesi-ogretim-uyesi-alim-ilani"
+    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2340532/kamu-akademik-personel-akademik-personel-alimlari-ihsan-dogramaci-bilkent-universitesi-ogretim-uyesi-alim-ilani",
+    "Memurlar.net": "https://www.memurlar.net/ilan/87378/i-hsan-dogramaci-bilkent-universitesi-ogretim-uyesi-alim-i-lani.html"
    },
    "noKPSS": false,
    "count": 0,
@@ -16214,8 +16590,12 @@ window.feed={
    "education": [],
    "roles": [],
    "scores": [],
-   "portals": [
-    "e-Devlet"
+   "categories": [
+    "Akademik İlanlar (Vakıf)"
+   ],
+   "memTitle": "İhsan Doğramacı Bilkent Üniversitesi Öğretim Üyesi Alım İlanı",
+   "formerKeys": [
+    "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-17.pdf"
    ]
   },
   {
@@ -16355,10 +16735,7 @@ window.feed={
    "cities": [],
    "education": [],
    "roles": [],
-   "scores": [],
-   "portals": [
-    "e-Devlet"
-   ]
+   "scores": []
   },
   {
    "name": "İSTANBUL KÜLTÜR ÜNİVERSİTESİ REKTÖRLÜĞÜ",
@@ -16383,23 +16760,6 @@ window.feed={
    "memTitle": "İstanbul Kültür Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı"
   },
   {
-   "name": "TEKİRDAĞ NAMIK KEMAL ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "title": "Tekirdağ Namık Kemal Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
-   "url": "https://www.ilan.gov.tr/ilan/2338481/kamu-akademik-personel-akademik-personel-alimlari-tekirdag namik kemal universitesi rektorlugu-ogretim-uyesi-alim-ilani",
-   "start": "2026-12-25",
-   "end": "2027-01-08",
-   "logo": "",
-   "sources": {
-    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2338481/kamu-akademik-personel-akademik-personel-alimlari-tekirdag namik kemal universitesi rektorlugu-ogretim-uyesi-alim-ilani"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": []
-  },
-  {
    "name": "İSTANBUL KÜLTÜR ÜNİVERSİTESİ REKTÖRLÜĞÜ",
    "title": "İstanbul Kültür Üniversitesi Öğretim Elemanı Alım İlanı",
    "url": "https://www.ilan.gov.tr/ilan/2338480/kamu-akademik-personel-akademik-personel-alimlari-istanbul-kultur-universitesi-ogretim-elemani-alim-ilani",
@@ -16418,26 +16778,6 @@ window.feed={
    "scores": []
   },
   {
-   "name": "KIRKLARELİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "title": "Kırklareli Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
-   "url": "https://www.ilan.gov.tr/ilan/2338477/kamu-akademik-personel-akademik-personel-alimlari-kirklareli universitesi rektorlugu-ogretim-uyesi-alim-ilani",
-   "start": "2026-12-25",
-   "end": "2027-01-08",
-   "logo": "",
-   "sources": {
-    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2338477/kamu-akademik-personel-akademik-personel-alimlari-kirklareli universitesi rektorlugu-ogretim-uyesi-alim-ilani"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": [],
-   "portals": [
-    "e-Devlet"
-   ]
-  },
-  {
    "name": "İHSAN DOĞRAMACI BİLKENT ÜNİVERSİTESİ REKTÖRLÜĞÜ",
    "title": "İhsan Doğramacı Bilkent Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
    "url": "https://www.ilan.gov.tr/ilan/2338469/kamu-akademik-personel-akademik-personel-alimlari-ihsan dogramaci bilkent universitesi rektorlugu-ogretim-uyesi-alim-ilani",
@@ -16445,7 +16785,8 @@ window.feed={
    "end": "2027-01-09",
    "logo": "",
    "sources": {
-    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2338469/kamu-akademik-personel-akademik-personel-alimlari-ihsan dogramaci bilkent universitesi rektorlugu-ogretim-uyesi-alim-ilani"
+    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2338469/kamu-akademik-personel-akademik-personel-alimlari-ihsan dogramaci bilkent universitesi rektorlugu-ogretim-uyesi-alim-ilani",
+    "Memurlar.net": "https://www.memurlar.net/ilan/87384/ihsan-dogramaci-bilkent-universitesi-ogretim-uyesi-alim-ilani.html"
    },
    "noKPSS": false,
    "count": 0,
@@ -16453,9 +16794,10 @@ window.feed={
    "education": [],
    "roles": [],
    "scores": [],
-   "portals": [
-    "e-Devlet"
+   "categories": [
+    "Akademik İlanlar (Vakıf)"
    ],
+   "memTitle": "İhsan Doğramacı Bilkent Üniversitesi Öğretim Üyesi Alım İlanı",
    "formerKeys": [
     "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261226-4-10.pdf"
    ]
@@ -16536,26 +16878,6 @@ window.feed={
    ]
   },
   {
-   "name": "SAĞLIK BİLİMLERİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "title": "Sağlık Bilimleri Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
-   "url": "https://www.ilan.gov.tr/ilan/2335310/kamu-akademik-personel-akademik-personel-alimlari-saglik-bilimleri-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-   "start": "2026-12-23",
-   "end": "2027-01-06",
-   "logo": "",
-   "sources": {
-    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2335310/kamu-akademik-personel-akademik-personel-alimlari-saglik-bilimleri-universitesi-rektorlugu-ogretim-uyesi-alim-ilani"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": [],
-   "portals": [
-    "e-Devlet"
-   ]
-  },
-  {
    "name": "ESKİŞEHİR TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
    "title": "Eskişehir Teknik Üniversitesi Öğretim Üyesi Alım İlanı",
    "url": "https://www.ilan.gov.tr/ilan/2333858/kamu-akademik-personel-akademik-personel-alimlari-eskisehir-teknik-universitesi-ogretim-uyesi-alim-ilani",
@@ -16617,43 +16939,6 @@ window.feed={
    ]
   },
   {
-   "name": "ANADOLU ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "title": "Anadolu Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
-   "url": "https://www.ilan.gov.tr/ilan/2333782/kamu-akademik-personel-akademik-personel-alimlari-anadolu-universitesi-rektorlugu-ogretim-uyesi-alim-ilani",
-   "start": "2026-12-22",
-   "end": "2027-01-05",
-   "logo": "",
-   "sources": {
-    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2333782/kamu-akademik-personel-akademik-personel-alimlari-anadolu-universitesi-rektorlugu-ogretim-uyesi-alim-ilani"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": [],
-   "portals": [
-    "e-Devlet"
-   ]
-  },
-  {
-   "name": "ZONGULDAK BÜLENT ECEVİT ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "title": "Zonguldak Bülent Ecevit Üniversitesi Öğretim Üyesi Alım İlanı",
-   "url": "https://www.ilan.gov.tr/ilan/2332338/kamu-akademik-personel-akademik-personel-alimlari-zonguldak-bulent-ecevit-universitesi-ogretim-uyesi-alim-ilani",
-   "start": "2026-12-20",
-   "end": "2027-01-04",
-   "logo": "",
-   "sources": {
-    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2332338/kamu-akademik-personel-akademik-personel-alimlari-zonguldak-bulent-ecevit-universitesi-ogretim-uyesi-alim-ilani"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": []
-  },
-  {
    "name": "YAŞAR ÜNİVERSİTESİ REKTÖRLÜĞÜ",
    "title": "Yaşar Üniversitesi Rektörlüğü Öğretim Görevlisi Alım İlanı",
    "url": "https://www.ilan.gov.tr/ilan/2332300/kamu-akademik-personel-akademik-personel-alimlari-yasar universitesi rektorlugu-ogretim-gorevlisi-alim-ilani",
@@ -16689,30 +16974,6 @@ window.feed={
    "memTitle": "Yaşar Üniversitesi Öğretim Elemanı Alım İlanı"
   },
   {
-   "name": "İZMİR DEMOKRASİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "title": "İzmir Demokrasi Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
-   "url": "https://www.ilan.gov.tr/ilan/2332282/kamu-akademik-personel-akademik-personel-alimlari-izmir demokrasi universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
-   "start": "2026-12-21",
-   "end": "2027-01-04",
-   "logo": "",
-   "sources": {
-    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2332282/kamu-akademik-personel-akademik-personel-alimlari-izmir demokrasi universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
-    "Memurlar.net": "https://www.memurlar.net/ilan/87318/i-zmir-demokrasi-universitesi-ogretim-uyesi-ve-elemani-alim-i-lani.html"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": [],
-   "portals": [
-    "e-Devlet"
-   ],
-   "categories": [
-    "Akademik İlanlar (Devlet)"
-   ]
-  },
-  {
    "name": "İSTANBUL MEDİPOL ÜNİVERSİTESİ REKTÖRLÜĞÜ",
    "title": "İstanbul Medipol Üniversitesi Rektörlüğü Öğretim Üyesi Alım İlanı",
    "url": "https://www.ilan.gov.tr/ilan/2332275/kamu-akademik-personel-akademik-personel-alimlari-istanbul medipol universitesi rektorlugu-ogretim-uyesi-alim-ilani",
@@ -16737,26 +16998,6 @@ window.feed={
    "memTitle": "İstanbul Medipol Üniversitesi Öğretim Üyesi Alım İlanı",
    "formerKeys": [
     "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-2.pdf"
-   ]
-  },
-  {
-   "name": "GEBZE TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "title": "Gebze Teknik Üniversitesi Rektörlüğünden Öğretim Üyesi Alım İlanı",
-   "url": "https://www.ilan.gov.tr/ilan/2332274/kamu-akademik-personel-akademik-personel-alimlari-gebze teknik universitesi rektorlugunden-ogretim-uyesi-alim-ilani",
-   "start": "2026-12-21",
-   "end": "2027-01-05",
-   "logo": "",
-   "sources": {
-    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2332274/kamu-akademik-personel-akademik-personel-alimlari-gebze teknik universitesi rektorlugunden-ogretim-uyesi-alim-ilani"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": [],
-   "portals": [
-    "e-Devlet"
    ]
   },
   {
@@ -16789,27 +17030,6 @@ window.feed={
      "2027-01-06"
     ]
    }
-  },
-  {
-   "name": "TRABZON ÜNİVERSİTESİ REKTÖRLÜĞÜ",
-   "title": "Trabzon Üniversitesi Rektörlüğü Sözleşmeli Personel Alım İlanı",
-   "url": "https://www.ilan.gov.tr/ilan/2332192/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-trabzon-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
-   "start": "2026-12-21",
-   "end": "2027-01-04",
-   "logo": "",
-   "sources": {
-    "İlan.gov.tr": "https://www.ilan.gov.tr/ilan/2332192/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-trabzon-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": [],
-   "portals": [
-    "Kariyer Kapısı",
-    "e-Devlet"
-   ]
   },
   {
    "name": "ERZİNCAN BİNALİ YILDIRIM ÜNİVERSİTESİ REKTÖRLÜĞÜ",
@@ -17209,27 +17429,6 @@ window.feed={
    ],
    "sources": {
     "Memurlar.net": "https://www.memurlar.net/ilan/87530/adiyaman-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": []
-  },
-  {
-   "name": "Kırklareli Üniversitesi",
-   "title": "Kırklareli Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
-   "url": "https://www.memurlar.net/ilan/87518/kirklareli-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html",
-   "start": "",
-   "end": "2027-01-14",
-   "logo": "",
-   "published": "2026-12-31",
-   "categories": [
-    "Akademik İlanlar (Devlet)"
-   ],
-   "sources": {
-    "Memurlar.net": "https://www.memurlar.net/ilan/87518/kirklareli-universitesi-ogretim-uyesi-ve-elemani-alim-ilani.html"
    },
    "noKPSS": false,
    "count": 0,
@@ -18020,8 +18219,8 @@ window.feed={
    "name": "İzmir Demokrasi Üniversitesi",
    "title": "İzmir Demokrasi Üniversitesi Öğretim Üyesi ve Elemanı Alım İlanı",
    "url": "https://www.memurlar.net/ilan/87318/i-zmir-demokrasi-universitesi-ogretim-uyesi-ve-elemani-alim-i-lani.html",
-   "start": "",
-   "end": "2027-01-06",
+   "start": "2026-12-21",
+   "end": "2027-01-04",
    "logo": "",
    "published": "2026-12-22",
    "categories": [
@@ -18235,51 +18434,6 @@ window.feed={
    "education": [],
    "roles": [],
    "scores": []
-  },
-  {
-   "name": "İhsan Doğramacı Bilkent Üniversitesi",
-   "title": "İhsan Doğramacı Bilkent Üniversitesi Öğretim Üyesi Alım İlanı",
-   "url": "https://www.memurlar.net/ilan/87384/ihsan-dogramaci-bilkent-universitesi-ogretim-uyesi-alim-ilani.html",
-   "start": "",
-   "end": "2027-01-09",
-   "logo": "",
-   "published": "2026-12-26",
-   "categories": [
-    "Akademik İlanlar (Vakıf)"
-   ],
-   "sources": {
-    "Memurlar.net": "https://www.memurlar.net/ilan/87384/ihsan-dogramaci-bilkent-universitesi-ogretim-uyesi-alim-ilani.html"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": []
-  },
-  {
-   "name": "İhsan Doğramacı Bilkent Üniversitesi",
-   "title": "İhsan Doğramacı Bilkent Üniversitesi Öğretim Üyesi Alım İlanı",
-   "url": "https://www.memurlar.net/ilan/87378/i-hsan-dogramaci-bilkent-universitesi-ogretim-uyesi-alim-i-lani.html",
-   "start": "",
-   "end": "2027-01-08",
-   "logo": "",
-   "published": "2026-12-25",
-   "categories": [
-    "Akademik İlanlar (Vakıf)"
-   ],
-   "sources": {
-    "Memurlar.net": "https://www.memurlar.net/ilan/87378/i-hsan-dogramaci-bilkent-universitesi-ogretim-uyesi-alim-i-lani.html"
-   },
-   "noKPSS": false,
-   "count": 0,
-   "cities": [],
-   "education": [],
-   "roles": [],
-   "scores": [],
-   "formerKeys": [
-    "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261225-4-17.pdf"
-   ]
   },
   {
    "name": "Bingöl Üniversitesi Rektörlüğü",
@@ -37494,12 +37648,12 @@ window.feed={
   },
   "İŞKUR": {
    "url": "https://iskur.gov.tr/ilanlar/",
-   "updated": "2027-01-02T14:13:57.597235+03:00",
+   "updated": "2027-01-02T14:45:52.715078+03:00",
    "count": 130,
    "failed": false,
    "partial": 0,
-   "lastSuccess": "2027-01-02T14:13:57.597235+03:00",
-   "lastAttempt": "2027-01-02T13:50:42.906034+03:00"
+   "lastSuccess": "2027-01-02T14:45:52.715078+03:00",
+   "lastAttempt": "2027-01-02T14:21:07.967615+03:00"
   },
   "ÖSYM": {
    "url": "https://www.osym.gov.tr/",
