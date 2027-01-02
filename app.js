@@ -1012,6 +1012,9 @@ function showJob(j,back=null){
   plainStatus.includes(j.status)?'':`<span class="badge ${j.status==='Başvuruya açık'?'openDate':j.warnings?'alertDate':'inactive'}">${esc(j.status)}</span>`,
   j.count?`<span class="badge">${j.count.toLocaleString('tr')} kişi</span>`:''
  ].join('')
+ // SBB's own links to an advert stop working at once, so the visitor has to look it up there.
+ const onlySBB=Object.keys(j.sources).join()==='SBB'
+ const sbbHelp=j.sources.SBB?'<p class="filter-note">SBB tek bir ilana bağlantı vermiyor. Açılan sayfadaki “Kurum / Kuruluş Adı” kutusunda <b>'+esc(j.name.trim())+'</b> ara, listeden şunu seç: '+esc(j.title.trim())+'</p>':''
  show(j.heading,`<p class="job-employer">${esc(j.byline)}</p>
  <div class="badges">${badges}</div>
  ${j.cancellation?'<p class="noticeText">Bu ilan iptal edildi.</p>'+link('Resmî iptal duyurusunu aç',j.cancellation):''}
@@ -1022,6 +1025,7 @@ function showJob(j,back=null){
  ${fields.length?'<dl class="job-facts">'+fields.map(([k,v])=>'<div><dt>'+k+'</dt><dd>'+v+'</dd></div>').join('')+'</dl>':''}
  ${j.noKPSS?'<div class="facts">İlanda en az bir kadro veya aday grubu için KPSS muafiyeti belirtiliyor.</div>':''}
  ${links.official}
+ ${onlySBB?sbbHelp:''}
  <div class="detail-actions">
   <button type="button" id="detailSave"></button>
   <button type="button" class="review-toggle" id="detailReview"></button>
@@ -1034,7 +1038,7 @@ function showJob(j,back=null){
  ${j.applicationNote?'<p>'+esc(j.applicationNote)+'</p>':''}
  ${j.dateSources?'<p><b>'+(j.end?'Tarih kaynağı':'Tarihler farklı. Kurumdan doğrula.')+'</b><br>'+Object.entries(j.dateSources).map(([k,v])=>esc(k)+' · '+v.map(date).join(', ')).join('<br>')+'</p>':''}
  ${links.others?'<h4>'+(links.official?'Diğer kaynaklar':'Kaynaklar')+'</h4>'+links.others:''}
- ${j.sources.SBB?'<p class="filter-note">SBB ayrıntıları kendi sayfasından açılıyor. SBB listesinde şu adla bulabilirsin: '+esc(j.name.trim())+' · '+esc(j.title.trim())+'</p>':''}
+ ${j.sources.SBB&&!onlySBB?sbbHelp:''}
  <p class="filter-note">Başvuru tarihini ve koşullarını kurumun duyurusundan doğrula.</p>`,{job:j,back})
  const saveButton=$('#detailSave'), reviewButton=$('#detailReview')
  const showMarks=()=>{
